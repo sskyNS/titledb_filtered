@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000118198/a9b89e14d0d07f1044c7d02b6a0dab974f4dd32da4948613904768c620eb970d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2b45298d53634ffb805daceb03e69238_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a9b89e14d0d07f1044c7d02b6a0dab974f4dd32da4948613904768c620eb970d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/699b684a5831613853b76b052dee25bdafa2a322d232084ef712d14fb3399aa5.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/173db0d646a90c91141e4e584881b9fb471d89dcfccb94e17d52ea7a93688957.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4e168e1d1873bc8e90410ad4c043afe8306831324cc46809196e13b7cd0f0164.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5c211362e3f6cded21e3a7ce538e21dc126020dc2074030cdf5d86a4e4072010.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bbb6d054d1d29337a381cd4d0e78986090077c0fe37aab99bf966c00c7c1d115.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/456116dfc9a13dc3e8305c2c9171dcba946274bc8eb128f2be50189210ab40d8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118198/173db0d646a90c91141e4e584881b9fb471d89dcfccb94e17d52ea7a93688957.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118198/4e168e1d1873bc8e90410ad4c043afe8306831324cc46809196e13b7cd0f0164.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118198/5c211362e3f6cded21e3a7ce538e21dc126020dc2074030cdf5d86a4e4072010.jpg",
@@ -10,13 +15,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118198/456116dfc9a13dc3e8305c2c9171dcba946274bc8eb128f2be50189210ab40d8.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Shooter",
+		"Action",
+		"Arcade"
+	],
+	"intro": "Fast-paced rogue-like FPS chaos against deadly killer toys!",
+	"description": "This fast-paced, rogue-like first-person shooter throws you into a chaotic nightmare where killer toys have come to life \u2014 twitching, giggling, and out for blood.\n\nStart each run by customizing your experience with unique modifiers: crank up the difficulty and tweak the rules to shape your run your way. Then pick your unlocked arena \u2014 from The Bouncy Castle to Candy World or even outer space \u2014 each with its own hazards and interactive traps.\n\nArmed with only a pistol, you'll face waves of toys that charge, dash, fly, shoot, shield themselves, explode, and overwhelm you with sheer numbers. Smash them, collect glowing experience orbs, and level up to choose from powerful upgrades. Will you improve your damage, speed, or reload time? Unlock stronger weapons? Or summon explosive chaos to wipe out swarms at once? Every decision shapes your survival run.\n\nAs the arena fills with charging, exploding, and bullet-spewing toys, the game becomes a frantic dance of dodging, aiming, and managing your ammo while exploiting map hazards like explosive sweets or damaging zones to survive longer. The further you go, the crazier it gets \u2014 until you're finally overwhelmed. But every run earns progress, new arenas, and more chaos for your next rampage.\n\nDo you have what it takes to survive the killer toy apocalypse?",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "4.55 GiB"
 }

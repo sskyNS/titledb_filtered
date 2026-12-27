@@ -1,21 +1,41 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136606/35d2279722d502251087bbb06623291361c6f46317231398711090f53f3a93a0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b485f51194694166a4b4a1df21ddddae_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/35d2279722d502251087bbb06623291361c6f46317231398711090f53f3a93a0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2989c007484624db1b6b9ec0f9548f1cf316855649c1190fb3e3a58bb292cf40.jpg",
 	"publisher": "NUNTIUS GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/354d49910feaba595b2862953ebc9712a2a73c0e2c0232907fad03c9c606a1e4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2a89ff58d4dae3f57c47ce65319dacc355e28e96b056dee80b566a2c120bc19.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed225d64db7831c06d764fb3f9d65e664036ad6866323a3ab73c9f4428c54519.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f028f50c07ca02eff8f2a2eda745f5c326b1c1be283af077b96aa16cc5177640.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136606/354d49910feaba595b2862953ebc9712a2a73c0e2c0232907fad03c9c606a1e4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136606/c2a89ff58d4dae3f57c47ce65319dacc355e28e96b056dee80b566a2c120bc19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136606/ed225d64db7831c06d764fb3f9d65e664036ad6866323a3ab73c9f4428c54519.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136606/f028f50c07ca02eff8f2a2eda745f5c326b1c1be283af077b96aa16cc5177640.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Fighting"
+	],
+	"intro": "BloodRush: Undying Wish is a fast-paced gothic hack n' slash roguelike where Death is gone and it is up to you to bring her back to an undying world.",
+	"description": "Dash, shoot and strike in this lightning-paced hack n' slash roguelike set in a gothic, undying world!\n\nFocused on movement abilities, split-second decision-making and stylish strings of attacks, BloodRush encourages a creative approach to combat, combining abilities to demolish your foes!\n\nA DANCE OF CARNAGE\n\n\u2022 String together new combos by combining weapon attacks with movement abilities;\n\n\u2022 Always a chance for comeback - rush to recover Blood by executing enemies;\n\n\u2022 Waiting is dying - as your health constantly drains out, you must move quickly to escape death!\n\nTHE CULT OF ETERNITY\n\n\u2022 A variety of enemies and bosses stand in the way of Death's liberation, forming the Cult of Eternity;\n\n\u2022 Dance in eight combat arenas, each with different mechanics and challenges to interact with;\n\n\u2022 Sharpen a different build every run with diverse weapon combinations, abilities and talents.\n\nDEATH IS DEAD\n\n\u2022 Delve into Death's domain in multiple runs, unlocking the Stranger's vast arsenal of 6 weapons, 10+ combos, 20+ talents, and more;\n\n\u2022 Uncover insights into Death's imprisonment, progressively learning more of her captors' motivations and philosophies at every run;\n\n\u2022 Fight in a beautiful pixel-art world, accompanied by a gothic-inspired soundtrack and atmosphere.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Use of Tobacco",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "712 MiB"
 }

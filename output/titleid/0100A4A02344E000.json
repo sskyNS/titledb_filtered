@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000096878/6d1c0760b383cc4cd77d9146341b182fde7bc4c78d2ba8f9e55426151b0face1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2fb767a60964488b8a2fc510f82faeaa_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6d1c0760b383cc4cd77d9146341b182fde7bc4c78d2ba8f9e55426151b0face1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b13c5a5a04d95e96cb567ad4442116a92c06af081bf1a99ed987f7eba3b667f0.jpg",
 	"publisher": "Binogure Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/41219b27f5fe8aec4a6b426322bea60b806ffedb1220436e82874bf471e0e6d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6ab4687ea0acec8b8cade274421507abfe08add709fc3dacb732863d4fe917d9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/af345f7e11adcfe693500dae2b249684b385a51760e1e215fa2352c908a340b9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/383ccce732bda1b98570fb42251f97b72431ca6eb4e34eb8eaa1f08d05de0e67.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c72f7d150a4fa9786b67b14c44aecdb139c6f2fd9c32eab0f3148f99ea2b66bf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/775885f08e36460cb134fdeb0ecb6c91e869ba31589f548baf8f0c9e34da4053.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000096878/41219b27f5fe8aec4a6b426322bea60b806ffedb1220436e82874bf471e0e6d1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000096878/6ab4687ea0acec8b8cade274421507abfe08add709fc3dacb732863d4fe917d9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000096878/af345f7e11adcfe693500dae2b249684b385a51760e1e215fa2352c908a340b9.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000096878/775885f08e36460cb134fdeb0ecb6c91e869ba31589f548baf8f0c9e34da4053.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Board Game",
+		"Multiplayer",
+		"Party",
+		"Strategy"
+	],
+	"intro": "A competitive 3D board game for up to 6 players. Vote on the rules, chase fortune, and maybe lose a friendship or two.",
+	"description": "Buy cities, build hotels, collect rent, and watch the rules change under your feet. Fortune Avenue takes the classic property board game and adds a few twists of its own, on Nintendo Switch\u2122.\n\nThe board is full of surprises. Get lost on an ice floe that might melt and turn into a luxury cruise. Head to the airport to fly across the board. Or host the World Cup, which can multiply a hotel's rent by ten!\n\nThe game keeps evolving. Every 12 rolls, players vote on new rules, from bringing every 5-star hotel back into play to handing out $200K to each player. With around fifty rules to choose from, no two games are ever the same.\n\nTo avoid endless losing streaks, a helicopter chases away players on the verge of losing, which keeps the game moving. And if you eliminate a player, you pocket a hefty $100K bonus.\n\nAt the end, a full summary crowns the winner and awards medals based on each player's achievements, for some extra bragging rights.\n\nFeatures:\n- Dynamic Board Elements: From melting ice floes to bustling airports, every corner of the board holds a surprise.\n- Strategic Rule Voting: Every 12 dice rolls, players vote on new rules that can drastically alter the game's dynamics.\n- Speed Up Mechanism: A helicopter targets the poorest players, ensuring a fast-paced game that minimizes frustration.\n- Elimination Bonus: Gain a $100K bonus for each player you eliminate, adding a competitive edge.\n- Single-Console Multiplayer: Play with up to 6 players on a single console, or take on the AI solo.\n- Seasonal Boards: Explore themed boards, including Halloween, Christmas, Summer, Easter, Valentine's Day and Autumn versions.\n- Unlockable Achievements: Earn medals and achievements as you play.\n\nFortune Avenue is the outcome of several years' work by a single developer. Except for the soundtrack, which was composed by an exceptional Montreal music group! We welcome constructive feedback of all kinds, so feel free to contact us.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
+	"numberOfPlayers": 6,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "545 MiB"
 }

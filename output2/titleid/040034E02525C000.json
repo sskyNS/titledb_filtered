@@ -1,6 +1,6 @@
 {
 	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8819a985a3366c9bfd4bea649766b5aeba3f84b178ec63dccb662aa0edc108ad.jpg",
-	"iconUrl": "",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/04f47df4089b5bf1b0c22bb6c04a2c77d44242e61b284228c1286bcbd84f6503.jpg",
 	"publisher": "KOEI TECMO GAMES",
 	"screenshots": [
 		"https://img-eshop.cdn.nintendo.net/i/b7dc121f29c653c3a0d624ca49b2aa2411ee60757f5e0e04e47d816a59ddf31e.jpg",
@@ -10,13 +10,20 @@
 		"https://img-eshop.cdn.nintendo.net/i/ca2910d1d7f0d384e63ca6eff1663640a40c02ee3a230b4aeb2e74c87e1d60ae.jpg"
 	],
 	"releaseDate": 20260122,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"\u52d5\u4f5c",
+		"\u89d2\u8272\u626e\u6f14"
+	],
+	"intro": "\u5982\u81e8\u771f\u5be6\u6230\u5834\u8207\u66a2\u4eab\u723d\u5feb\u7684\u4e00\u9a0e\u7576\u5343\u52d5\u4f5c\uff01\u7121\u540d\u82f1\u96c4\u95d6\u8569\u4e09\u570b\u4e82\u4e16\u7684\u300e\u771f\u30fb\u4e09\u570b\u7121\u96d9\u300f\u7cfb\u5217\u65b0\u4f5c\u3002",
+	"description": "\u25a0\u7cfb\u5217\u53f2\u4e0a\u6700\u6975\u81f4\u7684\u723d\u5feb\u611f\n\u5728\u5145\u6eff\u7dca\u5f35\u6c23\u6c1b\u7684\u6230\u5834\u4e0a\uff0c\u73a9\u5bb6\u5c07\u8207\u92ea\u5929\u84cb\u5730\u7684\u6575\u8ecd\u5c55\u958b\u6b8a\u6b7b\u640f\u9b25\u3002\u8a72\u5982\u4f55\u62b5\u64cb\u6d36\u6e67\u800c\u4f86\u7684\u6575\u4eba\uff1f\u9664\u4e86\u6191\u85c9\u81ea\u5df1\u7684\u5be6\u529b\uff0c\u9084\u53ef\u4ee5\u8207\u76df\u8ecd\u5354\u540c\u4f5c\u6230\uff0c\u6311\u6230\u300c\u771f\u30fb\u4e09\u570b\u7121\u96d9\u300d\u7cfb\u5217\u7368\u6709\u7684\u6230\u8853\u6230\u5f79\uff0c\u66a2\u4eab\u7cfb\u5217\u53f2\u4e0a\u6700\u6975\u81f4\u7684\u723d\u5feb\u611f\u3002\n\n\u25a0\u4ee5\u539f\u5275\u4e3b\u89d2\u7684\u8996\u89d2\u5c55\u73fe\u5168\u65b0\u300c\u4e09\u570b\u300d\u6545\u4e8b\n\u6545\u4e8b\u80cc\u666f\u5728\u5ee3\u88a4\u7684\u4e2d\u83ef\u5927\u5730\uff0c\u82f1\u96c4\u5011\u7684\u4fe1\u5ff5\u5728\u6b64\u4ea4\u532f\u3002\u672c\u4f5c\u5c07\u5f9e\u539f\u5275\u4e3b\u89d2\u300c\u7121\u540d\u82f1\u96c4\u300d\u7684\u8996\u89d2\u51fa\u767c\uff0c\u5168\u65b0\u63cf\u7e6a\u9019\u500b\u58ef\u9e97\u4e16\u754c\u7684\u9b45\u529b\u3002",
+	"languages": [
+		"ja",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 0,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "21.55 GiB"
 }

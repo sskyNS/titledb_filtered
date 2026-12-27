@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000132021/daa1aa3d1092883d9ead07e9e9743286e0dd2ac77b9afdbaa9e5f71075f175d1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000132021/69b81a30003c507ecbc8f6fce0dfbe1f1cd6ca0822a319da26d94d1c904b64bb",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/daa1aa3d1092883d9ead07e9e9743286e0dd2ac77b9afdbaa9e5f71075f175d1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/66c68477958ae29a6500995ddd61d4ad18c638de6eedd7872fa1363c66380b41.jpg",
 	"publisher": "Eclipse Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/eef6ba8688062c48dbf0de8c3034aa94d7531a8e3dc70484e37b523ddbed8432.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c4d5c04184158963650f715a8d8cb76c95add63b42e6f0819d97015c70b3f62d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6b7820c3c57a9d97da8faad91418b13d6698cfe8c42cbfc872fb800a425a9f4a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/545f9f95ff700969b7f1042b48724052f651392ebb8b3eb6860e9c3f075ca88f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d5a51d158569c24a6060d771242971141aadd566c75f44d6574ec319c34d9d8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b6fda8a009ded3eb385d28f23b4b4ee9c38e1076e21ae81c6e503d1aea0d57c2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132021/eef6ba8688062c48dbf0de8c3034aa94d7531a8e3dc70484e37b523ddbed8432.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132021/c4d5c04184158963650f715a8d8cb76c95add63b42e6f0819d97015c70b3f62d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132021/6b7820c3c57a9d97da8faad91418b13d6698cfe8c42cbfc872fb800a425a9f4a.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132021/b6fda8a009ded3eb385d28f23b4b4ee9c38e1076e21ae81c6e503d1aea0d57c2.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Action",
+		"First-Person Shooter"
+	],
+	"intro": "Complete the mission. Protect the cure. Survive the outbreak.",
+	"description": "A deadly outbreak has turned the city into a territory of the infected. Follow the trail of Dr. Varga and Project Lazarus \u2014 humanity's last chance to stop the infection.\n\nFight through a full mission-based zombie survival campaign spanning 15 chapters and 29 missions. Explore ruined hospitals, contaminated sewers, abandoned farms, industrial zones, railways, underground stations and devastated city streets while uncovering the truth behind the outbreak.\n\nYour mission is more than simply staying alive. Restore generators, activate communication relays, defend strategic positions, escort Dr. Varga, protect the mobile laboratory and hold back increasingly dangerous waves of infected.\n\nBuild your arsenal and prepare for different threats as every new area pushes the operation closer to its final objective.\n\nProject Lazarus may contain the key to a cure \u2014 but the data must survive long enough to be transmitted.\n\nFeatures:\n\nMission-based first-person zombie survival action\n15 chapters and 29 campaign missions\nMultiple environments and combat scenarios\nEscort and protection objectives\nGenerator and power restoration missions\nRelay activation and defense objectives\nMobile laboratory escort missions\nMultiple weapons and equipment\nDifferent infected enemy types\nStory-driven campaign centered on Project Lazarus\nFinal extraction and last-stand battles\n\nFind Dr. Varga. Protect the Lazarus data. Fight through the outbreak and make sure humanity's last hope reaches extraction.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.69 GiB"
 }

@@ -1,21 +1,40 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118137/9b7440699aa33b96d1a3ea967226d13711858f866360963463613a111d44ee47.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118137/1e0b11e96d0a7b910bfa07c7256716f6e4bb0d030fb0adc4a6aac8da885ba747",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9b7440699aa33b96d1a3ea967226d13711858f866360963463613a111d44ee47.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0f8113a8782331597b9e54d9fe218b9bccdbdfd10a2d15edbc746952315d066d.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/232490eda6303e072bac1dda9f6ebaa9d441714c03fb2c3539a85abccfe3629e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c5109e130c3411565e87bdbdf4f2a7c405fc3008ca0e939b7021aa19899b239c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6f7572e4519a7cad6e356fecc24ff19cafdd1c10f4047bcc2f611652e1f1e5d6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b306ecebb3d0d48be81f33c0c4ff900a494fd2134386b45b826f9d44f28397d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118137/232490eda6303e072bac1dda9f6ebaa9d441714c03fb2c3539a85abccfe3629e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118137/c5109e130c3411565e87bdbdf4f2a7c405fc3008ca0e939b7021aa19899b239c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118137/6f7572e4519a7cad6e356fecc24ff19cafdd1c10f4047bcc2f611652e1f1e5d6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118137/b306ecebb3d0d48be81f33c0c4ff900a494fd2134386b45b826f9d44f28397d3.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action"
+	],
+	"intro": "KINGDOM HEARTS III + Re Mind (DLC) brings one chapter of the series to a close.",
+	"description": "*This product is also included in other bundle sets. Please ensure you do not purchase the same content more than once.\n*Players who own the KINGDOM HEARTS III + Re Mind (DLC) Cloud Version are eligible for a 50% discount for the Nintendo Switch\u2122 2 version.\n\n\u25cfPlatform-exclusive Keyblade \"Long Night\" with purchase!\n\nSora is joined by Donald Duck and Goofy in a journey to stop the nefarious Organization XIII and reunite with his friends, Riku and Kairi. Through the power of positivity and friendship, Sora, Donald, and Goofy prevail against tremendous challenges and persevere against the darkness threatening iconic Disney and Pixar worlds.\n\nAlso includes Re Mind - the other side of the tale that unfolds during the climax of KINGDOM HEARTS III. In this additional chapter, Sora travels to the Keyblade Graveyard determined to rescue Kairi and discovers truths that he never could have imagined.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "46.39 GiB"
 }

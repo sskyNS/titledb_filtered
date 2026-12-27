@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130625/df444bb9358a4e8edfe476b4c9f9f2d9f9b4f883ad237c3ef21a0cdc4b3d6722.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0055c3a2ef68410394de255ce61fdace_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/df444bb9358a4e8edfe476b4c9f9f2d9f9b4f883ad237c3ef21a0cdc4b3d6722.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/935cfea7b8efde6bcb5b84a60d1515efcdc519044eb16231c95f6f756d199444.jpg",
 	"publisher": "D4 Enterprise",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7f77f2c742d93ed5692f3d70078072c1bf829a91ee1fadb5b82d6d4b5de84b8a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/758792745e3940267d9c4d4a03fd3a390cc3b9be67d93ee372f71aebc8851c7d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2402dee60014c191bbe515d745165436eb3e9e7f63dac104bbdae178055a94fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/264c5d80d82f1e34fe2b5dffad0e45ca061c207adfba8541ebd59a7886b23863.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8312ce9fdf708d7e40357075bd7c896d3641ca3c71c5a9d6289109dff37117c5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/710b3b9f31d828554697861633463dd7a3b5c38e03aad52c8c6a2d9a4ff8cde7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130625/7f77f2c742d93ed5692f3d70078072c1bf829a91ee1fadb5b82d6d4b5de84b8a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130625/758792745e3940267d9c4d4a03fd3a390cc3b9be67d93ee372f71aebc8851c7d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130625/2402dee60014c191bbe515d745165436eb3e9e7f63dac104bbdae178055a94fa.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130625/710b3b9f31d828554697861633463dd7a3b5c38e03aad52c8c6a2d9a4ff8cde7.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Control the fireball to defeat Yokai, but avoid your own blast. Become the YOKAI TANTEI, use strategy to rescue the trapped girl.",
+	"description": "Released by Bothtec in 1985, this top-down action game puts you in the shoes of the Yokai Tantei\u2014the Yokai Detective\u2014as you battle various monsters across six stages.\n\nThe game's defining feature is the Yokai Detective's unique attack style. Clear each stage by defeating 20 yokai while freely steering and detonating fireballs. However, success requires masterful technique. Fireballs cannot be rapid-fired; their movement links to the Yokai Detective's positioning. Catching yourself in your blast is fatal. The thrill lies in mastering map layouts, reading enemy placement, and precisely controlling your fireball.\nDefeating three or more yokai in one explosion spawns the \"Yokai Car.\" Boarding this vehicle triggers an instant stage clear, bypassing the 20-kill requirement. Though challenging, it is worth attempting once you master controls.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "47 MiB"
 }

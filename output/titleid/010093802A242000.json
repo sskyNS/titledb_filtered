@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137145/60dc679c71c6ab11832000c8693b4a0891abf608fda4716b7eadabe8943c859c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137145/7194e66447a7ee84ad2c4501cbd5b26143731ee0a112d028acf0ecea80631cd5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/60dc679c71c6ab11832000c8693b4a0891abf608fda4716b7eadabe8943c859c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e8f10a4834f2456e3ae55f0cb32f546d3ac4065c66418bf3c252e8820388f192.jpg",
 	"publisher": "Aldora Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e6fd72574591ae801af7ca785b38ef5d8dd29f113ed9a01240949c6e45f5531e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5fdb6f0409f694973313fcbc61d22802530810a3117bc3aba31bd04634b7fdfc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0d00e1e1201cbc4e897ed4e88294e3c27feee0d3f5429083251e860970238cb3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3d27679b336beead67c2355a99b877d3ad4245845050503652c675496c9f3e60.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1151c3a738883ba3171646802a850ceba1d72b4897fb3b6c7c8119a77bbc4695.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbdbaa61f52e81a049741c625543be5a21785da532aaeb550a63dec5da7a4212.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137145/e6fd72574591ae801af7ca785b38ef5d8dd29f113ed9a01240949c6e45f5531e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137145/5fdb6f0409f694973313fcbc61d22802530810a3117bc3aba31bd04634b7fdfc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137145/0d00e1e1201cbc4e897ed4e88294e3c27feee0d3f5429083251e860970238cb3.jpg",
@@ -10,14 +16,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137145/1151c3a738883ba3171646802a850ceba1d72b4897fb3b6c7c8119a77bbc4695.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137145/cbdbaa61f52e81a049741c625543be5a21785da532aaeb550a63dec5da7a4212.jpg"
 	],
-	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"releaseDate": 20261009,
+	"category": [
+		"Party",
+		"Music",
+		"Arcade"
+	],
+	"intro": "Dance, swing your Joy-Con\u2122 controllers and catch every toy! A cheerful rhythm game for the whole family, solo or in 2-player co-op.",
+	"description": "Welcome to the toy room! In Toy Rhythm Beat the arrows climb towards the rings and you mark each one right on the beat: hold one Joy-Con controller in each hand and turn your wrist in the direction of the arrow, or play with the control sticks. Simple to learn for little ones, and with a speed slider that turns it into a real challenge for the grown-ups.\n\n10 LEVELS, 10 ORIGINAL SONGS\n\u2022 Ten corners of a cosy bedroom: Bunny's Bedroom, Plushie Playroom, Penguin Parade, Pool Party, Plushie Disco, Arcade Corner, Movie Night, Toy Jamboree and more.\n\u2022 Every level has its own upbeat song.\n\u2022 Keep the progress bar up, clear the level and go for the PERFECT!\n\nTOYS, NUMBERS AND LETTERS\n\u2022 Every arrow carries a rider: toys join your collection.\n\u2022 Numbers set your score multiplier.\n\u2022 Letters spell the secret word of the level. Complete the word and fill the bar to unlock the PERFECT rating.\n\nCOLLECT 200 TOYS\n\u2022 Bears, dinosaurs, robots, rockets, ice creams... discover all 200 toys in the gallery.\n\u2022 Got duplicates? Sell them for coins.\n\nTHE JUKEBOX\n\u2022 Spend your coins in the jukebox and enjoy more than 80 extra songs.\n\u2022 Four crates: Animal Friends, Mixtape 1, Mixtape 2 and School Pop.\n\nPLAY YOUR WAY\n\u2022 Solo: one Joy-Con controller in each hand, and swing to the beat.\n\u2022 2-player co-op: one Joy-Con controller each. The left Joy-Con controller plays the arrows on the left, the right one the arrows on the right.\n\u2022 Or use the control sticks: in handheld mode or with a Nintendo Switch\u2122 Pro Controller.\n\u2022 Adjustable difficulty and arrow speed, even while you pause.\n\u2022 Level up your player profile and beat your best score in every level.\n\u2022 Available in English, Spanish, French, German, Italian and Portuguese.\n\nPut on your dancing shoes: the toys are waiting!",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 0,
+	"ratingContent": [
+		"General"
+	],
 	"dlcs": [],
 	"size": "613 MiB"
 }

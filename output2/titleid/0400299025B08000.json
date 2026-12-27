@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107637/313ff4a48e774c7f4d6e2abef82114455b648400857d02575425fcc96029e091.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/35f0630fb2314d07845e962a3a7978b4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/313ff4a48e774c7f4d6e2abef82114455b648400857d02575425fcc96029e091.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/aea348fd4c186817e4bc5c11ad4683c99f52cc40214987f25de731ee71c75d3d.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fa5d94a1ee6db6ebdd68a5e78eb8e666a0d999199ba3b3e6bedec58e7904e7f1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/551d1111ff4aaa4a844024dc109f8c4a528416780d7bd0225890d064e06f2218.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/54f01de7adb6ad4656898aeb99e8718dd206d78f1ddd9d62a4723efaea927d94.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ac1627c9a08bfc9cff9af86f2d8d7e8210bf336fb57abd5b40442d763b556a03.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/226acd8d8836950da779c25fc47ee2d576050a9d8fd5eec1369a31dfb851a527.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7741a14c4271eb94d9f19971c73bc2605e3d09b0fe174d62bb422d35ec9675d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107637/fa5d94a1ee6db6ebdd68a5e78eb8e666a0d999199ba3b3e6bedec58e7904e7f1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107637/551d1111ff4aaa4a844024dc109f8c4a528416780d7bd0225890d064e06f2218.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107637/54f01de7adb6ad4656898aeb99e8718dd206d78f1ddd9d62a4723efaea927d94.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107637/7741a14c4271eb94d9f19971c73bc2605e3d09b0fe174d62bb422d35ec9675d3.jpg"
 	],
 	"releaseDate": 20260730,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Let\u2019s set off on an adventure!",
+	"description": "\"Doraemon\" was released by HUDSON (current KONAMI) in 1986 for an 8-bit home console.\nThis is an action game in which Doraemon goes on adventure using various Secret Gadgets to search for Nobita, Shizuka, Gian, Suneo who have been sent to \"Space,\" \"The haunts of evil,\" and \"Undersea\" due to a problem with their Time machine.\nOnce you defeat the bosses in each world and rescue all of them, a wonderful ending awaits you!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "85 MiB"
 }

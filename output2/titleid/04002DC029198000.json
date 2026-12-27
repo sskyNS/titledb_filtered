@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130886/f2111979309ef007ac045f8bc048d20600afbee3a0a730621bdda1395b37ac92.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130886/00433e36161b13ac670c4d5d9d18a5653ac7dda7f562e639cb13ba1b87766f47",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f2111979309ef007ac045f8bc048d20600afbee3a0a730621bdda1395b37ac92.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4115dfb37483294e15be515d3c281e868b49153b7d8d845a70acf14032e0b03f.jpg",
 	"publisher": "LiTMUS",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/53ddea7234b40e74b2b471b530755ab43b1bb2619ee844a61d0a5462a2f7451a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd1827c8ae835895001f37c7a7759b7cca83065924d5c23987f43e1290666278.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/789dae29ec12cca0e359aff4fe304f9a827a85b19cbfcc30e4c270bdb3623cd4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1fb0adc6b2db8668767fc10a53579d97ef8e640bcd2a80cb216925d8e50b5fa2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1137636b458f7400029cae85d54b911dbbcea6af38860e8522264d206f48995f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/54b61138df2cd9846a43b51de26c7cc859e00ac1fedc0409c175ccddf5d0533c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130886/53ddea7234b40e74b2b471b530755ab43b1bb2619ee844a61d0a5462a2f7451a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130886/fd1827c8ae835895001f37c7a7759b7cca83065924d5c23987f43e1290666278.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130886/789dae29ec12cca0e359aff4fe304f9a827a85b19cbfcc30e4c270bdb3623cd4.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130886/54b61138df2cd9846a43b51de26c7cc859e00ac1fedc0409c175ccddf5d0533c.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Strategy",
+		"RPG",
+		"Training"
+	],
+	"intro": "Aim to become the strongest king with uniquely charming monsters!",
+	"description": "As an exclusive bonus for the Nintendo Switch\u2122 2 version, a new Key Visual and BGM Gallery Mode has been added!\n*Please note that save data is not compatible with the Nintendo Switch\u2122 version.\n\n\nPlayers are special beings who can connect with Mamons (monsters) summoned from another world. Raise and train your Mamons with kindness, and sometimes strictness!\n\nAfter winning countless tournaments, when you defeat the strongest Mamon, you will become the world's king: the Mamon King!\n\n*38 Unique Mamons\n\nMammon boast distinctive appearances, each excelling in different training areas and possessing varying lifespans. Grasping their traits is your first step to victory.\n\n*Over 170 Skills\n\nMamon's signature skills go beyond mere attack and defense, creating deep strategic depth. Master evolving skills through repeated use to forge even more powerful weapons.\n\n*Experience the Ultimate Tactical Battle in 1-on-1 Command Combat\n\nIt's not just about attacking, defending, buffing, or debuffing. Using skills consumes SP, and more powerful skills demand greater SP\u2014or even greater sacrifices. Timing your moves will decide your fate.\n\nExperience unparalleled tactical depth in this 1-on-1 command-based battle system, designed to be accessible yet offering the most intense strategic gameplay.\n\n*Strengthen Your Mamon Through Training, Tournaments, and Expeditions\n\nTraining isn't the only way to hone your Mamon\u2014it's also about deciding what to do each week at home. Mamon grows stronger not only through tournaments against rivals but also via Expeditions, where you advance through uncharted lands rumored to hold ancient Mamon in a board game-style format.\n\n*Your Unique Mamon\n\nA Mamon's potential blossoms through your skill and luck. Inheritance Summoning passes on the power of your trained Mamon. And with help from a shady scientist or a muscle-bound trainer, your Mamon might gain powers beyond its natural limits?\n\nThe monster-raising game set on a ranch has evolved!\n\nExperience a new kind of raising in Mamon King!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "1.67 GiB"
 }

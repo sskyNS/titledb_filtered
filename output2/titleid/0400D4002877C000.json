@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126596/226c23c0057c81fc3c157a211217cd112214529f28cb5e5a79af5e910f2e2bda.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126596/2e687112a9a5fc9975025a0aae45dc9d079bf875bbd77b443329c40c6be80958",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/226c23c0057c81fc3c157a211217cd112214529f28cb5e5a79af5e910f2e2bda.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/443a78b7ca2db5f8ef18b558b6e5b66bb6a08b58275c87b6f2b388461f28ad1e.jpg",
 	"publisher": "Flyway Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1eec5156227ab85a3842f42a3c8cc15fcf3d7130ffa5eab10f3f0b36ccc64014.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c1fde51ff106c3d522fbfdf505fe3b2b57a4a183e6e1f818ca753aa25397c21d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c9c3b8512237a9840d9d986f794c19e5c4322da74960ba6a0fe8fbc70ae7171.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e74e101d73b3dd7ae04c099a96e3bb86f7e0d47d4e6567c40cb948f0c4c50f24.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed00d7b563f4ad98646be327236bc6dd501881dca7da42909215cb0df68c9eb8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/346c7ec134809ae4a83ed431dc2fcf46e8ffdfefebd43db0e2c09c7ee451b763.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126596/1eec5156227ab85a3842f42a3c8cc15fcf3d7130ffa5eab10f3f0b36ccc64014.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126596/c1fde51ff106c3d522fbfdf505fe3b2b57a4a183e6e1f818ca753aa25397c21d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126596/9c9c3b8512237a9840d9d986f794c19e5c4322da74960ba6a0fe8fbc70ae7171.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126596/346c7ec134809ae4a83ed431dc2fcf46e8ffdfefebd43db0e2c09c7ee451b763.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Action",
+		"Platformer",
+		"Other"
+	],
+	"intro": "With lovable Jam, dash, leap, and crack every puzzle in sight!\nWith curious toys, find hidden paths and send foes into flight!\nA strange afterlife adventure: past seven sins, to Uptown alright!",
+	"description": "Waltz and Jam is a single-player action-adventure platformer following the adventures of Waltz, a pure soul, and Jam, his lovable dog companion. It is set in an afterlife born from a unique reimagination of the Seven Deadly Sins. Solve puzzles woven into the world around you, topple mighty bosses, and complete your ticket to enter Uptown.\n\n<SEVEN SINS, SEVEN STORYBOOK WORLDS>\nFollow the mysterious Low through seven handcrafted worlds, each reimagining one of the Deadly Sins through its own peculiar hue and mood.\nFrom a restaurant clattering with chaos to a castle tangled in light and shadow, to a desert that rolls on like an endless sea, every realm turns like a page in a hand-painted storybook, each with a look all its own.\nUncover the tales and secrets tucked into every corner, and solve each world's puzzles to unearth its treasures.\nBut don't let the pretty scenery fool you! Something spookier always lurks just beyond the page.\n\n<JAM, YOUR BEST FRIEND IN THE AFTERLIFE>\nJam is far more than an adorable pup. He's Waltz's dearest friend and truest partner on this journey beyond!\nTransform Jam into a Jam Water Ball to bounce and splash, a Jam Trampoline to soar!\nMix Jam's wonderfully wacky transformations with Waltz\u2019s toy skills, and together nothing stands in your way.\nWith Jam by your side, the sky's the limit, no puzzle too tricky, no darkness too deep to brave together.\n\n<CURIOUS TOYS, NEW WAYS TO PLAY>\nScattered across the worlds are toys, each waiting for someone to pick them up, each hiding a peculiar power that aids Waltz on his journey.\nPut them to clever use to trigger strange contraptions, open hidden passages, and send pesky foes flying.\nEvery new toy unlocks another way to unravel the world, and the path you've been searching for might be hiding right under your nose.\n\n<THE BOSS BATTLES, EVERY TALE ENDS IN A TRIAL!>\n\nAt the end of each of the seven worlds waits a towering boss, swallowed whole by the sin it embodies.\nRead its every move, find an opening, and use your toys, Jam's transformations, and even the environment itself to turn the tide.\nConquer each colossal trial and claim its stamp, and with every victory Waltz and Jam draw one step closer to Uptown.\n\n\u203b Save data from the demo can be carried over to the full game, allowing you to continue playing from where you left off.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "4.24 GiB"
 }

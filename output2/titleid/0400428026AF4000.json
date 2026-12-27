@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115533/8472683dbf4f414f2b187ff0eb7b8a8dedcbffd1ef64067a6593d0fae0f207f6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a09082a3ed934d6b80fa67cce6ed0299_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8472683dbf4f414f2b187ff0eb7b8a8dedcbffd1ef64067a6593d0fae0f207f6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e15d23d42bd47d0eb01cc08f60f4ec28c9f00e4c46185771a83f9fe80cb66545.jpg",
 	"publisher": "PM Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c61ab147ecc7b7b940654713045003850a0e37bce5f85259e968bd128012330b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbca22af5353613b8dcba56ac67ba3b36e9733bdee7e7f4461792eb85eaea576.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/047589ec4be8ef646efc5c14538392c199461fc6c3d1b297ea00ec53b3b549b3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e75b22f171cd401c72c0bda3525c550a226d90e8678c2a286add55f6d38cfca2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6edc7cee2dcde06ebf72986553d73295f347b6eada400fd5703a25688565c935.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f8ab5bbfa84f8c5b37af29cda7487790c6799487dfeebc71d31c6dc91e39d675.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115533/c61ab147ecc7b7b940654713045003850a0e37bce5f85259e968bd128012330b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115533/cbca22af5353613b8dcba56ac67ba3b36e9733bdee7e7f4461792eb85eaea576.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115533/047589ec4be8ef646efc5c14538392c199461fc6c3d1b297ea00ec53b3b549b3.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115533/f8ab5bbfa84f8c5b37af29cda7487790c6799487dfeebc71d31c6dc91e39d675.jpg"
 	],
 	"releaseDate": 20261207,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Party",
+		"Multiplayer",
+		"Action",
+		"Arcade"
+	],
+	"intro": "Quit mousin' around and start using mouse controls!",
+	"description": "Face a chaotic 10+ hour campaign across 50+ levels, solo or with up to 4 players locally or online via GameShare!* Take on a range of challenges using the Nintendo Switch\u2122 2 mouse controls. Each job features a unique and inventive mechanic making full use of the Joy-Con\u2122 2\u2019s cursor functionality.\n\nIn Mouse Work, players take on the role of adorable mice that are just trying to earn some cheddar. Fortunately for them, the local Job Centre has a wealth of offerings available, each testing our mice with new and innovative cursor-based gameplay.\n\nTHIS IS NO MINI GAME\nMouse Work features a 10+ hour campaign spread across numerous distinct job types, thrilling bosses, and over 50 unique levels! There\u2019s tons of replay value here too: every level features secondary challenge objectives, and you\u2019ll have your work cut out finding all the secret cheeses!\n\nDOZENS OF UNIQUE JOBS\nAs a Climbing Instructor, you'll be dragging the hands of your incompetent students to the next safe hold, or as an Artist, you'll paint pictures correctly before the time runs out. Manage a dashboard of controls to navigate your submarine through underwater caverns in Submariner, and use your mouse as\u2026 erm\u2026 a mouse, to take on the role of IT Support. The more you play the more jobs you\u2019ll unlock, with old jobs resurfacing to ramp up the difficulty with surprising twists!\n\nPURE CO-OP GOODNESS\nWhilst the whole game can be played solo, all the jobs are dialled up a notch when playing in local 2-4 player couch co-op mode. Multiplayer brings the party with a range of adjustments tailoring each job to the number of players. You may be getting in each other's way whilst tied together, or tasked to use asymmetric abilities making each player work with entirely different mechanics!\n\nONLINE: ONE COPY, FOUR PLAYERS\nNo one to play with at home? We have you covered! Using GameShare\u2122 you can play with friends online*, and better yet, you only need one copy of the game to play!\n\nMAXIMISED POTENTIAL\nWhilst Mouse Work exclusively uses mouse controls, we explore even more of the features the Joy-Con 2 has to offer. Using the inbuilt gyroscope, players can rotate the Joy-Con 2 to cut at juuuust the right angle in Hairdresser. Meanwhile, tactile haptics let players feel every interaction - use your metal detector in Archaeologist and feel the vibrations to find buried treasure!\n\nCUSTO-MICE\nDon\u2019t worry, all this hard work won't go unrewarded. Successfully completing jobs and additional objectives earns you cash, and you can blow it all customising your mice with cute cosmetics: hats, ties, glasses, trainers\u2026 the lot! With over 200 accessories, you\u2019ll be sure to find the right fit for your next gig.\n\nSo what are you waiting for? Get to work!\n\nDeveloped by Nitrome Ltd. Published by PM Studios, Inc.\n\n*GameShare requires all participating players to have a Nintendo Switch 2 console. Online features for this software require a paid Nintendo Switch Online membership.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Crude Humor",
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "1.27 GiB"
 }

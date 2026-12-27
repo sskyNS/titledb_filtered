@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101665/3a8331b2f7b73d1fdb9b92dd9afdb2aff9602f1d89a9cfa171bf2561e480076e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101665/ebd537fe4a923118cd8d9ee4e57a8d6faede280e6adfbe42bcb8fe78470de3df",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3a8331b2f7b73d1fdb9b92dd9afdb2aff9602f1d89a9cfa171bf2561e480076e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7800900f2ed91ea063eea0ad3ffb27156746467995409ed3221f3de5466f53ba.jpg",
 	"publisher": "CAPCOM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0e08bade3593b5f6c3b9c27d1d1cbf6ec562e5ea6cfe57c2bd513e902e335e39.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2dd53cb4fc41d8af857e45411330f474b2c4098c522bd7d74e93cc2c14abe704.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e32d9b30cac869787e727b6c7c0efcc247a104cb3a1d308e128b4e779fdbd32.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/713758eb53d92e5210c5c4e872ddd38b58df386992c4c51a0cc93f94184a9234.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74592dbacb3dcb745d805e653d0c1987246f08329610954872b68b4497ce96aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3413bea7ce918a79a1bb63e36a6eb6e4ceea8e6cd151f6706b616b891879557a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101665/0e08bade3593b5f6c3b9c27d1d1cbf6ec562e5ea6cfe57c2bd513e902e335e39.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101665/2dd53cb4fc41d8af857e45411330f474b2c4098c522bd7d74e93cc2c14abe704.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101665/1e32d9b30cac869787e727b6c7c0efcc247a104cb3a1d308e128b4e779fdbd32.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101665/3413bea7ce918a79a1bb63e36a6eb6e4ceea8e6cd151f6706b616b891879557a.jpg"
 	],
 	"releaseDate": 20260417,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Wherever you go, I'll be there.",
+	"description": "Pragmata is a unique, sci-fi action-adventure game from Capcom.\n\nFollow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth.\n\nONE TRAGIC ACCIDENT. AN UNLIKELY DUO.\n\nAt a remote lunar research facility, humanity discovers a new ore\u2014one that, when properly refined, can be used to create almost anything using 3D printers.\n\nWhen the facility suddenly falls silent, Hugh and his team are dispatched to investigate...but then disaster strikes.\n\nHugh is saved by Diana, a lone android wandering the complex. The two of them must join forces to find a way off the moon while working their way through an AI-controlled facility bent on stopping them.\n\nHalf-realized replicas of human civilization sprawl across the lunar surface, while inside, only scattered traces of the facility's vanished inhabitants remain. What buried truth awaits at the end of Hugh and Diana's journey?\n\nTAKE CONTROL OF TWO CHARACTERS\u2014AT THE SAME TIME.\n\nGuide both Hugh as he moves, shoots, and jumps, and Diana, who hacks at the same time.\n\nEnjoy a fresh, new blend of gameplay in this truly unique system that will push your brain to its limits.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "13.23 GiB"
 }

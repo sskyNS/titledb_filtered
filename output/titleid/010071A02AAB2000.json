@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140174/af3919e04871b9ec148228e70e38de2a4f642869f2cf42b76fad7eb609bb32de.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/fea1b56213eb4df9840a3ccb08ae62be_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/af3919e04871b9ec148228e70e38de2a4f642869f2cf42b76fad7eb609bb32de.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3fb12b1d3b1d0ff73b8dadc27c72f83493a7f8fcb2325dc85aabfb5e2a86dc90.jpg",
 	"publisher": "RandomSpin Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4542d1de196e57c1e62b41224ce3baf54ab44f3148952cddf9c3037c572d7461.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b78c28306a0bd125746f7148bf2cf255298d48fdedc79ead3b6e343387c0bb20.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aec5970d3e8e5227f518733fb526234dc6197cbb04472fa74c9cb2b6bdc3e730.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7bbec5c6e33bd542aa420b05afa1b8478451d60989eb651f54f07e8eba30c548.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d1b4c09cda60851f2eb830f54408b1ad5929b9299ba3e84c05c0d8dfec590b74.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/afba0c1f34b51a29a069623bed531e23916e662a313c1d6957e9aabbc8910c56.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140174/4542d1de196e57c1e62b41224ce3baf54ab44f3148952cddf9c3037c572d7461.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140174/b78c28306a0bd125746f7148bf2cf255298d48fdedc79ead3b6e343387c0bb20.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140174/aec5970d3e8e5227f518733fb526234dc6197cbb04472fa74c9cb2b6bdc3e730.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140174/afba0c1f34b51a29a069623bed531e23916e662a313c1d6957e9aabbc8910c56.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation"
+	],
+	"intro": "Crack geodes, sort the crystals and light up a buried mineral museum, hall by hall.",
+	"description": "A landslide has buried an old mountain mineral museum, and every light inside went dark. You are the new keeper. Pick up a geode, crack it open and see what sparkles inside - then find out where that crystal belongs.\n\nREAD THE EXHIBITS, NOT THE HINTS\nThere are no arrows and no labels. Every stand shows pale silhouettes of the crystals it is waiting for. Read shape and colour, and put each crystal in its place. Changed your mind? Take it back out. When a stand is full and every crystal is right, it lights up and paints the cave walls in its colours.\n\nFIVE HALLS, EACH WITH ITS OWN RULE\n- Amethyst Hall - an old mine full of rubble, lanterns and the first geodes.\n- Quartz Gallery - a marble gallery where every gem has its own cut and size.\n- Deep Vault - a dark vault by an underground lake. Look-alike minerals must be tested at the bench first.\n- Glow Grotto - salt and ice. Some crystals only reveal who they are under UV light.\n- Heart of the Mountain - the final grotto, where 22 legendary crystals return to their plinths.\n\n22 minerals, 264 exhibits and 22 legends wait to shine again.\n\nA KEEPER'S TOOLS\nEarn lumens for every lit stand, every spare crystal and every bucket of rubble, and spend them at the Keeper's Workbench:\n- UV Torch - makes geodes that hide missing crystals glow.\n- Rock Rake - pulls geodes out of the rubble into a tidy pile.\n- Appraiser's Loupe - shows which stand the crystal in your hand belongs to.\n- Sieve Bucket - carries more rubble and sometimes finds crystal chips.\n- Heavy Hammer and Tumbler Motor - crack faster and earn more from spares.\n\nSpares are never wasted: polish them in the tumbler, or pin three on the collectors' board and receive a crystal you are still missing.\n\nCOZY AT YOUR OWN PACE\n- No timers and no way to fail. Just you, the geodes and a slowly brightening cave.\n- Every hall has its own music, which gains new layers as more stands light up.\n- An Easy mode marks each crystal's place for a relaxed play.\n- The Keeper's Journal keeps track of every crystal you have found.\n\nEvery crystal back in its place. Every hall shining again.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "240 MiB"
 }

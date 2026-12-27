@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125009/081f72dfd6f5358290de8bf2299f52e056b7e74587aa582a70da00ff7579939d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125009/3e3df40147e27feccec460153a87564711b0179a96eca851c624031cbac8c4b8",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/081f72dfd6f5358290de8bf2299f52e056b7e74587aa582a70da00ff7579939d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/de982fdfe89b174420d14d4f9c6e3ba9b98bf90d85662246ce710fec1806e705.jpg",
 	"publisher": "Focus Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e5acaff6384a629eadc37cfaea8d44cdc7231beb0daf67ee4ed9d256c642958a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c0dbe526887c1ca33e97f953ae632e5da9665bcebce9d88d752b0d333ffaa973.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/58bd41afe5ecf6164382b9cd9deecbf2fd0fbcb924538a13a716c4eef0eb8d4b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd182f486ef60781102c3d68662faeea9ca8e76d286d5177c42a8532d52c159a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bf099d060c70120b97c5323c593ef76cc2a1e093cca17e7e5e2b20abfac1dad1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125009/e5acaff6384a629eadc37cfaea8d44cdc7231beb0daf67ee4ed9d256c642958a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125009/c0dbe526887c1ca33e97f953ae632e5da9665bcebce9d88d752b0d333ffaa973.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125009/58bd41afe5ecf6164382b9cd9deecbf2fd0fbcb924538a13a716c4eef0eb8d4b.jpg",
@@ -10,13 +15,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125009/bf099d060c70120b97c5323c593ef76cc2a1e093cca17e7e5e2b20abfac1dad1.jpg"
 	],
 	"releaseDate": 20261014,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter"
+	],
+	"intro": null,
+	"description": "Load up your Boltgun and plunge into battle headfirst! Experience a perfect blend of Warhammer 40,000, classic, frenetic FPS gameplay and the stylish visuals of your favourite 90\u2019s retro shooters.\n\nPlay a battle-hardened Space Marine on a perilous mission across the galaxy, as they battle against the Chaos Space Marines and daemons of Chaos.\n\nIn glorious boomer shooter style, unleash your devastating Space Marine arsenal as you blast through an explosion of sprites, pixels and blood. Run, jump and charge across huge levels to shoot, shred and slice the worst heretics across the galaxy!\n\n\u2022\tDive into a visceral combat experience, complete with viciously satisfying gunplay, high mobility and buckets of blood to reward your skills\n\u2022\tDominate the battlefield with the awesome firepower and heavy metal of a Space Marine\u2019s devastating arsenal\n\u2022\tExperience the ultimate homage to retro shooters, blending stylish visuals with fluid, modern FPS gameplay\n\u2022\tAnnihilate endless swarms of enemies in the new horde mode, available for free. Blast each and every heretic standing in your way, trample on their remains and cleanse their foul heresy.",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.77 GiB"
 }

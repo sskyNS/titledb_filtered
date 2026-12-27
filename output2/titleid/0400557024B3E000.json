@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102971/b22e64d2b19afedd28065cf7f5ae2483ca7da84e301e576814b512593bf006ad.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bbadf07698824b34b2783e216c93bc26_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b22e64d2b19afedd28065cf7f5ae2483ca7da84e301e576814b512593bf006ad.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/475e5bf06045b43b109fa90bd75283cfa806e9412cfd2b9766fe8efb47c19c39.jpg",
 	"publisher": "Broken Arms Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8f75e533740de6776749c462aab2c7ee1ea7f34714b80443610f57dd3f38268b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/83ae00deafb917ede1c083c2f1dc9ae0a8d6c0de0cad0488235fb05bd36b9393.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6713945525fa318aa3d4217422e3b97c23e0c2d41ee174fe7b4e56e70fb25922.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4c7d4f706f8f163409973d659b73e8f9f55fb16fbe468969ca5c2f2dab00d424.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/354897703edf1409cf92f8a4ce193c6c30a627cbbae401a91c68d8750c697b41.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd91a8e7e365684a543e9ee4c5d39dc2c50839cfc2a690d010469d426aba1b40.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102971/8f75e533740de6776749c462aab2c7ee1ea7f34714b80443610f57dd3f38268b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102971/83ae00deafb917ede1c083c2f1dc9ae0a8d6c0de0cad0488235fb05bd36b9393.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102971/6713945525fa318aa3d4217422e3b97c23e0c2d41ee174fe7b4e56e70fb25922.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102971/bd91a8e7e365684a543e9ee4c5d39dc2c50839cfc2a690d010469d426aba1b40.jpg"
 	],
 	"releaseDate": 20260416,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Lifestyle",
+		"Sports"
+	],
+	"intro": "Step into the shoes of a golf architect as you build and manage your own golfing paradise!",
+	"description": "Design and Manage Prestigious Courses around the World.\n\nDesign world-class golf courses by terraforming rough wasteland into lush fairways for smooth drives and pristine greens to ensure a true roll for every putt. Raise and lower terrain and lay the course for rivers and lakes to craft breathtaking landscapes that will fill your golfers with awe. Every course you create is a masterpiece waiting to be explored!\n\nBuild and maintain your golfing paradise to keep your members happy and entertained with bars, pools, restaurants and training facilities. Hire the right staff for the job to ensure services are top-notch quality. Manage your budget wisely as you expand your course with new holes and amenities, balancing the demands of profitability with the pursuit of perfection. Golfer membership will ensure your profit and the growth of your first-class resort!\n\n\nPlay your own course and test your skills against challenging layouts and unpredictable hazards, from towering trees to treacherous water features. Simple controls and a point and click mechanic will let you test the par of every hole to ensure they\u2019re up to scratch for your members. Don\u2019t want to play but still like to experience the challenges of your design? Click on the teeing area to simulate the game!\n\nCustomize your golf course across a range of different biomes, from bustling cities to some of the most remote regions in the world. Experiment with different landscaping elements to evoke a variety of atmospheres, from classic elegance to modern extravagance. VIP golfers love exclusit\u00ecvity; if they can only reach your course by helicopter they\u2019ll do it, but it needs to be worth their while - fine-tune every detail to suit their preferences and taste!\n\nAfter establishing a thriving club in a suburban town setting, are you ready to tackle the challenges of running a larger golf resort?\nInvest in improving your facilities, upgrading equipment, hiring skilled staff, and optimizing course layouts to attract more members and increase revenue. Watch as your club's prestige and profitability soar with each successful upgrade.\nTrain and develop your staff, enhancing their skills and abilities to provide top-notch service and keep operations running smoothly.\nUtilize comprehensive statistical analysis tools to assess your club's performance, identifying areas for improvement and making strategic adjustments to maximize profitability. Adjust membership fees and tournament entry prices to optimize revenue streams while keeping your members satisfied.\nManage a diverse team of staff members with unique personalities and work styles, ensuring a harmonious work environment while driving toward your financial goals. Balance the needs of your workforce with your ambitious growth plans as you strive to turn your golf club into a thriving business venture.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "839 MiB"
 }

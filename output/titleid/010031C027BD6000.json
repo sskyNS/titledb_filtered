@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136394/30e1d75caa195f1df04fc98fe04f328016483bba0317abbeae45bb98adc33d63.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a1b6e18b6eda49dcb20263f57f45b884_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/30e1d75caa195f1df04fc98fe04f328016483bba0317abbeae45bb98adc33d63.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4a6042090e822f8b79d6b63facec0fcc54da045773469ecc25e4333c4e06a9e4.jpg",
 	"publisher": "2202GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e34d83d5e19a8ed96058d93f028a29fa89a5f6866886c367e1ed25cb887aeb7e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42b706cfdbb70769cc9d8367a8abf285bc83cdd7dd46cf5aa6215076ea9159de.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1f807e2929eb7394f8a4bea0c7deb70c1f3ea1afeef8a3537ef6736198de95f0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5c2e669946882743c8fcc619844150be65643cd4003ee03d5a0094f97e6422b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ae7dc0b7abf5f19b1d9ad8c25d2ab9252ab126ecf2013f38cb597ee74d4c49c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/06f9332cf133fc433bea8643967ef867308dbf4987570233708690e620257bb5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136394/e34d83d5e19a8ed96058d93f028a29fa89a5f6866886c367e1ed25cb887aeb7e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136394/42b706cfdbb70769cc9d8367a8abf285bc83cdd7dd46cf5aa6215076ea9159de.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136394/1f807e2929eb7394f8a4bea0c7deb70c1f3ea1afeef8a3537ef6736198de95f0.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136394/06f9332cf133fc433bea8643967ef867308dbf4987570233708690e620257bb5.jpg"
 	],
 	"releaseDate": 20261001,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"\uc544\ucf00\uc774\ub4dc",
+		"RPG",
+		"\uc804\ub7b5",
+		"\ud37c\uc990"
+	],
+	"intro": "\uc2ac\ub86f\uc744 \ub3cc\ub824 \ubaac\uc2a4\ud130\uc640 \uc2f8\uc6b0\ub294 \ub85c\uadf8\ub77c\uc774\ud06c \uc2a4\ud53c\ub2dd RPG!",
+	"description": "\ub9c8\ubc95\uc0ac\uc758 \uc885\uc790\uac00 \ub418\uc5b4 \ub2e4\uc591\ud55c \ubb34\uae30\uc640 \uc544\uc774\ud15c\uc744 \uad6c\uc0ac\ud558\uba70 \uc804\ud22c\ub97c \uc720\ub9ac\ud558\uac8c \uc774\ub04c\uc5b4\uac11\ub2c8\ub2e4.\n\ud68d\ub4dd\ud55c \uc544\uc774\ud15c\uc774 \uc2ac\ub86f\uc5d0 \ub4f1\uc7a5\ud558\uace0, \uc5f0\uc1c4 \ucf64\ubcf4\ub97c \ud1b5\ud574 \ub354\uc6b1 \uac15\ub825\ud574\uc9c0\ub294 \ub371 \ube4c\ub529 \uc694\uc18c\uac00 \uc788\uc5b4 \uc57d\ucd08\ub85c \ub04a\uc784\uc5c6\uc774 \uccb4\ub825\uc744 \ud68c\ubcf5\ud558\uac70\ub098, \uacf5\uaca9\ub825\uc744 \uadf9\ud55c\uae4c\uc9c0 \ub04c\uc5b4\uc62c\ub824 \uc801\uc744 \uc77c\uaca9\uc5d0 \uc4f0\ub7ec\ub728\ub9ac\ub294 \ub4f1 \ub2e4\uc591\ud55c \uc804\ub7b5\uc744 \ud3bc\uce60 \uc218 \uc788\uc2b5\ub2c8\ub2e4.\n\ub610\ud55c, \uac8c\uc784 \uc624\ubc84\ub97c \uacaa\uc73c\uba70 \uc2a4\ud1a0\ub9ac\uac00 \uc9c4\ud589\ub418\ub294 \uc0c9\ub2e4\ub974\uace0 \ub3c5\ud2b9\ud55c \uac8c\uc784 \uc2dc\uc2a4\ud15c\uc744 \uc81c\uacf5\ud569\ub2c8\ub2e4.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 0,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "1.95 GiB"
+	"size": "2.41 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141776/a98588a933aa32a9dba6ed6ebc165405eabd9a6088bebaa3b346a474aed7d613.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/55f5c54dfb67483bbe95240cbeea375f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a98588a933aa32a9dba6ed6ebc165405eabd9a6088bebaa3b346a474aed7d613.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d9bafd1e5cd1c9317133d602601956afc66ea0300a966d35120acb4d23e00a39.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1d5287b216ef785153fd26d0d62cfdecc1846e6e5560a776d48a45b377390cbd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a365c1734a860038a746b207dcf0d1ec46ce6a1a85b478d10feb4b1882514566.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97ff19e24d13a67df95c17151e24bea5d61f8e29da2931eaf01d378021608064.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dc81f44303c772be11dc59586691fcf4281a2576935f97ae1ef5838a6046e588.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d44ccdffda177eab422fa98adff7b68380e1f6c145129d675b266d27a49383ee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/33b78537327bdb040cb7efc84379ae26662501712f350d1f8198206a23546d1d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141776/1d5287b216ef785153fd26d0d62cfdecc1846e6e5560a776d48a45b377390cbd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141776/a365c1734a860038a746b207dcf0d1ec46ce6a1a85b478d10feb4b1882514566.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141776/97ff19e24d13a67df95c17151e24bea5d61f8e29da2931eaf01d378021608064.jpg",
@@ -11,13 +17,19 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141776/33b78537327bdb040cb7efc84379ae26662501712f350d1f8198206a23546d1d.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Solve clever puzzles while a sarcastic narrator does everything he can to stop you. Outsmart his tricks, ignore his warnings, and prove that you belong\u2014even if you\u2019re clearly not welcome.",
+	"description": "Solve a series of handcrafted puzzles in a place that would much rather you leave.\nA sarcastic narrator watches your every move, mocks your mistakes, questions your decisions, and occasionally tries to make your journey even more difficult. Ignore the warnings, investigate the environment, and figure out how to overcome each challenge despite having a very unhelpful voice commenting from the sidelines.\nEvery level presents a new puzzle to understand and another opportunity to prove the narrator wrong. Pay attention to your surroundings, experiment with unusual solutions, and expect the game to push back when you think you have everything figured out.\nThe further you go, the clearer one thing becomes: you were never supposed to make it this far.\nFeatures:\n- Seven handcrafted puzzle levels.\n- A sarcastic narrator who reacts to your actions.\n- Environmental puzzles that reward observation and experimentation.\n- A humorous battle between the player and an increasingly irritated host.\n- Unexpected tricks designed to interfere with your progress.\n- Dark comedy mixed with a mysterious atmosphere.\n- Simple controls with puzzles that require clever thinking.\n- Ignore the narrator, break the rules, and find your own way forward.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language"
+	],
 	"dlcs": [],
 	"size": "191 MiB"
 }

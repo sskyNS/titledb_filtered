@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138461/15132c02d1f439b44bf086d5e71ce4a86a99063d204e030e95f4ffb84cc9437d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/892c29c018634df29b0ad7f60d11e1fd_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/15132c02d1f439b44bf086d5e71ce4a86a99063d204e030e95f4ffb84cc9437d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7cc1ec5a6ab79ebefb4419f79165d339376b866825532d5fcfb6d94d02d82f87.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/50233a561d37ab86d41d348e30411e3d5c7717a75600e36b05276d9c574edcb6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/99a07cc55dc2cb4a644cb091e4f6fb8bf142c022918040cf3ebe4720e2af9ad2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9e993674a0a26ec9f93114b02b603f66e32247f5c3996160573998cdeeeecde8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/89ba7b0bfef678535521edca0b9f51e5fb807fb14375921d2b83e535f5398bc7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7c9959531d45ad9964178df6536fdd6033aa4ed1e678b3418bd1785e11ea7ddf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4962c265a3a472ed6d96431ecd9bd3a3fd85480f773332420a3fea69c7841207.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138461/50233a561d37ab86d41d348e30411e3d5c7717a75600e36b05276d9c574edcb6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138461/99a07cc55dc2cb4a644cb091e4f6fb8bf142c022918040cf3ebe4720e2af9ad2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138461/9e993674a0a26ec9f93114b02b603f66e32247f5c3996160573998cdeeeecde8.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138461/4962c265a3a472ed6d96431ecd9bd3a3fd85480f773332420a3fea69c7841207.jpg"
 	],
 	"releaseDate": 20261225,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Simulation",
+		"Sports",
+		"Multiplayer"
+	],
+	"intro": "Grab your racket, hit the court, and smash your way to victory!",
+	"description": "Hit the court with Smash Buddies Tennis!\n\nGrab your racket and get ready for fast, colorful tennis action!\n\nSmash Buddies Tennis is all about arcade fun \u2013 no boring rules, just pure excitement.\n\nPlay solo to sharpen your skills or jump into local multiplayer with your friends to see who\u2019s the real champion!\n\nGame Features:\n\n* Solo & Multiplayer Modes: Play on your own or challenge your besties to epic tennis battles!\n* Fast Arcade Fun: Super easy to pick up, smooth controls, and crazy fun rallies!\n* 10 Cool Characters: Pick from 5 boys and 5 girls to find your ultimate court buddy.\n* 12 Awesome Courts: Smash and volley across a dozen unique, vibrant arenas.\n* 4 CPU Difficulties: Choose your challenge \u2013 from easy-peasy warmups to serious pro matches!\n\nReady for the match? Let\u2019s play!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "155 MiB"
 }

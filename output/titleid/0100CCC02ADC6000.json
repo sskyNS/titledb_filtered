@@ -1,20 +1,29 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141515/12f0f5ac73c183ca75ff1abc6e3b2dd1604a4156c6a5726007df92600f5519d6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2f41dee8d6d64f58bce8b5203a6bd537_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/12f0f5ac73c183ca75ff1abc6e3b2dd1604a4156c6a5726007df92600f5519d6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ee1fceccb22f169fc4819acf060da483937fec27ed7f42767e997bab82e4e165.jpg",
 	"publisher": "AGE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5ff2010ceb54b6f93760fdcd50e1bec02cfaaf80359c1ffef4df1de31038a0f2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/acf03e66f23912075573636f58e568f3f89986305894eeff34ad369f37afd557.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f2c137a64c37726f1c4204a2ae954347acc9c7d4e36d5426ee88bf33bcbf818e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141515/5ff2010ceb54b6f93760fdcd50e1bec02cfaaf80359c1ffef4df1de31038a0f2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141515/acf03e66f23912075573636f58e568f3f89986305894eeff34ad369f37afd557.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141515/f2c137a64c37726f1c4204a2ae954347acc9c7d4e36d5426ee88bf33bcbf818e.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Board Game"
+	],
+	"intro": "A Puzzle Game Featuring a Cast of MYST HORN GIRLS!",
+	"description": "Collect the pieces featuring adorable girls with mystical horns and complete each puzzle!\n\nThere are 15 stages in total, with the difficulty increasing as you progress!\n\nStages 1\u201310 feature 30 pieces, while stages 11\u201315 feature 50 pieces.\n\nThe final stage offers an extra challenge with no faded background image to guide you! Take your time examining each piece and put the puzzle together!\n\nComplete a puzzle to unlock a high-resolution illustration in the gallery \u266a\n\n=====================\n\nWe welcome gameplay videos and streaming by content creators. No permission is required to stream or record gameplay.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "305 MiB"
 }

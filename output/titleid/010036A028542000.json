@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000125794/c2063d3cdb928ae69c6e9f0d1e5e47e5c5926ad53ad91b6948f0ce47b3dc0a46.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0c5ff99773a84865b9df4d7f0b06bb05_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c2063d3cdb928ae69c6e9f0d1e5e47e5c5926ad53ad91b6948f0ce47b3dc0a46.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e4fe1ba03385751f3fca55ada5ad21e57a6fd566145519bb9b80b15c9fb96a52.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/44d476dc834e1c12658c770302846e082962f283cc49e998c04bdcdbbca4295b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/92445ab1173937fc4cd27665b3bac00349efd10b257b90829f90504db566aa17.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/54ad657506ecd574373f2887724ec4fa83feb02c063dcb9e134b91009e6de307.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/493d7b3944430cfe3fb8e56d96093cd777b7fc88166b6cb76d8da244a973b143.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bab228264f980bf1d79fbe44a10bc2ecdf96c2d21d0c8ff0e4a5188a1a35d5aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b40a6fc6af536888a39173230289e3beec7688c703720615b3c9069dea0ea22a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125794/44d476dc834e1c12658c770302846e082962f283cc49e998c04bdcdbbca4295b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125794/92445ab1173937fc4cd27665b3bac00349efd10b257b90829f90504db566aa17.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125794/54ad657506ecd574373f2887724ec4fa83feb02c063dcb9e134b91009e6de307.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125794/b40a6fc6af536888a39173230289e3beec7688c703720615b3c9069dea0ea22a.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Communication",
+		"Simulation",
+		"Video"
+	],
+	"intro": "He smiles like he loves you. He watches like he owns you.\nCan you survive a guy who wants you all to himself?",
+	"description": "Some guys fall in love. These guys fall obsessed.\n\nYandere Temptation is a dark visual novel where every tender moment hides something that goes way too far.\n\nThree anime boys. Three kinds of love that cross every line. And you, caught between attraction and something much harder to name, choosing how deep you want to go.\n\nThe quiet one who already knows your schedule. The volatile one who loses it when you so much as glance at someone else. The calculated one with a perfect smile and a plan you weren't supposed to find out about.\n\nEach date pulls you further into their world, and every choice feeds something neither of you can fully control.\n\nA companion watches from the outside. They see the red flags you've decided to ignore. They warn you. The rest is on you.\n\n\nFeatures:\n\n\u25cf THREE YANDERE ROUTES: The silent observer, the emotional explosion, the cold strategist. Each one a different flavor of dangerous devotion.\n\n\u25cf NARRATIVE CHOICES THAT MATTER: Push deeper into the obsession or try to slow it down. Every decision reshapes where things end up.\n\n\u25cf MULTIPLE ENDINGS: Some romantic, some dramatic, some genuinely disturbing. What you get depends on how much you gave.\n\n\u25cf AN OUTSIDE VOICE: Your companion sees what you won't admit. Their warnings get harder to ignore the further you go.\n\n\u25cf DARK EMOTIONAL STORYTELLING: Love bombing, quiet control, jealousy that burns. The full yandere experience across every route and every scene.\n\n\nYou told yourself you could handle it. Then he looked at you like that.\nDownload now and find out exactly how far you'll let this go.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "922 MiB"
 }

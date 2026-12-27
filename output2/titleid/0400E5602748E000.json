@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119229/23f300bdb4fc3d4b84de9ca14ce0b8b82b20bc35e4848dba22642f7b9fe213b0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119229/38d613abe4b49e8b2496eebb652fbfc579fbdd907709f6ee3d61a10e36ed1f95",
-	"publisher": "ParadoxInteractive",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/23f300bdb4fc3d4b84de9ca14ce0b8b82b20bc35e4848dba22642f7b9fe213b0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2c9a89d636a516a701922e65e06ee3f174832bf2506f4747e3dd2f12af8276ee.jpg",
+	"publisher": "Paradox Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f1a7e3c527622d7884384ad4472991bb84c1374dd7a43ab52d050d5634915f08.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/baeb8d498d8e786a38ccbd47df7fb10330e91622566ac19dc5f8c41681a968cb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eac61e2b57e5e493de83a573fae2c168b25e9f8fbb2d08ab07a26bbe70e50d0f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7fd74de9ee784340294df13a9c2738ff70e5843766909e7112c95f2ab71d8b38.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c9a35b9270c16d5db9028c6819455c6db8c6a87996cb7eaf909d6cec842cbafa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3b800340c0f1d020e92d50c27c21a8beddc49d211c8416d44eedc41a4133347d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119229/f1a7e3c527622d7884384ad4472991bb84c1374dd7a43ab52d050d5634915f08.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119229/baeb8d498d8e786a38ccbd47df7fb10330e91622566ac19dc5f8c41681a968cb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119229/eac61e2b57e5e493de83a573fae2c168b25e9f8fbb2d08ab07a26bbe70e50d0f.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119229/3b800340c0f1d020e92d50c27c21a8beddc49d211c8416d44eedc41a4133347d.jpg"
 	],
 	"releaseDate": 20261028,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": null,
+	"description": "Build, manage, and expand the city of your dreams in Cities: Skylines \u2013 Expanded Edition, the award-winning city-building game optimized for Nintendo Switch\u2122 2 with 10 included DLC expansions and content packs.\n\nStart with a few roads and grow your city into a bustling metropolitan hub. Plan neighborhoods, manage public services, shape civic policies, and respond to the ever-changing needs of thousands of citizens. Whether you create a quiet coastal town, a busy industrial center, or a sprawling modern metropolis, your city is yours to design.\n\nOptimized and Expanded for Nintendo Switch 2\n\nExperience Cities: Skylines with upgrades designed for large-scale city building on Nintendo Switch\u2122 2, including improved visuals, better performance,  expanded building tools, and new ways to play.\n\u2022 25 Buildable Tiles: Expand your city across a much larger area, increased from the original 9-tile limit.\n\u2022 Map Editor: Create and customize your own landscapes and maps before you start building.\n\u2022 UX Improvements: Use precision placement, a distance indicator, and updated snapping options for more refined construction.\n\u2022 Environmental Controls Panel: Adjust atmospheric elements in real time, including time of day, rain, fog, and environmental coloring.\n\u2022 Quick Selection Tool: Swap quickly between essential tools and assets for smoother city management.\n\u2022 Graphics Options: Choose between a Performance Option targeting 60 FPS with upscaling and adjusted quality settings, or a Quality Option targeting 30 FPS and prioritizing visual fidelity.\n\u2022 Keyboard and Mouse Support: Build with keyboard and mouse input alongside traditional controller configurations.\n\nBuild Your City, Your Way\n\nPlan road networks, bus lines, parks, districts, and public services. Bring on a smog-filled industrial revolution, create a quiet beach town for tourists, or build eco-conscious neighborhoods powered by renewable energy. Provide education, healthcare, safety, and essential services to keep your citizens happy and your city moving.\n\nA Deep and Challenging Simulation\n\nAs mayor, you will balance education, water, electricity, policing, firefighting, healthcare, traffic, and the city economy. Your citizens react dynamically to your decisions, creating new challenges as your city grows.\n\nDistricts, Policies, and Local Traffic Simulation\n\nShape different parts of your city with district-level policies. Create a car-free downtown area, offer free public transport on the waterfront, or give neighborhoods their own unique identities. Manage traffic with careful road planning and a range of transport systems, including buses, trains, subways, and more.\n\n10 DLC Expansions & Content Packs included\n\nExpand your city with a collection of additional content included in the Expanded Edition. Watch your city transform at night with After Dark, navigate winter transit networks in Snowfall, build eco-conscious neighborhoods with Green Cities, and manage bustling maritime hubs in Sunset Harbor.\nThe package also includes Map Pack 3, Country Road, Pearls from the East, Deep Focus Radio, Carols, Candles & Candy, and Match Day.\n\nYour city, your rules. Are you ready to expand?",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "6.00 GiB"
 }

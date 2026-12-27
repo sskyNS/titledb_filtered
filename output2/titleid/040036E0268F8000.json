@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000114806/0d7f79fe7648e28ce5d99b97587fb6a43001dc8f6724ddb8ede2afed2c5a5d62.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000114806/2011fd4ab059e842cfbccae280ef53edd1fc37762b38e2ae2308a13386ff30a0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0d7f79fe7648e28ce5d99b97587fb6a43001dc8f6724ddb8ede2afed2c5a5d62.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d33d2112523f81a67c24479b6992a62dfc852e3d42c38662ae3c6e7c722862f1.jpg",
 	"publisher": "Annapurna Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3e493d8b9579d8cf6454c0d8f5df062889c9c8f4b0019750a94101aa1bef22fb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/02e169e37e433c69b00a2c61e3eb8b55a65157b6d9e861fcc2b26359b2a0e0a0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/52744823f2b325106043dcdc8f7e845858871e99df680b4f0e8c193bf99da2e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bf5f91c2664182b9612d61bf4c8a44a9a9986574a26defe0bdb666a3c135173b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aeec792fe31e8fda219987010a4aac586e1d2ebeea6bc86ac54abb1612a7a625.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c02899887d71db7c0368da217fbf5e8ad5808820e76f1f61634d2f10e0213ca5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114806/3e493d8b9579d8cf6454c0d8f5df062889c9c8f4b0019750a94101aa1bef22fb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114806/02e169e37e433c69b00a2c61e3eb8b55a65157b6d9e861fcc2b26359b2a0e0a0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114806/52744823f2b325106043dcdc8f7e845858871e99df680b4f0e8c193bf99da2e3.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114806/c02899887d71db7c0368da217fbf5e8ad5808820e76f1f61634d2f10e0213ca5.jpg"
 	],
 	"releaseDate": 20260714,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Adventure",
+		"Action"
+	],
+	"intro": "Humanity in a perfect world.",
+	"description": "Step into a future where happiness is curated by artificial intelligence, in this gentle-paced puzzle adventure.\n\nThe Utopia Project was created in the interest of maximizing human happiness and comfort. As the newest residential Facilitator at D-topia, your role is to resolve issues around the residential community. Tackle fun logic-based puzzles to resolve mechanical issues and keep the facilities running smoothly and meet the many vibrant residents, each with their own unique story and personal struggle.\n\nBut what happens when problems go beyond the mechanical? How will your choices impact the wellbeing of the residents, and the future of humanity? In a world of curated happiness, what does it mean to find purpose?\n\nFeatures:\n* A Gentle-Paced, Reflective Adventure: Unwind in a calm, yet thought-provoking journey to discover what happiness truly means.\n\n* Clever, Integrated Puzzles: Tackle satisfying logic puzzles that connect to the heart of this gentle-paced adventure.\n\n* Meet D-topia\u2019s Residents: Gain their trust, discover their stories, and shape their futures in unexpected ways.\n\n* Your Choices Matter: Guide this artificial intelligence-managed utopia toward joy or despair through your decisions.\n\n* Step Into Two Worlds: Move between the bright, public reality and the hidden \u201cBlock Side\u201d to fix glitches and uncover secrets.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Crude Humor",
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "1.99 GiB"
 }

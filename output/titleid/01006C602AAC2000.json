@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140197/2043ab2044804634dd4f9e109dcaf0ab79c032e47b1018738029292c7ec580cb.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/79419f6e4c6f4fa4971cef6c8af0856b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2043ab2044804634dd4f9e109dcaf0ab79c032e47b1018738029292c7ec580cb.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1fa2a34bba712cbce94ff569175c958a9de57ab2cb62f6041fcd110be06b0d31.jpg",
 	"publisher": "Brainium Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/92cc6fd2d7b4fb21199282a0cfb236c081ccdcf543029173319da78a02f860de.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8ef01992df27b4471bf99123c1d812c01c8ecee99e5d9eb3632731be242aa184.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/852db822371dca359d17c7f3d79ed1fcf3f2f737fb0862c8255dc667b3bb69c6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30a1cbdaf59e7baf7c397d6017a425c825fe441df0c2f3549d03f5019288d8b3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7b3c6a3834cdb4c954ea216a2fb627e0140dcbbffb2ace2295e46270a6eabc83.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a7af8c91f8621e2551a0d4e448d6f10a3ac7d506fa8645c651f11833c14521b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140197/92cc6fd2d7b4fb21199282a0cfb236c081ccdcf543029173319da78a02f860de.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140197/8ef01992df27b4471bf99123c1d812c01c8ecee99e5d9eb3632731be242aa184.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140197/852db822371dca359d17c7f3d79ed1fcf3f2f737fb0862c8255dc667b3bb69c6.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140197/8a7af8c91f8621e2551a0d4e448d6f10a3ac7d506fa8645c651f11833c14521b.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Strategy",
+		"Shooter"
+	],
+	"intro": "strategic moves\nsurvive level\nthink fast",
+	"description": "Fast 2D tower defense and survival game. You play a small wizard who holds the line while green slimes and other monsters flood the path.\n\nYou fight on the field and build at the same time. Place attacking orbs, swords and staffs. Spend crystals on new defenses. Between waves choose upgrades that stay for the rest of the run.\n\nStand. Build. Survive.\n\nYOU ARE THE DEFENSE\nThe wizard is not a menu cursor. He stands on the road with a staff while the horde closes in. Aim, shoot, and keep the slimes off your placed magic long enough for it to do the work.\n\nORBS, WEAPONS AND CRYSTALS\nBuild crystal orbs that fire on their own. Drop swords and extra staffs to cover the path. Mix cheap early tools with stronger pieces as the waves get thicker, including flying monsters that ignore the ground.\n\nUPGRADES BETWEEN WAVES\nAfter each assault you pick improvements: more staff damage, faster attacks, extra health, auto-thrown crystals, spirals from the edge of the map. The run grows as you hold. Mountains, graveyards and forest clearings change the arena and what comes at you.\n\nKEY FEATURES\n- Tiny wizard you control on the battlefield\n- Place and upgrade magical orbs, swords and staffs\n- Crystal resource management\n- Upgrade choices between waves\n- Mountain, graveyard and forest locations\n- Slime hordes, flying monsters and other enemies\n- Cute hand-drawn cartoon style\n- Fast 2D defense sessions",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "200 MiB"
 }

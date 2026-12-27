@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw3c3266eb/products/D70010000139530/heroBanner/c84458484f436485ca287d7fcc57cca208328546f73b63f6f41df24ff8152803.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwcc057b06/products/D70010000139530/squareHeroBanner/68d3cd534879c49e55f27d19df8036da8906f163d2bff6ef056b98bd1b85f922.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c84458484f436485ca287d7fcc57cca208328546f73b63f6f41df24ff8152803.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/85a8b7a1f0a29050a25e3310f2ce9fcd0cae959bb6161e3590113553cf0b8fb2.jpg",
 	"publisher": "As-key",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b858fc804c7bbe365b977a37945d78d4f8f157ac146200298f25f86da56c314d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e5a65cadf6c8c4bc16d06b06eda6dd0256babe40b20a3cbc9eaf879a8da52616.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fdfaaf9a687fef60928813e0a48d45fe078e791bce10df2772ed2baab13fd25a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad2660d5cfc636c4a6e9f98cf9069a23eb22373e7b32e374e5ddf04a330ae7ba.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/26df2ca21df196f5d604a5dc0565d92ae5fcc09affae12beb0ce855c55acfbe8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eed84028854cefa1455e5bca18df1e0f95b253a160689b584adbdab7474eeb45.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwfb490a41/products/D70010000139530/screenShot/4a512cd19d25e1f76ffa50febd8c818a97bfb9d848e7ffa45e78a00f19d83499.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwfcbb7b0e/products/D70010000139530/screenShot/087328a559d567f9d3be6de99f2da687f719cb949ca0a2591d2322cecd2f8d9a.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd83e1b7b/products/D70010000139530/screenShot/4f307f425de9d1c5ec2122445627fb505dad4db2081dcf5bf31dccba325ab711.jpg",
@@ -10,14 +16,30 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwb3b44e76/products/D70010000139530/screenShot/09ce11778ba80d6aaa2b8416d1219cd3e8d185d3837d22a5a39eb0cab2f8a7d0.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw167f0878/products/D70010000139530/screenShot/d8d4d3e835ed481c9cefcc50e9add479f480ad7ac8f841b1e899a257087e361b.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"releaseDate": 20261210,
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Sandwich, clear, and chain!\nA falling-piece puzzle battle inspired by reversi.",
+	"description": "Drop pairs of pieces and sandwich a line between pieces of the same color, horizontally, vertically, or diagonally. The pieces between them and both endpoints disappear. As the remaining pieces fall, new clears can trigger a chain!\n\nClear now or plan a bigger chain? Read the board and send garbage to your opponents.\n\nPLAY SOLO\nTake on story rivals, chase high scores in challenge mode, solve 100 puzzles, or practice against the CPU.\n\nBATTLE ON ONE CONSOLE\nUp to four players can battle in TV mode or tabletop mode. Add CPU opponents or share Joy-Con\u2122 controllers to join the fun. Handheld mode supports one player.\n\nPLAY ONLINE\nOnline play supports 1\u20134 players. Battle friends and other players, or play on your own with CPU opponents.\n\nCHOOSE YOUR CHALLENGE\nAdjust the number of colors and CPU difficulty in supported modes. Learn the rules with fewer colors or plan ahead with more!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th"
+	],
+	"numberOfPlayers": 4,
+	"rating": 12,
+	"ratingContent": [
+		"Sexual Innuendo"
+	],
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "534 MiB"
 }

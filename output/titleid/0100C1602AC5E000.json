@@ -1,20 +1,27 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140882/81ade124368a3e46f71ca8d1111bec3fc7ec0bdd3eaab23a4d19e9682eb45e5f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3f8a42d791bb49a8ab2de8edd62454da_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/81ade124368a3e46f71ca8d1111bec3fc7ec0bdd3eaab23a4d19e9682eb45e5f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a527a3c6881f545862c16169c29dcb147abd70a616487f581c096ec2228fd6a9.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/834519829081775a03ca957308839a71b629f24ffb7c38405300a88604d89472.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/66da4bc261c894a1e2a7a9f61914f2c3d1ad95660cded6a3debd75de1b7250e5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dee9fcbb88d83912d42c6c3df3a4645fd996cfa1b7831abd9fedb8f3b33ccd13.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140882/834519829081775a03ca957308839a71b629f24ffb7c38405300a88604d89472.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140882/66da4bc261c894a1e2a7a9f61914f2c3d1ad95660cded6a3debd75de1b7250e5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140882/dee9fcbb88d83912d42c6c3df3a4645fd996cfa1b7831abd9fedb8f3b33ccd13.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer"
+	],
+	"intro": "Navigate a crumbling world where every jump makes the environment disappear.",
+	"description": "Navigate a world that is literally falling apart beneath your feet. Every jump causes parts of the environment to fade away, turning each level into a tense puzzle-platforming challenge where movement must be planned carefully.\nStudy the layout, choose your route, and think before you leap. Platforms that seem safe may disappear after a single jump, forcing you to consider not only where you are going, but what will remain once you get there.\nAs the world continues to erode, simple platforming becomes a test of memory, timing, and strategy. One careless move can remove the path you needed, leaving you stranded with nowhere to go.\nWith a minimalist concept and an ever-changing environment, every level challenges you to adapt to a world that becomes less stable with each step.\nFeatures:\n- 2D puzzle-platforming built around disappearing terrain.\n- Every jump changes the level by removing parts of the environment.\n- Plan your route before making each move.\n- Navigate increasingly fragile and dangerous platforms.\n- Combine timing, memory, and logical thinking.\n- Minimalist gameplay with a unique environmental mechanic.\n- Increasingly challenging levels that punish careless movement.\n- Reach the goal before the world around you fades away.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "72 MiB"
 }

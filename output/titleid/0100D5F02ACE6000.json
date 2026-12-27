@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141164/82e2793e32a1d6a0da6a46bd99f005e82ecc970e718b0e778b353009766f9d9b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141164/a36cf80eabc22385028b454814df2209a16d919cf6db0a3cd3db9da733e9ec95",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/82e2793e32a1d6a0da6a46bd99f005e82ecc970e718b0e778b353009766f9d9b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cea77f602347e0774a95ce9c8e551b1b7b0d9a132d4c71dfddd855b47e32e282.jpg",
 	"publisher": "COWCAT",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/540566e12e731a4c491e1c63eeaf752ae4e9d0d4fcfdb161bd24c8a7e9246179.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dceda65ae8e9348277d0a6716bc2c352958957f7eb391bdf5b3a234b09fbe75c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/368a4adb159fa33dfff2c66656154137fedbd4691fe9d8fa8621cca7ad27a05f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/41cf695508618cd004705ec7826b8ff6142be9d1f190aa65f03a376f3db9032d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c06dfa56f107508f21d07696115f12894f06b612081f9736fd97a62914e002da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c56f3fcc9f3bdec7bd7fbee69f3ed114a085d3610ad8c5b6fd20d9f00a41b69b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141164/540566e12e731a4c491e1c63eeaf752ae4e9d0d4fcfdb161bd24c8a7e9246179.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141164/dceda65ae8e9348277d0a6716bc2c352958957f7eb391bdf5b3a234b09fbe75c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141164/368a4adb159fa33dfff2c66656154137fedbd4691fe9d8fa8621cca7ad27a05f.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141164/c56f3fcc9f3bdec7bd7fbee69f3ed114a085d3610ad8c5b6fd20d9f00a41b69b.jpg"
 	],
 	"releaseDate": 20261204,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Platformer",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "The lost 8-bit prequel to Xenon Valkyrie.\nA huge maze-like world to explore!",
+	"description": "LarsGadiel is the prequel to Xenon Valkyrie. Originally designed as a true 8-bit game, it was never released... until now!\n\nThis version stays pixel-faithful to the original and adds quality-of-life improvements, with a reworked HUD and map designed for today's screens.\n\nFeatures\n- An authentic old-school Metroidvania\n- A huge, maze-like map full of secrets\n- 8 to 12 hours to complete the game, including the exclusive second world\n- A new exploration system with an updated HUD and an improved map\n- Teleporters to travel quickly across the world\n- RPG elements, with weapons that level up\n- Mechanics inspired by modern Metroidvanias, seamlessly integrated\n- An authentic chiptune soundtrack using the capabilities of the original 8-bit sound chip\n- Several visual modes, including a retro CRT filter\n- New Game+, a real challenge for seasoned players",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "237 MiB"
 }

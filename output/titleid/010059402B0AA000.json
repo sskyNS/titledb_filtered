@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142649/51b748ac51d730d5dccfd8b935a1546ea25155b66812c02a518f71f625052c4c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142649/9af8b15b6ef8a5e59aa143bbca5b745441640b1420ec42c24dda53a5057f45fd",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/51b748ac51d730d5dccfd8b935a1546ea25155b66812c02a518f71f625052c4c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/69f19576dedd9de1d455b877957946798d936d2238c05304d45d15361757ec3c.jpg",
 	"publisher": "Butterfly",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/dc38998f0273a27566c062f496b9e483ab7b957203bdfd0112b6a252987eca1a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7bbc109681bc7f4b370e1b9f1a41e7c9fbe278d10e683fefeadc787d815637c9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5d782c1448982b0ed30488728ffd820d8979fd46d05c209499c984e463cd3bed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e2020c2637abab856c23e2e441d9f6b9404f662338a0b45031543ceb21c8f0ee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/188ab9e83862276580fb4c3414e7a31783588cc83df7c5a120f0b5d1ea337596.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f080a9379c2262b44ff9d453cef8131c8a7226b90e92582408f1a84721ac2dcd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142649/dc38998f0273a27566c062f496b9e483ab7b957203bdfd0112b6a252987eca1a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142649/7bbc109681bc7f4b370e1b9f1a41e7c9fbe278d10e683fefeadc787d815637c9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142649/5d782c1448982b0ed30488728ffd820d8979fd46d05c209499c984e463cd3bed.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142649/f080a9379c2262b44ff9d453cef8131c8a7226b90e92582408f1a84721ac2dcd.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Simulation",
+		"Strategy",
+		"Other"
+	],
+	"intro": "Welcome to your new compulsion.",
+	"description": "Defeating the DEALER isn't difficult. Finish with a hand closer to 21 than the DEALER without going over. This is what the DEALER wants, but this is just the beginning. Maybe this could lead to something else entirely beyond the screen.\n\nWhat have you done to yourself?",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Simulated Gambling"
+	],
 	"dlcs": [],
 	"size": "55 MiB"
 }

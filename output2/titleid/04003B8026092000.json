@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111542/02197d7f7c72aa7a6be2e59cd1b05deb881110d0fdba938815645b8fdf8b7bbc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d658361593264e1c9e5f4bc65d91efe4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/02197d7f7c72aa7a6be2e59cd1b05deb881110d0fdba938815645b8fdf8b7bbc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/44af3303b55b4df341ec38b9cb4c28b5f4ed90333837bbfd0650ec94b3336b22.jpg",
 	"publisher": "Ubisoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/67252d712ed6cda9dd7b4471e13b0a17c11a78bb676609d19968ee3292c11ad6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f85cff793e793eb824234d1fa3abedf336eaab5055ed2bbe12577ffe10ef6786.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/24af3e632daf48676981860f0f270c5d33538238034a196fa4d518821d527053.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a977219003ffa85b3de688131f57afca73f2f1426a92148e27dcc5427cd71c31.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/772d48d74aed69e23075b358c69591af5bf375f9aa5ff7542292ac99cd2eb3ff.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bebad3045e749d306e04fd46ebdbf80753a8e370793b9b8be08af0057cfacc5a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111542/157031ad53d7b1579b98113bbabe70acdbeac804b14b599809370b75d6c65a3c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111542/b0a7b381e11902358aae04f3961061f2fbae23d9bdf798e0307fd9c539a3a469.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111542/24c5743da08d5612165c06a32b92cdf5ff355177a8444a425fbf9f3446665310.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111542/a256ac4b64b7a61fb5811b35266773111410fcee2c0c862a0f6487a8bc91a27f.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Platformer",
+		"Multiplayer"
+	],
+	"intro": null,
+	"description": "Includes: the base game + Rayman Origins: Enhanced Edition.\n\nEmbark on a bold reimagining of the acclaimed platformer, filled with new content and narrative twists. When a shadowy villain spreads corruption across the Glade of Dreams, journey through its charming worlds solo or in up to 4\u2011player couch co\u2011op in a fast\u2011paced, side\u2011scrolling adventure where every stumble and surprise adds to the delightful chaos.\n\nPURE PLATFORMING JOY\nLeap, glide, and punch your way through worlds bursting with charm and delightful surprises. Craving a change of pace? Dive into unforgettable musical stages, where every move must sync with the beat for a rhythm\u2011powered thrill.\n\nNEW AND IMPROVED GAMEPLAY\nImmerse yourself in a world brimming with life, reimagined with stunning visuals. A rich selection of iconic levels returns alongside a mysterious sixth realm and 4 new musical stages. Saddle up for epic dragon rides and test your skills in the Cave of Trials.\n\nA FRESH TAKE ON AN EPIC TALE\nJoin Rayman and his friends on their most ambitious adventure yet, facing a new foe stirring trouble from the underworld. Voiced cinematics and an expanded soundtrack by Christophe H\u00e9ral and Grant Kirkhope bring the journey to life, blending original themes with new compositions.\n\n4 PLAYERS, LEGENDARY FUN\nPlay the entire adventure in up to 4-player couch co-op, racing for Lums or knocking each other off to claim every last Teensy. Kung Foot also returns with improved controls, power-ups, and customizable rules for hours of frantic competition.\n\nINCLUDES RAYMAN ORIGINS: ENHANCED EDITION\n(Re)discover the platforming classic, now featuring 4K visuals, new collectibles and rewards, plus a range of quality-of-life improvements.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Crude Humor",
+		"Fantasy Violence",
+		"Mild Language",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "Unknown"
 }

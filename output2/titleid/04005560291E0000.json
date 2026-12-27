@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130992/487e026355c3cabf1ba6eade22f1cce745bdc86e1ec9b11830be6f15b5e22c37.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130992/c4cc77de10f5dd05a2f58d28b489d25076ea6b0490689bd68e3764614cf461fc",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/487e026355c3cabf1ba6eade22f1cce745bdc86e1ec9b11830be6f15b5e22c37.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/509763d4bed705739f43d044f5dfb499f6a7abe9cea080e563fb8508eb7346d7.jpg",
 	"publisher": "Perpetual Europe",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/01a1dc4c25a65b67344c9ac45173b31e2e7a252326338f55aa6f57e7aca6c457.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/816356034313f2befefff62075669300a48eea759c5dcae3b3ac01974bacdbd0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd03e708eb7edf22a2e4ddb0b9e26f75275fc8334779aa0bb6a9eb0c0ca7412a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c1d5453349de61e5e56c9c219e8a898b18281f97e1c8de4ecd1bcc1311d9fbc8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f38104e09c31ba911993910a799270f53c3200d62ca6c870449195d732804f8f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130992/01a1dc4c25a65b67344c9ac45173b31e2e7a252326338f55aa6f57e7aca6c457.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130992/816356034313f2befefff62075669300a48eea759c5dcae3b3ac01974bacdbd0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130992/fd03e708eb7edf22a2e4ddb0b9e26f75275fc8334779aa0bb6a9eb0c0ca7412a.jpg",
@@ -10,13 +15,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130992/f38104e09c31ba911993910a799270f53c3200d62ca6c870449195d732804f8f.jpg"
 	],
 	"releaseDate": 20261207,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Fighting",
+		"Action",
+		"Simulation"
+	],
+	"intro": "Become a legend in this nostalgic 2000s open-world high school adventure.",
+	"description": "Relive your high school days in the town of Agefield. It\u2019s the early 2000s, and graduation is on the horizon. REBEL with your friends, win over your dream girl and ROCK the school! A coming-of-age adventure about friendship, love, and rebellion inspired by the raunchy teen comedies of the era.\n\nCOMPLEX TIME AND SCHOOL SYSTEM\nAttend Agefield High School as new student Sam. Help your new friends, Kale and Axel, pull off their \"Rock the School\" plan and leave your mark as a legend! But... there's a time and school system which means you have to be in class until the afternoon on weekdays! But you know what? Cool kids skip class and do whatever they want.\n\nGET BACK TO THE EARLY 2000s\nBesides going to class and playing main missions, the small open world of Agefield is free to explore! Featuring the Agefield High School campus, two neighborhoods, the town center and the countryside. Earn some pocket money by getting good grades or skip class and earn cash by doing side missions. You can buy things like clothes, bikes and more. But keep an eye out for teachers and the cops if you break the law!\n\nTHE 'ROCK THE SCHOOL' PLAN\nJust when Sam was about to graduate from high school, his parents decided to move to a small town called Agefield. On Sam's first day at Agefield High, he meets Kale. Kale has a plan to ROCK the last few months at school because he wants to leave his mark as a LEGEND. He enlisted the help of Axel, a self proclaimed rockstar, now it's time to execute the plan. But they need one more to be onboard. Kale believes Sam is exactly the right person for the job.\n\nSo you in, dude?\n\nKEY FEATURES\n\u2022 A story about teenagers with a total gameplay duration of 8-10h.\n\u2022 Time & School System with school attendance.\n\u2022 Small Open-World featuring the school campus, neighborhoods, town center and countryside.\n\u2022 30 Main Missions with 2 different endings.\n\u2022 15 Side Missions.\n\u2022 5 Different lesson types featuring English, Math, Geography, German and Music.\n\u2022 Shops to buy bikes, clothes, hairstyles, tattoos, accessories, dirty magazines, and more.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Partial Nudity",
+		"Sexual Themes",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "7.65 GiB"
 }

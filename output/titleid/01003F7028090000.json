@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000124277/079369a6ae0e43d987bcb7917aa4ab1c1633f3bffd8a8f85bccc2e43dad8eead.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a7fda82b3e614feea4eb7645b50677ea_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/079369a6ae0e43d987bcb7917aa4ab1c1633f3bffd8a8f85bccc2e43dad8eead.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/27e8cb09f37aae5b47ee96223883c0f812b48f838fa74f62fbdf83b00f76f6e3.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/847b428ba541e964d5a097ef2f32a0d5545c3d178a889c59c3218a1433de77f5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2131c8c26632737bfbdfc0db010b511be78228343315112600aa5f4b6ee78447.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/af1794bccf63090eec98693a9a32183d5519b9ce96a376d4dd87bcb366dc6cd4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fe0a6c0e7e6a8b0a377482ed8c583136e53c5f9221f75e4fcba3f8864cadc22e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aca6b500f2bdf9edcb106c9c837cff924740c629492f5549452b04b14a01ab29.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ff7b2d25c963ec29c4d4e456fc7f239648f4ef0563df23e6aa37f6fb6fc46ba0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124277/847b428ba541e964d5a097ef2f32a0d5545c3d178a889c59c3218a1433de77f5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124277/2131c8c26632737bfbdfc0db010b511be78228343315112600aa5f4b6ee78447.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124277/af1794bccf63090eec98693a9a32183d5519b9ce96a376d4dd87bcb366dc6cd4.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124277/ff7b2d25c963ec29c4d4e456fc7f239648f4ef0563df23e6aa37f6fb6fc46ba0.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Simulation",
+		"RPG",
+		"Strategy"
+	],
+	"intro": "They were terrifying once. Now they're irresistible.\nHunt the spirits, unlock their dark side, and make one your girlfriend.",
+	"description": "Something is haunting these streets, and it's not what you'd expect.\n\nGraveyards, abandoned mansions, empty roads lit by something that shouldn't exist... and somewhere in the dark, they're waiting for you to find them.\n\nBattle the spirits lurking in every shadow. Weaken them. Capture them. And watch as something dangerous and beautiful takes their place.\n\nEvery spirit you catch transforms into a dark anime girl with a personality pulled straight from the other side.\n\nBuild affinity, unlock dates, and discover what these girls are hiding beneath the darkness. The stronger the spirit, the more intense the girl waiting on the other side.\n\n\nFeatures:\n\n\u25cf HUNT & CAPTURE: Explore haunted locations and battle spirits in light combat encounters. Weaken them, catch them, add them to your collection.\n\n\u25cf DARK TRANSFORMATION: Every captured spirit reveals a unique dark anime girl form, each with her own look, personality, and secrets.\n\n\u25cf DATING & AFFINITY SYSTEM: Go on dates, make choices in visual novel style, and build your bond to unlock exclusive scenes and illustrations.\n\n\u25cf CHARACTER COLLECTION: Yanderes, cold beauties, seductresses, the mysterious... each spirit becomes someone completely different and completely unforgettable.\n\n\u25cf MULTIPLE ENDINGS: Your choices and affinity levels shape the outcome. Who gets close enough to unlock everything?\n\n\nThe dark ones are waiting.\nAre you brave enough to go looking?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "1.08 GiB"
 }

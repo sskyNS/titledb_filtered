@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139293/945b21af8fee58781aff9b8e10e4d863f258616104929f3ee3353cc4285222be.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139293/32c0ab5b03a7a378560a1d7f21e0d5eb13e33b0089bffdc6494b60f4d91dc821",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/945b21af8fee58781aff9b8e10e4d863f258616104929f3ee3353cc4285222be.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/338ce0b8081e4187660e7f580532b3ee0ec401153eb9a1f2d463225dce585528.jpg",
 	"publisher": "Pix Arts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6bbb2392819561a50125f4f3c3517fd3b2d2ab5704a66dbefa8d59c101211b06.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/27b90e5cf41bcceebb0514961e2ffc3a8dfb0e76c2bf5423b963b7cd36113528.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0eb5fb0fe96a89eea3641823ffd97377f8cc1d188f563d4dc75ddc0cfb35f4d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/966fc546dd406e3c3b2079534b823b10e2f0145d1932f2a98ba621f8cbfbf5c2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc561cd5f5c4409f09c972cd5bf2837256a8688c3dfe1b426f8570549a4c54af.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b80aa13c752f662ce1c6e733b1c5e4d21015d0ca312954f6c5659799e9e5884.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139293/6bbb2392819561a50125f4f3c3517fd3b2d2ab5704a66dbefa8d59c101211b06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139293/27b90e5cf41bcceebb0514961e2ffc3a8dfb0e76c2bf5423b963b7cd36113528.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139293/d0eb5fb0fe96a89eea3641823ffd97377f8cc1d188f563d4dc75ddc0cfb35f4d.jpg",
@@ -11,13 +17,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139293/4b80aa13c752f662ce1c6e733b1c5e4d21015d0ca312954f6c5659799e9e5884.jpg"
 	],
 	"releaseDate": 20261017,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Sports"
+	],
+	"intro": "Cast, catch, relax. Easy fishing fun for everyone.",
+	"description": "Easy Fishing Simulator invites you to unwind by the water with the most accessible fishing experience yet.\n\nCast your line, wait for a bite, and reel in your catch - every step is designed to feel intuitive and rewarding, whether you're a fishing veteran or picking up a rod for the first time.\n\nSimple, satisfying gameplay:\nCast, hook, and fight fish with easy-to-learn controls. Feel the tension on your line as you reel in everything from tiny minnows to trophy-sized catches.\n\nLiving waters:\nFish behave naturally - swimming, exploring, and reacting to your bait. Every species has its own personality, from cautious bottom feeders to aggressive predators chasing your lure.\n\nProgress at your own pace:\nSell your catch, earn money, and upgrade your gear to reach new fishing spots and land bigger fish. Keep your favorites or release them back into the water - the choice is yours.\n\nRelaxing by design\nNo pressure, no timers, no stress. Just you, the water, and the next big catch.\n\nGrab your rod and cast your first line today.\n\nKey features\n- Easy-to-learn fishing controls, perfect for all ages\n- Realistic fish behavior and multiple species to discover\n- Catch, sell, and upgrade your equipment\n- Relaxing, low-pressure gameplay\n- Save your progress and keep building your collection",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "244 MiB"
 }

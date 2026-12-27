@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140314/69bc50cf710274aa299470d8661e4256640d0dc75ffd7aa8cf7184928c919d8b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140314/7934ad6b9fe9f13c28c872e79b68a7c20bfbb2a3863343dd7e857e94fafbe259",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/69bc50cf710274aa299470d8661e4256640d0dc75ffd7aa8cf7184928c919d8b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b31f4aa19334f7022165a23e4474a43f833a2ff5f822b6084b65e78052d7c15b.jpg",
 	"publisher": "REDDEER.GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e19454ee6acfcde0752e50a763c2a5b1a379c47508efa50f669f99d68bfb6ea9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7eb494a54965898100a8d7247990bac4dca9f8a31582978b7548e52f95a0f5e2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/276ee4746951418e1a3445cc90382025c9f8869c1e4a9ab398f1928a87b710ab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da3d38ec526f890863413896ce74371a0d1bafaa8612cfebdf7ea06189173f30.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b67e247a779c951dcc14b692d22dde48a0d38104f1d3028cb9b679dcea8420e5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140314/e19454ee6acfcde0752e50a763c2a5b1a379c47508efa50f669f99d68bfb6ea9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140314/7eb494a54965898100a8d7247990bac4dca9f8a31582978b7548e52f95a0f5e2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140314/276ee4746951418e1a3445cc90382025c9f8869c1e4a9ab398f1928a87b710ab.jpg",
@@ -10,13 +15,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140314/b67e247a779c951dcc14b692d22dde48a0d38104f1d3028cb9b679dcea8420e5.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Practical",
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "One box. Too many cats. Absolutely no personal space. Getting them all in? That's the cozy puzzle games.",
+	"description": "If I fits, I sits. The trouble is, every cat wants to sit in the same box. Find a place for each stubborn kitty and enjoy that perfect click when everyone settles in.\n\nWith charming illustrated cats, warm colors and a calm pace, it's the purrfect pick for a quick break, a cozy evening or anyone who has ever watched a cat squeeze into a box far too small for it.\n\nEvery level gives you a grid and a crowd of cats waiting for their turn. Some curl into a neat little loaf, some stretch out long and tall, and some sprawl across the board with a tail that goes wherever it pleases. Every one of them is an original, hand-drawn character.\n\nPlan around the yarn balls, try different arrangements and find the one layout where every cat has room to rest. There's no rush - just you, a box full of kitties and that wonderful feeling when the last cat finally slips into place.\n\n\nKEY FEATURES:\n- Cozy spatial puzzles about fitting cats into a box\n- A colorful crew of long, curled-up and sprawled-out kitties\n- Every cat has its own shape - tails, paws and all\n- Yarn balls that block the way and make you plan ahead\n- Grids in different sizes, from tiny boxes to bigger boards\n- Original hand-drawn cats with sleepy, grumpy and happy faces\n- A warm, relaxing atmosphere and a calm pace\n- Perfect for short breaks or long, lazy evenings\n- A cozy treat for cat lovers of all ages\n- Easy to learn, satisfying to solve",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "600 MiB"
 }

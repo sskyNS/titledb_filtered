@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110516/9e44cb3c2079ba244780dca6e1a4691ce0cac3d7a18677319d8e827f080b7926.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0e65776df20c42f19e42cf480a39d2e1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9e44cb3c2079ba244780dca6e1a4691ce0cac3d7a18677319d8e827f080b7926.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/083becdcb259c1b796ad291261970f3a06c4013669a58f184a40ed40529ae7c2.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3651cd4560e8a083afdcfebf22aace7fb3e099d3f5a528a8b6bc5d1b82adcc0b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b96d253d93fb8a42dd9d35d8ff960cd5de63206de70092c4b05e7ee44137f0ae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e1d7d3bb5c38d82f1d385c27918ab3590a427f522d83ed16cbf3e2345681252b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a00729226698ac5656c61895ef6d18e766ea9677bdbb72879ed41fbbe4c03700.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/02b81cf05347e2ff71609e3f239b51bafda63e2a49a6400e74152cf021971f50.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0fc679d4a719b9b7f061132562798a585f7dcc3ee7a051b17d8c41a0d111bc19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110516/3651cd4560e8a083afdcfebf22aace7fb3e099d3f5a528a8b6bc5d1b82adcc0b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110516/b96d253d93fb8a42dd9d35d8ff960cd5de63206de70092c4b05e7ee44137f0ae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110516/e1d7d3bb5c38d82f1d385c27918ab3590a427f522d83ed16cbf3e2345681252b.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110516/0fc679d4a719b9b7f061132562798a585f7dcc3ee7a051b17d8c41a0d111bc19.jpg"
 	],
 	"releaseDate": 20260115,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Even the toughest challenge can be overcome by two players!",
+	"description": "\"BOMB JACK TWIN\" is an action game released by NMK(Original work by KOEI TECMO GAMES)  in 1993.\nThe popular \"BOMB JACK\" is back, cuter and tougher than ever! Two-player simultaneous play is also possible!\nDodge enemy attacks and collect all the bombs on the stage. Prioritize grabbing the lit bombs for a chance at a high score!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\nAt the time, the game was sold and distributed through NMK (current copyright successor: HAMSTER Corporation), which is why the in-game copyright notice displays NMK. However, the copyright of the game itself belongs to KOEI TECMO GAMES.\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "117 MiB"
 }

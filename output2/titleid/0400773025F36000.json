@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110983/6ad9a4c44fb65fdb981cefc12712e82c7b73934fc0e3231232c1e0672e1352f2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110983/681ab982c0e64bb3138b6aa33b6cc7dfa86c0f7dd5dde4405b27eabd8a2b32eb",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6ad9a4c44fb65fdb981cefc12712e82c7b73934fc0e3231232c1e0672e1352f2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/de5369ea523ca6106c6ce374a058a2e6f8396276aba93422fb30200df3ea19ba.jpg",
 	"publisher": "Bandai Namco Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bd81dbf57dd3b237f974b97cda12fb4449e3e11952588671ee9f0b7af01317b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e1eb66af4aa9148b211b7dfd1ca0edc016b61cde7ec9fd000358fe045af5e2e0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/528585fe781e790a39b40a3614f65a8c2e597dd78085a57f31157b4e1129a0b9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08a476b105f45a022050aaa314100683f4c67e06b918a905f992d659fd0b4c62.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2e1ee4698f2043923f1d454d6600ae366f23ff19eb5207bd3d2e1097346dbb14.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/39f4d8f6e5c5cbd7b2228db93899a16cf69238256227e7db2b1975890796fa77.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110983/bd81dbf57dd3b237f974b97cda12fb4449e3e11952588671ee9f0b7af01317b1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110983/e1eb66af4aa9148b211b7dfd1ca0edc016b61cde7ec9fd000358fe045af5e2e0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110983/528585fe781e790a39b40a3614f65a8c2e597dd78085a57f31157b4e1129a0b9.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110983/39f4d8f6e5c5cbd7b2228db93899a16cf69238256227e7db2b1975890796fa77.jpg"
 	],
 	"releaseDate": 20261023,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Season the Seas",
+	"description": "ONE PIECE comes to life as a restaurant management sim game!\n\nAs a new staff member, work alongside the Straw Hat Crew to turn the second location of the renowned Baratie floating restaurant into the greatest restaurant of the seas!\n\nDish Out a Signature Menu\nGet inspired by characters' ideas, choose your ingredients, and work with Sanji to cook delicious dishes. Arrange them into unique meal sets by adding different flourishes, then adventure to find even more recipes! From iconic series favorites like Water-Water Meat BBQ and Sea King Penne Gorgonzola to special creations that harness the powers of Devil Fruits, a treasure trove of dishes awaits.\n\nDesign A Tasteful Interior\nChoose from over 200 furniture, building, and decorative items to make your restaurant uniquely yours! From dessert-themed Whole Cake Island pieces to futuristic Egghead items, the customization options are as vast as the sea. If a character likes your design, they may even become a regular!\n\nTable for 400\nFrom the Straw Hat Crew and beyond, over 400 ONE PIECE characters appear as staff and customers in a spritely pixel style for the first time in a game! With so many characters, you'll experience character events and special character interactions that can\u2019t be found anywhere else.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "292 MiB"
 }

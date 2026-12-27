@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138185/db958d28fe193507a5b551b8d0a07b1d0ee3fa1bac539761af12766115aa1691.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ba73779719904a0fa9a9c7a770121ac0_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/db958d28fe193507a5b551b8d0a07b1d0ee3fa1bac539761af12766115aa1691.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f043dc88df271b4020f4da46f74eb19cc61d6aefdc029c48c735b4b7eb3007a8.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/95221cb7b00c4e080484fd6ca2e64b11ca2adfe67154c82bd2fd8bf887482f36.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/034232b6d67542617e35e8aba8e6a95a4d11836989ede36e4e34cfc2057b01b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/40d93272f7181621132028a7c75835d1190b82a47d3c1f502ba78605e46fc327.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c759d17260ffd6258862e6ef43a7cd21124600896edbaac8ace21772e7ca296d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eaea2c7fc7e81d022749b7768a877757aabed5cbb48e942d9cc685908bb3bede.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/894b5317e860e3bb744ccbf6a78d44bf6864c5d2f5683ef73afe8d857bfc224c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138185/95221cb7b00c4e080484fd6ca2e64b11ca2adfe67154c82bd2fd8bf887482f36.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138185/034232b6d67542617e35e8aba8e6a95a4d11836989ede36e4e34cfc2057b01b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138185/40d93272f7181621132028a7c75835d1190b82a47d3c1f502ba78605e46fc327.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138185/894b5317e860e3bb744ccbf6a78d44bf6864c5d2f5683ef73afe8d857bfc224c.jpg"
 	],
 	"releaseDate": 20261128,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Arcade",
+		"Education",
+		"Training"
+	],
+	"intro": "Spot the clues, train your eyes, and become a Little Genius!",
+	"description": "Step into the delightful and brain-boosting world of Little Genius: Spot the Difference!\n\nSpecially crafted for young explorers, this charming puzzle adventure encourages curiosity, sharpens observation skills, and guarantees hours of family-friendly fun on Nintendo Switch\u2122.\n\nCompare two beautifully illustrated pictures and spot all the hidden details!\n\nWhether your child prefers a calm, relaxing experience or the excitement of beating the clock, they can play entirely at their own pace.\n\nExplore 5 Exciting Themed Worlds:\n\n * Princesses & Fairytale Girls: Enter enchanting castles and royal gardens!\n * Cute Animals: Meet fluffy friends in nature and on the farm!\n * Zooming Vehicles: Discover cars, trucks, trains, and planes!\n * Friendly Dinosaurs: Travel back in time to meet prehistoric giants!\n * Underwater Magic & Mermaids: Dive deep with ocean creatures and lovely mermaids!\n\nKey Features:\n\n* 2 Play Modes: Choose Normal Mode for a calm, stress-free search, or Time Attack for an exciting challenge against the timer!\n* 3 Difficulty Levels: Tailor the challenge to your child\u2019s age and skill with 4, 7, or 10 differences to find per puzzle.\n* Calming Atmosphere: Gentle, relaxing background music creates a soothing environment for focused play.\n* Kid-Friendly & Intuitive: Perfect for touchscreen play in handheld mode or cozy family sessions on the TV screen.\n\nGive your little genius a head start with an engaging, educational puzzle experience they\u2019ll love to revisit again and again!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "329 MiB"
 }

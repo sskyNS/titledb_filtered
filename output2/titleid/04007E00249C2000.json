@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102475/52a6866e60672d37ac34f9255c9fb1a92df8e0905ffc8845610642d1314ad9d2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c237e360407c47ab9deda628c59ca5db_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/52a6866e60672d37ac34f9255c9fb1a92df8e0905ffc8845610642d1314ad9d2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5367718bf97202d655d97978fe139fde91c53f35aad261776af4500a6b81fa62.jpg",
 	"publisher": "Devolver Digital",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4332379fb5fc539dc08904d7d90b759935a904f4054e847e3f2090ff5f49d8f2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f65cceab77bf2c4363b3366aa286229fcd98d985833211df7d09606e72e5de49.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b393bfe75898698bc971b99b2306b313b9483a2d5b9e7e25cd28922884fab159.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cffabeedaf943262516008857d4f194b66bdec9df869c50d8855ef95edfefce9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cc7fb7a9394d4266c23ba76e8800d0266a2d405c7f848f0a664cb24a43d8e88d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cfd7674693a2a074d233cdd5ea9f0fc448712e7df3bb4c9548f5e853db277bd1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102475/4332379fb5fc539dc08904d7d90b759935a904f4054e847e3f2090ff5f49d8f2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102475/f65cceab77bf2c4363b3366aa286229fcd98d985833211df7d09606e72e5de49.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102475/b393bfe75898698bc971b99b2306b313b9483a2d5b9e7e25cd28922884fab159.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102475/cfd7674693a2a074d233cdd5ea9f0fc448712e7df3bb4c9548f5e853db277bd1.jpg"
 	],
 	"releaseDate": 20251208,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Sports",
+		"Adventure",
+		"Action",
+		"Arcade"
+	],
+	"intro": "Ollie, kickflip, and grind your way through the ash and smoke of the Underworld as you take on a seemingly impossible quest.",
+	"description": "You are a demon in the Underworld, made out of glass and pain. The Devil has given you a skateboard with a simple deal: Skate to the Moon and swallow it \u2014 and you shall be freed.\n\nOllie, kickflip, and grind your way through the ash and smoke of The Emptylands as you take on a seemingly impossible quest. Learn to master your weight and motion to conquer the weeping concrete. Savour the ritualistic beauty as you set your feet to pop a perfect kickflip.\n\nSkate fast to destroy vicious demons, help a forgetful frog, and save other tortured souls on your journey from fragile beginner to hardened skater. Push through hell and discover The Devil\u2019s greatest weakness: humility, perseverance, and a disgustingly sweet backside tailslide.\n\nAll you need is your skateboard.\n\nStylish Street Skating Adventure\nSkate through nine layers of The Underworld. Cruise through streets and surreal landscapes full of waxed ledges, unholy gaps, and tortured demons. Push your way through precarious paths and shred freeform skate spots. Discover and create your own challenges as you explore the world and master your board.\n\nSuccumb To The Beauty of The Board\nSell your soul for decks, wheels, and trucks to keep your skating fresh. Over 70+ skate tricks to progress and improve. Complete skate trials to level up, learn new tricks, and get new gear. Destroy vicious demons with your 360 flip\u2026 or at least impress them.\n\nHypnotic Beats for Demonic Streets\nCruise through The Underworld to a psychedelic soundtrack by enigmatic New York artist Blood Cultures, and additional tracks by John Fio.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Fantasy Violence",
+		"Language"
+	],
 	"dlcs": [],
 	"size": "8.69 GiB"
 }

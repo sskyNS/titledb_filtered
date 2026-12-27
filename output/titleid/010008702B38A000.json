@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000143623/dfb596ff94b1371d8fb9df4b84b34c3a23b01515a667295967bdee6a1c639db5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000143623/481472fde2e4dd9ea7f6432eaa4fdee9defa43d0b96f542432183a36aec17cbb",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dfb596ff94b1371d8fb9df4b84b34c3a23b01515a667295967bdee6a1c639db5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/57101e75a085ba24f8c12e62bf27a177bbe52db1d2cb2681b151061952f2d98f.jpg",
 	"publisher": "Parta Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a0e52de24ad34a2ac0b2071d23c77b66680daf8e246faf967c646f2a932e6eeb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c3aeb8fed0c61d027918f0e58e5adb9700d774b827bcdca85393c4a2cb6c52c1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4f2f81bbedc258e8f0b63e5dc745dbcb45404090cec2432a3e196e6a7bbfdcdd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0d9c3b3f247ab7ef86e958faf1c3d8c27076bd0a30357930fbfc3ddb479483b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/266f28de3ca1c63bfdea279c8ee0cc2383266731e193e8fc57b592f72cda9be9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/702293b497863abe97de85a70e3995230e58112c75172f447362be86791ce818.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143623/a0e52de24ad34a2ac0b2071d23c77b66680daf8e246faf967c646f2a932e6eeb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143623/c3aeb8fed0c61d027918f0e58e5adb9700d774b827bcdca85393c4a2cb6c52c1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143623/4f2f81bbedc258e8f0b63e5dc745dbcb45404090cec2432a3e196e6a7bbfdcdd.jpg",
@@ -11,13 +17,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143623/702293b497863abe97de85a70e3995230e58112c75172f447362be86791ce818.jpg"
 	],
 	"releaseDate": 20261224,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Platformer"
+	],
+	"intro": "Endless Paper Plane Throwing",
+	"description": "To reach the sky with a single sheet,\nAnd trust it to the open air,\nTo fall a hundred feet with grace,\nEternity is waiting there.\n\n---\n\nThrow a paper plane through an endless canyon in Canyon Gliding.\nUse touch to aim, throw, and slow your glide mid-flight.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "96 MiB"
 }

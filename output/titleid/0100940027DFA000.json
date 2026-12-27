@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123353/0adecce4f42b060e3a6443ef5c6e82a5d99beba7042f5f05d6885cd641175a0b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123353/5b389ae7939717ec9178b4ca85c9bfd36f23e6be7b8a0313460eea92d7fe4b84",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0adecce4f42b060e3a6443ef5c6e82a5d99beba7042f5f05d6885cd641175a0b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a66a277b1b714a1a87f27513a75d8a060f9c9091634fe20b458d5e93165ed940.jpg",
 	"publisher": "Whitethorn Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/24b33ceef7e55a282e35541152060b69f650414caee127b4de3143078bf6fd37.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/440f7ca221509f0165cd785da59a9cc290aeb176bbd8fb3c4f324a27587fe4f6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/13c47a94b251b482f85cf3c3bcf4877b71b55faf60d4fa7d868a3cb5e934ff2d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e88268015cea7d3ec86894b3c20f7a75f43d010b3ddff32ac8c7a8c534d9d542.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a0729fe9638abe4ec14e85430afa1dc1644874a8733c20d429dc772a2e3e7e67.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ffc4b725298672db93b26e6f5ca79d3800192e877c686f9047e425cdcec1533c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123353/24b33ceef7e55a282e35541152060b69f650414caee127b4de3143078bf6fd37.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123353/440f7ca221509f0165cd785da59a9cc290aeb176bbd8fb3c4f324a27587fe4f6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123353/13c47a94b251b482f85cf3c3bcf4877b71b55faf60d4fa7d868a3cb5e934ff2d.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123353/ffc4b725298672db93b26e6f5ca79d3800192e877c686f9047e425cdcec1533c.jpg"
 	],
 	"releaseDate": 20261209,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "As Llama Town's rancher, breed and raise adorable furry friends while rekindling a forgotten bond between the community and animals.",
+	"description": "Animals and people of Llama Town once lived side by side in harmony, a special bond that has since faded. It\u2019s up to you as Llama Town\u2019s new rancher to rekindle this forgotten connection! You\u2019ll be raising generations of companions such as bunnies, capybaras, and horses, and helping them find loving homes. Which unique breeds will you discover? Who among the townsfolk will you befriend, marry, and maybe even start a family with?\n\nANIMALS\nCare for a growing family of lovable animals, each with their own unique colors, patterns, personalities, and inherited genetic traits. Babies inherit characteristics from both parents, so thoughtful breeding is key as you discover 50+ unique breeds and nurture generations of furry friends!\n\nStrengthen the bond between you and your animals by providing wholehearted love through activities like:\n- Taking your companions on walks through the countryside\n- Playing fetch\n- Communicating with them\n- Bathing them\n- Giving thoughtful gifts\n- Enjoying mini games together, such as dancing!\n\nEmbark on big adventures as you discover and befriend strays across diverse landscapes, from maze-like forests to tropical beaches, serene fields, and more!\n\nHelp bring the Llama Town community back together one friendship at a time by matching animals with townsfolk who will love and care for them in their forever homes! Different residents connect with different companions depending on their personalities and traits, so finding the perfect match matters. Don't worry, you'll continue to see the critters you adopt out with their new families around town, so this isn't goodbye!\n\nTOWNSFOLK\nLlama Town boasts a diverse and vibrant population for you to meet! From the bookish doctor to the rugged handyman, self-taught physicist, and aspiring designer, every resident has their own personality and story waiting to unfold. Forge new friendships and perhaps discover romance!\n\nChallenge your friends to activities like jump rope, town cleaning, trivia games, spelling bees, and more! There's never a dull moment in Llama Town!\n\nOther features:\n- Start your own family and guide your children as they grow, attend school, and make friends, with the loving support of nearby grandparents!\n- Help contribute to Llama Town's fundraising efforts by facilitating animal adoptions into perfect homes, unlocking exciting new infrastructure and breathtaking locations like vacation islands, lush forests, and picturesque beaches!\n- Unleash your creativity and personalize your dwelling and surrounding land. Fill them with decor to make your one-of-a-kind dream home!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "191 MiB"
 }

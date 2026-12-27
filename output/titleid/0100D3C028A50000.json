@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128083/64c46fc9df84bdbc0579ff7a2c2fa4c5699399a0e25e48a5bfe0cc1b3127bef0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128083/2e8bd3cc4cef3730e24d0bc135814c1dd31a38fbab68061215f2c6d05be25e07",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/64c46fc9df84bdbc0579ff7a2c2fa4c5699399a0e25e48a5bfe0cc1b3127bef0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/66ad84bd342902360618c5245496fa430074edeb7d4c5769d4c49acb97c8abf6.jpg",
 	"publisher": "eastasiasoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6d20ba44941666a5b128528bac10f8ed0ed00bc6c57010b8a4c70a5507007582.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1214f502f5167546f60b1c20ac40e29cbca40b2e42c772db5f6b9dfe34afb2c3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/64ff790483848a2bccc1083b05f3db3eb759ef69583f1db49531161a7b0c212d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/02620ea786a9f6ab60697e7e72e9acc5342d12b04b48bf405b45f2b560d445e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/897176eb2e45a9e066dbadf20e36c8a0dcbbfdc23dc1e72ca8cb93a529f520bd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2f37bb7badb7e9498e5555133dcab44b4d101a1fa605b1bcf50be9b132583ebe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128083/6d20ba44941666a5b128528bac10f8ed0ed00bc6c57010b8a4c70a5507007582.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128083/1214f502f5167546f60b1c20ac40e29cbca40b2e42c772db5f6b9dfe34afb2c3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128083/64ff790483848a2bccc1083b05f3db3eb759ef69583f1db49531161a7b0c212d.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128083/2f37bb7badb7e9498e5555133dcab44b4d101a1fa605b1bcf50be9b132583ebe.jpg"
 	],
 	"releaseDate": 20261216,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Fighting",
+		"Action",
+		"Arcade",
+		"Multiplayer"
+	],
+	"intro": "Take back the streets and look good doing it as you strut your stuff in arcade-inspired brawling action!",
+	"description": "Pixels have never looked so fabulous! Dancin\u2019 Divas is a blast from the arcade past, serving up 16 globetrotting stages of side-scrolling beat \u2019em up action! Choose from a varied crew of buxom heroines as you brawl it out in fluidly animated fisticuffs. Face off against hardened criminals, zombies, lady werewolves and other weird foes inspired by genre classics!\n\nPunch, kick, jump and pummel your way through urban streets, red carpet events, city parks and more on your way to take down the big boss! Each playable character offers unique stats and abilities to match your preferred playstyle, varying in power and speed as well as skill type. Race down the highway in a retro roadster as you dodge obstacles in special driving stages to reach the next battleground. Bring your best babes for 4-player co-op or dare to handle crowd control solo!\n\n\u2022 Take back the divas\u2019 beloved cities in side-scrolling pixel art style!\n\u2022 Punch, kick and grapple with crazy enemies inspired by arcade classics.\n\u2022 Turn your dance moves into punishing finishers by executing characters\u2019 special skills!\n\u2022 Choose from 4 glammed-up heroines with unique stats and abilities.\n\u2022 Master 16 stages set in memorable locations around the world!",
+	"languages": [
+		"en",
+		"pt",
+		"es"
+	],
+	"numberOfPlayers": 4,
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "444 MiB"
+	"size": "486 MiB"
 }

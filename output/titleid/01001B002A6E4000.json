@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138625/3b8dc5177c01a65ce5ee35ffdedc8e8af94ee6550e601be3eb7c715ceaab3902.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/474fc4cc2ce4408d9c3e9260168b92dd_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3b8dc5177c01a65ce5ee35ffdedc8e8af94ee6550e601be3eb7c715ceaab3902.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/86cf475e27d705494d269910d21ca1c7cc0c0c913572f61ca4b462a5faff2658.jpg",
 	"publisher": "Brainium Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/27c20cec2933e13ba067d53127d8973cce9aa82cc19a68f2e18e0d7c6df6b778.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6fced321dbc8cd00945d591c60a751e07bb517b25be5967d128889a54a893fd2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b0c80fe74623f548ee729084a7bdaa291a5fece8e1dcb78a110a8fc9d40d8d39.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d7cfc11de010fb001135de2a2ff364dc005dedc7286303535ea85fca9b94905b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/31389b70c4df4b224cd6caa6919c45bac2ab7631987b66c128205d1b66ebf430.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138625/27c20cec2933e13ba067d53127d8973cce9aa82cc19a68f2e18e0d7c6df6b778.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138625/6fced321dbc8cd00945d591c60a751e07bb517b25be5967d128889a54a893fd2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138625/b0c80fe74623f548ee729084a7bdaa291a5fece8e1dcb78a110a8fc9d40d8d39.jpg",
@@ -10,13 +15,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138625/31389b70c4df4b224cd6caa6919c45bac2ab7631987b66c128205d1b66ebf430.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy"
+	],
+	"intro": "place defences\nsurvive hordes\nunlock weapons",
+	"description": "Shardwatch Dominion is a classic top-down tower defense game set in circular arenas. You protect a central fortress and its glowing crystals from waves of enemies that attack from every direction.\n\nEvery decision matters: where you build, what you spend crystals on, and which upgrades you take between waves. Placement and resource management decide whether the fortress holds.\n\nPlace. Upgrade. Defend.\n\nKey features:\n- 360-degree circular tower defense maps\n- Crystal miners and resource management\n- Archers, walls, spikes, roots, fire, lightning and more\n- Permanent upgrades between waves\n- Tower limit and strategic placement\n- Grass, desert and wasteland environments\n- Wave-based enemy assaults\n- Cute hand-drawn cartoon style",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "215 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116131/7c392edac62a57e383077316aa2d8c0bcd315c0ea713d9b1b0843e0c96c97836.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0542ebb9ba6f4667aebfcec4c6393ca0_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7c392edac62a57e383077316aa2d8c0bcd315c0ea713d9b1b0843e0c96c97836.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6b00bc47c59041f8c8bc87259862ebf5f2fc25af74e8badaee687265300800bf.jpg",
 	"publisher": "Raw Fury",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e647f85d817a7c070b5984c9772a6ff195a79dca907b4ed3e0b0b5f16a0291f5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eac08fa6834b4c0b2b2c5bb62292e08f59b0cd00fd591e54a12abc6ff7d8e54e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/af87a53eb34f31e2397874135dd7a12f7ade7848d42d6daeb32541c7d523ad8b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eafe834c0ce867229f55d2d92c560011a148db621dd5391dbc5501cbaae81475.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6cd9d65b4721e6ddbce387a4cf7e342bc8089552397ed07f94969e7642239c7d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/173478bcd3f0cd9d00d4ea36f13c6c5a28a5e0aa1b9059e15624ba3cc636f468.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116131/e647f85d817a7c070b5984c9772a6ff195a79dca907b4ed3e0b0b5f16a0291f5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116131/eac08fa6834b4c0b2b2c5bb62292e08f59b0cd00fd591e54a12abc6ff7d8e54e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116131/af87a53eb34f31e2397874135dd7a12f7ade7848d42d6daeb32541c7d523ad8b.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116131/173478bcd3f0cd9d00d4ea36f13c6c5a28a5e0aa1b9059e15624ba3cc636f468.jpg"
 	],
 	"releaseDate": 20261027,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Adventure"
+	],
+	"intro": "Investigate a remote hotel full of secrets and other-worldly occurrences",
+	"description": "The S\u00e9ance of Blake Manor is a supernatural detective mystery, set in 1897 Ireland, where you investigate the disappearance of Evelyn Deane in a remote hotel full of secrets and other-worldly occurrences.\n\nENTER THE MANOR\n\nIt is October 28th, 1897, and Private Investigator Declan Ward arrives at Blake Manor to find a missing woman.\n\nWhat he finds is the Grand S\u00e9ance and a group of mystics who have gathered from all corners of the world \u2013 waiting for All Hallow\u2019s Eve, the night when the veil between worlds is thinnest. The night to tear down the barrier and speak to the dead.\n\nBECOME THE DETECTIVE\n\nInterview and interrogate your suspects, keep a record of all evidence, motivations, and clues in your journal, and confront them about their motivations when you\u2019re certain of your deductions. Uncover the truth about Blake Manor and the mysterious s\u00e9ance that has brought everyone together.\n\nNavigate Blake Manor's haunted corridors and uncover its secrets as you race against time to save Miss Deane.\n\nRACE AGAINST TIME\n\nInvestigate the manor, solve environmental clues and reach the forbidden areas of the hotel\u2026and beyond.\n\nBut be careful - each action counts the day down. Be in the right place at the right time to catch critical events pertinent to your investigation. Everyone has their own agendas and schedules \u2013 it could truly be a loss to miss out on a quick chat by mistiming your actions. And who knows what hidden secrets lie in wait once you\u2019ve turned in for the night...\n\nSAVE EVELYN DEANE\n\nBrought to you by the creators of The Darkside Detective and Raw Fury, The S\u00e9ance of Blake Manor is depicted by a beautiful comic-book art style. Inspired by Irish Mythology and the spiritualist movements of the Victorian era, players are cast into a first-person narrative adventure, blending the supernatural with a classic detective mystery. With its striking cutscenes, compelling narrative and dynamic soundtrack that reacts to the environment around you, Blake Manor and its secrets will leave you on the edge of your seat morning through night.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Partial Nudity",
+		"Sexual Themes",
+		"Use of Drugs",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.39 GiB"
 }

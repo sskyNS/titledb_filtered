@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098845/85e0247987f1d6e0f791d425ea3472e23034c5d1cef147f0e40424a2c035abfc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098845/4eeabfadf5ebb9952ce26d1f8d20cea06b3e9e479e413c36f3009842d563dfb6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/85e0247987f1d6e0f791d425ea3472e23034c5d1cef147f0e40424a2c035abfc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/88f774e34b30686938690b1717db614804837a4262ddc94d939404cbb85a25ad.jpg",
 	"publisher": "Electronic Arts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e71a10796fe706565918e2e59779a666b0b2bc1f7196643dc2179b502658ce49.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1986bd5c4bca81c5d7acfe766afc85f116f9f814b159b9764bfef173da7aa3d8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a187aaf00b7d7ac903e2574c5c00d5fb26c17077ae8e5b91c4daf56078474cc1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/575acd3389fa411c66accb1f0231e2892ec614d8b1620998f98d6b4a1c50896c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/17f8eefefb45471fbd7d2139615b37f2799d84b2dfec3625278818612f7a2203.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/64d321a98086036e7e7e6771bd300c4fbee6592634e3add7dd118baf1ef1c46d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098845/e71a10796fe706565918e2e59779a666b0b2bc1f7196643dc2179b502658ce49.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098845/1986bd5c4bca81c5d7acfe766afc85f116f9f814b159b9764bfef173da7aa3d8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098845/a187aaf00b7d7ac903e2574c5c00d5fb26c17077ae8e5b91c4daf56078474cc1.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098845/64d321a98086036e7e7e6771bd300c4fbee6592634e3add7dd118baf1ef1c46d.jpg"
 	],
 	"releaseDate": 20250926,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Simulation",
+		"Multiplayer"
+	],
+	"intro": "The Club is Yours",
+	"description": "The Club is Yours in EA SPORTS FC\u2122 26.\n\nExperience The World\u2019s Game like never before in EA SPORTS FC\u2122 26. The latest update introduces a brand-new international tournament mode featuring 48 national teams, alongside new authentic stadiums to play in. Take on international-themed Manager Live Challenges, and step into Player Career with new international ICONs and Heroes.\nPlay your way with an overhauled gameplay experience shaped by community feedback, Manager Live Challenges that deliver fresh scenarios throughout the season, and new Archetypes inspired by greats of the game.\n\nPut your dream squad to the test in Football Ultimate Team\u2122 with new Live Events and Tournament modes, as well as a refreshed Rivals and Champs experience.\nExperience The World\u2019s Game like never before in EA SPORTS FC\u2122 26, with match data from the world\u2019s top leagues powering 20,000+ authentic players.\n\nThis game includes optional in-game purchases of virtual currency that can be used to acquire virtual in-game items, including a random selection of virtual in-game items.",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors",
+		"Users Interact",
+		"In-Game Purchases (Includes Random Items)"
+	],
 	"dlcs": [],
 	"size": "74.79 GiB"
 }

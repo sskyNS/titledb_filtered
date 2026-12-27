@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000127216/005296fb8b599af4c3e8fdd8ca3d1b373f04b230b7cfc04a66f10c2f3b0cd5c2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000127216/0b7f64a604454520188746f6ca6bf2583276f88b488289771a62c8bb174ac519",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/005296fb8b599af4c3e8fdd8ca3d1b373f04b230b7cfc04a66f10c2f3b0cd5c2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8bfcad05cb8af4d335e61655fa0ff97dd649e90ea6da5ceed5cfaa6cb7dfe397.jpg",
 	"publisher": "Sobaka Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/79ff55afb52fd87dec694d605fdaaaf1e53626272560c38bcce52ecc0c13f76f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cb73cff2e11294d346bb2879128f524e20636f7cd890770c5fd2298b04eedf77.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dd6bd874909edba5db76f9486631662d6309b807e2ccc3ca794cee4114175b64.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/758831fe93d75cd05a56ecfe1af062199f96aec5602088683e1273346d6becb2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a238458a70ad026db879720d0d5f0ec95ca9c2508d8acb305758c93b1fc7b875.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2f9901461cbfb01a6abd8e1cd59df70dd78b3b35bf0a2249f19754fb61e07cbf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127216/79ff55afb52fd87dec694d605fdaaaf1e53626272560c38bcce52ecc0c13f76f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127216/cb73cff2e11294d346bb2879128f524e20636f7cd890770c5fd2298b04eedf77.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127216/dd6bd874909edba5db76f9486631662d6309b807e2ccc3ca794cee4114175b64.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127216/2f9901461cbfb01a6abd8e1cd59df70dd78b3b35bf0a2249f19754fb61e07cbf.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Platformer",
+		"Arcade",
+		"Other"
+	],
+	"intro": "Roguelike platformer: shifting corridors, death empowers, absurd cartoon style.",
+	"description": "Gennady \u2014 dynamic roguelike platformer\n\nRemember that dream where you find yourself on a crowded bus wearing nothing but your underwear?\nWell, this isn\u2019t a bus \u2014 and it\u2019s not a dream either!\nThe blinding light fades, revealing a grim alien meat factory where you must break through compressed biomass with your own body \u2014 not to pay the fare, but to survive!\n\nIt\u2019s time to hang the twitching remains of vile creatures on the ropes \u2014 those that crawled straight out of the moldy, green-stained pages of this grim comic book.\nBetter finish this quickly\u2026 though sometimes it\u2019s tempting to stay here forever \u2014 or at least for the weekend.\n\nUnique Visual Style\nHand-drawn frame-by-frame animation and a high-contrast black-and-white palette tremble under the pressure of pulsating splashes of color that frame this dark pseudo-noir world.\n\nFast-Paced Action\nIn addition to classic brawling, use furious dashes to not only overcome obstacles but also rip local inhabitants to pieces \u2014 turning your body into a living projectile.\n\nRage Mode\nEnter a special state of insane speed and deadly attacks, fueled by absolute invulnerability. The better you do at exterminating the local fauna, the longer your rage lasts.\n\nTons of Artifacts and Upgrades\nTrade your living currency for artifacts of varying usefulness. Upgrade your character and weapons to create unique builds for more efficient and spectacular gameplay.\n\nEpic Boss Fights\nColossal beasts await you at the end of each biome \u2014 ready to test what you\u2019re truly made of. Literally.\n\nAlley of the Dead\nBreak the rule of permanent death: shoot off your collected artifacts and carry them into your next run \u2014 starting stronger and fully charged.\nIf, of course, you have enough ammo left.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Language",
+		"Partial Nudity",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "1.53 GiB"
+	"size": "1.92 GiB"
 }

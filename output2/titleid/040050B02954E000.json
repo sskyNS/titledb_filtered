@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000132286/f9076c6fd059103654374b84e14492f36ee4902e84382e3fd9c33b12d52f61ab.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000132286/de1d4d3daaf0f4e266e41dbe553a26ebe12b2bb445e853c32b8d603e738d8ebe",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f9076c6fd059103654374b84e14492f36ee4902e84382e3fd9c33b12d52f61ab.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/717cc975480c58bfbc836e18c54020fb1dc9a55d1141a953934cabc6ea75c2c2.jpg",
 	"publisher": "Funday Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a2257b35b877f5677a8511490e6610e81e4777cdc5a253d99881b726eb92842d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6abc206e3c99312f05e64c8ce7bcc12f365c28ace746dc967a3ca1ad9e1abb2d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/62c2318afe969f83ca6617644fc9f4015e78c1a032d7ff63803125308e29d645.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1a988b41ccf9770296e5eac6996588dd24b7c35fb18a5471b293bccacb8f7c01.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c0844acc238c755898a83acb6bc928a92dfc73631dd3b68b5d6c65ab7328077a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f71dea4cfcf4e9f31c70d6336b4403d7c9d750db24d907e8b077eba97278d7e7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132286/a2257b35b877f5677a8511490e6610e81e4777cdc5a253d99881b726eb92842d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132286/6abc206e3c99312f05e64c8ce7bcc12f365c28ace746dc967a3ca1ad9e1abb2d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132286/62c2318afe969f83ca6617644fc9f4015e78c1a032d7ff63803125308e29d645.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132286/f71dea4cfcf4e9f31c70d6336b4403d7c9d750db24d907e8b077eba97278d7e7.jpg"
 	],
 	"releaseDate": 20260928,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Simulation"
+	],
+	"intro": "Scritchy Scratchy is a super-satisfying scratch card incremental game. Buy stacks of scratch-offs, unlock auto-scratching, and chase massive jackpots. Will you play it safe or go all-in?",
+	"description": "Scritchy Scratchy is a super-satisfying scratch card incremental game where luck is your weapon, and glittering riches are just a scratch away.\n\nDive into a growing collection of scratchers, each with its own quirks, surprises, and sometimes downsides. Rip through tickets, uncover rare symbols, tweak your own luck, and chase absurd payouts.\n\nUnlock Scratch Bot, your tireless mechanical friend who scratches and reveals the rewards for you. Turn your run into a full-blown jackpot engine as your balance shoots through the roof while you sit back and relax.\n\nAs you prosper, you\u2019ll unlock upgrades that twist luck in your favor:\n\n\u2022 Boosted odds and payouts\n\u2022 Faster and easier scratching\n\u2022 New scratch card variants with unique rules\n\nBut power always comes with risk. Some cards tempt you with monstrous payouts at the cost of nasty penalties. Some offer steady income\u2026 others threaten your entire run. Will you play like a sensible adult or gamble like a degenerate in a neon casino?\n\nWhen you\u2019re ready for even more madness, Prestige to reset your run, gather Jack Points, and spend them on permanent upgrades that reshape your strategy. Build your own luck engine: Slow and steady, wildly explosive, or pure chaos.\n\nScritchy Scratchy is a dangerously satisfying progression casino, where every scratch is a little dopamine hit, and every run is one lucky break away from the big jackpot!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"In-Game Purchases",
+		"Gambling Themes"
+	],
 	"dlcs": [],
-	"size": "325 MiB"
+	"size": "600 MiB"
 }

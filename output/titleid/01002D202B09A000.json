@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142724/2be95ff41ad766479ddb0bf646ab99cd06fdb323a08b102c601ac21084b45679.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142724/03f80d82100aee8f5f4115c63a40026a5209b4fb58c08b737c3ca58e3c52018f",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2be95ff41ad766479ddb0bf646ab99cd06fdb323a08b102c601ac21084b45679.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/72e1101080f0ed9a7f73ee42b7597b9cc1c44a0da6b8f74e6f86da62dc7eac2d.jpg",
 	"publisher": "isTom Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8c95cfdf4f7c156e3d6a0f838ee39a35b264b2dedb23dfdf05b959e957b4c62d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b340447d7972e5574d53bc76b3066bcb3cb2ef959a7c81471583677a37d38f4a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5718a5f7a179dc0973a443d96eb6c2e5583bdd5336e03b649858be8312fea9dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d6e9b0504fa05ea1dfd24c2d57c88e3e431fd2725f65e327fbefe91b1a54fb3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9fb9fe0e19620a1090e06b26c298c65b0bb49275d34cc58ae96de09728268a71.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b052e3f875d102a101534c7567ee93b55d4c4a3b69d221b6345e82137076b48e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142724/8c95cfdf4f7c156e3d6a0f838ee39a35b264b2dedb23dfdf05b959e957b4c62d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142724/b340447d7972e5574d53bc76b3066bcb3cb2ef959a7c81471583677a37d38f4a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142724/5718a5f7a179dc0973a443d96eb6c2e5583bdd5336e03b649858be8312fea9dd.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142724/b052e3f875d102a101534c7567ee93b55d4c4a3b69d221b6345e82137076b48e.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Arcade",
+		"Platformer",
+		"Action"
+	],
+	"intro": "Tiny Heroes. Giant Towers. Epic Falls!\nDodge Crazy Traps and Climb to the Top!\nPick Your Pet. Conquer the Castle!",
+	"description": "Tiny Heroes. Giant Towers. Absolutely Crazy Adventures!\n\nTHE TOWER IS WAITING. THE TROUBLE IS GUARANTEED!\nWho needs knights in shining armor when you've got cats, dogs, mammoths, and a whole gang of ridiculously adorable troublemakers?\nWelcome to Rocky Castle, where the heroes are tiny, the towers are enormous, and absolutely everything seems determined to knock you off!\nYour mission sounds simple: climb to the top.\nEasy, right?\nOH, YOU WISH!\n\nCLIMB HIGH. FALL HARD. TRY AGAIN!\nRace, jump, dodge, and climb your way through twisting spiral towers packed with surprises, dangerous traps, and wonderfully chaotic challenges.\nOne moment you're confidently hopping between platforms. The next, a giant boulder is rolling toward you, a barrel is bouncing down the stairs, and the floor beneath your feet is about to disappear.\nAnd just when you think you've figured everything out...\nBOOM!\nSomething else tries to send you flying!\n\nSMALL PETS. BIG PERSONALITIES.\nWhy settle for one hero when you can have an entire collection of hilarious little adventurers?\nChoose your favorite blocky companion and take on the craziest castle-climbing challenge imaginable.\nCute? Absolutely.\nFearless? Sometimes.\nGood at avoiding trouble? Well... that's up to you!\n\nEVERY STEP IS A NEW CHALLENGE\nNo two obstacles are quite alike.\nSpinning blades, sharp spikes, rolling barrels, falling platforms, fiery traps, explosive surprises, and plenty of other nasty inventions stand between you and the top.\nWatch carefully, learn the patterns, and time your moves to perfection.\nSometimes speed is your best friend.\nSometimes patience saves your life.\nAnd sometimes... gravity wins.\n\nROCKY CASTLE FEATURES\n\n- Adorable blocky heroes \u2013 Choose from a colorful collection of funny animal characters.\n- Crazy spiral towers \u2013 Climb twisting, labyrinth-like castles filled with unexpected challenges.\n- Traps, traps, and more traps! \u2013 Dodge spikes, boulders, barrels, fire, bombs, and moving platforms.\n- Timing is everything \u2013 Master precise jumps and clever movements to survive.\n- Colorful cartoon worlds \u2013 Explore a cheerful universe packed with personality and charm.\n- Collect coins and rewards \u2013 Every adventure brings opportunities to grow your collection.\n- Easy to learn, tricky to master \u2013 Simple gameplay with increasingly challenging obstacles.\n- One more try! \u2013 Falling is part of the fun. Getting back up is where the adventure begins!\n\nHOW HIGH CAN YOU CLIMB?\nEvery tower has a top.\nEvery trap has a weakness.\nAnd every tiny hero deserves a moment of glory.\nSo pick your favorite pet, sharpen your reflexes, and prepare for the most ridiculous climbing adventure of your life!\n\nROCKY CASTLE \u2014 LITTLE LEGS. BIG DREAMS. EPIC FALLS!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "297 MiB"
 }

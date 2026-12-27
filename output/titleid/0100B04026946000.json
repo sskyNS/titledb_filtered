@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000115465/17c49b19f92cee35c9c4bd17eef49e807ab4a6b47fef087475d4cc36411c0169.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000115465/51bd76d4f0877985e6084bd07c348a56cfba5a731d68594c3c869cbc700bb71e",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/00bd87ee59bde2c878b3aae0cffda6ea174b00cb74b136de1ced41f4f8a00722.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6131a7145929da53b7130b957ce4d5d6beb2e2b0d5ba419af5114ff80c8f73bb.jpg",
 	"publisher": "Featherweight Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b2fc6f7819e9018922111c891cd4952ba24e92998ca11b0725da52e466994289.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2668f966099fca95b2829c3ff0a59931333075ae8e65a0ebf98f561ac0b6f8e6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d2aa1c6457a4b5c4aa1b27e0b0804408ec59feabb5892f60ee92cd332e8c7225.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b17c7b778e5ca89e659f20013f40e2fd7ac7cb81254d7a9b027d900fcb0c75de.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/10de4509a1e330b2df562ef1763e353b59d1cd78802b99c5420094130c9a76e2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/507262d4acf9b2e48c6a9308c1166deb2c95f8f7a94d089dd3305ccd111248da.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115465/b2fc6f7819e9018922111c891cd4952ba24e92998ca11b0725da52e466994289.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115465/2668f966099fca95b2829c3ff0a59931333075ae8e65a0ebf98f561ac0b6f8e6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115465/d2aa1c6457a4b5c4aa1b27e0b0804408ec59feabb5892f60ee92cd332e8c7225.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115465/666e5497abf0a56bde7b36dabc18207fee79b56032e56085913dd1e9ce684d21.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Multiplayer",
+		"Arcade",
+		"Fighting"
+	],
+	"intro": "Chained Beasts is a 1-4 player co-op gladiator roguelike. Fight chaotic battles chained to your friends. Use your chains or the arena to beat up foes in creative ways and survive the day.",
+	"description": "Step into the Colosseum chained to your friends. Chained Beasts is a co-op gladiator roguelike for 1-4 players, combining brutal combat with teamwork and slapstick moments. Can you gather your friends, crush your enemies, win the crowd and gain your freedom?\n\nGladiatorial Combat\nSlash and hack your enemies in this brutal gladiator roguelike or use the environment against them. Hurl an urn at your foes or hurl your foes at an urn. Charge them into a wall of spikes or a pit of snakes. Throw your weapons to take down enemies from a distance but be sure you have another at hand or you might find yourself in trouble.\n\nChained to Your Friends\nDon\u2019t struggle alone, gather four ferocious friends and you\u2019ll be chained together in cruel and creative ways. If you can\u2019t coordinate you\u2019ll end up tangled around a pillar or worse but synchronize your efforts and you can trip your enemies and turn the tables.\n\nBattle Brutal Bosses\nAs your fame rises you will battle brutal bosses, heroes of the arena, armed to the teeth with every advantage at their disposal. The deck will be stacked against you but victory will bring you one step closer to Rome and a chance at freedom or revenge.\n\nSurvive Ghastly Wounds\nEach day in the arena leaves you with new wounds to add to your misery. Struggle on with a painful limp, try to get by with a missing left eye or flail madly at hallucinations only you can see. There are potions to relieve your pain but the side effects can leave you with worse afflictions, perhaps surgery is the answer\u2026\n\nStruggle Forges Character\nDo not lose hope, experience in the arena can also forge you into a brutal fighter. Learn powerful skills to overcome your foes. Win the crowd and they will always have your back. Save up money and buy equipment and weapons that can turn the tide in battle. Unlock new characters with powerful abilities. Each run will require that you take a different path.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
-	"size": "748 MiB"
+	"size": "1.43 GiB"
 }

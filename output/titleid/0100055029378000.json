@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131614/0db058e84163b5f0bf4f803b41a9662d639ff8803f530d9a02c1bded4869cfe4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b93ce2fb54494cf09e5e90c4143dc26f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0db058e84163b5f0bf4f803b41a9662d639ff8803f530d9a02c1bded4869cfe4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/72052ad17a7acc52729f7ad8bddf49777d51bf63f8e0b7c13424c33256c6b4f1.jpg",
 	"publisher": "D4 Enterprise",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a0f1d11f93f44ce4b6ce7f599281cd69bc284400e213576c778f24f58026e47f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9ef6bca199728be687af137c36180590f68e9a1fc739638c0f9461dc24c1f5fe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b8688fd23c9a96936da82c3c8a8d4444c301045bed2a3f7fb8725d2141c1fef1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd55211cb1a348e5f4ab96db36566e1effb966bfe9e646afd26e9abf57d5b181.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9860d114528a5c9163d5d261d0e1f828474581b53601b42f0bad581700fce268.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c06a4b71278ecb18ee88588ab55b0558a1b7f5e719a0d2245aba36b5e1a6eeef.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131614/a0f1d11f93f44ce4b6ce7f599281cd69bc284400e213576c778f24f58026e47f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131614/9ef6bca199728be687af137c36180590f68e9a1fc739638c0f9461dc24c1f5fe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131614/b8688fd23c9a96936da82c3c8a8d4444c301045bed2a3f7fb8725d2141c1fef1.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131614/c06a4b71278ecb18ee88588ab55b0558a1b7f5e719a0d2245aba36b5e1a6eeef.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"RPG"
+	],
+	"intro": "A mother fox's touching story now features 2D map exploration, 3D dungeons, and RPG combat. More than a port, it feels brand-new!",
+	"description": "This title is an adventure game originally released by Microcabin in 1986. While retaining the touching core story\u2014a mother fox setting off toward the distant Reel Shrine in search of fried tofu (abura-age), rumored to be a miracle cure for her terminally ill kit\u2014this unique MSX arranged port drastically overhauls the original gameplay systems.\n\nThe game has evolved into a deeply engaging, RPG-like experience. Controls have been updated to a user-friendly, command-selection menu, allowing players to freely explore a 2D scrolling world map. The addition of perspective-shifting 3D dungeon exploration further enhances the sense of immersion.\n\nFree movement across the map brings a substantial increase in narrative content along the journey. Alongside traditional RPG elements such as health points (HP) and battles against wild animals, a dynamic day-night cycle has been introduced. This makes room for numerous new side quests and events, including time-sensitive occurrences, conversations with quirky animal inhabitants, and requests from NPCs.\n\nWhile faithfully preserving the gentle, heartwarming atmosphere of the original fairy-tale fantasy, the integration of open exploration, combat, and varied events turns it into a livelier, action-oriented adventure. Transcending the boundaries of a standard port, this charming classic offers a fresh experience that feels almost entirely brand-new.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Tobacco Reference"
+	],
 	"dlcs": [],
 	"size": "70 MiB"
 }

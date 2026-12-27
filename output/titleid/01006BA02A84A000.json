@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139136/3fc04f1769701de2231e117f708e00c98d45af3aae3315870146c1b0c4755c52.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139136/6ab674d597ca3a11dd3de160d692edaf136594f2f7256d48c6c0f560227547b3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3fc04f1769701de2231e117f708e00c98d45af3aae3315870146c1b0c4755c52.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b48cd54d149e5f8f0d402e48d963338883833e77a15d3703bc14f7c4081369eb.jpg",
 	"publisher": "EntwicklerX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ea3bda0eeadaf6837c1312cd9cd3fca304319e75e0c932ce08221d7f1ac6bcab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d72c4e86768e91877b41628638b536a99dcdd0e40019a83624e1634e9a80d576.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0c9a2166d3ab75a65ef5c348411eb5800828523a5aa0209dfce6ccb56c4f43fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f023095874e44258dfc2cad69259f2396fac6803933982450bd5c929659cf572.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/63ecb42707a27efdd1d85b84a8235ffe1af58874f9a50cdb0970fc607feb5aaa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/84f7969c079ce0efc63ade71e05ea8dc8edfa36df1e685f39c52325c730e7738.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139136/ea3bda0eeadaf6837c1312cd9cd3fca304319e75e0c932ce08221d7f1ac6bcab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139136/d72c4e86768e91877b41628638b536a99dcdd0e40019a83624e1634e9a80d576.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139136/0c9a2166d3ab75a65ef5c348411eb5800828523a5aa0209dfce6ccb56c4f43fa.jpg",
@@ -11,13 +17,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139136/84f7969c079ce0efc63ade71e05ea8dc8edfa36df1e685f39c52325c730e7738.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"\ud37c\uc990",
+		"\uc544\ucf00\uc774\ub4dc"
+	],
+	"intro": "\ub9e4\uce58-3 \ubc84\ube14 \uc288\ud130",
+	"description": "Marble FX\ub294 \uc758\ub3c4\uc801\uc73c\ub85c \ubbf8\ub2c8\uba40\ud55c \ub514\uc790\uc778\uc744 \ucc44\ud0dd\ud55c \ub9e4\uce58 3 \ubc84\ube14 \uc288\ud130 \uac8c\uc784\uc785\ub2c8\ub2e4. \ub2e8\uc21c\ud558\uace0 \ud604\ub300\uc801\uc778 \uadf8\ub798\ud53d \ub355\ubd84\uc5d0 \ud50c\ub808\uc774\uc5b4\ub294 \uac8c\uc784 \ubcf8\uc5f0\uc758 \uc7ac\ubbf8\uc5d0 \uc628\uc804\ud788 \uc9d1\uc911\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.\n'\uc154\ud50c(Shuffle)' \ubaa8\ub4dc\ub97c \uc7a0\uae08 \ud574\uc81c\ud558\uba74 \ub09c\uc774\ub3c4, \uad6c\uc2ac\uc758 \ubb3c\uacb0(\uc6e8\uc774\ube0c), \uc2a4\ud14c\uc774\uc9c0 \uae38\uc774, \uc0c9\uc0c1 \uc218 \ub4f1\uc774 \ubb34\uc791\uc704\ub85c \uc124\uc815\ub418\ub294 \ub098\ub9cc\uc758 \ub808\ubca8\uc744 \uc0dd\uc131\ud558\uc5ec \uc990\uae38 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 0,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "149 MiB"
 }

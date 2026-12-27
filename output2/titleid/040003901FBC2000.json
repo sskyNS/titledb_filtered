@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000095298/2b3323afcafadd09cfdd46d6f239f1402e072d4e29051eadbc44580c9bb7427b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bc54b4dc5b4748548270d4fc6e0c56c9_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2b3323afcafadd09cfdd46d6f239f1402e072d4e29051eadbc44580c9bb7427b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5dbaccb18cd78d7f0288a56278a6a4c57b5eee4792f0ce577ed55dbc357ac3cc.jpg",
 	"publisher": "Konami Digital Entertainment GmbH",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/747cb7c95a700bf51ebb3b923cb76492774454cd0789bb8a1974746d4caefb01.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a36a0fca14779bfe5c2824457577a27e7dd66fa22743f6462930186c4d5dd56a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0deb18794bcfb733f04a2e8c7a67a975ffa19c0928e785e47136eb266837367f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/830145f7b188e4bd10555ccc4b4db81c8246a43655613167a664f14df760623b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/11332b81fa8be3c108719490a658dd859f48a31f2a4009f4b14703c00f56db57.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c754ee224004911d71e2e49257fda9358e9188a9b3b042a0c12eec1f9816a5e9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095298/747cb7c95a700bf51ebb3b923cb76492774454cd0789bb8a1974746d4caefb01.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095298/a36a0fca14779bfe5c2824457577a27e7dd66fa22743f6462930186c4d5dd56a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095298/0deb18794bcfb733f04a2e8c7a67a975ffa19c0928e785e47136eb266837367f.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095298/c754ee224004911d71e2e49257fda9358e9188a9b3b042a0c12eec1f9816a5e9.jpg"
 	],
 	"releaseDate": 20250605,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Puzzle",
+		"Multiplayer",
+		"Party"
+	],
+	"intro": "Survive Together!",
+	"description": "Picture this: A dusty old attic, cobwebs, forgotten boxes and the faint smell of neglect. Four curious kids stumble upon an ancient, tattered map, sparking an unexpected adventure\u2026\n\nSetting out to sea upon their ramshackle boat, a sudden, ferocious storm hurls them into a hidden world brimming with danger and mystery. Now it\u2019s down to you to help them work together and find their way home in Survival Kids - a fast-paced, co-op survival game for absolutely everyone!\n\nStranded on a series of unique islands, set upon the back of giant Whurtles, work together with up to 4 players online or 2 players in local co-op to explore, chop, craft, fish, cook and solve your way to safety - all whilst surviving everything the islands throw at you!\n\nMaster the island's challenges, use the Harmony Stones to tame the storm and make it back home with an epic story to tell!\n\nBetter Together!\n\nCrafting, exploring and tools are all designed to work better when you\u2019re together. You might choose to fell a tree alone, but if you and a friend work alongside each other you can bring it down with half the effort! Whether playing with friends and family at home on the couch, or online, the best Survival Kids experience is played together!\n\nSurvival Made Simple!\n\nWith an intuitive crafting system and no inventory management, there\u2019s no need for complicated menus to manage hundreds of items. Just gather the materials needed for crafting and you're good to go - it\u2019s that simple!\n\nAn Island Paradise\n\nIsland vistas burst to life with vibrant toon-style visuals, a playful soundtrack and charming sound effects. Paired with simple gameplay mechanics and accessible UI, it\u2019s an experience sure to captivate players of all ages!\n\nNew Horizons\n\nExclusive to the Nintendo Switch\u2122 2, Survival Kids takes full advantage of the console's unique communication and game-sharing features, enhancing the gameplay experience and boosting the multiplayer fun!",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "2.64 GiB"
 }

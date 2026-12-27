@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126649/83823a680eb771b1a098d3b220f2300223ee99831c2246b30ca3fdcc61b20bc4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126649/1adf549cb1192c2914c1f2643f97f123de6b05d57058916cc95acb7317112505",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/83823a680eb771b1a098d3b220f2300223ee99831c2246b30ca3fdcc61b20bc4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1adf549cb1192c2914c1f2643f97f123de6b05d57058916cc95acb7317112505.jpg",
 	"publisher": "FLARB",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/207e4f81457103403a85931e69d57c34b17cffae2f38044301b62e2c340d94f1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f86ae48de6c0cb558787dfbce2c33937d30a298810036c5df61e71a889144fda.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7761c09791bda603ad1ed3471ba860a3543f9e15956e9f5bf28ebec9f5defe4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97e69e462dce3600097da91f7bce1b45027d03c63ea9146017aa1d246ff7dc94.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/feaf523c4e1778cf02010fb93731042b4cec0e5da44fa28d07e3f79f0d25f2ef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a9236300d4cb56de02519fe3abdd85349a394950079acf90886e766c160addba.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126649/207e4f81457103403a85931e69d57c34b17cffae2f38044301b62e2c340d94f1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126649/f86ae48de6c0cb558787dfbce2c33937d30a298810036c5df61e71a889144fda.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126649/7761c09791bda603ad1ed3471ba860a3543f9e15956e9f5bf28ebec9f5defe4e.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126649/a9236300d4cb56de02519fe3abdd85349a394950079acf90886e766c160addba.jpg"
 	],
 	"releaseDate": 20260716,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Simulation",
+		"Shooter"
+	],
+	"intro": "LIGHTNING STRIKES AGAIN!! XENOTILT, the sequel to the cult hit, DEMON'S TILT. Get ready for another PINBALL FANTASY.",
+	"description": "XENOTILT shreds the envelope with face-melting gameplay & graphics.\n\nFEATURES:\n\n- AN EXPANSIVE 3 STORY TABLE\n- NIGHTMARISH NEW BOSSES\n- NEW LIGHTING SYSTEM\n- 9 BALL MULTIBALL MATRIX\n- BIG NUMBERS, BULLET HELL\n- CAVERNOUSLY DEEP MECHANICS\n- A MEGA-DRIVEN SOUNDTRACK BY EC2151\n\n3 TIER PLAYFIELD\nWelcome to the SAMARITAN, A derelict ship turned HOSTILE, has anyone survived?\n\nXENOPHAGE SWARM\nA VICIOUS INFESTATION THAT PLAGUES THE SAMARITAN.\n\nTHE TURRET SYSTEM\nBIG BULLETS chew up BADDIES & SMASH enemy volleys.\n\nTHE PERK SYSTEM\nUpgrade your WEAPONS, DEFENSE & SCORING POWER with 9 UNIQUE PERKS.\n\nTHE MULTIBALL MATRIX\nHOLDS 9 BALLS, ACTIVATES PERKS, AND CREATES MULTIBALL OPPORTUNITIES.\n\nCRISIS MODE\nTIME ATTACK, WITH A MULTIBALL TWIST. DIE N' RETRY.\n\nHARDCORE\nONE BALL, MAXXED FIREPOWER.\n\nTHE XENOPHAGE:\n\nHERA the Rogue Pirate A.I.\nA sentient Malware has taken over the SAMARITAN. COSMIC PIRATE QUEEN.\n\nCHRYSALIS\nA bruiser of a XENOPHAGE bug, swarm protector.\n\nTIGER SUPREME\nThe SAMARITAN'S security measure.\n\nSTAR PILOT\nAddicted to LIFE SUPPORT he functions now as the UNDEAD NAVIGATOR.\n\nMECHA-NEKO\nWeaponized Blackjack Dealer. Press your luck for big points!\n\nOLMECH\nSTONE GOD grafted with cybernetic enhancements.\n\nBROOD MOTHER\nHIVE MOTHER to the XENOPHAGE SWARM. Don't touch her babies!!\n\nGRAPHICS:\n\"Hi-Bit\", massive colorful sprites inspired by the 16-bit era. Scaling, rotation, camera zooms... No \"\"blast processor\"\" required!\n\nMUSIC:\nA Mega-Driven Soundtrack:\nAn all-new OST true to the guttural sound of the chiptune age, composed by E.C.2151",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "1.88 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000117461/ce7e736c9c860bf1d432b83fe57caca32c413c2d785cb1d2f058652072dc6b15.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/95488223da5d4cacbc37a034ba647b8c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ce7e736c9c860bf1d432b83fe57caca32c413c2d785cb1d2f058652072dc6b15.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c4ad1077243abe82fe77beda38136a8a51b2cd9687227ae8ad13b055e847c9ed.jpg",
 	"publisher": "INTENSE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f24cd56f9593e0ce738ed7f9ccf2a15d143547f39f26927bdc1aa94392f60174.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d77c074ea7b39b7888ce148112d23bfcfa0075a3af2a2e5cb20ea37152124c14.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b48d7db56514472a3e2e0df3d9cfaecf586e3287508a688ff17d61d551a670e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6dfaedde42062d8c51a9c82417b3653ff3d1e9be769b2b89c25db32e4ff4d064.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/31b52e0bf4545fdc2dd4f30bdbff83d2a35cb3575b61ed37330b1187502e98db.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/02fb7cfbc85cccc67c541fb4a2c144ef5e172907ae3f7da955a82f1f004c5ddf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117461/f24cd56f9593e0ce738ed7f9ccf2a15d143547f39f26927bdc1aa94392f60174.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117461/d77c074ea7b39b7888ce148112d23bfcfa0075a3af2a2e5cb20ea37152124c14.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117461/b48d7db56514472a3e2e0df3d9cfaecf586e3287508a688ff17d61d551a670e9.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117461/02fb7cfbc85cccc67c541fb4a2c144ef5e172907ae3f7da955a82f1f004c5ddf.jpg"
 	],
 	"releaseDate": 20260226,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Welcome to the Exit Lab, where we research your Exit Skill!  Challenge countless room escapes\nand aim for that Master rank!",
+	"description": "Note: This is the complete edition that includes \u201cExit Lab Beginner Level\u201d, \u201cExit Lab Intermediate Level\u201d, and \u201cExit Lab Expert Level\u201d for Nintendo Switch\u2122 software.\nPlease be careful to avoid making duplicate purchases.\n\nAt the Exit Lab, we\u2019re running the Exit Skill Test to collect data on every visitor\u2019s Exit Skill!\nWith your personal guide, the Examiner, leading the way, take on escape rooms crafted by our Lab researchers and boost that Exit Skill!\n\n\u25a0 Fifteen Rooms, Each with Its Own Unique Style\nThe fifteen rooms prepared for you all feature totally different themes,\nso every escape feels fresh and exciting.\n\n\u25a0 Explore & Solve Puzzles!\nEach room hides tons of items and tricky gimmicks.\nExploring every nook and cranny is the first step to escaping!\nCheck anything that feels suspicious and crack the gimmicks blocking your path!\n\n\u25a0 Explore comfortably with mouse controls!\nThis software supports mouse controls via Joy-Con\u2122 2 controllers.\nWith more intuitive exploration, you might find it easier to notice hidden things\u2026?\n\n\u25a0 Cooperating is also a strategy\nThis software supports GameShare via GameChat.\nYou can even play together with friend who don\u2019t own the software.",
+	"languages": [
+		"ja",
+		"en",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "554 MiB"
 }

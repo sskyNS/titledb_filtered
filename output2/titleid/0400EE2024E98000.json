@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103978/511255af56eb4fff904465d7faf42f999ad9ab452e537dfb0c0e51c77fa134ad.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/67bb34377fad42ccaa933866f38036de_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a81e80de0479869c0960b5a5be89fb0887aab865015577144e083c37251ffbad.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/034738de1ec9acf789f6bc16baef666f0462218937fa6a85e0b35e0cf2e0f2fa.jpg",
 	"publisher": "Fireshine Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a55f246b83dfcee5e3dc04504e55d4fc3923c347f0287fdc870388e21ff16dc1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6c5a951f20f5741c4530689a29b422c72c406433ef9166d4cddbb14475c96a2a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8ac4e1275b681a3585a55e2a07321257b1c2a45a7c0296376b1d726272790799.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5bc53390db334e0a6ebcf4577e48f3e62edc7a18f8b9bc68dac09b3bc6084dbe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b38299d73be4d3c85129b194a7e9dc71e9b3efbb13114541f73a57c48dbcf8a0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3757201d95d1dfbb1cdfd0220b52309febd0879ad4dd8b43ed47819e4307ee00.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103978/a55f246b83dfcee5e3dc04504e55d4fc3923c347f0287fdc870388e21ff16dc1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103978/6c5a951f20f5741c4530689a29b422c72c406433ef9166d4cddbb14475c96a2a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103978/8ac4e1275b681a3585a55e2a07321257b1c2a45a7c0296376b1d726272790799.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103978/3757201d95d1dfbb1cdfd0220b52309febd0879ad4dd8b43ed47819e4307ee00.jpg"
 	],
 	"releaseDate": 20260715,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Racing",
+		"Action",
+		"Sports"
+	],
+	"intro": "Flip, trick and grind your train in a fast-paced, off-the-rails ride through a colourful Japanese dystopia. Take back the tracks with nothing but skill, speed, and style.",
+	"description": "Hop aboard your custom gravity-defying train and embark on a hectic quest to defeat the sinister Miraid\u014d corporation, alongside a vibrant pack of outcasts.\n\nOllie, kickflip, and grind your way through Japan's biggest cities, as well as a world of meadows, volcanoes and oceans. Rack up points and chase that sweet high score as you flip, trick and stick the landing in your customisable ride.\n\nFace off against a lineup of reimagined Japanese trains, gain the respect of an underground network of gangs and rebels, and turn rivals to allies as you master your skills. Journey from naive beginner to seasoned pro as you strive to race the fastest train in existence and become a legendary Denshattacker!\n\nFrom mecha magical girls to moving castles, and mechanical worms to a Denshattacker army -- face a flurry of madcap bosses that get wilder and wilder the further you get. Use what you\u2019ve learned to stop them in their tracks.\n\nTravel from the countryside of Kyushu through the metropolises of Osaka, Tokyo and more, now sealed under domes by Miraid\u014d. Venture across Japan to the snowfields of Hokkaido... and beyond! Each new region holds fresh challenges to beat and rules to break.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Language"
+	],
 	"dlcs": [],
 	"size": "8.02 GiB"
 }

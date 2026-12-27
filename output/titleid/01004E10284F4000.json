@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000125736/82d84198d48ebbf0bc8f8105273b2fea0f881a51a1fff22185dc8b36415522c1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4b1dd091b81f4cfe947809caae890a7e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/82d84198d48ebbf0bc8f8105273b2fea0f881a51a1fff22185dc8b36415522c1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/338fd8ea33f6f0342be8437b30de1142a1934703d53d84a0b16fb21bd4d0c661.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bc6090a431bcb95e72bbfc60cccadb0feb4d786a03703a52aa6a549306774285.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eb8d985e62ba6d3488ff9a7e20c20c77bc15cf1af272e3b0cbeb31496b199b5f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2be44126105d29ed20e8a69bb2ba751c42c7702d9602e72f0816ad2e719d99af.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e569c456169d21d671c66ac11617f2a51cd16442244c403af24c061050adcde6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3b853beba3f53a853d0a8bace3a0ffb0c6430951208c5d88291b52f5c20a3e5a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/45a3e50a18e3a40cededf97e02c9a9e008cc5ed34ab5a6f83242100cf087473a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125736/bc6090a431bcb95e72bbfc60cccadb0feb4d786a03703a52aa6a549306774285.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125736/eb8d985e62ba6d3488ff9a7e20c20c77bc15cf1af272e3b0cbeb31496b199b5f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125736/2be44126105d29ed20e8a69bb2ba751c42c7702d9602e72f0816ad2e719d99af.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125736/45a3e50a18e3a40cededf97e02c9a9e008cc5ed34ab5a6f83242100cf087473a.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Communication",
+		"Simulation",
+		"Video"
+	],
+	"intro": "She smiles like she loves you. She watches like she owns you.\nCan you survive a girl who wants you all to herself?",
+	"description": "Some girls fall in love. These girls fall obsessed.\n\nYandere Temptation is a dark visual novel where every sweet moment hides something dangerous underneath.\n\nThree anime girls. Three kinds of love that cross every line. And you, stuck in the middle of it all, choosing how deep you want to go.\n\nThe quiet one who already knows your schedule. The explosive one who can't stand you looking at anyone else. The perfect one with a plan she hasn't told you yet.\n\nEach date pulls you closer into their world, and each choice you make feeds something you might not be able to stop.\n\nA companion watches it all from the outside. They see the signs. They warn you. Whether you listen is up to you.\n\n\nFEATURES:\n\n\u25cf THREE YANDERE ROUTES: Date the silent stalker, the emotional firestorm, and the ice-cold schemer. Each hides a different kind of obsession.\n\n\u25cf NARRATIVE CHOICES THAT MATTER: Every decision shifts how far gone they become. Feed the obsession or try to pull back. Both paths have consequences.\n\n\u25cf MULTIPLE ENDINGS: Romantic, dramatic, and deeply unsettling. The ending you get depends on how much you were willing to give.\n\n\u25cf AN OUTSIDE VOICE: A companion character sees what you refuse to see. Ignore them at your own risk.\n\n\u25cf DARK EMOTIONAL STORYTELLING: Love bombing, quiet control, explosive moments of possession. The full yandere experience, built into every scene.\n\n\nYou told yourself you'd set limits. Then she looked at you like that.\nDownload now and find out exactly how far you'll let it go.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "930 MiB"
 }

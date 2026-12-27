@@ -1,20 +1,40 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140718/55748c74e58df8dfe338468a87eefd4764f25def7a81fd2d876ac7d1dec14f0f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140718/2b5c0d69841a1764216f3624cfc3373ab7ff1582220330500fb6f737d7a87adc",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/55748c74e58df8dfe338468a87eefd4764f25def7a81fd2d876ac7d1dec14f0f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e150366684258f407386e1a237a08608a6d784ff7d6ef487307a9768d5ce57a1.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/91ccffb79862dd9b8ae72716b3efe3eca4de50aaf1f9540247e9eefea0255f45.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1bc1af02de68b3e65e63d1cd5d5dc88f72c25113f7b2e2bad8afaa6079bd4a80.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3975c61639500e23711744c93f1276537d75a6c84cf3d2743a3df2630895ae5f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140718/91ccffb79862dd9b8ae72716b3efe3eca4de50aaf1f9540247e9eefea0255f45.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140718/1bc1af02de68b3e65e63d1cd5d5dc88f72c25113f7b2e2bad8afaa6079bd4a80.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140718/3975c61639500e23711744c93f1276537d75a6c84cf3d2743a3df2630895ae5f.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Board Game"
+	],
+	"intro": "Dig through dusty racks and cluttered shelves in Thrift Store Treasure.",
+	"description": "Welcome to Thrift Store Treasure, a relaxing hidden object game set in a cozy, cluttered secondhand shop overflowing with forgotten finds.\nThis charming thrift store invites you to slow down, dig through the racks, and enjoy the simple satisfaction of turning clutter into treasure.\n\nBrowse through 10 charming chapters, each featuring hand crafted hidden object scenes inspired by overstuffed thrift shops, dusty back rooms, donation bins, and vintage display shelves.\nEvery location is designed to be cozy and inviting-perfect for players seeking a calm and satisfying experience.\n\nAlong your journey, enjoy a variety of laid-back mini-games that add playful variety without pressure.\nAssemble relaxing jigsaw puzzles, guide items through arrow escape mazes, unscrew layered planks, fix up broken finds, untangle knotted ropes, and serve customers by finding the exact hidden items they're shopping for.\n\nWith its gentle progression and diverse puzzle mechanics, Thrift Store Treasure is the perfect escape for fans fun puzzles and hidden object adventures.\nWhether you play for a few minutes or settle in for a longer session, the shop is always waiting and full of small treasures to discover.\n\nKey Game Features:\n- Cozy hidden object scenes set across a cluttered, charming thrift store\n- 10 relaxing chapters to explore at your own pace\n- Jigsaw, Arrow Escape, Screw Planks, Fix It, and Untangle mini-games\n- Customer-serving hidden object scenes where you find exactly what shoppers need\n- Warm, inviting secondhand-shop visuals and calming atmosphere\n- Stress-free gameplay designed for relaxation and comfort",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol and Tobacco Reference"
+	],
 	"dlcs": [],
 	"size": "255 MiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000136960/e01190ee56a3dd0e68e3a3ce17f67ea0cf24f2c50d8a5751a9c5492c445f147c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d6c668467b0c4217b501344913c1f59e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e01190ee56a3dd0e68e3a3ce17f67ea0cf24f2c50d8a5751a9c5492c445f147c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b18cfc6f6d17b15db4d8de31b3c1e9e6de9618ee1b54eb002703e7de95aeb81d.jpg",
 	"publisher": "FURYU Corporation",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e2dcdb01a7a898b13028632cd01e1ffb8f12b1e18b5ce6ea32ee3e48a8467cad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7299388b2cb8f0fc39351b49543ffc7f92a459be8bd154542e213f53e9a21f72.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b1f612ebe0e513421b614f943ab738b8bd42356a78f2aee818b032581d6c5eea.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1cb16d4c6e88185842a1f762607ca869695474c23f06ff46e83bf4378eca90db.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/56259532fb6649974b0765f9039f1d55ba4f8cbcb4dde2a37c18d85de22ebe28.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136960/e2dcdb01a7a898b13028632cd01e1ffb8f12b1e18b5ce6ea32ee3e48a8467cad.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136960/7299388b2cb8f0fc39351b49543ffc7f92a459be8bd154542e213f53e9a21f72.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136960/b1f612ebe0e513421b614f943ab738b8bd42356a78f2aee818b032581d6c5eea.jpg",
@@ -10,13 +15,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136960/56259532fb6649974b0765f9039f1d55ba4f8cbcb4dde2a37c18d85de22ebe28.jpg"
 	],
 	"releaseDate": 20261007,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Strategy"
+	],
+	"intro": "The ultimate digital card game experience for Battle Spirits!\nFeel the impact of 1,900+ cards, brought to life with pres",
+	"description": "[Game Content]\nThe ultimate digital card game experience for Battle Spirits!\nThis app includes over 1,900 cards handpicked from every card released up through \"BS68 Contract Chapter: Shin Chapter 1 \u2013 Battle of the Gods.\"\nSome collaboration cards are featured as original \"Crossover Cards\" with all-new artwork, playable under the same rules as the physical card game.*\nEnjoy rich customization options\u2014from sleeves to play sheets\u2014and build the deck and play space that are uniquely yours.\nFollow an original story where new characters grow stronger and forge bonds through Battle Spirits, and jump in with confidence thanks to a thorough tutorial built for card game beginners and returning Battle Spirits fans alike!\nBeyond intense online battles, enjoy modes loved by Battle Spirits fans, including \"Tag Battle,\" where two decks face off, and the \"Battle Suki Quiz.\"\n\n*Some rules have been adjusted.\n\n[Story]\nAs Toya Nijimiya, a card battler living in Gate City, you'll battle alongside friends and rivals.\nAfter winning the tournament to crown the strongest high school card battler, Toya returns to everyday life\u2014until he hears a rumor.\nOnce a year, a tournament called the \"Battle Spirits Cross Grand Prix\" crowns the top card battler of the year, and word is that Toya and his friends might be invited.\nWith even professional players taking part, it's one of the biggest events in the Battle Spirits world, and Toya\u2014now the strongest high schooler\u2014burns with fighting spirit.\nNew characters enter the story: Noboru, a transfer student at Toya's school; Ryoko, captain of the Battle Spirits club at Kaiho Academy, where Toya's childhood friend Yu belongs; and Ichika, the pro battler who first got Toya and Yu into Battle Spirits.\nThrough the battles and bonds ahead, what will Toya ultimately find?\n\n[Game System]\nEnjoy Battle Spirits anytime, anywhere, with anyone\u2014brought to life with presentation only a game can deliver!\n\nPacked with battle modes!\nTest your skills against battlers nationwide in \"Ranked Battle\"\nJump into a quick match with \"Random Battle\"\nPlay with friends using \"Password Battle\"\nFind the play style that's right for you.\n\nSolo play, too!\nTake on the story and CPU battles, and master the rules in detail with an extensive tutorial and the \"Battle Suki Quiz.\"\n\n[About Battle Spirits]\nBattle Spirits is an original trading card game released by BANDAI CO., LTD.\nUsing clear stones called \"Cores,\" players summon and level up monsters known as \"Spirits\" to battle their opponents.\nHaving marked its 15th anniversary in 2023, Battle Spirits remains a beloved card game to this day.\n\nThis game supports Japanese text and Japanese voice audio only.\n*This game is a product released for Nintendo Switch\u2122 2. It is a separate product from the Nintendo Switch\u2122 version.\n*Save data for this title is not compatible with the Nintendo Switch\u2122 version. Please be careful not to make a duplicate purchase or purchase the wrong product.\n*Online play with the Nintendo Switch\u2122 version is not supported.",
+	"languages": [
+		"ja"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "5.79 GiB"
 }

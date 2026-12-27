@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110890/ec1ee62f53237ab943bae751eefd086e8dea67e4df49a74f6425ec28b3369617.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/51a245249e3245deb25f6213e16a1f74_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ec1ee62f53237ab943bae751eefd086e8dea67e4df49a74f6425ec28b3369617.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/36a5afb4ea185f0bda435a55dad3704ad5a4a8b982bb6a4420add02b1ff2f3be.jpg",
 	"publisher": "Waku Waku Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bda4ee716f0dea7fe94dd2e0e799e5688155cef182fba9462d1fc04052259926.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/efce6a66c14c0ef1c738be16c39059e76733cce81a1ba621b4a85dc6e372a138.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9435b16d912f1ff0d8540f10570567e3a252aca035075a36894d30d91e67c143.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eeac701369bec1995dccab11d7816965090531a675dc357dd570671a12ad9e82.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ab0b1335ffa914eb8dc8aae70f4576c6ee0bba5d6f3eb4da1980836616f6354b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce96b113295925cbce193b52c93470911a8a615f79384b921264d75e8ff52f2e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110890/bda4ee716f0dea7fe94dd2e0e799e5688155cef182fba9462d1fc04052259926.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110890/efce6a66c14c0ef1c738be16c39059e76733cce81a1ba621b4a85dc6e372a138.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110890/9435b16d912f1ff0d8540f10570567e3a252aca035075a36894d30d91e67c143.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110890/ce96b113295925cbce193b52c93470911a8a615f79384b921264d75e8ff52f2e.jpg"
 	],
 	"releaseDate": 20260618,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Action",
+		"Shooter"
+	],
+	"intro": "Even after all has ended, We continue to fight to accomplish the mission humanity entrusted us with.",
+	"description": "Battle enemy forces reminiscent of alien weapons from retro sci-fi works in this single-player 2.5D FPS.\n\n\u25a0STORY\nOne day, a gargantuan alien spaceship invades and unleashes countless combat weapons upon Earth, demolishing human civilization in the blink of an eye. Although humans succeeded in developing special weapons that could deal an effective blow to the aliens, it was too late to revive their civilization.\n\nTo this day, however, the Earth has yet to fall silent despite its abandoned cities, for swarm weapons known as \"CogrinaUnits,\" 12-meter-tall autonomous humanoid units, collect and operate the limited number of special weapons that remain, and continue to fight against the aliens, all for the sake of accomplishing the mission humanity entrusted them with....\n\n\u25a0Simple yet varied missions with a wide range of fighting styles\n\u30fbChoose whether to take down the multi-legged robot weapons ravaging the city by leveraging the terrain, or to move in close and finish them off.\n\n\u30fbThe next unit is sent out immediately once you are defeated.\n\n\u30fbOnly a limited amount of equipment remains, so you'll need to recover items from defeated units to continue the battle.\n\n\u25a0A story of hope told between battles\n\u30fbFind out what comes of the battle against the overwhelming enemy forces\n\n\u30fbLight-hearted conversation scenes with fellow units during intermissions\n\n\u30fbPlus a shiba inu!\n\n\u25a0About the Nintendo Switch\u2122 2 Version\nThe Nintendo Switch 2 version features the following enhancements over the Nintendo Switch\u2122 version:\n\nResolution:\n1080p\n\nMaximum Frame Rate:\nUp to 120 FPS\n\nMouse Control:\nSupported when using Joy-Con\u2122 2\n\nNumber of Simultaneous Sound Channels (BGM, SE, etc.):\n32",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "588 MiB"
 }

@@ -1,20 +1,35 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135567/14c11fff016845458e5b86786ac3096213ef8f7d5547f396e52b5a8d9a3e26bf.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9311472e798845bbb16b0725c562cbff_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/14c11fff016845458e5b86786ac3096213ef8f7d5547f396e52b5a8d9a3e26bf.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/745b23fa5bb50c5d478da73e66b5efb467e9eb4d86c0b49fe955702d5d97c203.jpg",
 	"publisher": "17Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4b5807d6374edee1a9de2b3bfb01707a13cb7a0bdaf1bbbfad330bccff9c9345.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8378cb331a615f005b52e45d9cb2063fd4d7ff9e1178552903979387dc662d39.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/79998b637bd96628af81bcd5b629f18b2d6c8b2e30513145d3143aa4ae065e19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135567/4b5807d6374edee1a9de2b3bfb01707a13cb7a0bdaf1bbbfad330bccff9c9345.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135567/8378cb331a615f005b52e45d9cb2063fd4d7ff9e1178552903979387dc662d39.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135567/79998b637bd96628af81bcd5b629f18b2d6c8b2e30513145d3143aa4ae065e19.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Strategy",
+		"Party"
+	],
+	"intro": "Every piece brings you closer to perfection!",
+	"description": "Dive into a world of stunning, realistic puzzles that captivate your eyes and mind. Piece by piece, reveal breathtaking images of beautiful women \u2014 each completed puzzle unlocks a new masterpiece, keeping you motivated to discover what\u2019s next.\n\nSmooth and intuitive touch controls make gameplay effortless and deeply satisfying \u2014 you\u2019ll feel like you\u2019re truly shaping every picture with your own hands. Gentle, soothing music sets the perfect mood, helping you unwind while your curiosity pulls you to complete the next challenge.\n\nRelax, enjoy, and let yourself get lost in the details.\n\nFeatures:\n\u2022 Addictive, easy-to-play puzzle mechanics.\n\u2022 Gorgeous, realistic artwork of women.\n\u2022 Satisfying touch interaction \u2014 every move feels natural.\n\u2022 Unlock new, even more stunning images as you progress.\n\u2022 Perfect balance of challenge and relaxation.\n\u2022 Soothing soundtrack that enhances your focus and mood.\n\u2022 Admire each completed image in full detail.",
+	"languages": [
+		"ja",
+		"en",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Partial Nudity",
+		"Sexual Themes"
+	],
 	"dlcs": [],
 	"size": "236 MiB"
 }

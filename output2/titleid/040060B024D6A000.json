@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103599/f083ec1ffa142e42af94a390a368d133197fc8def6486aa1d6f2f6e9c0817bcb.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f8f2030c831f4ba4a39729fd493de0cf_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f083ec1ffa142e42af94a390a368d133197fc8def6486aa1d6f2f6e9c0817bcb.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f72bbc88db5fb9f63daf901fb09d43c62f0484bac071731be8cace7b266e4e2a.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e399a2396f9aae06b8fddd63bc4a0ab1bc61faa534bcd662b00a2996522efac8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/33fc919a083e247015709a688fbcf7bbfecc07e44701c23eeb6582866f7f8839.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/326bbc6864f2572f62fc65aa9ffccc4ecdb53ab850496ca6f58ae84e89f4625a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/de0248f4dfd8142ca25ad96b93977d3b4624d7f0c1f651025dd5d6635f9e9d0a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0074ced9900bdb0b551b8f3eac196aba67e9ecbfe8911c1ea49b97c6e44d6f66.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97891f2a10a81473e148a0a0b3a28176513231be6f1f80f3c6d7d2d766f59eae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103599/e399a2396f9aae06b8fddd63bc4a0ab1bc61faa534bcd662b00a2996522efac8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103599/33fc919a083e247015709a688fbcf7bbfecc07e44701c23eeb6582866f7f8839.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103599/326bbc6864f2572f62fc65aa9ffccc4ecdb53ab850496ca6f58ae84e89f4625a.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103599/97891f2a10a81473e148a0a0b3a28176513231be6f1f80f3c6d7d2d766f59eae.jpg"
 	],
 	"releaseDate": 20260730,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Racing"
+	],
+	"intro": "Now, the cockpit opens into infinity.",
+	"description": "\"TX-1\" is a racing game released by TATSUMI in 1983.\nEnjoy a powerful race, unique to the triple-screen display.\nThe course splits along the way, where deserts, coastlines, and city nightscapes dynamically flash past. Goals all around the world?! Cross the finish line and claim your glorious checkered flag!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "143 MiB"
 }

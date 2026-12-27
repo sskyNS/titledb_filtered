@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102180/c423902af69778b3c2adc75b8c6de4f9f46c99626b1769358bbd6fadccf0b102.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b8cf253f2ef6462d83b85ca1c1db66fe_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c423902af69778b3c2adc75b8c6de4f9f46c99626b1769358bbd6fadccf0b102.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/61606c73de132968532b63cdbc8fe160ce55663d171f1f6560f5d1abe7318376.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5f38368402994ce51e9aaa95fcf0396336ffe3e027376b8ed9b381e9def5dfcc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d0c52b7652035ae7738a77bf82b7655d619861ac5df0383de4f88a864f71d56.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a90fcb65152ffe36e657185bae0d7b220de30619fddfccc9d49248d3facfcc2b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b683a0515a0ef9cbc42e7bc8d5fd8e785d5027c543021ccf3223f769f85b95fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b676a66c109ccd7ac024d54e7ac7d0e69793915c947fb6ae36d0a53dfee89b45.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/366aa04111dfcc0a0465691799b4f13034baa5a3a1aaf3cea8995c7dbfe7182b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102180/5f38368402994ce51e9aaa95fcf0396336ffe3e027376b8ed9b381e9def5dfcc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102180/6d0c52b7652035ae7738a77bf82b7655d619861ac5df0383de4f88a864f71d56.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102180/a90fcb65152ffe36e657185bae0d7b220de30619fddfccc9d49248d3facfcc2b.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102180/366aa04111dfcc0a0465691799b4f13034baa5a3a1aaf3cea8995c7dbfe7182b.jpg"
 	],
 	"releaseDate": 20250911,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Arcade"
+	],
+	"intro": "Experience the thrill of the pocket!",
+	"description": "\"VIDEO HUSTLER\" is a sports game released by KONAMI in 1981.\nThis game is a simplified version of pool (pocket billiards). You strike the white cue ball to roll it, hit six balls, and sink them into the pockets.\nThe game\u2019s most distinctive feature is that the score can vary greatly depending on the numbers on the balls and the different multipliers assigned to each pocket.\n\n\u3000\"Arcade Archives 2\" series includes \"ORIGINAL MODE,\" \"HIGH SCORE MODE,\" \"CARAVAN MODE,\" and \"TIME ATTACK MODE.\"\nIt also features multiple save slots, a rewind function that lets you restart your gameplay, and a quick start function for those who want to get started right away.\nFurthermore, VRR support has been added, enabling more accurate reproduction of the original arcade game's experience.\nEnjoy the classic arcade games that defined an era with the more fun and user-friendly \"Arcade Archives 2.\"\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "76 MiB"
 }

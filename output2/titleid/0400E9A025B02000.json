@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107624/f6d3b347319fbad589e556c573c7c45010aefed24425c43af8b86009fde4d1fe.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5996bcf256064086a037c40d5b00167e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f6d3b347319fbad589e556c573c7c45010aefed24425c43af8b86009fde4d1fe.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b85fdf30287555b75542f27b8b7ce70261b6d36497de6b5b15d09d0f52b88f75.jpg",
 	"publisher": "Ubisoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a91caea8165037e0e58d765e45b1a53939edc587e44b340c0404470de7dd3881.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/02a93ea5d5dffc93c1390d1ae7656ce90e15da8307025d6cf40a0839c1f89588.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a8c228d48dbd3dd0d2c468b1bbb884803f0504e03f11c209cf85e772421376c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9ecd84a07352e3d4df5e73787a818352028857c06772456691968f9481474ab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ea07a43a553c729d83a3f94cce004d633a230248325b66820257d29733f2e283.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/78844d0281024ec7e58c1180aa1b584ebff8baf430a078a9bedfe705ad844a7a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107624/a91caea8165037e0e58d765e45b1a53939edc587e44b340c0404470de7dd3881.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107624/02a93ea5d5dffc93c1390d1ae7656ce90e15da8307025d6cf40a0839c1f89588.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107624/5a8c228d48dbd3dd0d2c468b1bbb884803f0504e03f11c209cf85e772421376c.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107624/78844d0281024ec7e58c1180aa1b584ebff8baf430a078a9bedfe705ad844a7a.jpg"
 	],
 	"releaseDate": 20260630,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Board Game",
+		"Party"
+	],
+	"intro": null,
+	"description": "STAR WARS\u2122 MEETS MONOPOLY\u00ae\nStep into the Star Wars galaxy with a bold new twist on MONOPOLY. Experience iconic cinematic moments while competing with family and friends across iconic locations from every era of the saga.\n\nPLAY AS A TEAM, WIN AS A TEAM\nTeam up with your friends and family through online play or couch co-op and experience MONOPOLY like never before with 2v2 and 3v3 competitive game modes. With endless team compositions, the game transforms classic competition into a fun strategic showdown.\n\nASSEMBLE YOUR ICONIC STAR WARS TEAM\nEach character brings distinct hero abilities, allowing you to shape your team\u2019s composition and lead them to victory. Command legends like Darth Maul and Princess Leia, each with game-changing skills that can turn the tide in your favor.\n\nCOMMAND THE DICE, CONTROL THE BOARD\nThe game can change with every roll as properties change hands in an instant. Dynamic GO events unleash game-altering twists and shift momentum rapidly, making each turn critical and victory uncertain until the final turn.\n\nA NEW ADVENTURE EVERY MATCH\nWith action-packed matches, evolving team strategies, and tons of unlockable cosmetics, no two games are the same. Experiment with different heroes to assemble the perfect team. There's always a reason to jump back in for one more round!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 6,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
-	"size": "3.17 GiB"
+	"size": "3.03 GiB"
 }

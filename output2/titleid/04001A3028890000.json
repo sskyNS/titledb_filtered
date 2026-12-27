@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000127090/c49585813387be07469a18eb4ddb294f4b18317d9c70d7df1cac3eb7926f778e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000127090/69c964cbeda52553a0621befccf135624fa96b77cca04081c69b9c0c4ee80822",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c49585813387be07469a18eb4ddb294f4b18317d9c70d7df1cac3eb7926f778e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5312bd3aee90db7aa7386b14ef5735ed2ea1315381781f321f3401904f3d8486.jpg",
 	"publisher": "Saber Interactive Incorporated",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f957e2f1b66525b441995729bb17507b46f8f42db003c3df15721b681b49ca28.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cc377322dff30856599ccdebf0626b03b78b910055430445fab9aed42baa19ce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3a0bf182f448b9651bd8552420013c16ce3edb546c247910202b58cd978b76fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/76cd4549d896c33b9ca29aab7fe85eb629f13294bd3bc90ef324921a4723d8bb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/575d0c5cf8bab4efc8dd32bb835fd026fffac31e3f25b5d034e2d8b446b1364c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ab1076f647e0d75b550586cecbc26fdd8db43be8ac959c4a1166cc1172955d2f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127090/f957e2f1b66525b441995729bb17507b46f8f42db003c3df15721b681b49ca28.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127090/cc377322dff30856599ccdebf0626b03b78b910055430445fab9aed42baa19ce.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127090/3a0bf182f448b9651bd8552420013c16ce3edb546c247910202b58cd978b76fa.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127090/ab1076f647e0d75b550586cecbc26fdd8db43be8ac959c4a1166cc1172955d2f.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Other"
+	],
+	"intro": null,
+	"description": "Pre-order any edition of Clive Barker's Hellraiser: Revival to receive the following content:\n- \"Labyrinth\" Pistol Skin\n- \"Martyr\" Sawblade Skin\n\nExperience a new chapter in the legendary horror series like never before. Clive Barker\u2019s Hellraiser: Revival takes first-person action horror survival to the next level.\n\nPlay the story of Aidan, who must use the power of a mysterious puzzle box \u2013 the Genesis Configuration \u2013 to help his girlfriend Sunny\u2019s escape from the otherworldly hellscape of the Labyrinth.\n\nWield the powers of the box to survive your bargain with the infamous Pinhead and do battle with the horrific cult devoted to the Cenobites.\n\nA New Story in Hellraiser's Canon \u2013 Unwittingly kickstart Pinhead\u2019s ritual to unleash greater pain and pleasure than ever before.\n\nHarness the Power of the Box \u2013 Combine the unique, hellish abilities of the Configuration with an arsenal of earthly weapons to inflict bone-breaking, flesh-searing pain - or is it pleasure? - upon masochistic enemies.\n\nFight Against Unholy Enemies  \u2013 Take on hell's wretches, deviants, cultists, and even its most infernal priests in a story-driven horror survival game.",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Nudity",
+		"Strong Language",
+		"Strong Sexual Content",
+		"Use of Drugs"
+	],
 	"dlcs": [],
 	"size": "42.30 GiB"
 }

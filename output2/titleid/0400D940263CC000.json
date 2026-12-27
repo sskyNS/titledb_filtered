@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112820/ccd6309cf2c73ce948f5c342b7352fea9df3fe7ef41e489df2bca1226b502bb5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112820/9e887de670e6023d5e5a335362f71fe076fddd691cdf5d243e8a32bcf80f3fb2",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ccd6309cf2c73ce948f5c342b7352fea9df3fe7ef41e489df2bca1226b502bb5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b381f8345bc0022032017ed4db5248cb5de8b44f5a8562038920996af3404e4d.jpg",
 	"publisher": "CAPCOM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/661df98215e1f63f9e1695209078dba8429a2dc57dce1d6866780a5194d52b5d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/91cf9cebe55ec16e27a4301d0ee16a5b2a086a64520afeff640b01731408b492.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6c730221fe2aa43d8e9f0ce98f3fe8673b678d84a15e75522969e24a586b71c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e770eb6d1850e854ba881ec7a395ba0f34188637ccb3158d3a5e64f6426ad0f8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd54404f7c4647ee79aa58aef7f6335e58778bd7a43a53c4bdf7c4cb2d8fc029.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3a2f4b5a3731ce599ec041d78513b1ffeb4572c0fedf880785c88a3438a541d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112820/661df98215e1f63f9e1695209078dba8429a2dc57dce1d6866780a5194d52b5d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112820/91cf9cebe55ec16e27a4301d0ee16a5b2a086a64520afeff640b01731408b492.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112820/f6c730221fe2aa43d8e9f0ce98f3fe8673b678d84a15e75522969e24a586b71c.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112820/3a2f4b5a3731ce599ec041d78513b1ffeb4572c0fedf880785c88a3438a541d3.jpg"
 	],
 	"releaseDate": 20260904,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG",
+		"Adventure"
+	],
+	"intro": "A one of a kind swordplay action experience from Capcom.",
+	"description": "Fight through bloodstained battlefields of intense swordplay action. Explore the historic Japanese capital of Edo-period Kyoto, twisted by malevolent clouds of Malice.\nWith every stage cloaked in mystery, danger and intrigue. Battle against monstrosities from the underworld known as Genma in a tale of dark fantasy.\nFollow the tale of a samurai who wields the Oni Gauntlet, a mystical artifact that grants its bearer the power to slay Genma.\nThrough gritty, blood-soaked brawls, he searches for his reason to fight. What fate awaits at the end of his path?\n\nThe Protagonist, Miyamoto Musashi\nAn ardent samurai who arrives in Kyoto looking to prove that he is unmatched in the way of the sword. However, the path before him takes a strange and unexpected turn.\n\nThe protagonist of this game is a fierce young samurai, constantly moving from one bloody and gritty fight to the next. To cement this image of a striking samurai, Capcom has turned to none other than the late, iconic Japanese samurai movie legend Toshiro Mifune to star as the face model for this rendition of Miyamoto Musashi.\n\nAction\nEquipped with an Oni Gauntlet, Musashi is granted power beyond human limits. Besides giving him the strength needed to cut down the Genma, it also holds numerous other abilities, such as being able to absorb Genma souls and convert them into a power source to further enhance its wearer. But who is behind the voice that rings out from the gauntlet?\n\nGenma\nUsually found dwelling in the lowest depths of hell, the Malice enveloping Kyoto has brought these fiends into the world of the living. Their ceaseless atrocities have plunged the capital into a state of dread and panic.\n\nFormidable Foes\nIn his battle against the Genma threat, Musashi will face powerful opponents whose martial prowess rivals his own. Will he triumph, or die trying? Bloody duels to the death await in the capital.\n\nSetting\nThe game is set in Kyoto, home to countless shrines and temples, such as Kiyomizu-dera Temple. Twisted by Malice, the face of the capital starts to take on an eerie and foreboding appearance.\n\nAgreement to the End User License Agreement is required to play this title. (https://manual.capcom.com/eula/game/)\n\n*This content is also available as part of one or more bundles. Please check your previous purchases to avoid duplication.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language",
+		"Suggestive Themes",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "31.96 GiB"
 }

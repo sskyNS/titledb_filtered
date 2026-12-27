@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106369/3f73756a35fb31f63ac6b97fb086d3edcf820490610896a5981f8b57b002a238.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/da141bc043004005b41b8d230f46b2e1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3f73756a35fb31f63ac6b97fb086d3edcf820490610896a5981f8b57b002a238.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/31b116a0c7012e297ef32b83da02f91d1e6f1b1217131a7660dcd34ce5d4074d.jpg",
 	"publisher": "Nicalis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/02e454b8838af0ffef8c03c73662b832cf2cb8cc8e5058607599ce8240f32c54.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/04f7d357b4bb2cbeeec2c6efebe59947fc72d7a0de98ea75c5e4f6c3f0ddccfa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d06702dc65e9c8375a33247ab2bd7fef59f7d4e12d60df2ecba50216781220d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b464b33df93d201c1cbc5593b9b7e0429d6b0c355ff89efa0330a53630ba4b13.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a266cd197f13a76c26ddea85f8ef2604dc0376d69cd40d683765a4e0996674c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/219ca2e5d5b2ffbc9fade155699dfe7efe6f849cc6ec163b76773f148784fba8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106369/02e454b8838af0ffef8c03c73662b832cf2cb8cc8e5058607599ce8240f32c54.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106369/04f7d357b4bb2cbeeec2c6efebe59947fc72d7a0de98ea75c5e4f6c3f0ddccfa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106369/7d06702dc65e9c8375a33247ab2bd7fef59f7d4e12d60df2ecba50216781220d.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106369/219ca2e5d5b2ffbc9fade155699dfe7efe6f849cc6ec163b76773f148784fba8.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "The Binding of Isaac: Repentance+ is the most complete and up-to-date version of the game that redefined the modern roguelike genre. It delivers the most features, the most content, the most gameplay modes and the ultimate thrill of online play for up to four players.\n\nYou\u2019ll Never Have to Go In All Alone\n\nIsaac and his mother lived alone in a small house on a hill. Life was simple, and they were both happy. Until the day Isaac\u2019s mom heard a voice from above, telling her that Isaac was to be sacrificed as an offering to prove her love and devotion. Trembling in fear, Isaac noticed a trap door hidden under the rug in his bedroom, so he flung open the hatch and escaped into the unknown depths below. With no way to defend himself, Isaac discovered that the creatures in the dungeons could be held at bay by his own free-flowing tears... and that the treasures lying around could be very useful.\n\nPray for Repentance and Be Reborn... Online\n\nSince the original release of The Binding of Isaac: Rebirth in 2014, the combination of dungeon crawling, twin-stick shooter action and randomized replayability has made the Isaac series a landmark gaming experience for several generations of players. Repentance+ includes all the hundreds of additions and improvements that have been implemented since the Repentance DLC appeared in 2021, plus full-featured online play for up to four participants. Play online with friends, start or join a match with strangers... you can even jump into a \"Quick Match\" with online players chosen at random.\n\n\u2022 Online play in all game modes, including daily runs and challenges\n\u2022 Extensive filters for customizing preferences when hosting or joining online matches\n\u2022 New \u201cItem Information\u201d option reveals functionality of items you\u2019ve previously picked up\n\u2022 New leaderboards for online play\n\u2022 Over 700 different items to collect\n\u2022 34 unique playable characters\n\u2022 More than 330 individual enemy types\n\u2022 120+ terrifying, deadly bosses and mini-bosses\n\u2022 Multiple difficulty settings and game modes\n\u2022 Bestiary to record enemy encounters",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 4,
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Crude Humor",
+		"Language",
+		"Use of Drugs",
+		"Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "938 MiB"
 }

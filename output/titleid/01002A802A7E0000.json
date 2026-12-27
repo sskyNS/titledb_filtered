@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwcd0e0c06/products/D70010000139644/heroBanner/7a4e1441c5526ca0f27081bdccbd307896229933dfe3dc9a96cd85484d1c49fd.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw65436a16/products/D70010000139644/squareHeroBanner/994ea5a9fcd7b9a0291c290323da512838f9b85c50f665782d9621b4d578db97.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7a4e1441c5526ca0f27081bdccbd307896229933dfe3dc9a96cd85484d1c49fd.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1395a60f41a541e091e0ce397d90a51a74497692404162c8d1001c24111fe6c9.jpg",
 	"publisher": "MassiveGalaxyStudios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bc0a464adc136a03827d0fe8ef50c8ede793f3d0d2c913f7806d9505196176de.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/17b43c36d6bbd24cf9c9ea10bc283691ade71d35e54d8a921a1f229bd61d2f07.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/698ddf28ee38391cb0631d72d9d742dad75fffeb871a6de484c51c4ce85683c0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2c6ef0a79b68589388e5fcf322b1102e66c2248782261fbc32edab0cf3b766e4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/80205cf3e01b961a6a39798fb2201a4b8fa5a0232c4c037bd6b2c8fd308f8c9b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a514be011ed97ae8d30f80e3e71a2ecb232cb4fa37eba112d87e2a665c322227.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw51c007da/products/D70010000139644/screenShot/bc0a464adc136a03827d0fe8ef50c8ede793f3d0d2c913f7806d9505196176de.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw00c220b3/products/D70010000139644/screenShot/17b43c36d6bbd24cf9c9ea10bc283691ade71d35e54d8a921a1f229bd61d2f07.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwc29708d0/products/D70010000139644/screenShot/698ddf28ee38391cb0631d72d9d742dad75fffeb871a6de484c51c4ce85683c0.jpg",
@@ -10,14 +16,24 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw6e36f7e9/products/D70010000139644/screenShot/80205cf3e01b961a6a39798fb2201a4b8fa5a0232c4c037bd6b2c8fd308f8c9b.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw86f46952/products/D70010000139644/screenShot/a514be011ed97ae8d30f80e3e71a2ecb232cb4fa37eba112d87e2a665c322227.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261222,
+	"category": [
+		"Strategy",
+		"Adventure",
+		"Board Game"
+	],
+	"intro": "Escape the void in a roguelike deckbuilder in space!",
+	"description": "Escape the void in a roguelike deckbuilder in space!\n\nDeep inside an ancient space temple, you discover a valuable artifact. But as soon as you escape, all organic life in the system begins to be purged. With the drone plague spreading, your only hope is to reach the Pan-Human Sector.\n\nExplore procedurally generated systems, build your deck, and fight your way to the next warp gate. Discover and add powerful cards and equipment to your arsenal, encounter allies and foes, explore the ruins of ancient civilizations, and unlock powerful technologies and ships.\n\nThis definitive console edition merges the core game with the massive Void Echoes content overhaul, delivering rebalanced gameplay, deeper strategy, and intense, time sensitive survival.\n\nBuild your strategy, adapt to new threats, and do whatever it takes to survive the journey.\n\nFeatures\n- Escape the void across procedurally generated systems\n- Build your arsenal with more than 150 cards and equipment\n- Command 10 unique ships, each with its own strengths and playstyle\n- Discover new technologies and powerful card combinations\n- Encounter allies, foes, ancient ruins, and mysterious events\n- Pixel art by Kirokaze\n- Synth-pop music by Martyn Stonehouse",
+	"languages": [
+		"en",
+		"pt",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "326 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142856/380597d1945f4730e7533ffda5b1c5707a7049ee0f68f87dcf6663c608fe71a1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3f4c67de5c9e4e8bb71260f00ddb31e9_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/380597d1945f4730e7533ffda5b1c5707a7049ee0f68f87dcf6663c608fe71a1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/23392b04903c39538195cdeb95d92e7aaa9b01e08cda29cee0987d2c8ddae62e.jpg",
 	"publisher": "Piotr Rochala",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b04a06ed2d2feb27d5312f9fa42e008fdffa511bbc8db3ed930dae050d123f8c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad4496a810ee99a0c1e205d957cde71f4993ad54080d1b65278ae9486f346eef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ea7f1d39b4bfb0de510ca899509b145cc97363ae912120bfc9d74d18308e925.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd1c640065c790107e404ef678fb84d8a35e1d782960e2bb22d30763722b005a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c6485982364d05ac42a90aed4b733d083368361f2a129015e3788f96c6c96659.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/659486f0da64a0a71558cfced7fdec77e1628fcb5c13fb0c6f95ac75c3884d66.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142856/b04a06ed2d2feb27d5312f9fa42e008fdffa511bbc8db3ed930dae050d123f8c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142856/ad4496a810ee99a0c1e205d957cde71f4993ad54080d1b65278ae9486f346eef.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142856/7ea7f1d39b4bfb0de510ca899509b145cc97363ae912120bfc9d74d18308e925.jpg",
@@ -10,14 +16,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142856/c6485982364d05ac42a90aed4b733d083368361f2a129015e3788f96c6c96659.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142856/659486f0da64a0a71558cfced7fdec77e1628fcb5c13fb0c6f95ac75c3884d66.jpg"
 	],
-	"releaseDate": 20270107,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"releaseDate": 20261221,
+	"category": [
+		"Action",
+		"Shooter",
+		"Party"
+	],
+	"intro": "Mushroom folk go to war in caves you can blow apart.",
+	"description": "Spore Wars is a split-screen battle game. Mushroom folk go to war in underground caves where every bit of dirt can be dug through, burned or blown away.\n\nBlast a shortcut, collapse a sniper's ledge, dig a foxhole and swing out of it on your grappling hook. Oil soaks into the dirt and goes up at the first spark, molotovs leave the ground burning, and a nuke rearranges the whole map.\n\nUp to four players share one screen, with any mix of friends and computer opponents. Knocked out? Come back as a ghost, drift through the walls and heal your teammates.\n\nFeatures:\n\nFully destructible caves: dig, burn and blow up the ground\nSplit screen for up to four players, with computer opponents\nGrappling hooks, ghosts that heal teammates, and a killcam\nA big arsenal to build a loadout from, from a brick to a nuke\nFree For All, Capture the Flag and Zombie Survival\nA map editor for your own battlefields",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 4,
+	"rating": 3,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "99 MiB"
 }

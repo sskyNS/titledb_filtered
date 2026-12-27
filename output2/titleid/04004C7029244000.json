@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000138582/8eabd821e46f42d85f32f6c1d8d6b23b363bdbfb58a5a81f4c5350dd39437458.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000138582/9ee7d7001fdc684dc8eef7f807eedae500b74814762db9cfb7e3dd444a7c05eb",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8eabd821e46f42d85f32f6c1d8d6b23b363bdbfb58a5a81f4c5350dd39437458.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7e9a6eb84e7fd085c9a781c8c1a12c2c483c3b2fa75b09c3212717e976d3e7f4.jpg",
 	"publisher": "KEMCO",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/466e5077b5c97ed3019d1a8421e61422f8ef21dbb1ae1724b87ee29b8839babd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/90f998a4b7f5ca34f4069342eca037f3776cee2d3d3ec7b7275612af26d586b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/80a1745f89d8234505e29eac1aec81b016bfd8aeeb7f3928ea1c3c8e47a50e97.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f970c978dc7ada45f30fba3d31cc3469982dc4505f6cc784e597e204ec9ef08a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b53baaef9b0e054f1b8bc9e1612f0e1d3e4c7abc7a6931a297749d7fa321d8ee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a40469a65cfc5c07e3c692948242ef3d648956e95b98b90474406ed095ea09c4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138582/466e5077b5c97ed3019d1a8421e61422f8ef21dbb1ae1724b87ee29b8839babd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138582/90f998a4b7f5ca34f4069342eca037f3776cee2d3d3ec7b7275612af26d586b1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138582/80a1745f89d8234505e29eac1aec81b016bfd8aeeb7f3928ea1c3c8e47a50e97.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138582/a40469a65cfc5c07e3c692948242ef3d648956e95b98b90474406ed095ea09c4.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation"
+	],
+	"intro": "Hikaru finds himself out of luck and homeless on an unfamiliar island",
+	"description": "Hikaru finds himself out of luck and homeless on an unfamiliar island.\n\nWhile avoiding pit vipers and angry senior committee members, he comes across a witch in a very similar situation.\n\nThe two set out to survive, and hopefully thrive, on Toyotoki, the uncompromising island secluded from the modern world that is steeped in ancient traditions and shrouded in mystery.\n\nAlong the way, they meet a cheeky island beauty, a haughty rich girl, a clumsy saleswoman, and a manga-loving delinquent, all of whom are island locals on a similar mission to discover themselves and their place in the world.\n\nWith some hard work and a sprinkle of magic, can the unlikely group of friends unravel the mystery of Toyotoki Island, while also finding success in their journey of self-discovery?",
+	"languages": [
+		"ja",
+		"en",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Mild Blood",
+		"Mild Violence",
+		"Suggestive Themes",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "3.05 GiB"
 }

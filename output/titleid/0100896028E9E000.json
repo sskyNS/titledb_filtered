@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131410/9913522c84802e2c2d43631012c6740950a574399635fa91fb2be5a48a738fc4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1ec6f5d0ab994bb6b0be01bbb054bf38_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9913522c84802e2c2d43631012c6740950a574399635fa91fb2be5a48a738fc4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8b1d7d90e84aec6ff4211c2828e1d604cbf4a8cc2d55a0282b6f9c82c6368de2.jpg",
 	"publisher": "PLAYISM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f8619e41e6cfde9d7e7256797a0418369d9e86e4509825d2b138abab4d9617e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b97dcef817a9072c074e1c44fbd4f2f06a9d93c99ec6295222b7e633a43e04e8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1a4367a40912a1be027ed7147a4b237fb6d7f7e99df9950c23dd8e0b0dbd6d17.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5282546e3231640c3c1d1b5fa8b924112b0288dd8cedd97a28fcda00639210b8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/80a09d88495f284033a416ec47a297e4b3279d70294d1d97bf65ed8b783feede.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8811ffc8592da44e9c35cbe9fc296beba791afeafb3a78a1f56eb2563f7004c6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131410/f8619e41e6cfde9d7e7256797a0418369d9e86e4509825d2b138abab4d9617e7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131410/b97dcef817a9072c074e1c44fbd4f2f06a9d93c99ec6295222b7e633a43e04e8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131410/1a4367a40912a1be027ed7147a4b237fb6d7f7e99df9950c23dd8e0b0dbd6d17.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131410/8811ffc8592da44e9c35cbe9fc296beba791afeafb3a78a1f56eb2563f7004c6.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Strategy"
+	],
+	"intro": "A Deep Descent in Search of You",
+	"description": "Moma sets off on a journey in search of her friend, who she believes is in the million-floors-deep underground world of Million Depth. However, what awaits is a constantly changing world. The true story behind Million Depth differs between timelines, and Moma's fate too changes with the world around her.\n\nMoma's past decisions have consequences that ripple into the future and even other timelines in unimaginable ways. She will have to piece together fragmented clues from her journey to solve the many mysteries she comes across.\n\nCraft original weapons and engage in strategic time-freezing battles as you dive into the million-floor deep underground world.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
-	"size": "2.42 GiB"
+	"size": "2.43 GiB"
 }

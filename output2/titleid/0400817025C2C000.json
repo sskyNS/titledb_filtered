@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110855/2c5804268b85411465733be1f76d6e2c843d9d757b3891fa89660e6b50446c90.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e98be9115e9341789df065fccad6e1c1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2c5804268b85411465733be1f76d6e2c843d9d757b3891fa89660e6b50446c90.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2a78598931b32fb961c1d13892306f8c4bff8ac4d9eac03813307564bca856f6.jpg",
 	"publisher": "Fast Travel Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5465c9749c1a98c60b3ff9ca87ee2ecb54d119f3f16e3346c80ffd800e4102e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c02ca098aec2b2ea322c56d49eea782604a6068308e35d46074bf063f0c234dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1c422b2a534615b5b071a4d8bfe2fb55a1d7b936468d6a4b72581a08dc623d5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8084c63c0cb32705c1c1fcc0ce089f858a01ecef7c13b6c1bdd3da35b0808236.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c01df0a3a477f1e968695df047629a6ffea5b58ce301ffc13352474626154ea4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8023e1d53623b7aeca934711ec7d89a51db2ad8993c99155dec50e9606f3e883.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110855/5465c9749c1a98c60b3ff9ca87ee2ecb54d119f3f16e3346c80ffd800e4102e3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110855/c02ca098aec2b2ea322c56d49eea782604a6068308e35d46074bf063f0c234dd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110855/f1c422b2a534615b5b071a4d8bfe2fb55a1d7b936468d6a4b72581a08dc623d5.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110855/8023e1d53623b7aeca934711ec7d89a51db2ad8993c99155dec50e9606f3e883.jpg"
 	],
 	"releaseDate": 20260326,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Embark on a dark fantasy adventure handcrafted with real-life clay. Befriend a lost lantern creature, outsmart monsters and light your way through a world of wonder and terror.",
+	"description": "AN UNFORGETTABLE JOURNEY OF LIGHT AND DARK\n\nJourney with Potboy along the twisted trail of The Midnight Walk. Work with your companion to outsmart fire-eating monsters, using his flame to distract while you hide from and evade the many threats of The Dark Itself. Encounter new friends and experience awe-inspiring sights as you navigate a path fraught with both peril and affirmation.\n\nA GRIM AND BEAUTIFUL HANDCRAFTED WORLD\n\nEverything you see in The Midnight Walk, from the drooling snarl of monsters to the bristling tree tops that line the journey was first sculpted in clay and then 3D scanned to a meticulous level of detail. The result is a uniquely layered fantasy world with an artistic imprint, all realized in breathtaking stop motion.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "14.69 GiB"
 }

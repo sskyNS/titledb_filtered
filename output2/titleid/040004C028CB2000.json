@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131086/f2f72c64a66a93748cd536f902ca23365f233bbe0cac05caa170a8ba1a5a0709.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131086/a2707286c981348bb7c53b107fc2a81758ca5376b96f718b383ee6125f22167d",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f2f72c64a66a93748cd536f902ca23365f233bbe0cac05caa170a8ba1a5a0709.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/167ec5d10b62cd1c9473d485891935e04a10c017263f333629ccb78dd2c9e5b9.jpg",
 	"publisher": "Panic Stations",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/632aa52563e41f594330c3bc0dedd05070f2afde26a3a9770ec8eb476d079af2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2824d14e0753d5d7f42cd930f7ddf6ebe6c48a8915c38bf6cc5fd438fc6428b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0577ea40dbe53031353463bbe916024a96ab066a77a39f6cb61209e3926ae468.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/acab36fa38506e41bc73b0a3e2ccadb8c4f0ddc7f4287ad2885070e6406ef12a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbe69924899a0f519cd8e159762bbf2092250dc5498008b28ba69edd28799837.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131086/632aa52563e41f594330c3bc0dedd05070f2afde26a3a9770ec8eb476d079af2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131086/2824d14e0753d5d7f42cd930f7ddf6ebe6c48a8915c38bf6cc5fd438fc6428b5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131086/0577ea40dbe53031353463bbe916024a96ab066a77a39f6cb61209e3926ae468.jpg",
@@ -10,13 +15,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131086/cbe69924899a0f519cd8e159762bbf2092250dc5498008b28ba69edd28799837.jpg"
 	],
 	"releaseDate": 20261028,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Puzzle",
+		"Multiplayer",
+		"Party"
+	],
+	"intro": "Up to 8 player co-op extraction puzzle-platformer where you swing, jump, catapult your friends, and eat eat EAT until you grow into a humongous Megafrog.",
+	"description": "Game Features\nTongue First Into Everything - Your tongue is your tool for everything. Swing through the world, grab objects, and nudge your friends into unexpected situations.\n\nBetter Together in the Sewers - Head into The Sewers together, gather what you can, and make your way back as a team however that ends up looking.\n\nQuota, Sorted - Bring back enough food to hit the day\u2019s quota and keep the Swamp King content, unlocking what comes next for your group.\n\nIf It Exists, Use It - Experiment with anything you find. Stack, pull, and improvise your way through each run.\n\nSay Hello to the Locals - The Sewers are full of strange little inhabitants who add just the right amount of disruption.\n\nBig Frog Energy - The more you eat, the bigger you become, until you\u2019re rolling through the world as a booming Megafrog.\n\nTiny Frog, Big Help Needed - Drop your food when you take a hit, and you\u2019ll shrink into a tiny frogspawn! Ready for a helping hand from your team.\n\nSay It Out Loud - Talk naturally as you play, your frog\u2019s mouth moving along with every laugh and shout shared in the moment.\n\nTeam Up With Friends\nJoin up to 7 froggy friends for a physics-filled scramble through the sewers. Swing from pipes with your sticky tongue, wrangle oversized food through tight tunnels, solve problems your own way, and occasionally launch each other across the room all in service of the ever-hungry Swamp King.\n\nFind Food\nExplore sewers that never quite stay the same, where each run brings new hazards, strange encounters, and food worth the effort. Keep eating, keep growing, and before long you\u2019ll be rolling around as a delightfully massive Megafrog.\n\n... And Don't Get Eaten!\nThe Swamp King\u2019s appetite grows a little each day. Spend your hard-earned gold on new toys and gadgets to shake up future runs, and work together to keep up with the daily quota. He\u2019s not too picky about where his next meal comes from.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Crude Humor",
+		"Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "1.83 GiB"
 }

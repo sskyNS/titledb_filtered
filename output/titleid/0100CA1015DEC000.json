@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139604/de82dbc27050d65a625ca6336ecd2915c22cc6cb8174fd643aa09cd9c0cc0275.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139604/1c3513f7a93862545a032619b97825bd99e8a4096f454a2e5e4528245d8a10f1",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/de82dbc27050d65a625ca6336ecd2915c22cc6cb8174fd643aa09cd9c0cc0275.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6f662f5353279cd219e54e3f3665bce0d9c3654cc42b1de9699fff17f8fbd54d.jpg",
 	"publisher": "Emberfish Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b29e39c1b77fd4d84ddb7a5c7bd362bc1f034a28adb7f1c79e065f580d5ac6e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8265fe89457687527bdf3a4f7e309c61f34793f4d14c474e22e1244b01db21e0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c66b066d103cbcd1e1494df56ff6b26140868f1e12213ea5ccc4de741806b8c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4486d96d92c13ac57103029d8433eb626bc3a07a313103a1871234cc447cc1cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/987e74f509ec1e74461d2681fc3b0d4741cc280d2596954b682127da96a0a394.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b0112fef512472d9a41e489dc82aa0bfd495b8fd8f949eb9fa1e4e4026301411.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139604/b29e39c1b77fd4d84ddb7a5c7bd362bc1f034a28adb7f1c79e065f580d5ac6e9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139604/8265fe89457687527bdf3a4f7e309c61f34793f4d14c474e22e1244b01db21e0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139604/1c66b066d103cbcd1e1494df56ff6b26140868f1e12213ea5ccc4de741806b8c.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139604/b0112fef512472d9a41e489dc82aa0bfd495b8fd8f949eb9fa1e4e4026301411.jpg"
 	],
 	"releaseDate": 20261125,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Board Game"
+	],
+	"intro": "Hadean Tactics is a roguelike deckbuilding game fused with autobattler elements to create a unique strategy experience.",
+	"description": "Use your cards to influence the actions of your units and help your Hero defeat the Six Wings of Hell.\n\nWith procedurally generated paths, an assortment of game-changing relics, unique units, and an innovative battle system that combines the control of deckbuilding with semi-real-time combat, no run of Hadean Tactics is ever the same.\n\nRECRUIT YOUR PARTY\nRecruit souls trapped in the underworld to battle automatically for you. Play cards to influence the fight, and combine your units\u2019 skills and alliances with powerful cards and relics to guide them to victory.\n\nEXPLORE THE UNDERWORLD\nFollow procedurally generated paths through the realm\u2019s different circles and face the bosses that rule them. Discover events both in and out of combat.\n\nCREATE YOUR OWN HEROES\nCreate and play with your own custom Heroes and decks. Manage their stats, combine any skill and alliance, and develop and perfect your own synergies and strategies.\n\nThe base game includes:\n- 3 main Heroes, with their own unique decks.\n- 6 variants for the Heroes, changing their playstyle.\n- 260+ cards to discover.\n- 34 different units to recruit and build your party with.\n- Endless customization possibilities with custom Heroes and custom Decks.\n- 50+ monsters to defeat.\n- 9 Bosses.\n- 20 Corruption (difficulty) levels.\n- 95+ items.\n- 45+ different alliances to mix and match.\n- 140+ skills.\n- 40+ random events to encounter.",
+	"languages": [
+		"ja",
+		"en",
+		"fr",
+		"pt",
+		"es",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "1.78 GiB"
+	"size": "2.83 GiB"
 }

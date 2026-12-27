@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110336/fba8eefba76329056aaf77bcdd9319aef250f4956087e48b023e35f7860b0d89.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110336/bf6655493954fea8cf8b5deacbf964dc3b32050b9be7e76b4d7f533bb378a04b",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fba8eefba76329056aaf77bcdd9319aef250f4956087e48b023e35f7860b0d89.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b30529632492d130c615f7724e2649fd38c13fb0bda3448e39fe8ac45753a229.jpg",
 	"publisher": "MAXIMUM ENT FRANCE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/692ef7ee573b95aa5270309b301a2ed054f6d9f40409fa3e9e7176523395b46b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/92b4d59ebcc8c4a11514df98db00bfd8b6f55f231062ae34fa229a79f3531104.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f2b042816f13125975e774980b62ac3e6e5fb99109d1ab3647ccd0b1506a9ea1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/09252d6c5f58e0db28a466f0d187deaced84d6d2e688d0d2a89860fea45bb492.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/92689d6011ca611c8d578504a0580605dc26eee0ab7c52a427e6388c95e4169c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/be13db47f5e05733f0ba05721e4d51b675c6b68cdedcc6c27e64818295ad9672.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110336/692ef7ee573b95aa5270309b301a2ed054f6d9f40409fa3e9e7176523395b46b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110336/92b4d59ebcc8c4a11514df98db00bfd8b6f55f231062ae34fa229a79f3531104.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110336/f2b042816f13125975e774980b62ac3e6e5fb99109d1ab3647ccd0b1506a9ea1.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110336/be13db47f5e05733f0ba05721e4d51b675c6b68cdedcc6c27e64818295ad9672.jpg"
 	],
 	"releaseDate": 20260514,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "RECLAIM THE WILDS, VANGUARD!",
+	"description": "After centuries living underground, the Smallfolk emerge from their burrows to reclaim the Overland now that the giants have gone. Join the exodus as a vanguard in an epic adventure played at a tiny scale. Explore, scavenge, craft and build as you fight to gain a foothold in this hostile new world.\n\nA NEW PERSPECTIVE ON ADVENTURE\nScale skyscraper sized trees, scramble through cavernous cracks, explore dense forests, hazardous swamps and strange ruins, as you experience a huge open world from a new perspective.\u00a0\u00a0\n\nTURN NATURE TO YOUR ADVANTAGE\nFight, tame and mount a variety of creatures. Leap huge distances on grasshoppers, fly over the treetops on birds, scurry through undergrowth on spiders. This world and its inhabitants are yours to conquer.\n\nSURVIVE ALONE OR THRIVE TOGETHER\nPlay alongside friends with support for up to 10 players in multiplayer. Explore together, fight together, build together and survive the wilds as a team.\u00a0\n\nBUILD THE FOUNDATIONS OF A NEW WORLD\nScavenge or refine resources to construct encampments with multiple material tiers, from wood to stone and metal. Pick a favourite spot in the world and build, or scale vast trees and claim your own permanent settlement at the top.\u00a0\n\nCRAFT NEW GEAR TO EVEN THE ODDS\nCollect powerful armours that provide you with resistances and abilities and mix them up to personalise your appearance. Add wings to your armour to fly and glide through the world, or swing from tree to tree with the grappling hook.\u00a0\n\nA DYNAMIC ECOSYSTEM\nBrave the elements with variable weather, including lethal storms, and changing seasons all requiring different survival techniques to avoid an early death.\n\nKEY FEATURES\n- A huge open sandbox world to explore from a tiny perspective\u00a0\n- Survive alone or work together with up to 10 players \u00a0\n- Tame and mount insects, spiders, birds and more in order to travel further and faster\u00a0\n- Explore at ground level or take to the skies\u00a0\n- Build your perfect Great Tree base that travels with you to new servers\u00a0\n- Discover Smallfolk lore through narrative quests and NPC encounters\u00a0\n- Dynamic weather and random events organically create a living environment\u00a0\n- Player upgrades and customisation, warrior or builder \u2013 the choice is yours",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "12.98 GiB"
 }

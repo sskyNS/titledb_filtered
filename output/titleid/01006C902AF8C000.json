@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142131/c801fbea0ea0ec9f283933136ce6d0a18700b6630c7f1c26ec0509baf05c8f94.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3c7e6f28d16d4140b0d56b97c50d9d09_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c801fbea0ea0ec9f283933136ce6d0a18700b6630c7f1c26ec0509baf05c8f94.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/14407c43e4b63fd26625aedcae72c9234e1b2f8cc7cd992b0def976804312130.jpg",
 	"publisher": "Brainium Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/01a70b0c5db6911988350569ce8c3a14b72e9b693f91ab956a8f133de33abdcf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/17d44dc889d6b21f63d869561316c6e64310577ef4862045cd6ac17760992010.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5875a3bb64201500ecfa65ede27bc096eaf3dbcac18f52f571c276d34171a46a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/44250b2fa2cef7045758d3cf29eea2f3ec2830285f89f3471baec8d6d5b90e3e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/142b23758d65a26f8e7d98ad1853a8d8c882b220db3bf9454555f2e2f95b9be7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ecec68aed0140d07467c1131ba8c56f2252e03761da5583998c92dd04d852db.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142131/01a70b0c5db6911988350569ce8c3a14b72e9b693f91ab956a8f133de33abdcf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142131/17d44dc889d6b21f63d869561316c6e64310577ef4862045cd6ac17760992010.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142131/5875a3bb64201500ecfa65ede27bc096eaf3dbcac18f52f571c276d34171a46a.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142131/7ecec68aed0140d07467c1131ba8c56f2252e03761da5583998c92dd04d852db.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Strategy"
+	],
+	"intro": "strategic moves\ncombat bosses\ndefeat enemies",
+	"description": "Slide, dodge, and survive! A retro-inspired arcade puzzle game where every move propels you until you literally hit a wall. Collect every dot across 50 hand-crafted stages, dodge deadly hazards, and unlock the warp crystal to escape. Features a dozen unique chiptune tracks!\n\nStep into a high-stakes sliding maze where stopping isn't an option. In this fast-paced arcade puzzler, once you push in a direction, you slide until a wall stops you. Plan your routes, collect all the dots, and activate the warp crystal to reach the next level - if you can survive the traps in your way.\n\nKey Features:\n50 Hand-Crafted Stages: Navigate through increasingly complex maze layouts filled with tight turns and precision routes.\nEvolving Hazards: New environments unlock every 5 stages, introducing lethal spikes, moving blades, portals, and narrow escape paths.\nOriginal Chiptune Tracks: Every single area features its own distinct retro soundtrack to keep the energy high.\nPure Arcade Mechanics: Simple controls, immediate restarts, and easy to pick up - but demanding to master.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "269 MiB"
+	"size": "313 MiB"
 }

@@ -1,21 +1,45 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126735/d3e4c16c2c5595a2478536a87f01b72a32454472e3bdfadb71bea02cd005fcbf.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126735/7baa42080585d3434fcd64f53bce665c843f0cd509dee31740f0e46b258b6bc3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d3e4c16c2c5595a2478536a87f01b72a32454472e3bdfadb71bea02cd005fcbf.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/aefa46084d2a4eb8cdfbdc08e2356801c24cc76faad19ba2c8129126904c90ea.jpg",
 	"publisher": "Fictions",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/316972c9ed6b7626f80f58510c3a31044f6f991a64e0fbbaccc77be578cf5979.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/20cfeadd9739182cfc66d3d5f61c4b73760ed247c25a221c22702ea27f7ec689.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b1a619235fc595df0a025643584013e233ebe8d569e7e7ddf6970cfde26bfc7a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d45df21e039cedb7d04bf554f17a41b234dfbae63bdefe6fb0ac08d7815da70.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126735/316972c9ed6b7626f80f58510c3a31044f6f991a64e0fbbaccc77be578cf5979.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126735/20cfeadd9739182cfc66d3d5f61c4b73760ed247c25a221c22702ea27f7ec689.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126735/b1a619235fc595df0a025643584013e233ebe8d569e7e7ddf6970cfde26bfc7a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126735/7d45df21e039cedb7d04bf554f17a41b234dfbae63bdefe6fb0ac08d7815da70.jpg"
 	],
 	"releaseDate": 20261208,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Action"
+	],
+	"intro": null,
+	"description": "Now available on Nintendo Switch\u2122 2, Ancestors: The Humankind Odyssey is a third-person open world survival game set during the dawn of humanity. New additions include documentary-style narration, a feature-rich photo mode, and quality-of-life improvements.\n---\nAncestors: The Humankind Odyssey is a third-person open world survival game where you Explore, Expand, and Evolve to advance your clan to the next generation in this exhilarating adventure from Panache Digital Games.\n\nEmbark on the most incredible odyssey known to humankind: human evolution. Spanning from 10 million to 2 million years ago, begin your journey, before us, in Neogene period Africa. Explore a beautiful yet ruthless world, from swinging through tree branches in the jungle to stalking prey across the golden savannah grasslands. Decide what attributes to learn and hone in order to pass down knowledge to future generations, from crafting tools to enhancing evasive tactics against predators. Just like real life, make sure to eat, drink, and sleep to stay alive and have the energy to face any danger that may come your way.\n\nGrow your clan and find strength in numbers as you progress through critical evolutionary stages of human evolution. Your choices will write your clan\u2019s story and determine if you can survive your evolution.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Partial Nudity",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "6.13 GiB"
 }

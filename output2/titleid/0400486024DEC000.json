@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130792/21d17919819cffebda2817f9b0110116c28568e0b6fa30a9778f1679271be809.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130792/da79eecb8ff4a1918790e0084cfcf8581a40f4864854e7a95615f5d43f41f937",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7e880a0e35b13823754e660a362e6b56b5a9a16dcb74f54abc0a2a3142de940.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/48a2af3e9f8f0d008e0daea82272136148fb35aac5d544cc1513578cecd06765.jpg",
 	"publisher": "Nintendo",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2e76ea7cb3eb833a0cbe8c9b016b28b3a7ef95838b66c1eaced1c0db7747dd37.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9fb8faf644291a8398e43eadab602842d21c6b80537f71be0462685f52605c51.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/67d498d429f20cc080565aa28f14ddd9a996a6e058e7717009389cdce9afd661.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d96d5a7a81993f16b80186798e7b2a13e1f02fc01cb168845a8ad55655d47c3d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0b9ca24526fc399ba297a38fe4ef67307acb15b597520858e7db19b86488810c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a35ca13d17509ef3d469db21d0abb24a1d4c47f5d4fb950da4878b1cd97cab7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130792/2e76ea7cb3eb833a0cbe8c9b016b28b3a7ef95838b66c1eaced1c0db7747dd37.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130792/9fb8faf644291a8398e43eadab602842d21c6b80537f71be0462685f52605c51.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130792/67d498d429f20cc080565aa28f14ddd9a996a6e058e7717009389cdce9afd661.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130792/5a35ca13d17509ef3d469db21d0abb24a1d4c47f5d4fb950da4878b1cd97cab7.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Become the Hero of Time and save Hyrule from darkness",
+	"description": "Take up your sword and embark on a grand adventure! The evil Ganondorf is determined to steal his way into the legendary Sacred Realm, seize the mythical Triforce, and conquer the world. It\u2019s up to you, as the young hero Link, to stop him.\n\nSet out with your companion fairy, Navi, on a quest to venture into deadly dungeons, solve puzzles, and collect weapons of great power. You\u2019ll need to travel across time in two different eras to restore balance to Hyrule!\n\nA classic tale, built from the ground up for the Nintendo Switch\u2122 2 system\n\nThis version of the story that first debuted on the Nintendo 64\u2122 system features completely overhauled visuals, characters with voiced dialogue (and a great deal more to say), expanded cutscenes, symphonic orchestral music, reworked camera and movement controls, and more. You can even play Link\u2019s in-game ocarina by humming or playing your own instrument using the Nintendo Switch\u2122 2 system microphone.\n\nThis classic tale, reborn on Nintendo Switch 2, is an excellent entry point into the Legend of Zelda\u2122 series!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Animated Blood",
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "24.88 GiB"
 }

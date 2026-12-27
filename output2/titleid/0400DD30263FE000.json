@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112939/4435c2aa797c4951ae575de2ebedd1f951da88a89d87284a26902e18e5200955.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112939/7bb10d9775f90b7ad23990b89aa03986a900ca4d07c74ce90524b190e620ddb4",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4435c2aa797c4951ae575de2ebedd1f951da88a89d87284a26902e18e5200955.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/984160b412275be19806dbd3cb356ded91bfbaad03034c9ea1a94c2e9d3fe7cf.jpg",
 	"publisher": "Whitethorn Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/12efd46e6fed0ca6a0a518e4a3c7b3052c2c30cf82d7e0c87cb43788293c1dba.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e6d268aa4241c78e4f97679f795598141f1faa9ff85f1f7fffa0889b2c8be01.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5d6ef2e1a9b9ab4994e08d58d773a0f76415a9c8682994cca56d5e55e7d19dce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/119dda799ca170f8505686f3f40a77b51f98bd54d6979743a8914f6f902267d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fb3caf55b495487d5139a005079c93b639ca86a61f5d1c8aa446813e164102dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d21e104067f23843cbc4a7b2bfba8a8b6a7f0bddc3a60830c407d2afe5b7e00.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112939/12efd46e6fed0ca6a0a518e4a3c7b3052c2c30cf82d7e0c87cb43788293c1dba.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112939/8e6d268aa4241c78e4f97679f795598141f1faa9ff85f1f7fffa0889b2c8be01.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112939/5d6ef2e1a9b9ab4994e08d58d773a0f76415a9c8682994cca56d5e55e7d19dce.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112939/6d21e104067f23843cbc4a7b2bfba8a8b6a7f0bddc3a60830c407d2afe5b7e00.jpg"
 	],
 	"releaseDate": 20260917,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG"
+	],
+	"intro": "Gather your allies. Eliminate Angels. Transform into a Magical Girl. Slay god.",
+	"description": "Kernel Hearts is a unique blend of action RPG and roguelike elements with multiplayer co-op. As part of the M.A.H.O.U Unit, you are tasked with climbing the Tower of Babel, eliminating the angelic creatures in your path as you dethrone God and save a world drowning in ashes.\n\nONE MORE GOD REJECTED\nMix and match your attacks, spells, and movement with unique powers during each run to unleash devastating combos on the enemies you encounter. Punch biblical monsters in the face with up to four friends. Each level culminates in an intense boss fight against the domain's guardian.\n\nEQUIP & CUSTOMIZE YOUR UNITS\nAfter each expedition, you will return to the last memory backup in a laboratory located on the outskirts of humanity's last holdout.\nSpend the rewards from each run to unlock and equip up to 256KB of chips onto your Unit MAHOU.OS, and customize them as you see fit.\n\nTRANSFORM INTO A MAGICAL GIRL\nHarness the strength of the tower to dispel the Heavenly Curse from yourself, unleashing a devastating attack on nearby foes and attaining your true form for a short period.\n\nBOND WITH YOUR ALLIES\nInteract with the tower's unique inhabitants and give them gifts to deepen your bond.",
+	"languages": [
+		"ja",
+		"en",
+		"es"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Suggestive Themes",
+		"Use of Alcohol and Tobacco",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "16.78 GiB"
 }

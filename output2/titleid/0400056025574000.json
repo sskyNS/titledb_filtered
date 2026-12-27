@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106155/cad7afd4f70382fb5edeffc44f642328f78c9e04c7f83c101e77730e0d340b02.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8c98eed02f764d95a3c722bde5d06fb5_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cad7afd4f70382fb5edeffc44f642328f78c9e04c7f83c101e77730e0d340b02.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f2cefc5e3b7aea4f8588ed69889304f3e2bf8d6fdd1e9be4f85a153c3ce090f4.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6ea1db122340e2970f7ff88aac2503e5007a4f81c8d80e2eb37e056335fb26cd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce837e118707964ab7bf0072f900e26bbbe4e68268f883e4c4a01e18316c3fcd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5dfc3e13e666dec6caf9d9162bad5b91756392186d148b9a2b62a0f1fed806b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce0a61cdeb90c31ab0f3712a4e955828b40eb911cfed5bcfcfa332588563addc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b6295b5d31cab78044647f6fa5c4bd4ab02acd6cac15d78fb6d5f7e9ffbed1fc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106155/6ea1db122340e2970f7ff88aac2503e5007a4f81c8d80e2eb37e056335fb26cd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106155/ce837e118707964ab7bf0072f900e26bbbe4e68268f883e4c4a01e18316c3fcd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106155/5dfc3e13e666dec6caf9d9162bad5b91756392186d148b9a2b62a0f1fed806b5.jpg",
@@ -10,13 +15,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106155/b6295b5d31cab78044647f6fa5c4bd4ab02acd6cac15d78fb6d5f7e9ffbed1fc.jpg"
 	],
 	"releaseDate": 20260528,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "Transform freely from a fighter jet to a robot!",
+	"description": "\"Tatakae! Big Fighter\" is a shooter released by Nichibutsu in 1989.\nIn this game, you can switch between fighter jet and robot form during battle.\nThe key to clearing a stage is to strengthen your ship with power-up items that appear along the way and change its shape to suit the situation.\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*This game uses the Japanese ROM for the main part of the game. The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "184 MiB"
 }

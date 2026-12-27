@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128183/85eed2c6676bf5140d0edb85a15fe10792a572cfa21520fcdcc77d5343f9bbaa.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bdbf41ef80fa4b0f84a7da97384c5b9a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/85eed2c6676bf5140d0edb85a15fe10792a572cfa21520fcdcc77d5343f9bbaa.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/260c6b33657af87c669855e35055b054abd5ae7b2312eb4988077fa685ea8e3f.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8a43ce67b63aad893f52b66c3b2b2003993a1c02059516579cf48dcf58e59b19.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c081d44112a69dfc63ef3856d3d533dd70102c6527e9d28384d550625eb23182.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9ac1df3d1dd56eba8dc4302c7879bd8f2af18e35eba03c8f8f8539ebc0f80aa7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0b2b209d070da6dc8f4a671c00e948f92be32c9d48a3db32dbb32cc86e360edb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0fd352081ec7f70bedee544c70c8aa58b591ef863a468ac39ee53c5d75ca61e2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9dbe51d79db6f1780f3908c93ee46c2ee7d33f21073564e0bc1757bac5722bf7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128183/8a43ce67b63aad893f52b66c3b2b2003993a1c02059516579cf48dcf58e59b19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128183/c081d44112a69dfc63ef3856d3d533dd70102c6527e9d28384d550625eb23182.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128183/9ac1df3d1dd56eba8dc4302c7879bd8f2af18e35eba03c8f8f8539ebc0f80aa7.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128183/9dbe51d79db6f1780f3908c93ee46c2ee7d33f21073564e0bc1757bac5722bf7.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action"
+	],
+	"intro": "It's thrillingly interesting.\nA exciting spy game.",
+	"description": "*The game includes both the Japanese and English versions, but all in-game text is in English, as the game was originally designed with English in-game text.\n\n\"ELEVATOR ACTION\" was released by TAITO in 1985 for an 8-bit home console.\n\nThe weapons are a Pistol and a Jump Kick!!\nThis is an action game in which you control the spy (player) to steal all confidential documents hidden in an organization's building, and escape in the car prepared underground.\nUse the elevator in the building to evade the security guards who come to defeat the spy.\n\nBy all means, do your best. Good luck\u2026\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "75 MiB"
 }

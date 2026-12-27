@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116182/5885e13b61a42caaa402f0b2a6d58335471576023ef959d45887bf1dae4b8e95.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ccc077ae9ec94802be4c6c3fe043eafe_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5885e13b61a42caaa402f0b2a6d58335471576023ef959d45887bf1dae4b8e95.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ab909be2630158925776fcd28a6e5d44cd8fbfcfd5bc39ef7ebef190e009b406.jpg",
 	"publisher": "PM Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1aed008270a9ef0a012293b968eb59220141c6dbf110dc5ba5254abcd49cc90b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ff2def5ace9cfe982c666aaa39bbf84d1c7aaec779275a629feb55dd689cab4c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a9a445ef2c06c59266ebf6d44643323c077d9d1634f6d4d974dfca612a8cfbbe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7682a9ccd6b64fcc6c8cd141b996a8dad9c29119505b8c42f482b39883fa060e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fbd8925c9cc3a03053232bf07bc37f8bbcbab347f7b0dd09dfd2382997c3e921.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7661baf173bb6d90d45691c9c8071db2947a3142d8d6f50ef9e7d4857d7c1e98.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116182/1aed008270a9ef0a012293b968eb59220141c6dbf110dc5ba5254abcd49cc90b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116182/ff2def5ace9cfe982c666aaa39bbf84d1c7aaec779275a629feb55dd689cab4c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116182/a9a445ef2c06c59266ebf6d44643323c077d9d1634f6d4d974dfca612a8cfbbe.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116182/7661baf173bb6d90d45691c9c8071db2947a3142d8d6f50ef9e7d4857d7c1e98.jpg"
 	],
 	"releaseDate": 20260528,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Join Bluey in a heartfelt, story-driven adventure. Explore hand-drawn worlds and enjoy an original family-friendly story written by Bluey creator, Joe Brumm.",
+	"description": "Explore Bluey\u2019s World of Play!\n\nJoin everyone's favorite blue heeler with a new story by the show's creator in Bluey's Quest for The Gold Pen.\n\nWhen Dad snatches the Gold Pen Bluey needs to finish her drawing, Bluey and her family are swept into a world of fun and adventure. Explore charming, hand-drawn worlds, uncover hidden treasures, and solve playful puzzles as you help bring the Gold Pen home.\n\nWritten by Joe Brumm, this original story features fully-animated cutscenes and exploration-focused gameplay, designed to be enjoyed by fans of all ages.\n\nKey Features:\n\nAn Original Bluey Story. Written by Bluey creator, Joe Brumm, this adventure captures the warmth, humor, and heart of the beloved series.\n\nA World Drawn from Play. Explore nine charming, hand-drawn worlds \u2014 from golden beaches and snowy mountains to the iconic Australian Outback and beyond.\n\nWild Rides & Playful Exploration. Travel by boat, bike, jetpack, and glider on a fun-filled quest.\n\nFun Challenges & Playful Puzzles. Help Bluey and Bingoose outwit pesky cane toads, sleepy council workers, and naughty bin chickens by finding clues, solving puzzles, and uncovering hidden treasures.\n\nFully-Animated Story Moments. Expressive cutscenes bring Bluey\u2019s world and adventures to life.\n\nAn Experience for the Whole Family. Easy-to-learn controls make this adventure fun to watch, share, and take turns playing.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors"
+	],
 	"dlcs": [],
 	"size": "962 MiB"
 }

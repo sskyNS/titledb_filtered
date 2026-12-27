@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107133/30157ec31d818d33f06196ba29a2003a01eae84c344fb63f8a6d1a1c0ae4f49d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107133/035ee9eb29b4373803bbf3a0641c39e2e092328d268dc17e3de269f65cd8c643",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/30157ec31d818d33f06196ba29a2003a01eae84c344fb63f8a6d1a1c0ae4f49d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f4d7b3ca053bb1b9ad0ab6ab9b641bfcb56b7f37dd84b656c80c76c0ce83c82c.jpg",
 	"publisher": "Clever Endeavour Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/34a4e28daa16370bc922cfce017ebabde7f33db03b1081c397aad98788383a3f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ebd9d5796d34ccd9d42de96dd89f9bc1a3a41543cd715be5e14ff059221d1daa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aba63dc4c2517d541cd17b6520a73ff7e89a86161b06870973c3e3c550935951.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d763f4f08581cbaa7a32b1166d4f29c4706d44cd3514001d7a3644be09adcbe5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b3a4c14dc3c1936da4224877773539ff59db363108f3c286d063234a3ef7c937.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107133/34a4e28daa16370bc922cfce017ebabde7f33db03b1081c397aad98788383a3f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107133/ebd9d5796d34ccd9d42de96dd89f9bc1a3a41543cd715be5e14ff059221d1daa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107133/aba63dc4c2517d541cd17b6520a73ff7e89a86161b06870973c3e3c550935951.jpg",
@@ -10,13 +15,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107133/b3a4c14dc3c1936da4224877773539ff59db363108f3c286d063234a3ef7c937.jpg"
 	],
 	"releaseDate": 20251209,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Party",
+		"Action",
+		"Multiplayer",
+		"Racing"
+	],
+	"intro": null,
+	"description": "Race to victory through a mayhem-filled obstacle course of deadly traps you\u2019ve built with friends while pulling off sick tricks!\n\nUltimate Sheep Raccoon is a bike-racing party game where you and your friends build a course of ramps, obstacles, and traps! Dodge hazards, do crazy tricks, and use power-ups to get ahead of the competition. Pedal to victory with up to 8 players locally, online, and cross-platform.\n\nBike to victory\nRace to the finish on your bikes! With easy-to-pick-up and intuitive controls, everyone can play.\n\nPower-ups\nStay ahead of the competition with power-ups! Lift off with the jetpack, glide safely over threats with the parachute, scatter opponents with bouncy mines or stop them in their tracks with honey traps.\n\nBlocks and traps\nBuild the level together by adding rails, ramps, bouncy pads, speed zones, and other obstacles. Then amp up the difficulty with pendulums, spinning machinery, spikes, and laser-emitting TVs!\n\nSick tricks\nPull off tricks and do backflips and wheelies to rack up extra points!\n\nClassic characters\nChicken, Horse, Sheep, and Raccoon return from Ultimate Chicken Horse! Plus a brand-new cast of barnyard buddies.\n\n8-player support\nBecause 4 players weren\u2019t enough!\n\nLocal, online and cross-platform multiplayer\nPlay together on all supported platforms.\n\nCustom level editor & playlists\nBuild and share your own level designs. Create challenge levels where players compete for the best times, and put together level playlists for a campaign-like experience.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 8,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "4.41 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128731/b53578325c55c682427849041d9fed1f4fca7c22553e1d2993e91da452851d14.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128731/19813cccda3bc8ff00d2c6e364510f978e05ba93ad585255a41fbd00dabf5543",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b53578325c55c682427849041d9fed1f4fca7c22553e1d2993e91da452851d14.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ce1f5a84b88a20bd0db62f52839c630a0499631806572e76e120db38dc7e5ede.jpg",
 	"publisher": "Fictions",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/586d692cb6ecf258660adc8c78ec01a91d356efed37bffd0ca10f9c49b2be4ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/430f8a2c6e47a44a902a358ba64356645b5ea085de242c42a76d6234f1068591.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5ba90b40e97deb9ad856e47293cb62f76723342494784a744b06e7e9bfb58b05.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a5601f82f43cd2a9e5285ee06c7a8085728a44e68456d8e0e4a946326badca89.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d4fb797ae40e73bd6506f32e446fa10553616054c756c4484fbd49bee44a4e0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c8624c10802b44f2da8782b158e38b223d0afdefd5137b4999c3dd49a039720c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128731/586d692cb6ecf258660adc8c78ec01a91d356efed37bffd0ca10f9c49b2be4ac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128731/430f8a2c6e47a44a902a358ba64356645b5ea085de242c42a76d6234f1068591.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128731/5ba90b40e97deb9ad856e47293cb62f76723342494784a744b06e7e9bfb58b05.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128731/c8624c10802b44f2da8782b158e38b223d0afdefd5137b4999c3dd49a039720c.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Platformer",
+		"Action",
+		"Sports"
+	],
+	"intro": "Surf across surreal undulating landscapes on a quest to unveil a lost ocean.",
+	"description": "Surf across magnificent waves of sand and glistening waters on an epic quest to restore a lost ocean in Sword of the Sea.\n\nFrom the visionary artist behind ABZ\u00db, The Pathless, and Journey \u2013 Sword of the Sea is an atmospheric surfing adventure with highspeed Hoversword movement inspired by skateboarding and snowboarding.\n\nAwesome Surfing and Tricks\n\nCarve your way forward on the ancient and powerful Hoversword, which moves like a snowboard, skateboard, and surfboard all in one. Build momentum to reach top speed and catch big air off the crests of giant waves. Pull off radical flips, spins, and grab tricks with ease as you shred halfpipes, ramps, and wall rides. It\u2019s the perfect balance of exhilarating action and fluid, meditative movement.\n\nA Mysterious and Visually Stunning World of Waves\n\nExplore a world where the land flows in constant waves. From massive tides to the smallest ripples, the shifting sea of dunes is incredibly detailed and beautifully rendered. Surf across sandy deserts, glacial mountains, and many more undulating environments full of secrets in this incredible adventure.\n\nA Spiritual Journey to Unveil the Sea\n\nYou are the Wraith \u2013 resurrected in the desolate Necropolis on a quest to unveil the ancient sea buried beneath the land. Discover the remnants of a lost culture hidden in sinking tombs and skatepark-like ruins as you search for purpose. Transform sandy dunes into glittering, emerald waters and witness magical sealife return in huge, breathtaking shoals. Feel the spiritual magic of surfing as you connect with nature and restore life \u2013 but beware, there is also darkness lurking under the waves.\n\nA Legacy of Art, Design, and Music Continues\n\nDeveloped by the renowned indie team Giant Squid, Sword of the Sea features the unique artistic design of creative director Matt Nava and beautiful music composed by Austin Wintory. Long time creative partners, their works together include beloved indie games ABZ\u00db, The Pathless, and the legendary, award-winning game Journey.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "3.26 GiB"
 }

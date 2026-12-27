@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129806/fce5e5bbcf06c92969c5d5f4330bb032276e081f3d2fa188e72c88259b2e5411.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/52107db5bb8244f5a641b65a5861e9e8_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fce5e5bbcf06c92969c5d5f4330bb032276e081f3d2fa188e72c88259b2e5411.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bd26df941222e573e614b18c8f24831c1130775578b1dc7cc231e4594fd27a7d.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2962ffd3cfec698d60f908ab14c2a277cc91de6e984677d8a93f2cf1ad0b03ec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d2421054c41113cafb703478abdd614b647d68264f8ee889ae96ce1d19bbbe07.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a2b854594529c5449b938e009a5dcfe5c941375cd0830a9fe1ca27e2296a608a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a2434433434c6e8992a06e69c6f48c87f27e18089066e47d482a9bb3043a2abc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eaaa0ee91eb194359e6f75c56b96f9b106e3825eabc9a2e0e950695ae5f31e97.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129806/2962ffd3cfec698d60f908ab14c2a277cc91de6e984677d8a93f2cf1ad0b03ec.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129806/d2421054c41113cafb703478abdd614b647d68264f8ee889ae96ce1d19bbbe07.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129806/a2b854594529c5449b938e009a5dcfe5c941375cd0830a9fe1ca27e2296a608a.jpg",
@@ -10,13 +15,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129806/eaaa0ee91eb194359e6f75c56b96f9b106e3825eabc9a2e0e950695ae5f31e97.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Puzzle",
+		"Board Game"
+	],
+	"intro": "A classical Solitaire game with a cozy anime twist.\nPlay classic Solitaire in a exciting, anime-inspired world full of relaxing and exciting anime images.",
+	"description": "This game combines timeless Solitaire gameplay with a peaceful anime presentation filled with soft colors and elegant designs.\n\nPlay classic Klondike Solitaire in 1-card or 3-card draw mode, focusing on clean moves, smart decisions, and a satisfying flow. Each completed game rewards you with score and experience, based on how efficiently you play.\n\nAs you gain experience, you level up and unlock cosmetic rewards. These include beautiful anime-style card skins, serene backgrounds inspired by cherry blossoms and temples, and stylish card backs. Every single card has multiple skins and can be customized individually.\n\nBefore each match, you can freely adjust your deck and table to match your mood. Whether you prefer soft pastel tones, detailed anime illustrations, or a more minimal look, every game feels personal and relaxing.\n\nWith no time pressure and a steady sense of progression, the game offers hours of soothing gameplay and a constantly growing collection of beautiful cards.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "744 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000116439/102798bcf91f499d45e02a2a38ff04efa7ec49f9aba81c56821f78650c4639d5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/eb23957d0fc148f6929498b2d35de8ab_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3e1f9339998fc612f21490663cf0c044c190cbbde630a96776426a8e271c80f1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0610bc82923c863922bb6c0341747bc8448e09ec48929264e353f124b61c2290.jpg",
 	"publisher": "Atari",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/11757eca3b22b3d77b1b8206f4353e86a97e9aab042d09e443c0e2685199d187.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6fbe04dad7f66f262b51cedf5592142c950ad9152c7047f2251421757e7fc767.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/efadaa7e8d1fd21f220928a6d77ce1aaca1f283ead0748f0a2784b9ea45345b8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3e0a15449cd947089e7167310937a710bbb180435eac0b197ffaf86442781eda.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/577a058bebb4d7842f685d306b8af369b966127f92f21655316ee0b34a332b8b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/512ee6556548ce9d226a18d66b6ffdbbeb1427b7e049de8d473ee4b98d9ecbd6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116439/11757eca3b22b3d77b1b8206f4353e86a97e9aab042d09e443c0e2685199d187.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116439/6fbe04dad7f66f262b51cedf5592142c950ad9152c7047f2251421757e7fc767.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116439/efadaa7e8d1fd21f220928a6d77ce1aaca1f283ead0748f0a2784b9ea45345b8.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116439/512ee6556548ce9d226a18d66b6ffdbbeb1427b7e049de8d473ee4b98d9ecbd6.jpg"
 	],
 	"releaseDate": 20260924,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"First-Person Shooter"
+	],
+	"intro": null,
+	"description": "From Nightdive Studios, SiN: Reloaded is a completely remastered experience of the 1998 shooter from Ritual Entertainment. This diamond-in-the-rough, story-driven FPS features memorable characters, horrific enemies, and a devastating arsenal that pushed the Quake II Engine to its limits.\n\nEnter a near-future dystopian world as security consultant Colonel John R. Blade as you take on the seductively evil Doctor Elexis Sinclaire. When Elexis, the CEO of SinTEK Industries, begins injecting the streets with a DNA-altering drug, it's time to reassess the laws of morality. As Blade, you've made a religion out of fighting crime. Now you're going to make Elexis pay for her sins by taking on her unholy army of genetically-engineered mutants.\n\nSiN was celebrated for introducing a groundbreaking amount of interactivity in every level. Hack your way into computer terminals using DOS-style code, use  elevators and security cameras to wreak havoc, you can even zip around in a forklift, patrol boat and a helicopter. Your actions have consequences, creating  branching paths as the game progresses. SiN also helped to pioneer the ability to knock weapons out of an opponent's hands and take area-specific damage from their attacks.\n\nSiN: Reloaded includes the Wages of SiN extra mission pack, where you take on a diabolical mafia boss with a new army of dangerous mutants. Both games have been optimized using the KEX Engine to play on modern systems. The graphics throughout have been beautifully remastered with new textures, control schemes have been modernized, and maps have been improved with Nightdive\u2019s established precision.\n\nFeatures\nPlay the original SiN and the SiN: Wages of Sin extra mission pack, optimized using the KEX Engine.\nBeautifully remastered graphics with HD textures and models, (up to) 60 FPS, anti-aliasing, and upgraded 2D screens and menu art.\nOverhauled control schemes and modernized UI.\nImproved maps throughout the game.\nSwap between remastered visuals and the original SiN Gold version.\nHigher resolution Zak Belika tracks mixed/engineered by Chris Mock.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 4,
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Drug Reference",
+		"Nudity",
+		"Sexual Themes",
+		"Strong Language",
+		"Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
-	"size": "6.43 GiB"
+	"size": "8.52 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000073323/c089f9f50ebabe317d0c0df2a77a56d746154279266f5425b017b6c60cf39a3e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000073323/32e9c3211ae3c3ecb9712ddc8b63457f671b899890669653f378d7a9dc94ad86",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c089f9f50ebabe317d0c0df2a77a56d746154279266f5425b017b6c60cf39a3e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5f17ff275b954b74f199835ace54d6d47d64f180bd6481a9aed70bad62dc3852.jpg",
 	"publisher": "indie.io",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0f0427f6dd6d3dba1578c59155754012d89844892e8aeb90c7f92b2c4ed4b74d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e541f357540abe5f41a5a41753365dce42a7370beec728480f1601a0260339b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9a1ba757eed17c4a590abf019e327933a85dc70904faac174842e9bb1f8b07ed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/63fd0d9bf0beaa373972324871423f6b8efc6d8b412dc3ba88090f9b9907ea14.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d965b646cd30096452a3278c978bcc783a5d155ea91f237a767f5b36e7c343d2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/576922b386bb50c389b245bf2eed89774e0741a87080ed6c455d8b98fdc60be7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000073323/0f0427f6dd6d3dba1578c59155754012d89844892e8aeb90c7f92b2c4ed4b74d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000073323/8e541f357540abe5f41a5a41753365dce42a7370beec728480f1601a0260339b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000073323/9a1ba757eed17c4a590abf019e327933a85dc70904faac174842e9bb1f8b07ed.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000073323/576922b386bb50c389b245bf2eed89774e0741a87080ed6c455d8b98fdc60be7.jpg"
 	],
 	"releaseDate": 20270107,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "Everyone on this island seems to know you. You just can\u2019t remember them.",
+	"description": "Lilly was searching for her lost sister, Melanie, when a magical portal spirited her away to Everholm: a cozy island where everyone seems to recognize her. As her memories begin to fade, she gathers her wits and sets out to uncover the mysteries of this little slice of heaven, with the help of a local witch...\n\nEverholm is less about punching your way through the island\u2019s wildlife and more about interpersonal relationships. Meet the residents of Everholm, gain their trust, and figure out why they\u2019re stuck with her on this enigmatic island.\n\nPlant and harvest seasonal crops, raise livestock, forage for supplies, go fishing, and cook up something good in the kitchen. A little magic helps too. Make your crops spring up with a spell, watch sunflowers bloom in an instant, and decorate your home with a wave of magic. Turn a run-down homestead into a place that truly feels like yours.\n\nWhen it\u2019s time to get around, hop on your broom and fly from one end of the island to the other, soaring over fences, fields, and everything in between. Life on Everholm has its own rhythm too, with seasonal festivals and events that bring the Everfolks together throughout the year.\n\nEverholm isn\u2019t all sunshine and flowers. Beneath the island lies the Underworld, a procedurally generated network of caverns where monsters lurk and only powerful weapons and spells will keep you standing. The deeper you go, the better the rewards, with rare materials waiting for anyone brave enough to bring them topside...\n\nThere\u2019s always more to Everholm than meets the eye. Each of the Everfolks has a secret, but some will take longer to open up to Lilly than others. Get to know them, bring what you find in the Underworld to the Everholm Archive, and piece together what happened to Melanie, and if you can bring her home. The mystery unfolds at your own pace.",
+	"languages": [
+		"en",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Drug Reference",
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "311 MiB"
 }

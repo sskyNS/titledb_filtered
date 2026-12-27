@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101448/f3093da90e7e85c015729d76ba1ef14a5a8fc2f3ad57400b24a1108bef38f153.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0e4f079c266c42a4bbcb6bbda323a68c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f3093da90e7e85c015729d76ba1ef14a5a8fc2f3ad57400b24a1108bef38f153.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d051a2cb7758876dd7f17068fc9aa619cbab941e27e209d3114801c6f72845c6.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/23871c1c368f82e1966abef4599a29b29d422fcfc431bc77db79217a388aa916.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08fff83ba824a1cf0468bd2e33fbd85b87e80c87f48aa127e1db261abd243e18.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b0748a9c9479845deba57b2ba5b37e6f8ccff7fc47de715ac81f6827212bbb87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/be52403a802eb8c2c35a139797057d27f9cb5c52e3cd0107e020dfbc196b45e4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e32595e0d7388d9fb0a7a5a21409ac3d4949da51b7f23acc17220549c837d8b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/67f6de2b2325bfc2780161548d557c4e622c76126ec1dd160e00ad2a080c3f9b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101448/23871c1c368f82e1966abef4599a29b29d422fcfc431bc77db79217a388aa916.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101448/08fff83ba824a1cf0468bd2e33fbd85b87e80c87f48aa127e1db261abd243e18.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101448/b0748a9c9479845deba57b2ba5b37e6f8ccff7fc47de715ac81f6827212bbb87.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101448/67f6de2b2325bfc2780161548d557c4e622c76126ec1dd160e00ad2a080c3f9b.jpg"
 	],
 	"releaseDate": 20260910,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Return To A World Of Loyalty And Honor",
+	"description": "*The game includes both the Japanese and English versions. In-game text is available in Japanese and English only.\n\n\" NOBUNAGA\u2019S AMBITION II \" was released by KOEI in 1990 for a 32 -bit home console.\nIn this authentic simulation war game, play as a Sengoku Daimyo (warlord), command a vast array of unique officers, and utilize every strategy and tactic at your disposal to unify all 38 fiefs spanning regions such as Kanto and Chubu.\nExpanding upon its predecessor, \"NOBUNAGA'S AMBITION\", this entry features a multi-scenario system with two distinct scenarios, HEX battles expanded to include both open battles and siege battles, and a roster of approximately 400 real historical samurai!\nEnrich your fief, skillfully lead and manage your unique retainers, and expand your domain through warfare and diplomacy to achieve the ultimate goal of unifying Japan!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "167 MiB"
 }

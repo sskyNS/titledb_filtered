@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129528/9bbf38d337b1533e75b455c89f559e43c63ac8299b73e13afdd477c9dc9a0d2d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129528/fe9732b3effefcb377539fbbcdf23c9f9bc63161a5b2502f5c812625224f8d45",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9bbf38d337b1533e75b455c89f559e43c63ac8299b73e13afdd477c9dc9a0d2d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dd87815c2a7c6a2282695898553adac748596362ee456ff6a5159b3dec35bada.jpg",
 	"publisher": "Lu Ming trading as Shane Game",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/35847180ba0de2868be0bd7c31d7e3ff71ea3ff62332da3db94be1d62c4c5c9b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/744ebdb81469893ab2f04288b683924b76e090eaba9592aae3c3ee65366820d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9921d2bcdb91f7f83b22fd5a406f46a0ca43239a13255e2e743a0c88d8946143.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/139e8aaebaf90779a1796b65324704798ad21db2e4c96b03862ab8b834dc4e21.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/889bc6168d19d213ecea10a79277c39534150ae49641f15d0f555ef7bc998ac3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b1bc07fcdf2ab67d14c51d7bce69af24792dcc772f01cd4c2d43c6a44c9deef1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129528/35847180ba0de2868be0bd7c31d7e3ff71ea3ff62332da3db94be1d62c4c5c9b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129528/744ebdb81469893ab2f04288b683924b76e090eaba9592aae3c3ee65366820d4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129528/9921d2bcdb91f7f83b22fd5a406f46a0ca43239a13255e2e743a0c88d8946143.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129528/b1bc07fcdf2ab67d14c51d7bce69af24792dcc772f01cd4c2d43c6a44c9deef1.jpg"
 	],
 	"releaseDate": 20261020,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Puzzle",
+		"Simulation",
+		"Party"
+	],
+	"intro": "Cute animals, dangerous jumps, and endless challenges.",
+	"description": "Take control of an adorable animal and test your reflexes, precision, and determination in a challenging vertical parkour adventure. Jump across platforms, avoid dangerous traps, collect coins, and climb toward the top while every mistake threatens to send you back to the beginning.\n\nExplore five unique worlds filled with increasingly difficult platforms, obstacles, and tricky jumps. Play solo or grab a friend for local multiplayer, where you can work together to overcome difficult sections or race against each other to see who can climb the highest. Master your movement, control every jump, and stay focused as the climb becomes more demanding.\n\nKey Features:\n\t\u2022\tClimb Five Unique Worlds: Conquer dungeons, dark fantasy lands, castle ruins, castles, and paradise.\n\t\u2022\tRace or Team Up: Challenge a friend or work together in local multiplayer.\n\t\u2022\tPlay as Cute Animals: Unlock adorable characters and unique skins.\n\t\u2022\tMaster Every Jump: Use precise movement, double jumps, and aerial control.\n\t\u2022\tCollect and Customize: Gather coins and unlock new looks for your animal.\n\n\nEvery jump can make the difference between reaching the next platform and falling all the way down. Climb higher, challenge your friend, and discover how far you can go without falling.",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "3.01 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126900/ba098cfd230bc5525bac94a948f9445fb1e2dbce70c74e4a88d40f97e4373e0f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/63d93e85785445739e85d6ad87a55b0f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ba098cfd230bc5525bac94a948f9445fb1e2dbce70c74e4a88d40f97e4373e0f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/16f52f03511a0c894f6e0ce278b2ddaa0a2c14f2a5198d75f6d6102b1596d9c7.jpg",
 	"publisher": "Ratalaika Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fcf4d05ba0f8ff1a95ab7fbd8317c5b7c84c2c76103d1509875c243081a4add5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8bf70bdafb2e7dd5483c3ba62bcb19ef19075472057bf59b9e581a802edafb4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0e5653c1067f10cbb831120e48cff63d72b78a1a0bb4e778b0e0e24fd615905e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6b9e1245e586fed7481c156b5c53cd647b9d61e294c874917ad8570d80952e3c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e441751a9adf422b3474669e2f179dbd25647c62cf83b70ea14a74a04b051b4f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/859d0586898e02d5774b30fd14738b80adf746ea8834e065fec19dbff28f8ae6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126900/fcf4d05ba0f8ff1a95ab7fbd8317c5b7c84c2c76103d1509875c243081a4add5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126900/e8bf70bdafb2e7dd5483c3ba62bcb19ef19075472057bf59b9e581a802edafb4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126900/0e5653c1067f10cbb831120e48cff63d72b78a1a0bb4e778b0e0e24fd615905e.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126900/859d0586898e02d5774b30fd14738b80adf746ea8834e065fec19dbff28f8ae6.jpg"
 	],
 	"releaseDate": 20261030,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation",
+		"Other"
+	],
+	"intro": "Face seven cunning demons and reach the truth.",
+	"description": "Summoned to the remote village of Southshire-Upon-Yail, you must diagnose the afflictions of a young woman that suffers a mysterious illness.\n\nEach decision you make will unveil a piece of the mystery and bring you closer to discovering the truth behind her ailments, and whatever harms her.\n\nThe devils inside Isabella will not be removed easily. Navigate the seven creatures that hold her life in her hands, and find a way to expel them one by one \u2013 or succumb to their temptations.\n\nThe secrets of Hell can be discovered, at a cost, and only through information can your exorcism succeed. But can you trick the demons into exposing their cores, or will you leave yourself open to them?\n\n\nFeatures:\n* Immersive Lore: Discover a richly crafted narrative where Christian and Hebrew truth intertwine, revealing a secret, arcane vision of Hell. Hell did not wait for the writers of the scriptures.\n* Choice-Driven Gameplay: Engage in realistic conversations where decisions matter\n* Nine possible endings.\n* Diverse Demon Encounters: Identify the possessing demon from a roster of seven cunning adversaries, each with unique personalities and tactics. The wrong choice will often mean death.\n* Moral Dilemmas: Navigate the tension between faith, doubt, and temptation in a story of psychological \u2013 and personal \u2013 horror. Resist, or fall.\n* Immersive Atmosphere: Immerse yourself in the Dark Ages, brought to life through hand-drawn artwork and haunting soundscapes.\n* Replayability: Discover every hidden truth and experience multiple paths as you explore the depths of the story.",
+	"languages": [
+		"en",
+		"pt"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "343 MiB"
 }

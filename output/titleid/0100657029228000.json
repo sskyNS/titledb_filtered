@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131115/1815ad247baa30d711dd8db22ef3649597d3d1469563ef7671176631df2ea1d6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4bacfc943c4f44e2b89dbdd8d2b5a3c1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1815ad247baa30d711dd8db22ef3649597d3d1469563ef7671176631df2ea1d6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e9ea15cefc81f30ec3f92117329312370c05c26cc62395a7c0f62da0d1eac49b.jpg",
 	"publisher": "PolyCrunch Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e62bb27fcdfb53df49220a07741afe113e9a921a78b6d20de09ea643cca34e4d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/59b5f17acfaa07e3f1e561e3e1029a34b5e2abf33a15bf488b86752191316e9c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9effb7b76300d7c7bd6ae391e09ad34214ce10e563074b9a1f3444615db00146.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f551e3d84492490771c5fd0383807d2ea06cdf33a0a10187beefcec8ab735770.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e2c22a7d5593412348bab1d376964ef2a9052bad0f0bf8f728934ea27e68b597.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/12f65a6310f2af7dde2ca9db061f1f6de8c712e79b57c8e89207e10670132745.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131115/e62bb27fcdfb53df49220a07741afe113e9a921a78b6d20de09ea643cca34e4d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131115/59b5f17acfaa07e3f1e561e3e1029a34b5e2abf33a15bf488b86752191316e9c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131115/9effb7b76300d7c7bd6ae391e09ad34214ce10e563074b9a1f3444615db00146.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131115/12f65a6310f2af7dde2ca9db061f1f6de8c712e79b57c8e89207e10670132745.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "Manage your camp, drill soldiers into specialized war machines and dominate turn-based battles. 12 Weeks. 9 Recruits. 1 Rule: break them or lose them.",
+	"description": "If you die on the battlefield it's not my fault.\n\nYou think boot camp's hard? Try surviving my camp.\n\nIn Full Metal Sergeant 2 you're a hellish instructor. Your mission is to transform raw recruits into specialized war machines. Mold their minds and bodies, instill discipline, and hone their combat skills.\n\nTRAIN HARDER, OR DIE TRYING: Assign recruits to 9 elite special forces roles. Push them past their limits: mental breakdowns, injuries, personal traits ,and desertion are your problem.\n\nBUILD A CAMP THAT BREAKS BONES: Construct training areas designed to crush every weakness. Shooting ranges, obstacle courses, anything to forge the perfect warriors.\n\n12 WEEKS TO PERFECTION: Every training decision ripples into battle. If they're not ready they won't last much on the battlefield\n\nTURN-BASED COMBAT, PERMADEATH CONSEQUENCES: Lose focus for one turn? Say goodbye to your best soldier.\n\nTurn-based combat system\nThe main highlight for this sequel is a completely new turn based battle system. The key is to strategically utilize the unique abilities of each soldier's specialization to gain a tactical advantage.\n\n12 Week gameplay loop\nThe game is divided into 12 weeks. Each week you'll be given some training points. Use them to train your recruits with a variety of different trainings taken from real military camp. Get rid of those negative traits!\n\n9 special forces unit\nDiscover nine unique special units, including snipers, mortarmen, assault riflemen, and machine gunners. Transform your recruits into these specialized classes, each with their own distinct perks and quirks. What will be the perfect platoon composition?\n\nUncharted Territories: Map, Missions, and Movement system\nI\u2019ll whip you into shape. Now move out!\n\nRenewed, focused skill tree\nOur Commander has refocused your training! Repay them with success!",
+	"languages": [
+		"en",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "251 MiB"
 }

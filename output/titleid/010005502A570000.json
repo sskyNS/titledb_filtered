@@ -1,20 +1,41 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138120/26b11873a919026e0b00b01730100eda43281dc9f8852f111aa3ea6512acb12e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/08e5be5f191b4739918df840046c3630_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/26b11873a919026e0b00b01730100eda43281dc9f8852f111aa3ea6512acb12e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2955b2fafec9f8201c8bcb019362e94d885bb179e10f7871727e55c1637b22f2.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f462bc22059e7507fb09c767070dacbd2a36d7a18e43f53af8354b05e6382c6d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f90a619872e15df0837d13f40d0e27642da353bb4bbba7751460a15640a9a106.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/886c47d230f073481487fe321ed808fe684b08013502353a46fef0a8bc53544c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138120/f462bc22059e7507fb09c767070dacbd2a36d7a18e43f53af8354b05e6382c6d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138120/f90a619872e15df0837d13f40d0e27642da353bb4bbba7751460a15640a9a106.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138120/886c47d230f073481487fe321ed808fe684b08013502353a46fef0a8bc53544c.jpg"
 	],
 	"releaseDate": 20261226,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Platformer",
+		"Training"
+	],
+	"intro": "Jump into a Prehistoric Adventure with Flappy Dino!",
+	"description": "Who says dinosaurs can't fly? Prove them wrong!\n\nLeap straight into a wild, colorful jungle full of secrets and help the bravest little dinos in history dodge giant vines, dangerous rocks, and dense thickets.\n\nOne tap on the screen is one flap of the wings\u2014simple? Only at first glance!\n\nWhy You'll Love Flappy Dino:\n\n* Collect the Whole Crew: Unlock baby T-Rex, Pterodactyl, and tons of other cute dinos.\n\n* Just One Tap: Tap the screen to soar into the air\u2014the controls are super simple!\n\n* Magical Jungle: Explore a colorful world packed with treasures and fun sounds.\n\n* Beat High Scores: Test your reflexes and see how long you can stay in flight.\n\nReady for a big adventure? Pick your favorite dinosaur, flap those wings, and see how long you can stay airborne!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "116 MiB"
 }

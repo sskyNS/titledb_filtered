@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105962/a2b22b21f5640950a2e7fd82a1da3032e20dba8cf4f68bb5ae0d6051b7eb8491.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/11128d302790402582020f5a9406ff9c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a2b22b21f5640950a2e7fd82a1da3032e20dba8cf4f68bb5ae0d6051b7eb8491.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2635e5e11461cb0a94123bf0bae06ef35bf8b66eb266cfbcf467946c8ec00490.jpg",
 	"publisher": "G-MODE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0a20203ca1a0707deac3a29c4c0fce7ddf4506a4db705b2e95b01e2fe8e272a6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b1d1dc9f79390ffd9d6e0e7903ce932673838762f19118d669340dc3660d0bb8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f5a49fed4db28e669d3381e8719a530b2cb5c05979c0dd952bf1e2516dc57c1f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/513202d55063c3cf1eebb5d97d41b4bc8cda0a19081b8759ae15fa6c12816ded.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ac4493182f70b3741e9691bba53750227aab9b4d0f8dfb007844027d43058782.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/780632a5d35f25237b88619bb3b1651df1255eca5124785c587264c8d242a044.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105962/0a20203ca1a0707deac3a29c4c0fce7ddf4506a4db705b2e95b01e2fe8e272a6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105962/b1d1dc9f79390ffd9d6e0e7903ce932673838762f19118d669340dc3660d0bb8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105962/f5a49fed4db28e669d3381e8719a530b2cb5c05979c0dd952bf1e2516dc57c1f.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105962/780632a5d35f25237b88619bb3b1651df1255eca5124785c587264c8d242a044.jpg"
 	],
 	"releaseDate": 20251120,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Puzzle",
+		"Communication",
+		"Party"
+	],
+	"intro": "Easy! Cute! But deep! A fun puzzle game with the cats of Nyanten Island, \u201cPUNYAN\u201d!",
+	"description": "The wildly popular \u201cPunyan\u201d from Nintendo Switch\u2122 returns on Nintendo Switch\u2122 2 with new modes!\nEnjoy an even more intuitive \u201cPunyan\u201d experience with mouse support!\n\nPUNNYAN is a falling puzzle and merge game to enjoy together with cute cats living on the Nyanten Island!\nThe game is easy to play with simple controls, but with the addition of original rules, a new puzzle experience awaits you, requiring a deep strategy!\nThe game features an online ranking system that allows you to compete with players from around the world, as well as offline competitions for up to four players!\nYou can enjoy the game in your favorite style, whether you want to master the game by yourself or have a lot of fun playing against other players!\n\nGame Mode Descriptions\n\u25a0\u221e Squishy\n\u3000A brand new mouse-only mode! Click on the pot containing Punyan to discover them!\n\u25a0Single Play\n\u3000This is an offline-only mode where up to 4 players can enjoy cooperative or competitive play!\n\u25a0Simple Battle\n\u3000\u3000Send \u201cObstacle Bone\u201d to your opponent by erasing \u201cPUNYAN\u201d! The winner is the one who doesn't spill any \u201cPUNYAN\u201d or \u201cObstacle Bone\u201d until the end.\n\u25a0Rotation Battle\n\u3000\u3000The winner is the one who takes turns and does not spill any \u201cPUNYAN\u201d until the end of the game.\n\u25a0Coop Play\n\u3000\u3000Each player fires a \u201cPUNYAN\u201d! Players can cooperate with each other and aim for a high score.\n\u25a0NonStop Battle\n\u3000\u3000The winner is the one who does not spill any \u201cPUNYAN\u201d until the end of the game.\n\u25a0Speed Battle\n\u3000\u3000The first player to create the largest \u201cPUNYAN\u201d on the island, \u201cTENOU\u201d, the fastest wins.\n\u25a0PICTURE BOOK\n\u3000This is an illustrated book function that provides information on the 10 attractive PUNYAN characters that live on Nyanten Island.\nWe hope that the time you spend with the PUNYAN will be a new pleasure for you!",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "156 MiB"
 }

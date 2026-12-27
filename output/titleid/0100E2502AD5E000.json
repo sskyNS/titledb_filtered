@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141363/11608897f3892912d7f9e44327406bdf6df3e3885b26298f51244ab0a34f5fd2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141363/6674274b9b83f04d4f66973dccf6b746b32dfc3a7d4f732c0644d5c4ac15c868",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/11608897f3892912d7f9e44327406bdf6df3e3885b26298f51244ab0a34f5fd2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7b6f47f8a2e3ae7c958b9dae45da092c802c956ac0e58b6f5ba3943b8c6502b2.jpg",
 	"publisher": "Aldora Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/93aa18a091ccd86464954a02e0cc3bb095fafa98121fe1b384726e8199859e51.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a44e089a37ff04c4bcc8da5916897d4e613502ef6544a5f56bb7f805f14b8040.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a6bcdfa535ad6ff077a061a96e48b1b17790130644bfd0c7a9bf927ae3b78fa2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7303e25254ad8af52716848a2e83e5b6ee4ed5e1dca05ad7c3056998b15309a0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f552db06e0b021704b5942450e301fe923c1bf6c6e2e0aafca2ddad7badf873d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5fc39e09603ac8fbd5d0f7b94776679729b0230e6ea30554f67c662ff86218d4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141363/93aa18a091ccd86464954a02e0cc3bb095fafa98121fe1b384726e8199859e51.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141363/a44e089a37ff04c4bcc8da5916897d4e613502ef6544a5f56bb7f805f14b8040.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141363/a6bcdfa535ad6ff077a061a96e48b1b17790130644bfd0c7a9bf927ae3b78fa2.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141363/5fc39e09603ac8fbd5d0f7b94776679729b0230e6ea30554f67c662ff86218d4.jpg"
 	],
 	"releaseDate": 20261104,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Bats have shattered the moon into 365 pieces! Solve one spooky jigsaw puzzle a day, all year long, and help the little witch bring the moon back.",
+	"description": "Bats have shattered the moon into 365 pieces! Help the little witch and her black cat put it back together: every puzzle you solve returns one piece of the moon. Find all 365, one puzzle a day, all year long!\n\n365 SPOOKY PUZZLES\n\u2022 365 Halloween pictures: pumpkins, witches, haunted houses, graveyards, monsters and more.\n\u2022 Choose your challenge: from 9 to 64 pieces in every puzzle.\n\u2022 No timer, no pressure: just relax and enjoy each picture.\n\nA YEAR OF REWARDS\n\u2022 Fly with the witch across a map full of Halloween landscapes.\n\u2022 Earn coins in every puzzle (more pieces, more coins) and unlock 105 surprise pictures in the gallery.\n\u2022 Collect all 365 moon pieces to see the grand finale.\n\nEASY TO PLAY\n\u2022 Touch screen in handheld mode, or buttons and control sticks.\n\u2022 Preview the picture at any time. Pieces glow as they get close to their spot.\n\u2022 In English, Spanish, French, German, Italian, Dutch and Portuguese.\n\nLet's save Halloween together!",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "335 MiB"
 }

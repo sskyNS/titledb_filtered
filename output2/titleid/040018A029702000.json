@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000132935/5ece67f300f3889c4b575807ad8bcb67328030bd2caa442a303b22ca3c308e46.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/613ea702be844716841d3fcf827d2aa9_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5ece67f300f3889c4b575807ad8bcb67328030bd2caa442a303b22ca3c308e46.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2928ad86fa464bc84a1d6005e052b733cae433a5d799cda91640c8de4d4020d9.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/261fe5da0b47eb0fdb69bb1bcddca25775434a787bc79b2b5e4a59a61ddb25aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/00a1252070ae10a234c333c6695e31c86ff24492b5930c042e8a2341d599da12.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cec90addfbd20291377bae54ca97aa60c77d8ccb1212b94c93384870267167bb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5b38194c395bb814edd65056e0fb45b7f95a7093cf52968b7d2711f1d8dbfb6e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/09ae6c5ea85d58b159e8d50231734b147ed07ce3e9104ddc59a66d9df7ab7aa6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ade252d27bfb41647374b5dcd43bbfc6425d189f7ebf4e64043ee5fe4d457552.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132935/261fe5da0b47eb0fdb69bb1bcddca25775434a787bc79b2b5e4a59a61ddb25aa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132935/00a1252070ae10a234c333c6695e31c86ff24492b5930c042e8a2341d599da12.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132935/cec90addfbd20291377bae54ca97aa60c77d8ccb1212b94c93384870267167bb.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132935/ade252d27bfb41647374b5dcd43bbfc6425d189f7ebf4e64043ee5fe4d457552.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Racing"
+	],
+	"intro": "Humanity's final battle approaches, thanks to Project V...",
+	"description": "\"REZON\" is a shooter released by ALLUMER in 1991.\nSet on Earth during an extraterrestrial invasion, players take control of an SR-91 fighter ship equipped with a VAWS (Variable Armor & Weapon System) and take on the invaders.\nPick up items and equip Arms, a key feature that gives you the ability to attack behind you or block enemy shots when used well.\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*This game uses the Japanese ROM for the main part of the game.\nThe options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "116 MiB"
 }

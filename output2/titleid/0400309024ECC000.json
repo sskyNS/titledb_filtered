@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000117685/631277cfd30bbe429712ea306c509e73cddc8d68bb3153d2a91c7d98b8232200.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/190d0c4680ed4fe3ba1ca57991886d08_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/631277cfd30bbe429712ea306c509e73cddc8d68bb3153d2a91c7d98b8232200.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2dbd745298f318bc32f68fc72440c618047cee957fe3c20e95786485e3f78257.jpg",
 	"publisher": "SILVERSTAR",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d088c0af958aa9f68c92d4dd8c4ac6ff44371909019b70a6991b8a80d889e12d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e7f7964099a29b688e2ffa14053d32eac36a821b623e2f68bf1eee409cc89b8c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/403822741b3f71752e180e628ba34d64f77a0681208e553c4339363e6b6a9427.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6f2129b7fbab14e1bca13cefdbffbb336e7f516b68681e1655b659f85611cc54.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a67ebfa913b92e321ebee005f7ccb27d0e8f4494c34000c7877a241481560dd6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/acfa9329f84413f38239417cc683af9ffca6905b1374c988f133f302c464d975.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117685/d088c0af958aa9f68c92d4dd8c4ac6ff44371909019b70a6991b8a80d889e12d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117685/e7f7964099a29b688e2ffa14053d32eac36a821b623e2f68bf1eee409cc89b8c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117685/403822741b3f71752e180e628ba34d64f77a0681208e553c4339363e6b6a9427.jpg",
@@ -11,13 +17,17 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117685/acfa9329f84413f38239417cc683af9ffca6905b1374c988f133f302c464d975.jpg"
 	],
 	"releaseDate": 20260212,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Board Game"
+	],
+	"intro": "A great-value shogi software title focused on AI matches\u2014\nfun for everyone from beginners to advanced players.",
+	"description": "\u203bThis game supports Japanese only.\n\nEnjoy authentic shogi the easy way! With 20 difficulty levels, everyone from beginners to advanced players can have fun. The strongest level is roughly equivalent to an amateur 4-dan!\n\n[Play Against AI]\nThe computer\u2019s thinking strength can be set across 20 levels to match your skill.\nFrom easy settings that even first-time beginners can compete with, to challenging levels that satisfy experienced players\u2014there\u2019s a perfect match for everyone!\n\n[Kifu Playback (Replay Moves)]\nYou can control both Sente and Gote to input recorded game moves (kifu).\nPerfect for learning shogi.\n\n[Save Game Records / Resume Mid-Game]\nYou can save kifu data during a match or after it ends\u2014up to 100 records in total!\nSaved kifu can be loaded anytime, letting you resume from the middle of a game or replay the moves for analysis.\nYou can also use a kifu recorded from an AI match for kifu playback, and vice versa!\nMake the most of the save feature to improve your shogi skills!\n\n[Mouse Controls with Joy-Con\u2122 2 Supported]\nYou can click and move pieces on the board for intuitive control!\nWith simple controls, you can easily enjoy matches and kifu playback.\n\n[4K Resolution Supported]\nHigh-resolution graphics make the text and board clear and easy to see even on 4K monitors!\nEnjoy shogi matches on a big screen with crisp visuals.\n\n[More Useful Features]\n\u30fb\u201cHint\u201d function that suggests your next move during a match\n\u30fbHandicap settings from Even (no handicap) up to Two-Piece Handicap\n\u30fbTakeback and Resign options available during matches\n\u30fbSound effects ON/OFF\n\u30fbCheck warning ON/OFF\n\u30fbLast move display ON/OFF\n\u30fbSwitch between single-character and two-character piece styles",
+	"languages": [
+		"ja"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "322 MiB"
 }

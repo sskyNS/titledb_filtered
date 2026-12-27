@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141010/99ff679f5c96ceedc645a3a00e0bd72766b5a4dbb0d6e77ef394ef822ea85dfd.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141010/be3e9122c9f088b1931c9696b8ff38e705f39e789d866706a297f7a83bb9fc21",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/99ff679f5c96ceedc645a3a00e0bd72766b5a4dbb0d6e77ef394ef822ea85dfd.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b6dd52ef318fada595b7061f6d5eefba5f7889bba990b464d26ec124d075a7c3.jpg",
 	"publisher": "GazeGames Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b96603a7dc54036f307b37d3612dd1f06f3bd9043d6890d9c5266d1b3ca9c45a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b30ebd628cb3df3f3d186cedca88eae314456498ef5df50fd6660ee376d1a4e8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7424a843e9528d329d581f4f42d9b9b777078b1de8b755c76151d5aff80ba701.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/589d3d5a68940142227cf846fbd64c68ce80a3225b0a02eb810cc54958dc3a16.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aa70cf44ab5f5d0cdde24999eb79bace9c0c62e7f2c39172d475aa17fa978fbb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141010/b96603a7dc54036f307b37d3612dd1f06f3bd9043d6890d9c5266d1b3ca9c45a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141010/b30ebd628cb3df3f3d186cedca88eae314456498ef5df50fd6660ee376d1a4e8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141010/7424a843e9528d329d581f4f42d9b9b777078b1de8b755c76151d5aff80ba701.jpg",
@@ -10,13 +15,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141010/aa70cf44ab5f5d0cdde24999eb79bace9c0c62e7f2c39172d475aa17fa978fbb.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Action",
+		"Arcade",
+		"Simulation"
+	],
+	"intro": "A fast-paced single-player shooter set during World War II.\nAction, legendary weapons, and constant enemy pressure.",
+	"description": "World War II \u2014 No Mercy. No Retreat. No Survival Without Action.\n\nExperience the chaos and intensity of World War II in a fast-paced, single-player shooter built around pure combat action. Forget lengthy introductions and unnecessary distractions \u2014 the battle starts immediately, throwing you into the middle of a brutal war where hesitation can cost you everything.\n\nEvery moment is a fight for survival. Enemy forces advance relentlessly, battlefields become increasingly dangerous, and each encounter challenges your reflexes, accuracy, and tactical instincts. Keep moving, stay alert, and strike before your enemies get the chance.\n\nTake control of powerful and historically inspired World War II weapons. Face waves of hostile soldiers, overcome relentless attacks, and fight your way through intense combat scenarios where only skill and determination will keep you alive.\n\nKey Features:\n\n- Action-Packed Gameplay \u2014 Fast and intense single-player combat with no unnecessary downtime.\n- Authentic WWII Atmosphere \u2014 Immerse yourself in the chaos and brutality of the Second World War.\n- Classic Military Arsenal \u2014 Fight using iconic weapons inspired by the era.\n- Relentless Enemy Assaults \u2014 Face aggressive opponents who constantly keep you under pressure.\n- Dynamic Combat Encounters \u2014 Every battle demands speed, precision, and quick decisions.\n- Pure Shooter Experience \u2014 Focus entirely on action, survival, and the thrill of combat.\n\nDesigned for players who enjoy straightforward, adrenaline-fueled shooters, this game delivers nonstop action without unnecessary interruptions.\n\nPrepare for combat. Lock and load. Enter the battlefield.\n\nWorld War II is waiting.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "3.62 GiB"
 }

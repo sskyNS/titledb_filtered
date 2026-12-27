@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101698/833214b25828c4b093c4abde2564f399991438c9498594b3d88f3fc54dad4d75.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/abe6eda314824116b40e91c5ef115ed0_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/833214b25828c4b093c4abde2564f399991438c9498594b3d88f3fc54dad4d75.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/40e2d66ad69bddb5fb5f7b1ba1c02504576bcbb3ec2adf82ef9793e184a02f2b.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8e35ead634c04d2bc8370277bb70c2a37184fda3c64ab10929bb9fc6c922c272.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4100b329a61be50f3aa125d6141d8838a3367ef41149ca4d97da53e4497a04dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/821373a2e0ecabf1e4027953a149e6d4b164c78e20921030d489eabbcace00a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/92a3f2749e2330b7b50b252acab3adf8807d96ca72bd3a8ca7004729941f33be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/394429d630a5a72e74cb70005f5992bd6d22cde0dd2ee2fc266e5eb3f022318b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2547e52ce2a8de6df016b13178b31c0c1d11c81cb259be287594442a2f109fc0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101698/8e35ead634c04d2bc8370277bb70c2a37184fda3c64ab10929bb9fc6c922c272.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101698/4100b329a61be50f3aa125d6141d8838a3367ef41149ca4d97da53e4497a04dc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101698/821373a2e0ecabf1e4027953a149e6d4b164c78e20921030d489eabbcace00a3.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101698/2547e52ce2a8de6df016b13178b31c0c1d11c81cb259be287594442a2f109fc0.jpg"
 	],
 	"releaseDate": 20260122,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": null,
+	"description": "The award-winning FINAL FANTASY VII REMAKE INTERGRADE* retells the original story up to the escape from Midgar, with breathtaking visuals, fast-paced gameplay, and additional story elements.\nThis RPG delivers unforgettable characters, a powerful narrative, and a hybrid battle system that blends real-time action with strategic, command-based combat.\nIt also includes FF7R EPISODE INTERmission, a side story starring Yuffie Kisaragi that offers a fresh perspective running in parallel to Cloud\u2019s journey.\n\n\u25a0 STORY\nMako, the lifeblood of the planet, is also a highly valuable energy source.\nThe Shinra Electric Power Company exploits this essence, draining and refining it to fuel their reactors, and in doing so, has all but seized control of the world.\nBut resistance rises. A ragtag group of idealists, known as Avalanche, is determined to protect the planet.\nIn the city of Midgar, Cloud Strife, ex-SOLDIER turned mercenary, joins Avalanche on their mission to blow up Reactor 1.\nAs the echo of the blast ripples through Sector 8, the city is set ablaze. In the flames, a fallen nemesis from Cloud's past appears, challenging his memories and his identity.\nOnce more begins a story that will shape the destiny of the entire world.\n\n*This game is a partial remake of FINAL FANTASY VII, first released in 1997. It is the first title in a multi-part series based on the original game. It reimagines the Midgar portion of the story with expanded scenes, new characters, and additional narrative layers.\n\n\u25a0 FF7R EPISODE INTERmission\nPlay as Yuffie Kisaragi, a young ninja from Wutai, as she infiltrates Midgar on a mission to steal the ultimate materia from the Shinra Electric Power Company.\n\n\u25a0 Content included in this product\nFINAL FANTASY VII REMAKE INTERGRADE contains the following content:\n- FINAL FANTASY VII REMAKE full game\n- FF7R EPISODE INTERmission (Episode featuring Yuffie Kisaragi)\n- Weapon: Cacstar\n- Armor: Midgar Bangle\n- Armor: Shinra Bangle\n- Armor: Corneo Armlet\n- Accessory: Superstar Belt\n- Accessory: Mako Crystal\n- Accessory: Seraphic Earrings\n- Summoning materia: Carbuncle\n- Summoning materia: Chocobo Chick\n- Summoning materia: Cactuar\n\n*The additional weapons, armor, accessories and summoning materia can be obtained from the Gift Box accessible via the main menu.\n*The weapon \"Cacstar\" can only be used in FF7R EPISODE INTERmission (Yuffie episode)",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Suggestive Themes",
+		"Use of Alcohol and Tobacco",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "90.44 GiB"
 }

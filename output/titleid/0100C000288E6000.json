@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000127318/9f4dd82560256123904b7cb100199e721808b6cf0fc9325a5c4ee0f2a4c23b1b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000127318/d0db0f6393585aa219c1ead76a596172f2af775e565c42c485f794b26a0c8888",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9f4dd82560256123904b7cb100199e721808b6cf0fc9325a5c4ee0f2a4c23b1b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/28b12792c768a833ce6a8f87e7d7c47db933f644eaf31c849505a4197c2259df.jpg",
 	"publisher": "Soedesco",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4dd1c95f59127c7de29bb7202b843a42603e6f6e20916d9d94820d3d83fd13b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/975126ab50106a71f129226101dc9389cd4128bfe9c7f6af52374fddcabec515.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3d1fcc0d8668da26b7c86dd56b41416a722f6b33053e2d38aa802699a0e3805e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b2427b307ea610d934749b74b7c88c0ecce88c24bae4c8d571d3fb2e595a9b47.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97c2aeffce2828bdf23cc76880d6bca59ee698a994273a19f1e49dc9c2f3c785.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/226a56e522035236f358319f1caef6c75dfc35e79dba75e5d6711302ad619553.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127318/4dd1c95f59127c7de29bb7202b843a42603e6f6e20916d9d94820d3d83fd13b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127318/975126ab50106a71f129226101dc9389cd4128bfe9c7f6af52374fddcabec515.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127318/3d1fcc0d8668da26b7c86dd56b41416a722f6b33053e2d38aa802699a0e3805e.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127318/226a56e522035236f358319f1caef6c75dfc35e79dba75e5d6711302ad619553.jpg"
 	],
 	"releaseDate": 20261030,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Action",
+		"Other"
+	],
+	"intro": "A Lovecraftian horror adventure in a decaying mental asylum.",
+	"description": "From the creators of cult sleeper hit Scratches and the haunting Serena, comes a chilling journey into the darkest depths of your mind. ASYLUM is an ambitious first-person horror adventure casting you into the hallucinatory setting of the Hanwell Mental Institute.\n\nAs an ex-patient suffering bizarre visions, you must explore the intricate layout of the building, research its past history, and march towards a shocking conclusion. With influences ranging from Peter Cushing to Lucio Fulci, ASYLUM has been meticulously crafted with a strong focus on storytelling and atmosphere. Visit countless tenebrous environments, make your way through a towering, lifelike mental hospital, and solve compelling puzzles to find the answers you seek. We poured our heart and soul into creating an involving and endlessly rewarding adventure.\n\nIf you love the kind of slow-burning horror with an old-school sensibility that creeps upon you, ASYLUM will be an unforgettable experience. A mind-bending original storyline that we somehow managed to keep secret during 15 years of production.Around 10 hours of gameplay \u2014 and that's without learning all the dark secrets! An atmosphere so engrossing you will almost smell the stench of decrepitude and putrefaction around you.\n\nKey Features:\n-Exciting challenges rewarding your wit and observation.\n-Memorable soundtrack inspired by 80s horror films and quite a bit of John Carpenter.\n-No jump scares! OK, maybe just a frightening handful that will hit you when you least expect them\n-Diegetic interface and other buzz words.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Mild Sexual Themes",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "5.67 GiB"
+	"size": "5.95 GiB"
 }

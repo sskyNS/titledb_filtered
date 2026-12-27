@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100541/162d52f7210caf683ed047b6589ba7bdfd7eb246fb8ce4ccffbb366003fcacc6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e8353f6251f84d3fa4f2c518b3b81269_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/162d52f7210caf683ed047b6589ba7bdfd7eb246fb8ce4ccffbb366003fcacc6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/62eaa2e37aa6b7ec42d6c004fbcca87a9f288a9e4723b63c1ef6a34ca2fe7776.jpg",
 	"publisher": "Nacon",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d4040c13a3fbd336462473110af6e9b94dd18e868a93a5b98ad4711468359192.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/40bcc92c2e94bec129118990cf95866681dd54eb16cef62a03b37711677aac08.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dbea893fe714b5dbff1711ff8cf9e29f0118fb56026651de1a020b37dee878df.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d049f0000018089080cc81c947114ff66dc6248f19dc8f3436b6d5dabb8945a2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cb017a2b23e49797e38936959afa807cb0b1d035b21c0c0ac40e96795b58400c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100541/d4040c13a3fbd336462473110af6e9b94dd18e868a93a5b98ad4711468359192.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100541/40bcc92c2e94bec129118990cf95866681dd54eb16cef62a03b37711677aac08.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100541/dbea893fe714b5dbff1711ff8cf9e29f0118fb56026651de1a020b37dee878df.jpg",
@@ -10,13 +15,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100541/cb017a2b23e49797e38936959afa807cb0b1d035b21c0c0ac40e96795b58400c.jpg"
 	],
 	"releaseDate": 20260219,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Racing",
+		"Sports",
+		"Simulation"
+	],
+	"intro": "From France to Japan, race to victory behind the wheel of iconic cars",
+	"description": "Having attracted millions of players for nearly 10 years, the Gear.Club series finally returns with Gear.Club Unlimited 3! For the first time in the series, you can now explore the asphalt roads of Japan as well as the French Mediterranean coast. Drive over 40 prestigious cars from the biggest automotive brands and customize every detail: paint, bodywork, rims, mechanical performance\u2026 Create a car that reflects your individuality and show off your style on a wide range of spectacular race tracks.\n\nHEAD TO JAPAN IN STORY MODE\n\nAfter exploring France and Italy, the series takes you to the Land of the Rising Sun. It's up to you to create and grow Gear.Club in Japan: Immerse yourself in the local car culture, challenge your rivals and extend the influence of your club on a new continent. Every win and every choice you make will leave its mark on your journey.\n\nNEW: DODGE TRAFFIC ON THE HIGHWAY\n\nAs well as intense races and thrilling Time Attacks, Gear.Club Unlimited 3 adds an innovative new mode on highways. Fight through traffic in France and Japan, and prove that you can master speed and handling at the same time. Anticipate car trajectories, change lanes at the right time, narrowly miss your opponents while overtaking, and take risks to cross the finish line first!\n\n40 ICONIC CARS\n\nAn incredible garage awaits with over 40 models from the biggest European and Japanese manufacturers. Experience the Italian spirit of Alfa Romeo and Pagani, the cutting-edge engineering of BMW, Bugatti and Porsche, not to mention legendary Japanese sports cars from Nissan, Subaru, Mazda and Honda.\n\nEach car has been recreated with extreme accuracy: cockpit, engine, bodywork\u2026 The incredible attention to detail is visually stunning. It's then up to you to customize your cars so you can dominate the track with a car that reflects your individuality.\n\nGet ready for the most intense and most immersive racing experience of the series: victory, style and adrenaline are in your hands.\n\nKEY FEATURES\n\n40 dream cars from top manufacturers\n\n50 tracks to dominate in France and Japan\n\nNEW: races on French and Japanese highways\n\nAn immersive Story mode based on Japanese car culture\n\nExtensive customization: mechanical and bodywork\n\nCustomize your garage",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "45.17 GiB"
 }

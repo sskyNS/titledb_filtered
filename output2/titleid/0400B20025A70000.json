@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107392/5b849c87f8f84b92797cf7d1d04b4d3f9604fe12d8a4040e128c33112878ba5f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e6a46cda6c814044bf3931eaa2e60e9a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5b849c87f8f84b92797cf7d1d04b4d3f9604fe12d8a4040e128c33112878ba5f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/21141a4a888b2fae9442c2029c99cf484125417c97fec3eb0f9830df136f6c64.jpg",
 	"publisher": "Aspyr",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9d6e9d4f231014e303157d5369082c4d24dfd2a2cfaba3110e73a435ef0fa41f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f0e5980372227fd3cc85699e18198d98cc9088ad5259a149592b4ff1a154d9a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/26f3f18acc9c96ffe175b5a7bfb9115a09a3990a2125198930688a8e9d475582.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e46401450a8aafc6d52ab7b2a490260d36c5e46da40b381c235c80b6d1012d5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e5de3048166357452b2815224e8f7091d629f3b229cc5a0de9f9f7654f947b3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/939e97b6505e35395f581ed6c6bde4b5d04fba9c2c79ca35dd1c8b6e4a3f16ba.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107392/9d6e9d4f231014e303157d5369082c4d24dfd2a2cfaba3110e73a435ef0fa41f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107392/f0e5980372227fd3cc85699e18198d98cc9088ad5259a149592b4ff1a154d9a1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107392/26f3f18acc9c96ffe175b5a7bfb9115a09a3990a2125198930688a8e9d475582.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107392/939e97b6505e35395f581ed6c6bde4b5d04fba9c2c79ca35dd1c8b6e4a3f16ba.jpg"
 	],
 	"releaseDate": 20260312,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Discover Lara Croft\u2019s Original Adventures, Lovingly Restored - Now with New Challenge Mode",
+	"description": "Play the Original Three Tomb Raider Adventures: For the first time ever, play the complete experience with all expansions and secret levels on modern platforms in this definitive collection. Now with more bonus content in the FREE Challenge Mode patch.\n\nIncluded Game Titles\nTomb Raider I + Unfinished Business\nTomb Raider II + Golden Mask\nTomb Raider III + The Lost Artifact\n\nNEW Challenge Mode: Replay levels with customized modifiers and complete achievements to unlock 10 New Outfits that enhance Lara\u2019s abilities.\n\nSolve Ancient Mysteries: Uncover treasures of the ancient world by solving puzzles and unraveling mysteries lost to the ravages of time.\n\nGlobe-trotting Adventure: Follow Lara Croft around the world and face off against deadly foes and dangerous myths.\n\nLovingly Restored: Experience the classics boasting upgraded graphics, with the option to switch to the original polygon look at any time.\n\nPhoto Mode: Capture Lara with any weapon and unlocked outfit in 21 poses, or look around the level for hidden items and secrets.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Mild Language",
+		"Mild Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "6.35 GiB"
 }

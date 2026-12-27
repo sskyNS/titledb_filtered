@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100722/7adb400c4b24c42a07447d034d4b1481d73ff6b25ac96a6c9a1727f21af11795.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3fb524e8cf3f4f9191417b8cdb49162c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7adb400c4b24c42a07447d034d4b1481d73ff6b25ac96a6c9a1727f21af11795.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/420dc8509fa9f763c8dfbf24183d7b8dc3c114dafbaa0e6b631b75f3750fd90c.jpg",
 	"publisher": "Aspyr",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b0d27a44fe2e7980ddd16fd816447d52d5f18648d73fcc428b507df3aebe9e30.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1bc3dbc66c67e3936c99f46e6af9f76119cad0563cb8ed78b360ffe172ea5678.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a736eca33c6c214fa0d7994999354c51d3bb0a1d166005a952de7a9f7e0daed3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/970eb704e6490d3411afec51e6a129306a25a06fbcab9cbe7752c9848dacffd7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a53085d94998df6a259776dd5e94e70fb627d32817276ce4b7ceb27adfe63b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/363f9300b107e5ed7dec5d360d049e4ee2834222d6fc1b1d49ea19e77f9c7d06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100722/b0d27a44fe2e7980ddd16fd816447d52d5f18648d73fcc428b507df3aebe9e30.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100722/1bc3dbc66c67e3936c99f46e6af9f76119cad0563cb8ed78b360ffe172ea5678.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100722/a736eca33c6c214fa0d7994999354c51d3bb0a1d166005a952de7a9f7e0daed3.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100722/363f9300b107e5ed7dec5d360d049e4ee2834222d6fc1b1d49ea19e77f9c7d06.jpg"
 	],
 	"releaseDate": 20260609,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "No turning back\u2026 Discover the secrets of Kitezh and survive the forces of Trinity on Lara\u2019s Siberian tomb raiding expedition!\n\nOur fierce explorer is back to encounter the unknown. Embark on Lara\u2019s most treacherous journey through Siberia to the lost city of Kitezh and unlock the mysteries of the past.\nAn Exhilarating Story \u2014 Outwit the insidious secret society, Trinity, and their paramilitary operatives as you race to uncover the Divine Source, said to harness the power of immortality, hidden deep in the Siberian wilderness.\nChallenging Puzzle Tombs \u2014 Follow in the footsteps of those before you\u2014the legendary Prophet, the ancient Remnant civilization, and Trinity\u2014to outwit environmental puzzles and ancient traps guarding the relics within.\nDynamic Combat \u2014 Prove you\u2019re worthy of the Croft legacy as you outmaneuver enemies using scavenged supplies and Lara\u2019s versatile arsenal. Engage in combat or utilize stealth to silently eliminate Trinity soldiers.\nSurvival Upgrades & Customization \u2014 Gather resources to craft essential gear and upgrade Lara\u2019s skills. Discover weapon parts and ancient texts that will help you create the specialized ammunition Lara needs to survive against the relentless forces of nature and of Trinity.\n\nThe expedition continues! All DLC and exclusive content are included in this complete edition:\nAll Season Pass Content & DLCs: Baba Yaga: The Temple of the Witch, Cold Darkness Awakened, Blood Ties, Lara's Nightmare, Endurance Mode, and Co-op Endurance\nAll Exclusives: 8 DLC Outfits and 7 DLC Weapons\nAll Extras: 35 Expansion Cards, Extreme Survivor Difficulty, 5 Classic Lara Skins, and TR III Reimagined \u201cAntarctica\u201d Outfit",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "17.61 GiB"
 }

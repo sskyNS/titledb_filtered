@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099951/1487864189d3815c25012067c91b1f9dd58ffa67ca87d09da986cb5ef59bbb8e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f44784994c7443108408212e6a9b13a9_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1487864189d3815c25012067c91b1f9dd58ffa67ca87d09da986cb5ef59bbb8e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5edf964a167b27c51fec988ec2480a93043d74c8beef1ccd096241a30fe4e9fb.jpg",
 	"publisher": "Nintendo",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/baf49bff9d9d32b70fee8c0b2c0d6b223bfd5884b875fd37d8de1b51a20242b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0b14cb5ceed312f84d2f954643850b7cffc5dff662a85dd1ab3736f6bd550efb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/56d1c0077eebcff36b10e6bba1cc729639620fd708eb16e933a8d44ec965527a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b2a7565cefb430babcdbcb2ee7694354c39183bfba737d417b0ce1c2cbe05114.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e7725c331eda249b975792d04174b9528cead380e4c1fced0d62fec048d018fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d3cdd8b4ad7b49ea8a5bfdd669c4b9b0fcec03bfe828be68bcb58290e6fdf82d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099951/baf49bff9d9d32b70fee8c0b2c0d6b223bfd5884b875fd37d8de1b51a20242b5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099951/0b14cb5ceed312f84d2f954643850b7cffc5dff662a85dd1ab3736f6bd550efb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099951/56d1c0077eebcff36b10e6bba1cc729639620fd708eb16e933a8d44ec965527a.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099951/d3cdd8b4ad7b49ea8a5bfdd669c4b9b0fcec03bfe828be68bcb58290e6fdf82d.jpg"
 	],
 	"releaseDate": 20250814,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Sports",
+		"Action"
+	],
+	"intro": "Shoot, drive, and do tricks with dual-mouse controls\u2014only on the Nintendo Switch\u2122 2 system",
+	"description": "Get ready to shoot hoops in a whole new way\u2014 this is the latest in 3-on-3 sports! Hold each Joy-Con\u2122 2 controller on a surface, like a mouse, and use them to move your wheels and speed across the court. Slide both controllers forward to move ahead, or just one controller to turn or pivot. Once you grab the ball and drive up the lane, shooting is as simple as raising your hand and flicking your wrist. Rack up even more points by using the half-pipe to launch yourself into the air for tricks and dunks!\n\nChoose between three different drivers, each with their own stats, to play your preferred role on the court. You can also compete in additional challenges to practice your skills or compete against other players and aim for a top spot on your park\u2019s leaderboard.\n\nWheel your way into 3-on-3 online action\n\nTeam up with\u2014or take on\u2014your friends in fast-paced 3-on-3 matches, or in minigames like Rebound Scramble and Circuit Sprint, and show your dual-mouse control skills! Challenge other players online*, get a group of friends together over GameChat**, or play alone against computer-controlled opponents to hone your moves. Pulling off those half-pipe tricks is sure to impress your friends!\n\nAdjust your driver\u2019s look with armor, frames, tires, and helmets\n\nComplete challenges throughout the park to unlock customizable helmets. Match them up with your choice of armor, frame, and tires to customize your driver\u2019s appearance to your liking.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "1.90 GiB"
 }

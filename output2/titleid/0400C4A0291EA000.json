@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131016/84fd3cf7b74aad7b3d806477a05d7325629cc152777264882840c9996af1488a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c7f5c88e05e1495c8ebb118976bb6837_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/84fd3cf7b74aad7b3d806477a05d7325629cc152777264882840c9996af1488a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/60c8be568e3a5c6e62580c1efcde6d302df04d2dbd15004500a356dfad23df2b.jpg",
 	"publisher": "Team17",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c11abad9fb487e67f9844ef7387359e3824e4844bc11184967c3c651c7f4b276.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0086afe0192d0afe371210af01214d3eabede61f5096a328da6d0bb3b4c58f7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1c95f87f1c8386b4461c6b19ace3b57b6b0c13f68fa900e63c5bc0d6556a0b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a34192c1ff7b57da39421b214c7b821052c4778acbc277fe0606d27c51489aef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/649837e72f2954a2c9aaee1df2dcfa9f0227776e096e4229c22fb4f41280b789.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/38c7966d19bab4123f22316eace6eeb23a2de0f08c0d6f9962e90a9bb82939ac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131016/c11abad9fb487e67f9844ef7387359e3824e4844bc11184967c3c651c7f4b276.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131016/e0086afe0192d0afe371210af01214d3eabede61f5096a328da6d0bb3b4c58f7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131016/f1c95f87f1c8386b4461c6b19ace3b57b6b0c13f68fa900e63c5bc0d6556a0b5.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131016/38c7966d19bab4123f22316eace6eeb23a2de0f08c0d6f9962e90a9bb82939ac.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Puzzle",
+		"Shooter"
+	],
+	"intro": "Silver Pines. The kind of moment that lasts forever.",
+	"description": "Find Eddie Velvet.\n\nPrivate investigator Red Walker finds himself in Silver Pines, a place half-abandoned, half-forgotten, in the middle of nowhere on a job to track down Eddie Velvet. A musician who has vanished. As the case begins to reveal a dark past, Walker soon slips into a strange and nightmarish descent beyond his control.\n\nThe Kind of Moment that Lasts Forever\nEmbark on a journey filled with dread and atmosphere. Haunted by shadows of the past, Silver Pines is waiting to reveal its dark secrets.\n\nSurvival Horror Gameplay\nA love letter to classic survival horror. Fight or avoid the horrors of the town as you scavenge for resources and solutions to the puzzles blocking your way.\n\nMetroidvania Navigation\nFilled with locked doors and hidden paths, every turn holds an uncovered clue, a resource, or something waiting in the dark. With better tools and weapons more and more of the town becomes accessible.\n\nVisceral and grounded action\nThe horrors of the town include a large variety of challenging monsters and hulking bosses that keeps every encounter tense and dangerous.\n\nManage your resources\nInventory space is limited. Search everywhere for items because every bullet, bottle of medicine and upgrade matters.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"ru",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "5.55 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000134923/82f5d7ab19423bc80263884b6f8e1ec0a10eaae9163591c37ab4608dc2339875.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/636e7ab9e93a48a2aee38162af8f20fb_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/82f5d7ab19423bc80263884b6f8e1ec0a10eaae9163591c37ab4608dc2339875.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b7d075a7831fd493391ad6e510522980fe0cea54e6de3b111c208a737d59feef.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/009b3742c5dedd9d8d5e6d91630ce27f9e4d3df898378da29efbca3099bcddfa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9cc9c739b0d86a84cb8550aa46df67d5d7ad109289ae95258a7ac6d754e15d86.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8f70a998302afe03732ad6a6fa18509ba0548b3b9fbc8c34fe0081cd2d2a7eef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0502c6bd4328007bdad5e3b292715a7f3fd23c8ae4d87aa3ccf525208819eda3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8147eb2121f7cbe3afd4f466523ca0fb4c3e5cdc879df791b71db675f6cb92da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/281c080eb323f2e396956285bf349def26a45d09c917c8fd438fdd896974d358.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134923/009b3742c5dedd9d8d5e6d91630ce27f9e4d3df898378da29efbca3099bcddfa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134923/9cc9c739b0d86a84cb8550aa46df67d5d7ad109289ae95258a7ac6d754e15d86.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134923/8f70a998302afe03732ad6a6fa18509ba0548b3b9fbc8c34fe0081cd2d2a7eef.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134923/281c080eb323f2e396956285bf349def26a45d09c917c8fd438fdd896974d358.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "Enemy bullets and missiles pour down like Heavy rain! Will you survive?",
+	"description": "\"XX MISSION\" is a shooting game released by UPL in 1986.\nWhile switching between air and ground attacks, take out the approaching large and small craft and large fleets.\nPowering up allows you to use different powerful air attacks and wider ranged ground attacks depending on the ship's form.\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n* This title includes only the Japanese version of the game.\nThe options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "138 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137365/954347fc1cdc4eacb8a34cee70758a12da439cb596731a222f4f44999b280229.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137365/c44df3029caa8e603afec73b49459b3edd2c7b28b8aea2feb6bc70b4107546c6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/954347fc1cdc4eacb8a34cee70758a12da439cb596731a222f4f44999b280229.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ceec18c5159056b9b22113e09aab4164098d3fc6e9fb76ae5fec5f4c0ccf047d.jpg",
 	"publisher": "REDDEER.GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/288bbcb12a848ba185f1ca6b8f31f0bf0cbed4a9d5045ba8dff0d337aa3da72c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1a5d1f4f78f31ecfb16d89faecf0ade838cf2c05e8306b178c2768b7d2a7838e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6c3ad6ce1f95ca10337d268bd7ff7f68711cbc27e2c59c8629efb92b09e587fd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2e47938e6fccdf0aaa005b5993d559793852a04b1df9a195f7101bf79d941853.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8dfab2657fb70ee288a3a3537946acb6f8b9cfe60600c5f03363b98400adc9ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9798eab765936cd57ac1674f12562b3f9be703f81a9bd249ed761604f46c31ac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137365/288bbcb12a848ba185f1ca6b8f31f0bf0cbed4a9d5045ba8dff0d337aa3da72c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137365/1a5d1f4f78f31ecfb16d89faecf0ade838cf2c05e8306b178c2768b7d2a7838e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137365/6c3ad6ce1f95ca10337d268bd7ff7f68711cbc27e2c59c8629efb92b09e587fd.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137365/9798eab765936cd57ac1674f12562b3f9be703f81a9bd249ed761604f46c31ac.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Simulation"
+	],
+	"intro": "A cozy jigsaw puzzle game set in the world of Freaky Trip - piece together colorful, hand-drawn scenes starring Salcy and Cockapoo.",
+	"description": "Salcy and Cockapoo are trading their chaotic rescue mission for a much calmer pastime. Grab a puzzle box, pick a themed pack, and start snapping pieces into place.\n\nChoose from a growing lineup of themed puzzle packs - Pool, Fall, Winter, Camp, Garden, Space and more - each filled with hand-drawn scenes pulled straight from the Freaky Trip world, from building snowmen in the snow to floating around on pool rings under the palm trees. Pick your difficulty - Easy, Medium, or Hard - and enjoy the same oddball humor and cartoon charm fans know from the original game, now in a slower, cozier format. Completed puzzles are rated with stars, so you can track your progress pack by pack.\n\nFeatures:\n- Relaxing jigsaw puzzles starring Salcy and Cockapoo from the Freaky Trip universe\n- Multiple themed puzzle packs (Pool, Fall, Winter, Camp, Garden, Space, and more)\n- Three difficulty levels (Easy, Medium, Hard) for casual and dedicated puzzlers\n- Star-rated completion tracking for every puzzle\n- Charming, colorful art style true to the Freaky Trip world",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"it",
+		"pl",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "880 MiB"
 }

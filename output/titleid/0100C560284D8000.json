@@ -1,21 +1,43 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000125681/e2d9808859d3a90d2b822056d44c5f64fdf0be535c35cb94c04c39cf8faf57f7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/deb350eba4444aaca777341663189692_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e2d9808859d3a90d2b822056d44c5f64fdf0be535c35cb94c04c39cf8faf57f7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/80e79acc04458b1323ad685b19e6f21f3819538ef8271a174dba96ac16db7082.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/052bde244d39b7fa5f8ce8b94dbad09a2bca953c471c2303ae8b04387934b3b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/10e063dab8b468391ae02392738deed25a968c48f5055d937c902a9b378caa48.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dc1540c1159f1751355f6286e370d5d5f41727dde879bddce64df08b8ee81969.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d92a4732f7f07c12f14c096220a252b6d1f9206685eb8ac6ca505ddd8283e811.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125681/052bde244d39b7fa5f8ce8b94dbad09a2bca953c471c2303ae8b04387934b3b6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125681/10e063dab8b468391ae02392738deed25a968c48f5055d937c902a9b378caa48.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125681/dc1540c1159f1751355f6286e370d5d5f41727dde879bddce64df08b8ee81969.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125681/d92a4732f7f07c12f14c096220a252b6d1f9206685eb8ac6ca505ddd8283e811.jpg"
 	],
 	"releaseDate": 20261226,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Platformer",
+		"Training"
+	],
+	"intro": "Jump, dodge, survive! How far can you go?",
+	"description": "The Ultimate Prehistoric Escape!\n\nMeet the bravest piggy in history!\nIn Jurassic Pork, you take control of an adorable little pig on a daring escape from a wild dinosaur park.\nHungry dinos, sneaky snakes, and tricky obstacles are everywhere\u2014your only way out is to run!\n\nThe rules are super simple: sprint ahead, leap across rocks, and dodge dangers.\nEvery yard is a fresh challenge and a test of your reflexes.\n\nKey Features:\n\n* Kid-Friendly Controls: Easy to pick up and play\u2014jump right into the fun with zero learning curve.\n\n* Vibrant & Silly World: Colorful cartoon visuals with a lovable hero outsmarting mighty dinosaurs.\n\n* Chasing High Scores: Classic, addictive endless-runner gameplay where every run pushes for a new personal best.\n\nGet your hooves moving! Outsmart the dinosaurs and see how far you can run!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "118 MiB"
 }

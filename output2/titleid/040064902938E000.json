@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000137909/94a98d3d2b697f3001f472ceacd7839e1cbf9dea635f912dbb43740943af7e77.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000137909/447ca682818f9295c70df73694cf812e041f7e03ad8837355d768511ab1fccdf",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/94a98d3d2b697f3001f472ceacd7839e1cbf9dea635f912dbb43740943af7e77.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/32085bc7e069de9f055bd55bd4207f0a0b790ca7a937787efda03e55db82c910.jpg",
 	"publisher": "City Connection",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6b39c4f873890c31b075cd31faa9b28edb61981853c51dc8976227bcfbf4defc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8368bc944a3070409fe562699ee643e79ba9c9883778b622b77d051e2d9c833d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d2b3b1d7721f1da9aab887a7e712b5ffb3caaead1dc8be70f62c8205ffe18103.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8357ba6750856f4307544c930f454acf17c02094eb9aeb38b13379c7d4b8f4c4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/16fdfb3c21e76b220e9b0664f9dd97113a5257844a1b2d54bf2b5564763e5b5c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd6ba76d9b759d205d52d1cd719d38c357b958badea6c6a7c62fab0aa27d9574.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000137909/6b39c4f873890c31b075cd31faa9b28edb61981853c51dc8976227bcfbf4defc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000137909/8368bc944a3070409fe562699ee643e79ba9c9883778b622b77d051e2d9c833d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000137909/d2b3b1d7721f1da9aab887a7e712b5ffb3caaead1dc8be70f62c8205ffe18103.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000137909/bd6ba76d9b759d205d52d1cd719d38c357b958badea6c6a7c62fab0aa27d9574.jpg"
 	],
 	"releaseDate": 20261209,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Ultra-Wild Baseball Action Makes a Comeback!\nMy swing\u2019s on fire, baby!",
+	"description": "Enemies, allies, and even the stage\u2014it's ALL baseball?!\nIrem's legendary 90s arcade beat 'em up is back and powered up!\n\nPitch, Swing, Run! Knock 'em Out with Baseball Combat!\nThe righteous \"League-Man\" step up to retrieve the stolen Golden Baseball Statue from the Baseball Hall of Fame!\nChain together exhilarating combos with rapid button mashes, execute wild throw moves after grabbing opponents, and wipe out incoming enemies with flashy special moves triggered by a single button!\n\"Pink,\" who was only a support character in the original, makes a long-awaited debut as a playable character. Experience newly reborn action in brilliant Full HD!\n\nUp to 4-Player Co-op! Packed with Modes & New Minigames\nThe main game mode supports cooperative play for up to 4 players.\nIn addition to the game mode based on the original release, check out the high-difficulty arranged mode featuring altered enemy spawns, new placements, and brand-new stages!\nFurthermore, the Minigame Mode includes new events! Compete for high scores in the Home Run Derby or chaotic car races!\n\nNew Arranged BGM Included! Customize Your Soundtrack!\nFeatures brand-new arranged BGM by composer Yousuke Yasui. Toggle between the original soundtrack and the new arrangements to play with your favorite tunes!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "616 MiB"
 }

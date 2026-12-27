@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128350/b601bd97eeaaf5c04ae5122fbd082bdd173586863e1d71f8628c2e36dc65b333.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128350/136d3b304d5514b3ee8afb782702a011b9acbdc86c7fcc47c2a9f0a486433de0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b601bd97eeaaf5c04ae5122fbd082bdd173586863e1d71f8628c2e36dc65b333.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8e1554d581b17a54d773a8aaa8e7300a179af575e95767dff048606f054487a5.jpg",
 	"publisher": "Fireshine Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3a944a73f6ccb7713b9d009d6298b3fbef84aad25f48fed2d21886fa7e67a297.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/292a2bd114df65d42d9285185d79a1fbd014007681e6c2e7faa9187c47d5544f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/102611995831b5f3b39e71436c94c32c38d96d648deca351f35538e732296819.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbe468f868bc7f8d09e021bf3963eb795a109c129910361f5ed25f0ea4dc45ee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/95252aa67fd334f47b520da14485ed906a1e1ca87716126401cf9d7d55f32bdb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c09d5129b802df651d5f0fc4ab871d3d7a8a47f628fb1cf2299f9109e920ed7e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128350/3a944a73f6ccb7713b9d009d6298b3fbef84aad25f48fed2d21886fa7e67a297.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128350/292a2bd114df65d42d9285185d79a1fbd014007681e6c2e7faa9187c47d5544f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128350/102611995831b5f3b39e71436c94c32c38d96d648deca351f35538e732296819.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128350/c09d5129b802df651d5f0fc4ab871d3d7a8a47f628fb1cf2299f9109e920ed7e.jpg"
 	],
 	"releaseDate": 20260813,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Platformer",
+		"RPG"
+	],
+	"intro": "Shatter the shackles of time as you jump, swing, and slash through this journey.",
+	"description": "Shatter the shackles of time as you jump, swing, and slash through a fantastic world in this love letter to classic 3D action platformers. Zirian, accompanied by his mechanical Cuckoo, must save his sister from a mysterious Clock Tower that has plunged the land into eternal night.\n\nMaster a seamless blend of dynamic platforming and fast-paced combat. Jump, dash, grapple, and glide your way through thrilling challenges that rekindle the magic of classic action platformer favorites.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "6.90 GiB"
 }

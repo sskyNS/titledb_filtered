@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115217/6e05a2556e561b0da918bc100a4800d826a07f48c299664a9d8be16bd9d010aa.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7a6a80b552624ae5adba61f62567c364_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6e05a2556e561b0da918bc100a4800d826a07f48c299664a9d8be16bd9d010aa.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0891379b08db517cecaf705653e7d1182e30fcd722dbee97aea319c42b614c46.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a43e697538485c4655c24bb61ced8ea9cb78531c3e07ba953118578f7d0e701e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4f9a05952e59b1c468721f662a729568f6e6ec37179f4452836d246a7f2c5cd4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6b61826f9fdd17677d377f98f3d210fddc3f938b8bec8f31b945271103eca4d9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4464e3988b3007ae289f7208c9076729647ef3cbe576e07749213183816aad30.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/537ef15df5259d040c879edf125a293a3776a0c4f8e280683e4b025e1d790b25.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4a629e2cbfcc8a8564be1bddb9fc7430dedd92affe619e04a258f80636d89296.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115217/a43e697538485c4655c24bb61ced8ea9cb78531c3e07ba953118578f7d0e701e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115217/4f9a05952e59b1c468721f662a729568f6e6ec37179f4452836d246a7f2c5cd4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115217/6b61826f9fdd17677d377f98f3d210fddc3f938b8bec8f31b945271103eca4d9.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115217/4a629e2cbfcc8a8564be1bddb9fc7430dedd92affe619e04a258f80636d89296.jpg"
 	],
 	"releaseDate": 20260219,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Brave canoeist, challenge the unknown rapids!",
+	"description": "\"ADVENTURE CANOE\" is an action game released by TAITO in 1982.\nYour goal is to paddle your canoe down the river and venture deep into the uncharted backcountry. Watch out for driftwood floating downstream and the fierce river currents.\nRumor has it that terrifying crocodiles and outlaws inhabit these waters... Reach the finish line safely and prove your courage!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "81 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110266/9b62ffb9caf7ce724d898dde866cbd37f4f5af47c449bcc3866fd4351dd949db.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/abbeedf076f447b7b005e1c6a8a17c95_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1a510772fd08091b134e53ca93703ae1a69153db8024361b72bbcf91d5579bc4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a58b77523b23adeb81cf942b74961f568db70f8f86c4431ba19ac4472d189198.jpg",
 	"publisher": "Digital Extremes",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4124b792c2357da129af82584dd2e0be5187a844a80684d3d4348c0373db1972.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9d29c3d3b231db4394e086d95a5cad2b2fc79e04e10a22908869be546c64a4f5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/64e6f1943f7ccd1c31ea41bdce7e5c4c8c9e356b67fa0b013424faf7008d18e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0dec0f4162d42db3eba3dd6ba096e67139f9b672dc5632ad5079e448c90d7bc9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3bfff04cc0bfc467511efd6ff556f6695e5e31fa3ee07f2fb13360ec164ea361.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/144469b93cdda4368f0b2761d419fbf8ad1095ff2b78ae16dce8810958100ec7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110266/4124b792c2357da129af82584dd2e0be5187a844a80684d3d4348c0373db1972.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110266/9d29c3d3b231db4394e086d95a5cad2b2fc79e04e10a22908869be546c64a4f5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110266/64e6f1943f7ccd1c31ea41bdce7e5c4c8c9e356b67fa0b013424faf7008d18e7.jpg",
@@ -11,13 +17,38 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110266/144469b93cdda4368f0b2761d419fbf8ad1095ff2b78ae16dce8810958100ec7.jpg"
 	],
 	"releaseDate": 20260325,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter",
+		"RPG",
+		"Multiplayer"
+	],
+	"intro": null,
+	"description": "NINTENDO SWITCH\u2122 2 ENHANCEMENTS\n\nExperience stylish, explosive combat at high resolutions and framerates with this all-new version of Warframe that takes full advantage of the Nintendo Switch\u2122 2!\n\nCHOOSE YOUR WARFRAME\n\nWith more than 60 Warframes, each fully customizable with their own unique abilities, you can create the perfect fit just for you.\n\nASSEMBLE YOUR ARSENAL\n\nKatanas. Crossbows. Flamethrowers, and more\u2026 Expand your Arsenal with more than 600 diverse Weapons, then modify each one to your playstyle.\n\nEXPERIENCE FAST-PACED COMBAT\n\nSlice and dice through hordes of enemies, go in guns blazing, or sneak your way in \u2014 the choice is yours.\n\nEXPLORE OPEN WORLDS\n\nExplore, discover, fight, and fly in massive open landscapes within Warframe.\n\nFLUID PARKOUR MOVEMENT\n\nSeamlessly leap, slide and glide through capital ships and underground compounds with a robust movement system.\n\nA SOLAR SYSTEM IN RUIN\n\nIn the world of Warframe, grotesque clones and corporate villains dominate the solar system. Fight back against greed and corruption as you explore and defend more than 18 unique worlds.\n\nSQUAD UP\n\nYou don\u2019t have to work alone. Invite up to three friends or fight alongside the millions of other players in our Tenno community.\n\nPLAY TODAY FOR FREE\n\nWarframe is entirely free-to-play. With no barrier to entry, there\u2019s nothing to stop you and your friends from joining our world. Welcome to the Origin System, Tenno.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Language",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "44.81 GiB"
 }

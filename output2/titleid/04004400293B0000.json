@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131728/c5c040a00d08c83bfcc22b9771d120e8901e03fb151cedea245f33c4fde47e82.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3bd98d068dad4b319abe76ebce38cea4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c5c040a00d08c83bfcc22b9771d120e8901e03fb151cedea245f33c4fde47e82.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8088738fd10b764737c65bdc8bf68caa3e9e2a4fdf7cf7e2c410db788988630d.jpg",
 	"publisher": "Waku Waku Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a2c8f7971331d900358661d1c26b7376baa5f5fbafa0fd9bd7b3e7f6506184b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a379f0987b69390bb145cf7e248cd2f4c52faaa1a5b4d4f6657c731bdd0b3cd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e49251f2c86b4601722de9988a16b10d24660371fc170dfb74bf5c2d87ed169d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dfbcc81600bca9583aee2cc11eda3b9e58b65a971eeb76dc21b8aa5d351ac86e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0ceef23d8ad95d6c080ad1f4b83dd6eaa2b535dd0946da6d4ba5779a222e199e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f729c963a639fae044c7ccf1aa9d19aa60b76b16b6cf46ce5f82b5bd14c84688.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131728/a2c8f7971331d900358661d1c26b7376baa5f5fbafa0fd9bd7b3e7f6506184b1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131728/5a379f0987b69390bb145cf7e248cd2f4c52faaa1a5b4d4f6657c731bdd0b3cd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131728/e49251f2c86b4601722de9988a16b10d24660371fc170dfb74bf5c2d87ed169d.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131728/f729c963a639fae044c7ccf1aa9d19aa60b76b16b6cf46ce5f82b5bd14c84688.jpg"
 	],
 	"releaseDate": 20260924,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Together, you\u2019ll unravel the secrets of this surreal space in this adventure game. Which door will you choose\u2014and where will it lead?",
+	"description": "Sp(L/R)ite is an adventure game where you must escape a series of mysterious floating rooms in another dimension.\n\nUncover the secrets hidden within each room as you collaborate with an unnervingly energetic goddess and a neighbor you can only speak to through the wall.\n\nWhat lies beyond the final door? That\u2019s for you to decide.\n\nSp(L/R)ite unfolds within a locked, crumbling house\u2014an isolated, otherworldly space born from an unforeseen tangling of the \u201cthreads of fate\u201d spun by Akrida.\n\nTo move from one room to the next, you\u2019ll need to gather scattered items and piece together a mysterious picture\u2014the key to your escape\u2014guided by clues from Jean and Akrida.\n\nWith each image you complete, Jean\u2019s and your lost memories begin to surface, slowly revealing your intertwined pasts and drawing you closer to the story\u2019s end.\n\nWhat future lies ahead for you two? That depends on the choices you make.\n\n\u25a0About the Nintendo Switch\u2122 2 Version\nThe Nintendo Switch 2 version features the following enhancements over the Nintendo Switch\u2122 version:\n\n\u30fbImproved resolution and frame rate\n\u30fbMouse control support when using Joy-Con\u2122 2",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "4.71 GiB"
 }

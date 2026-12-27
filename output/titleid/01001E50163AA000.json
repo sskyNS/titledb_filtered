@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000045849/73f165e0f7ea2d50b384ef376f73ae870a4e6089a7cb77d25a914fa5f61909a0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b58e0722627d4f999562785d0b5e378b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/73f165e0f7ea2d50b384ef376f73ae870a4e6089a7cb77d25a914fa5f61909a0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/eb5fe79eb8e9249bdb4d4fb9beff4737e48ab2615ef33fe4217c031c6de5b5d1.jpg",
 	"publisher": "eastasiasoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f0faee4c1d6b37ed147fcc3f63008a63b70a909490f69ba19a8d0c331637cb54.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d26b84bd79cb110bfefcd4bd5a83d3b0c481edb6c0cb6178635974780c04aad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7bb21c0da8a191327a3647625138751814f0f1a8d56facc19033b442548fe22e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/43cffbe17445607ba6668049fc42659a2424aa36684af0eb9a5f657a545009d9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/84df81eda99044625cf3b0da7439852c118a8f3007292fd238be0fb755ece354.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b9ba7505583b81d990a193d11151375320a179336291eca694d147b45812215.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000045849/f0faee4c1d6b37ed147fcc3f63008a63b70a909490f69ba19a8d0c331637cb54.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000045849/7d26b84bd79cb110bfefcd4bd5a83d3b0c481edb6c0cb6178635974780c04aad.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000045849/7bb21c0da8a191327a3647625138751814f0f1a8d56facc19033b442548fe22e.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000045849/4b9ba7505583b81d990a193d11151375320a179336291eca694d147b45812215.jpg"
 	],
 	"releaseDate": 20261028,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Fighting",
+		"Arcade",
+		"Action"
+	],
+	"intro": "Brawl through the city in hard-hitting pixel art style inspired by arcade classics!",
+	"description": "As a brutal battle for control of Fallen City\u2019s criminal underworld rages, four strangers join forces to survive and reclaim the streets! With a ferocious wolf at their sides, these unlikely allies will face impossible odds. Along the way, motivations and past lives will collide, further testing their loyalty as well as their fighting skills. Only by binding together can they reach the final showdown that will decide who lives and who falls.\n\nInspired by arcade beat \u2019em ups of the late \u201980s and early \u201990s, Fallen City Brawl is a story of ambition and revenge told through intense side-scrolling pixel art action. Huge sprites and animated backgrounds breathe life into the dying city streets, while fighting mechanics offer uncommon depth with destructive combos, counters, air-throws, grappling, parries, special moves and \u201cRIOT\u201d supers! Animated cutscenes and a powerful soundtrack by famed composer Daniel Lindholm set the tone for urban mayhem, playable solo or with friends in local co-op!\n\nFeatures:\n\n\u2022 Fight through 7 stages of arcade-inspired action!\n\u2022 Choose between 4 playable characters.\n\u2022 Execute combos and specials with deep hand-to-hand combat mechanics.\n\u2022 Pick up weapons like pipes, bats, knives, firearms, oil drums, chainsaws and more!\n\u2022 Clear the screen with special attacks by upgradeable mercenary backup.\n\u2022 Battle it out solo or with friends in local co-op.\n\u2022 Command a wolf companion or unleash him and watch the carnage!\n\u2022 Get in the mood for mayhem with a soundtrack by Daniel Lindholm.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "225 MiB"
 }

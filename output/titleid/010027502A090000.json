@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136579/25f4cb44f0666edeb1b6fb10d61d4af1a13d659d9272033843783bafab9d2e2d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136579/a18e9449b171a0730318467e851f302a2eb6cdaa82c3758f3ceecb9a7bb78cf0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/25f4cb44f0666edeb1b6fb10d61d4af1a13d659d9272033843783bafab9d2e2d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bb88756c62bad7496e844cc3a646f3d4a9025cf5265bcd2458adf0b037a6bbab.jpg",
 	"publisher": "SUNSOFT",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7a6dfd0a60ad111a16e422a1d61461f57821b48835611fd9323e058bfdc13601.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0223c6f43283548962040a61dfc80c6d231552cd8adba149ca783fb4e02873ae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/062a0dfe8defb3f1997cbda7b0be0676da677fe3a44985f3a42d86f5610c703d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b00e1afc790473e473dac273f24098a30de682ac6c5f0acc9fde5f1e1af1ffb2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c1c94ba6bc46ea90d8b7833268912016389982537d974427c67268e760b705f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/683b16e08fdb77f34b0f37c52fa9904a371366d29e9ff35f5967f657f4304dc6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136579/7a6dfd0a60ad111a16e422a1d61461f57821b48835611fd9323e058bfdc13601.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136579/0223c6f43283548962040a61dfc80c6d231552cd8adba149ca783fb4e02873ae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136579/062a0dfe8defb3f1997cbda7b0be0676da677fe3a44985f3a42d86f5610c703d.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136579/683b16e08fdb77f34b0f37c52fa9904a371366d29e9ff35f5967f657f4304dc6.jpg"
 	],
 	"releaseDate": 20261216,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "The original \"kusoge\"(bad game) is back! Unravel the mysteries!",
+	"description": "The second installment of Sunsoft's Retro Game Selection series is here!\nThis collection brings together some of Sunsoft\u2019s most memorable retro titles from the 1980s, from major hits to hidden gems known only to dedicated fans.\n\nUse the newly added save and rewind features to finally beat that game you could never quite beat back then.\nThe collection also includes a Gallery Mode featuring a selection of rare material from the original games, including concept artwork, promotional flyers, and more. Much of which you won't find anywhere else!\n\n\u3010Included Titles\u3011\nSuper Arabian\nSunsoft\u2019s first home console game, released in 1985. In this action game, the hero sets out on a journey to rescue a kidnapped princess.\nDefeat enemies as you make your way through the game and collect all the Magic Jars. Take out multiple enemies at once to transform into the invincible Super Arabian!\n\nIkki\nThe quirky action game that became beloved as a \u201cso-bad-it\u2019s-good\u201d classic, featuring multiplayer for up to two players at the same time. Gonbe, a young farmer, can no longer endure the heavy taxes imposed on his village and finally rises up in rebellion. Collect all the gold coins and rice balls and capture the local magistrate! Ikki is forever!\n\nThe Mystery of Atlantis\nOne day, the mysterious island of Atlantis suddenly rises from the sea. The protagonist sets off for Atlantis Island in search of his missing master.\nA high-difficulty action game featuring a whopping 100 stages. If you couldn\u2019t beat it back then, use the save and rewind features and, this time, finally uncover the mystery of Atlantis!\n\nMaharaja\nAn adventure RPG hidden gem from Sunsoft, released in 1989. One day, while traveling in India, you discover a mysterious wooden box that the king Maharaja has been searching for. This discovery draws you into a battle that will ultimately determine the fate of the world...",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Crude Humor",
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "317 MiB"
 }

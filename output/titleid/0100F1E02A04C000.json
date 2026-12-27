@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136446/6567a3b3c2e662d777b6c4e3b45687c502da7794cf7b7cb03efc9ca5019fc0cb.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136446/f8e6ca0bf3b4ffffb54f746a0c888327631f55180373a437a2fc5991a3983995",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6567a3b3c2e662d777b6c4e3b45687c502da7794cf7b7cb03efc9ca5019fc0cb.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/385e2db27b82999f3099dd5003ca9e436da08c9bebd14c96bb1a1d88ac933dc0.jpg",
 	"publisher": "REDDEER.GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9f462ddea04a6559d9508eb295d18f51d514e5e939243d7fd606a964fb8bad47.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/40c1e92faed4c10ea6868b86db02d4518496c96d1cc4ed2b93a5d1189ac361aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/62153125c7f9a998a79382152dbd4ea7dd3e51ab95016ac10fbcc9cf1ac8a4cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5e3f15aca6e7d0bbf888872b708e8f9969a5454a5382f1e8eed70c541b71546d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a16ddfc2f9c68ac0bd48484bb1b9b590819e3e4e6e3ba661ff7bf85d109c8f16.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0f18cf61e37eed8d9b31c7f2c2f0c53aeac26918e7423da345387e47d54ec93.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136446/9f462ddea04a6559d9508eb295d18f51d514e5e939243d7fd606a964fb8bad47.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136446/40c1e92faed4c10ea6868b86db02d4518496c96d1cc4ed2b93a5d1189ac361aa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136446/62153125c7f9a998a79382152dbd4ea7dd3e51ab95016ac10fbcc9cf1ac8a4cf.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136446/d0f18cf61e37eed8d9b31c7f2c2f0c53aeac26918e7423da345387e47d54ec93.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Simulation",
+		"Arcade",
+		"Party",
+		"Action"
+	],
+	"intro": "Swap the espresso machine for a cocktail shaker and beat the rush!",
+	"description": "He was a great barista. Then, by pure chance, he ended up behind a cocktail bar - and nobody here wants a flat white. Turn a coffee pro into a real bartender before the orders pile up!\n\nOrders come in fast and they don't wait. Grab the right bottles, mix the right ingredients and get every drink out on time. Plan your moves and find your rhythm behind the counter. Speed wins - but only if the drink is right.\n\nWork your way through different bars, each with its own layout, menu and challenges. Happy customers mean great feedback - and great feedback means moustaches.\n\nCall in a friend and work the shift together in 2-player local co-op. Split the tasks and try not to crash into each other when the rush hits!\n\n\nKEY FEATURES:\n- Fast-paced bartending against the clock\n- A variety of cocktails and recipes to master\n- Different bars, each with new challenges\n- Plan your own tactics behind the counter\n- Moustache ratings for speed and quality\n- 2-player local co-op\n- Stylized, colorful 3D look",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"pl",
+		"ko",
+		"zh-Hans"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Sexual Themes",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "1.73 GiB"
 }

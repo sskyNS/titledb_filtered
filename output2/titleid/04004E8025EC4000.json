@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111577/783247637f11956b97ef7fb07206bd7e3ab62286289256bab0330994c24985de.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/171b8be52941496f8fd5b6ea0d43b3ea_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/783247637f11956b97ef7fb07206bd7e3ab62286289256bab0330994c24985de.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9dee186cde85815d2e3ad5d64127826a46a20ad094c96fa5168c7135a9800416.jpg",
 	"publisher": "Jagex",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bf0b1131c6393fca96ed4ad0a60eaa5c6d7acf650bb039f8b6503c4a2f0641b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/174336b6360cf3b5be4daa7d893627c8f8e14c8447a85ea710cc332ff87e6a3f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e75c8d835e79f3bbc4b2769206f8b009b2bf6f0513f0689a1b7920c84c9183d8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abaf713eeff8483dbdfa4365f4c9cc2ac10a5ec4fbfacfd3b2166e62b706af3c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/24eb1e6671bbc5951a3605d1dd55fede1ce2b1e3aed074d40c71abfc00736f7d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d07248d9bfba5990ccd4b3f9af312fd3fbf4a34613d299546cd61c68273191e1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111577/bf0b1131c6393fca96ed4ad0a60eaa5c6d7acf650bb039f8b6503c4a2f0641b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111577/174336b6360cf3b5be4daa7d893627c8f8e14c8447a85ea710cc332ff87e6a3f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111577/e75c8d835e79f3bbc4b2769206f8b009b2bf6f0513f0689a1b7920c84c9183d8.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111577/d07248d9bfba5990ccd4b3f9af312fd3fbf4a34613d299546cd61c68273191e1.jpg"
 	],
 	"releaseDate": 20260915,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Action",
+		"RPG",
+		"Multiplayer"
+	],
+	"intro": "Gather, build, skill and craft in this co-operative RuneScape survival adventure.",
+	"description": "On RuneScape's forgotten continent of Ashenfall, dragons have awoken. Gather, build, skill and craft in this co-operative survival adventure. Only by mastering survival and uncovering ancient secrets can you hope to face the ferocious Dragon Queen.\n\nRUNESCAPE AT ITS CORE!\n\nEmbark on quests, level your skills and explore a beautiful hand-crafted world.\n\nThis all-new adventure blends high-fantasy and iconic RuneScape lore on a brand new continent. RPG systems reward you with unique abilities and spells as you progress through each skill. Battle legendary RuneScape creatures like Zogres, challenge Black Knights and the entirely new and fearsome Garou, all set to a sweeping soundtrack of reorchestrated RuneScape classics and hours of brand new music.\n\nGRIND SKILLS, SLAY DRAGONS\n\nLocate them, throw down the gauntlet and carve your path to the Dragon Queen herself.\n\nYour progress will be under constant threat from the looming shadow of the Dragons, as you arm yourself and prepare to rise to face them. Follow the trail of destruction and uncover the mysteries of the continent to learn not just how to confront the dragons, but how to overcome them. Prepare potions, craft gear and push yourself to do battle with the most powerful force on the continent.\n\nThe smart money's on the dragon. But we do love an underdog!\n\nSURVIVAL THROUGH SORCERY\n\nSummon a spectral axe to fell trees in an instant! Blink away from danger in a cloud of magic. Turn bones into... peaches?\n\nThe Anima-rich landscape of Ashenfall offers you a power unlike any other. Conjure a tornado of fish from a lake! Explode ore veins with a snap of your fingers! Journey through the vibrant regions of Ashenfall, discover why wild magic spills from the fractured lands and harness that power to survive!\n\nCOMMUNITY DRIVEN, PLAYER CENTRIC\n\nLike all RuneScape games, community is at the heart of everything we do. We've shaped our entire roadmap based on player feedback, leading us to launch dedicated servers earlier than planned, introduce new combat and new quest content. Working together we're continuing to develop RuneScape: Dragonwilds. Whether you're adventuring with friends or going it alone, every opinion matters, and it's up to you to help us shape the future of our game.",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Mild Language",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
-	"size": "34.57 GiB"
+	"size": "24.41 GiB"
 }

@@ -1,21 +1,31 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141029/a8ab07bcd55e49cd3548ac72893ae44580df49ec29bb81686dbc9ad6b4408193.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141029/1d9ef17d493aaba0d69e814b96cbde8f3d695db9badb1172ba310c430d5a68d2",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a8ab07bcd55e49cd3548ac72893ae44580df49ec29bb81686dbc9ad6b4408193.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3ea09a889bc73ba00054036037d5b8e5391859749a6bf7f98c6fa5e32ef3ba07.jpg",
 	"publisher": "ASI GAMES TECHNOLOGIES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/96257f31d125857cb777d93848eed1546eaf91d16ba452d3bfb2dded5ab56224.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2196fe174718a63f0ee5b508d413d461c76d6d0baee8d1f881809802d71b6df8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c9137172c371861078225348922dc2e244400225cb5657b24a598a2248c8413f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b890350e244e58b0ba8a1972cd0c9c5c10ff38a99441033362905035045040d1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141029/96257f31d125857cb777d93848eed1546eaf91d16ba452d3bfb2dded5ab56224.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141029/2196fe174718a63f0ee5b508d413d461c76d6d0baee8d1f881809802d71b6df8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141029/c9137172c371861078225348922dc2e244400225cb5657b24a598a2248c8413f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141029/b890350e244e58b0ba8a1972cd0c9c5c10ff38a99441033362905035045040d1.jpg"
 	],
 	"releaseDate": 20261104,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Adventure"
+	],
+	"intro": "Worm Wars: Snake Battle is an exciting arcade game where you control a hungry worm, collect food, and battle other players to become the biggest worm in the arena!",
+	"description": "Move around the arena, eat glowing food, collect cash, and grow longer with every bite. Outsmart rival worms, dodge their attacks, and make them crash into your body to collect their dropped rewards. Use your speed boost to escape danger, chase opponents, or gain the advantage in intense snake battles.\n\nCustomize your worm! Unlock a variety of fun skins inspired by animals, funny characters, memes, and more. Choose your favorite look and stand out from the crowd.\n\nComplete daily challenges, collect rewards, and climb the leaderboard to prove your skills. Every match is a new chance to grow bigger, defeat your rivals, and become the ultimate champion!\n\nFeatures:\n\n- Addictive arcade gameplay with simple controls.\n- Grow your worm by collecting food and cash.\n- Battle opponents in a competitive arena.\n- Use speed boosts for quick escapes and strategic moves.\n- Unlock a variety of unique and funny worm skins.\n- Earn daily rewards and complete challenges.\n- Climb the leaderboard and become the biggest worm.\n\nEnter the arena, start your worm battle, and show everyone who rules in Worm Wars: Snake Battle!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "75 MiB"
 }

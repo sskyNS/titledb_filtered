@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125783/7c0e80b61a700c563d531ad243d351f743daaf9af06642f7082aa4d7336c40e7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f6c45acf086a44239bf036fb78daa91d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7c0e80b61a700c563d531ad243d351f743daaf9af06642f7082aa4d7336c40e7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4208619d6116b859e9519403cb1ff5ffc9b52b134a98f9f41ecb458c207e5e51.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/15d413ba1db67abaa6d98041d73af7befee2f1b083628f8750b8df13132826e4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cb2828b3caecf1a06ee815ba8fddebbf364d95df17f2ff2688a39a09d14c93a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42d85e56316a3d2c9653c3cfdba53336dd0a49d41ce94fb40eae76275f0fba92.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e07bb192c18e323b48532a1ade2c09de934595a31f218854ce24444ace219348.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0fc5754c6b2153192bc673c6e0d94f08ac6fafb87002919a81be1a4a6080c61.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/edb69126462d7e4ff4e974e86b5911e92cf9677a996b0527c7aa77850d7a7cc7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125783/15d413ba1db67abaa6d98041d73af7befee2f1b083628f8750b8df13132826e4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125783/cb2828b3caecf1a06ee815ba8fddebbf364d95df17f2ff2688a39a09d14c93a3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125783/42d85e56316a3d2c9653c3cfdba53336dd0a49d41ce94fb40eae76275f0fba92.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125783/edb69126462d7e4ff4e974e86b5911e92cf9677a996b0527c7aa77850d7a7cc7.jpg"
 	],
 	"releaseDate": 20260723,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Put those nasty mice to rest!",
+	"description": "\"MOUSER\" is an action game released by UPL in 1983.\nTake control of the tomcat Nyanta and rescue his lover Mariya from her mouse captors!\nThe tricky mice will come at you with all sorts of surprises.\nNyanta will need all your luck and help to make it back with his fianc\u00e9e!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "121 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118725/8d1bf1f7cdfd0d42f4c7ccde69375a3ebb30727d7df84286b2b22f357dd8c6c5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e662f491cbc64f9a93e337ec64bae52d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8d1bf1f7cdfd0d42f4c7ccde69375a3ebb30727d7df84286b2b22f357dd8c6c5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e4787cf6f8730f9e19593954a7c298f62c2d151c655eeb0dbf3d4126365b794a.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e77e9b55ebb4141a1deabfd2117d96be98b5b118270973d1b0f1ac20420a8f69.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d29c655f0bd8f75b03f99f842f05bdd9abbf6f0d262f83a8c98fc7fb3f6442d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/95d4fcd10c4f650d034b4e6a6fca5092030e6c0b8d381c8d35b1f1ce61db90a5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/62ffabf3161d58d04882c5355141b00b024582b3227867e66788b3c7008f8e4d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6dac61dd4812e646a5a50e96aef22202db6b6e994be5668f08165cfba028e26b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/245462f8651ec322f0259889c9102887a2788773b67638a7770b45a0ee81177c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118725/e77e9b55ebb4141a1deabfd2117d96be98b5b118270973d1b0f1ac20420a8f69.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118725/d29c655f0bd8f75b03f99f842f05bdd9abbf6f0d262f83a8c98fc7fb3f6442d1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118725/95d4fcd10c4f650d034b4e6a6fca5092030e6c0b8d381c8d35b1f1ce61db90a5.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118725/245462f8651ec322f0259889c9102887a2788773b67638a7770b45a0ee81177c.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Racing"
+	],
+	"intro": "Crash your rivals out of the way!",
+	"description": "\"SHOT RIDER\" is a racing game released by SEIBU KAIHATSU in 1985.\nDrive your bike as the protagonist and crash into enemy riders to take them down as you race toward the finish line.\nThere are junctions along the stage where the route splits, allowing you to enjoy a variety of courses such as the highway, rocky, and snow courses depending on your choice.\nWatch out for cars and obstacles, as crashing into them will significantly reduce your fuel.\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "94 MiB"
 }

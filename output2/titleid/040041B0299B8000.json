@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133850/eb3877a2d3840c7fe2d31a14ae0c910b61067f8ddbeea2fda2bbe6716968ad73.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133850/f18eb5b614580b99444bd73cd804129dab1b44743c23d5a169519ed1e373de77",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/eb3877a2d3840c7fe2d31a14ae0c910b61067f8ddbeea2fda2bbe6716968ad73.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8748b3cb2de9e4ff4085574d61681fc03865dc27ef94f4ad6327a56b2d4ca481.jpg",
 	"publisher": "Devolver Digital",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/881d2a3347458be2645b9c0bb0cad0ed92e837da0538b94fab58a8ebbd121911.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1b4c3f520dbda058cadf40236485c340af1b026ff15db2c76a149069fe77b86c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1669208efdf457c48c83efb307884556a19884e3386650787d87599f64b3dcb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f4e7f1dd822310c03a4918dedc10ac28dce1233d91f95d00e9f41f0399ad7911.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b46e5f9d3d93a0e8e4bc10ac6e3a22c5fd5ecd7a8072928a9307c9a97b71747b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7a6f63e5dfde08355c602e1702d01f513f16a3498bf740388b769a642807a3f8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133850/881d2a3347458be2645b9c0bb0cad0ed92e837da0538b94fab58a8ebbd121911.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133850/1b4c3f520dbda058cadf40236485c340af1b026ff15db2c76a149069fe77b86c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133850/f1669208efdf457c48c83efb307884556a19884e3386650787d87599f64b3dcb.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133850/7a6f63e5dfde08355c602e1702d01f513f16a3498bf740388b769a642807a3f8.jpg"
 	],
 	"releaseDate": 20261030,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Adventure"
+	],
+	"intro": "The world is ending. Something beautiful is outside. You should look at it.",
+	"description": "Look Outside is a survival horror RPG set in a single apartment building. A mysterious event turns anyone who looks out the window into grotesque monsters, leaving the world in absolute chaos. Scavenge the building to seek food, supplies, and weapons while encountering strange characters - human and otherwise.\n\nSurvival Horror & Resource Management\nPlan tense expeditions outside your apartment as you fend off grotesque monsters dwelling in and around your building. Return to your home with gathered resources and partial answers to your questions to recuperate by playing games, making dinner, crafting tools, and getting to know your neighbors turned allies.\n\nInventive Turn-Based Combat\nClash with over 150 hand-crafted creatures in turn-based combat that accounts for space between you and your foes as you wield makeshift weapons and items you've gathered in the corridors of the building.\n\nImpeccable Body Horror Aesthetic\nMeet your macabre fate in a bizarre world teeming with an unconventional and occasionally psychotic cast of characters - some of which you can recruit and offer safe harbor in your apartment as the mystery unravels.\n\nSmall, Experimental, and Unwaveringly Weird\nOffering 10 - 12 hours of playtime with a dozen boss encounters, friends to recruit, and visitors to invite back to your home, Look Outside offers different experiences for every player on their way to uncover several different endings.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "772 MiB"
 }

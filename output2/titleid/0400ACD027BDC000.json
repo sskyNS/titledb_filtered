@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122453/71398644c4e6b823861b9ddbe04de356b80ff3971cd6d2093262f1a8fe6c77a4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122453/f2c6bf0eeb8d5678cd3e8a0460e9a0325b0b83cefa951985c713f564b7f068f4",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/71398644c4e6b823861b9ddbe04de356b80ff3971cd6d2093262f1a8fe6c77a4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/78f275f9ebaa15ffc4cc29e564078f2c3dc16ffcd3b4837a7f502a12927143ce.jpg",
 	"publisher": "SFB Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6a1e8f79a18e901f3c764f795e38eb0def34f75e713c31ce16eb4a39636d6a37.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ebbd8ebc700a9334e01208c9e4ee53b23f1e3f7086207cff285ee9656ec490ea.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c3784c9440ca122f2fc59bc214a6788443f2ee280ff3bfcad92366267e9fb40d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/927fed72864d8aa02969a8964f83929c3dac6971f1ce6808dfb9308301772f59.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e93350686e18a186465ed53cf853154bff3b320ab2022bfb821bd8c51287925e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/524377daf986abba0bc505052e08b6e32bdc6e10086cb078382f156219f71609.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122453/6a1e8f79a18e901f3c764f795e38eb0def34f75e713c31ce16eb4a39636d6a37.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122453/ebbd8ebc700a9334e01208c9e4ee53b23f1e3f7086207cff285ee9656ec490ea.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122453/c3784c9440ca122f2fc59bc214a6788443f2ee280ff3bfcad92366267e9fb40d.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122453/524377daf986abba0bc505052e08b6e32bdc6e10086cb078382f156219f71609.jpg"
 	],
 	"releaseDate": 20260716,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Other"
+	],
+	"intro": "An impossible locked-room murder: Captain Mortuga lies dead beside an ancient cauldron aboard the world\u2019s strangest submarine, crewed by sketchy suspects.",
+	"description": "In the pitch-black waters beyond a long-abandoned fishing town, the enigmatic captain of the world's strangest submarine has been murdered. Some say he was an immortal time-traveller. Others say he was a vampire, cursed to stay hidden beneath the waves forever...\n\nFound alone in a locked room, with only an ancient stone cauldron to suggest how he might have died, it's up to Detective Grimoire and Sally to piece together what really happened. Was it a curse, released from the cauldron? One of the submarine's eccentric crew? Or does the bizarre truth run even deeper...\n\n\u2022 Every clue is a fully realised 3D object waiting to be examined for hidden secrets\n\u2022 Grimoire and Sally are back, and joined by a fully voiced* cast of mysterious suspects\n\u2022 A hauntingly beautiful original soundtrack performed by the Budapest Art Orchestra\n\u2022 Explore every hand-painted inch of The Mortuga Submarine, where not all is as it seems...\n*Voice audio is only in English\n\nFeatures only on Nintendo Switch\u2122 2: mouse controls, 4K output in TV mode",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "1.42 GiB"
+	"size": "1.46 GiB"
 }

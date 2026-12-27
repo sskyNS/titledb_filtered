@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126755/b3efce32566f06b55323fde76d43e900535d39e333ab588c486e958fb889a85b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126755/5cd8382ca63f0b0f5fa23e64b86c99437ccef7e61715e3b3864a4c5ccff4b0c2",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b3efce32566f06b55323fde76d43e900535d39e333ab588c486e958fb889a85b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/92e87d7e323d0c197c602e53843bf7dcf6dfec3fc76e333aaa8405ec925a9589.jpg",
 	"publisher": "KalypsoMediaGroup",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/56d8a60f3000daf169a97425219727bf13dd37b6058d8e99614f79f8a80ac3e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4df57ec4d650ed4c16fd31f2e34e66946df1d207d29286dd146772addb853591.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d2a9ae16c1b9200e07f091ac700c9fa19f0800c91c728b2576b33b20a7f06d9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cb91747e06f222c31588a346ea7fe87f13baa9a80da2f49e5153a356b886e9c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8b58f45b95bb1baa95552cc21f674bd5c299ff4554ba4e60903addb4cacabc5c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a64631c1f458fbb1c3852006f29d114103e18936cc177fdb2776e67e31971457.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126755/56d8a60f3000daf169a97425219727bf13dd37b6058d8e99614f79f8a80ac3e9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126755/4df57ec4d650ed4c16fd31f2e34e66946df1d207d29286dd146772addb853591.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126755/6d2a9ae16c1b9200e07f091ac700c9fa19f0800c91c728b2576b33b20a7f06d9.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126755/a64631c1f458fbb1c3852006f29d114103e18936cc177fdb2776e67e31971457.jpg"
 	],
 	"releaseDate": 20270128,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Strategy"
+	],
+	"intro": "Get rich or die trying! You are free to agree with El Presidente \u2013 on the greatness of Tropico and his unmatched leadership skills.",
+	"description": "With Tropico 7 \u2013 Special Edition, you step into his shiny boots again to build your archipelago nation and \u2013 literally \u2013 move mountains.\n\nExert your control and shape the landscape you are building on to fit your vision. Plan and construct complex city layouts, fulfil the multifaceted needs of your subjects, give precise directions to your army, and look down on your opponents in the council, all while revelling in your own splendour.\n\nThe Tropico 7 \u2013 Special Edition puts the fate of Tropico in your hands on Nintendo Switch\u2122 2, featuring mouse controls for Joy-Con\u2122 2 (R), GameChat, and a range of extras: the exclusive new \u201cBunker\u201d palace fa\u00e7ade, the \u201cRevolutionary\u201d outfit for El Prez, and new deco items for your palace \u2013 3 for the rooftop and 4 for the garden. The digital \u201cMaking of Tropico 7\u201d compendium offers additional behind-the-scenes insights, facts and details.\n\n\u2022 Lead your nation to new heights: Tropico 7 tells El Presidente\u2019s continuous success story across 5 campaign maps \u2013 starring himself, Penultimo and a new nemesis: Victoria Guerra.\n\n\u2022 Special Edition: Supporting mouse controls for Joy-Con\u2122 2 (R), and GameChat, this Special Edition adds a little EXTRA to your rule, also including the exclusive \u201cBunker\u201d palace fa\u00e7ade, the \u201cRevolutionary\u201d outfit, 7 presidential deco items and the digital compendium \u201cMaking of Tropico 7\u201d.\n\n\u2022 More is more: Archipelagos, with the biggest islands ever in the series, await your rule, expanded with 10 extra scenarios, more than 20 sandbox maps, and endless possibilities with a random map generator.\n\n\u2022 Move mountains \u2013 literally: Erase them, create beaches, or even create entirely new islands! The new terraforming feature brings your megalomaniac dreams to life. Start that mammoth project \u2013 NOW!\n\u2022 Bollocks uhm\u2026 Politics: Navigate the snares and pits of internal politics, when you summon the different factions to your council, a new way to meet them face to face while you pulverize their dreams \u2013 or use them for a BIG DEAL to your own advantage.\n\n\u2022 Make the world your playground: Elections, election speeches and a vast portfolio of edicts depending on your political standing spice up your daily rule while you juggle foreign affairs and occasionally steal... uhm relocate a landmark to revel in its benefits.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Drug Reference",
+		"Language",
+		"Mild Suggestive Themes",
+		"Mild Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "12.78 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137923/685cff964ebb548265921a4a429400e44eafa8a90432fe5466b927e8f3220b49.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3bbdf864c4974864835b3539f9cee346_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/685cff964ebb548265921a4a429400e44eafa8a90432fe5466b927e8f3220b49.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6a2edade99d211a80cdd0f398d9504a90b9d577b1a75535f758bd9ecb14248cc.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d102d6f6477f2a0cce1a2c24e9ed28ae0eb461a525c8082d830e665f0454426b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d501d428cc0edfdef955d93804fa800203c20460bc82a9863bbc919c838da439.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a98a88ead0d219e7a1e22a7a2a5be97891262d9a0e3458737f2ccd0809c09e65.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1afdf4e38e93585d671aa348a963e32566d24f52852732315ee24615cc0d6477.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4f743ba8577701c76cffde66596b26775b4cbe088944d3b840229cc028193258.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/07468e7f3cd256c5c69eb0905c3d2f32b0748bc923dabfcddda8cf40bfe22eea.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137923/d102d6f6477f2a0cce1a2c24e9ed28ae0eb461a525c8082d830e665f0454426b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137923/d501d428cc0edfdef955d93804fa800203c20460bc82a9863bbc919c838da439.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137923/a98a88ead0d219e7a1e22a7a2a5be97891262d9a0e3458737f2ccd0809c09e65.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137923/07468e7f3cd256c5c69eb0905c3d2f32b0748bc923dabfcddda8cf40bfe22eea.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Simulation",
+		"Puzzle",
+		"Training"
+	],
+	"intro": "A squad of guys cheering only for you.\nPlay their games, earn their attention and unlock exclusive images!",
+	"description": "On this campus, the loudest guys in the stadium aren\u2019t on the field. They\u2019re the cheer squad, and from the first practice they can\u2019t stop looking your way.\n\nJump into a run of minigames: quick quiz rounds, reflex tests, timing challenges and more. The boys shout your name when you nail it and laugh with you when you don\u2019t. Every win moves the story forward and opens a new image in your gallery.\n\nThere\u2019s the confident captain who flirts like it\u2019s part of the routine, the quiet flyer who only opens up after practice, and the rival who pretends he isn\u2019t keeping score. Each one has something to show you, if you stick around long enough.\n\nHow far will you go to become the one they\u2019re really cheering for?\n\n\nFEATURES:\n\n\u25cf PLENTY OF MINIGAMES: Quizzes, reflexes, timing and more. Every challenge is different, and every one you clear brings you closer to the squad.\n\n\u25cf AN EXCLUSIVE GALLERY: Unlock new images of the boys as you play. The further you get, the more they let you see.\n\n\u25cf GUYS WORTH GETTING TO KNOW: Bold, sweet, competitive or secretly soft. Every cheerleader has his own story and his own way of letting you in.\n\n\u25cf MULTIPLE ENDINGS: Your choices shape where this goes. Play again and discover a different side of the team.\n\n\u25cf QUESTION 150 HIDES SOMETHING: Reach it and the squad has a private moment saved just for you.\n\n\nPractice is over, but the squad isn\u2019t going anywhere.\nThey saved you a spot.\nCome find out why.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "291 MiB"
 }

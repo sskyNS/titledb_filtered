@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115231/f185906b1aa23c43555411bc2ecd102e1550aa9383a5a3cc032f154c4e4db9eb.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/03bd4ba5ecdf4eddad53afcc4a2a541e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f185906b1aa23c43555411bc2ecd102e1550aa9383a5a3cc032f154c4e4db9eb.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3c7434d636ebe54108a0fffc38b755c41f8c5e51f01cfad3e4e9b35d42ffc53a.jpg",
 	"publisher": "SEGA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bd5587a953c5914d890a256dee5c585126ced038009c77523178d03c3e0586e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a9bc230750b8d841465bfe78979e7d92b0df3554d5849e58470c5bef19017032.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2205b760db3adf976b739d4383437e89c4a6ee5eb35e906591e4267e2ef9a9a2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/68e4769814ea8ed46ee965a2ba12c0b4bb5046066b5417540b88d4f4221d18b2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ead2c091d1388b4d4b3bf69bdd99bf4410ec94325c776429dc326faf0fd8b37d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3d7ce686664465a234078a6a9ce171d6adfe274229809f01e0ff392fe3be3342.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115231/bd5587a953c5914d890a256dee5c585126ced038009c77523178d03c3e0586e3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115231/a9bc230750b8d841465bfe78979e7d92b0df3554d5849e58470c5bef19017032.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115231/2205b760db3adf976b739d4383437e89c4a6ee5eb35e906591e4267e2ef9a9a2.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115231/3d7ce686664465a234078a6a9ce171d6adfe274229809f01e0ff392fe3be3342.jpg"
 	],
 	"releaseDate": 20260924,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Platformer"
+	],
+	"intro": "Unleash the power of the Shinobi",
+	"description": "The iconic SHINOBI returns in an all-new 2D action platformer with a unique hand-drawn look created by the team behind the hit brawler Streets of Rage 4.\n\nPlay as the legendary Shinobi Joe Musashi, master of the ninja arts. After finding your village burned to the ground and your clan turned into stone, you must set off on a quest for vengeance, ready to face an unparalleled evil and avenge your clan.\n\n\u2022 ENJOY NINJA ACTION IN 1080p\nThe Nintendo Switch\u2122 2 version of SHINOBI: Art of Vengeance features a higher resolution while in handheld mode, making the screen as sharp as a katana's blade.\n\n\u2022 EXECUTE THE NINJA ARTS WITH PRECISION\nWield your vast ninja arsenal including the great Katana Oborozuki, Kunai, Ninjutsu arts, and Ninpo to vanquish your foes.\n\n\u2022 MASTER THE WAY OF THE SHINOBI\nUnleash limitless combos with unique combat moves, acquire Amulets for enhanced abilities, and discover Ningi tools to overcome obstacles and uncover new paths.\n\n\u2022 JOURNEY THROUGH A STYLISTIC NEW WORLD\nVenture through more than a dozen unique and visually striking stages, from military bases to a scorching desert, challenging platforming puzzles, and hidden secrets.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "11.99 GiB"
 }

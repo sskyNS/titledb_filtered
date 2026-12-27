@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000080306/56f5248e0e73d43b14ad4904cfa536abbeb7f739d47ac154f01c2ddc4f675a33.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000080306/4386aa310ba430bced3b30ad25ee9818189eaa9fb9efea945627a88928ab7ead",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/56f5248e0e73d43b14ad4904cfa536abbeb7f739d47ac154f01c2ddc4f675a33.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5cdef19046bfff42b4d2044f18c70004909b00e6f8ba07f2b1f4de932740a4b6.jpg",
 	"publisher": "Glowstick Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6b79bfa1d2187bb72f2e6f78a831452a924cdc672cb307319950da8b61cfca4b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bcf836766db653aad412dd8fbbb420400cb66123906234473eb4a1698d4d4472.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ae0a0c15aad603ce2620cbd0c85fe74083a0205e59e8f36d014ca7bbf92a6d98.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7834a27c1e7827438a233dd078e23f4277491964a443f27bd05e8a5d655f436d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/776bd9ee4379577a261ad0fa7bd1b62cf86d3de6b1168376f60426044ce8451b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/80d38d1f475904506a0408a393cd09fca5c7c789489ce37add3ce587b11c9342.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000080306/6b79bfa1d2187bb72f2e6f78a831452a924cdc672cb307319950da8b61cfca4b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000080306/bcf836766db653aad412dd8fbbb420400cb66123906234473eb4a1698d4d4472.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000080306/ae0a0c15aad603ce2620cbd0c85fe74083a0205e59e8f36d014ca7bbf92a6d98.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000080306/80d38d1f475904506a0408a393cd09fca5c7c789489ce37add3ce587b11c9342.jpg"
 	],
 	"releaseDate": 20261211,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Young girl tries to survive in a HOUSE hell-bent on killing her and her family!",
+	"description": "As a terrible storm rages on, Tabby finds herself once again trapped in a never-ending nightmare. Uncover the mystery of the curse or succumb to it in the sequel to the 2020 horror game, House.\n\nFeaturing:\nExplore a house that changes and reacts to your actions in real-time\nExperiment with different items to try and survive\nChallenging, non-linear gameplay with multiple endings\nPlay retro games on the BarkStation\nDie in gruesomely elaborate ways in a hand-drawn story book artstyle\nRace against the clock to try and escape a deadly time-loop\nSave or slay your family, the choice is yours...Or is it?",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "580 MiB"
 }

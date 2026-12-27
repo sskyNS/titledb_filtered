@@ -1,5 +1,5 @@
 {
-	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/360e9341342bbd40fb8fcb45a03e174032555c13d8bd30037f6ce343efdd4d28.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d39de566d55a9b1757698e5a61d842ec8f81ff1151c750ef5145431deff00d07.jpg",
 	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6b2ecfa06b500dabf6f3e88ece0b443bc4865a6935828bf1418627e5b7879372.jpg",
 	"publisher": "Spike Chunsoft US",
 	"screenshots": [
@@ -25,8 +25,8 @@
 	"languages": [
 		"ja",
 		"en",
-		"zh",
-		"zh"
+		"zh-Hans",
+		"zh-Hant"
 	],
 	"numberOfPlayers": 1,
 	"rating": 17,
@@ -37,5 +37,5 @@
 		"Violence"
 	],
 	"dlcs": [],
-	"size": "5.79 GiB"
+	"size": "7.51 GiB"
 }

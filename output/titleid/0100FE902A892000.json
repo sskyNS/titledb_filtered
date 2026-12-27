@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139256/2fbb886a1960cc5821ce120e53dac2c0def4d98b28c276d92994a51fb0d4a776.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b006a7fed107461fb593c6438bfb219e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2fbb886a1960cc5821ce120e53dac2c0def4d98b28c276d92994a51fb0d4a776.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/75fbacfbb4298a01ba44cb25304b1a4173d6f7bdb04d29c2aa5b2fd65aab2332.jpg",
 	"publisher": "Upscale Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3b9c5b14ab53e75b29cdcb01e66d46bfe8dd06855b9a9c83e119abf25afd3419.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/803b9a5c29be4f9c567bfc2fa0f422a24789d00c1aa14a576d03c10f712f9eca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8ee58a3c00003c3433d33988475fc27575fcc1863e838824f90bcc4456c0e80.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7c558076073761b41fdc2279f8db64ad4714c9e72b6519f6bb00e2f673834c6b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/126884eddf955590b02a3738b8e3e7760d284bcd1cdaa6d618386d18764e7063.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5999336fa88f19101893cf74b8d0eec94631ba592997ea4b89a8ccc214a1d463.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139256/3b9c5b14ab53e75b29cdcb01e66d46bfe8dd06855b9a9c83e119abf25afd3419.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139256/803b9a5c29be4f9c567bfc2fa0f422a24789d00c1aa14a576d03c10f712f9eca.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139256/e8ee58a3c00003c3433d33988475fc27575fcc1863e838824f90bcc4456c0e80.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139256/5999336fa88f19101893cf74b8d0eec94631ba592997ea4b89a8ccc214a1d463.jpg"
 	],
 	"releaseDate": 20261120,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Simulation"
+	],
+	"intro": "Race the wave and risk it all!",
+	"description": "You are faced with a constant, high-speed gamble against an unstoppable force. Sprint down massive corridors to collect bizarre characters that generate money before towering waves wash you away. The farther you run from your safe zone, the rarer and more valuable the loot becomes, ranging from common items to the incredibly elusive divine entities. However, the deeper you go, the greater the risk of getting caught in the crushing water before making it back.\n\nBack at your base, the survivors you rescued generate a steady stream of passive income. Use your growing wealth to upgrade your sprint speed, increase your carrying capacity, and expand your base to accommodate a large number of high-earning characters. When the game becomes too challenging, trigger a Rebirth to reset your run and receive a massive, permanent income multiplier. Gamble your characters in the Sacrifice Machine for a chance at supreme upgrades. Master your timing and see if you have the speed to survive the ultimate wave.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "120 MiB"
 }

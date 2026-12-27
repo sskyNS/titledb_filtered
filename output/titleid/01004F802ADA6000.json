@@ -1,20 +1,29 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141453/b339539277749448e80b56a7eb44e49d81f6be8eb91f503af7dc8e45fdee0c55.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ac4986b7776c4f468be5d96c44b8cecf_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b339539277749448e80b56a7eb44e49d81f6be8eb91f503af7dc8e45fdee0c55.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/de2326ecfd34180d3fbfee3c302ed04f19827821fed8ae5578d3b0f566a92f35.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/23098d53da76b98f10081d80a57c8d8aebf4955ce3647fb987b8b41e31d352bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/66230fece958638d3e7b5eda59bb54a1d038aa2f4cef345dea70f1aa979864e4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8bdc312f058aba1b3388901b0b49f516a6d858bb70ba5fe50dfe5813f4c49df4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141453/23098d53da76b98f10081d80a57c8d8aebf4955ce3647fb987b8b41e31d352bc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141453/66230fece958638d3e7b5eda59bb54a1d038aa2f4cef345dea70f1aa979864e4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141453/8bdc312f058aba1b3388901b0b49f516a6d858bb70ba5fe50dfe5813f4c49df4.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Guide two linked characters through a dangerous underground world where every movement affects both of them.",
+	"description": "Guide two linked characters through a mysterious underground world where every movement affects them both. Bound together by a chain, they must work in perfect harmony to escape the depths and find a way back to the surface.\nSwing across dangerous gaps, navigate unstable platforms, avoid deadly hazards, and use the connection between both characters to overcome environmental puzzles. Momentum can become your greatest advantage\u2014or send both travelers into danger if you mistime a jump.\nExplore dark caverns filled with glowing crystals, strange mechanisms, and mysterious portals. Collect stars along the way and learn how to control the pair as increasingly complex challenges test your timing, coordination, and problem-solving skills.\nReaching the exit is only possible together.\nFeatures:\n- Physics-based 2D puzzle-platforming.\n- Control two characters permanently linked by a chain.\n- Use swinging and momentum to cross gaps and reach difficult areas.\n- Solve environmental puzzles that require both characters.\n- Avoid traps, hazards, and dangerous terrain.\n- Explore atmospheric underground environments filled with mysterious structures.\n- Collect stars hidden throughout the journey.\n- Reach color-coded portals to progress toward freedom.\n- Increasingly challenging stages focused on timing, coordination, and clever movement.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "76 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000122509/28fe172954697c173cd51dd60fc0d1f5a1cd675a3d30c71880938a112b6d096a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000122509/96a99c07bba692132712ff93b9fbfc261ac01bc0f54452ccf83b952df0069665",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/28fe172954697c173cd51dd60fc0d1f5a1cd675a3d30c71880938a112b6d096a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d32a10c71e10b9d29142b323ffd1c1eb123734ec653e3cd00317b799ff7d69a8.jpg",
 	"publisher": "GaniTani",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3acd5ed6294b40b8a0c45fb86c826bb144bff6937a7b6c4b4e1e69664539c63b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5e5cc7eb69ff68cc9f9e52af96d771ab3c6491a43bd00259e826af03d5449f15.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9989baa198b05dc9f94c9655cfc104f9e143c3b6bb8db54298e0a113c8037b88.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/228e95bc59d37bd8abb084b162a7469775e003f3cbf7fa5831b1f412c0546bf8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad7e5b16f4e6e9034a37fd3d76f4378e894052957138391b38c6e271eefd9e35.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7572945ac83fe6563b457f87666b613aefd1d52aa9b0b4275cc3aba17387697b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122509/3acd5ed6294b40b8a0c45fb86c826bb144bff6937a7b6c4b4e1e69664539c63b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122509/5e5cc7eb69ff68cc9f9e52af96d771ab3c6491a43bd00259e826af03d5449f15.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122509/9989baa198b05dc9f94c9655cfc104f9e143c3b6bb8db54298e0a113c8037b88.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122509/7572945ac83fe6563b457f87666b613aefd1d52aa9b0b4275cc3aba17387697b.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG",
+		"Music",
+		"Adventure"
+	],
+	"intro": "Dance with Zombies! A zombie action game packed with survival and rhythm action",
+	"description": "Endless hordes of zombies, and friends trapped all over the place.\nBecome a zombie who may be weak but never gives up, and set out to rescue your friends!\n\n\u25a0 A survival roguelite where you mow down zombie hordes\nExplore stages while taking down the zombie hordes closing in from every direction.\nEvery run unfolds differently\u2014your goal is to survive.\n\n\u25a0 Rescue friends and unlock new characters\nFind and rescue the friends trapped in each stage.\nRescued friends become new playable characters you can choose from your next run onward.\n\n\u25a0 Unique weapons and abilities for every character\nEach friend has their own unique weapon and abilities.\nSwitch characters and enjoy a whole new style of combat every time.\n\n\u25a0 A rhythm action mode powered by the music you collect\nTake on a standalone rhythm action mode using music earned or purchased in the game.\nHit the notes to the beat and discover a whole different kind of fun.\n\n\u25a0 A special ending where zombies become human again\nAchieve your rhythm action goals to unlock a special ending in which music turns the zombies back into humans.\n\nFight zombies, rescue your friends, and discover a new kind of fun through music!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "613 MiB"
 }

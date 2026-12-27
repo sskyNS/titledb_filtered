@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000107175/b5e1d3f3b53264dc7fd28cb97c260c967446640ef0785d2735402c5b40b402b8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/82dabf63872448078a1b704a582f32a4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b5e1d3f3b53264dc7fd28cb97c260c967446640ef0785d2735402c5b40b402b8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4cab5db46d393131bb09f00f5e4594fd5cd967a8555653f2677089e74bc6af14.jpg",
 	"publisher": "Max Interactive Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7cd69e57e780313689e5415b00dce47c518ba095e995d6d812777304dff6fb7c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b303e8c735200a29854127b8569819766d17b83f760102329d008e626a1bae2a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e9e68fbef6b16dd5f24153a01c813f826ba118fbe470a3237e814c6d4d827ef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a42c58673af69750ba545b561af0cbc39f199bee9b5e03614d5be81a279a0e8c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15eb7d8ff55582800c6c32b45ca666c553c6cc67f2247a18e455e7db31758e4b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/45decc613ab930408f2b3fe59ee67c2c95583baac0963da491282c129e5455fc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107175/7cd69e57e780313689e5415b00dce47c518ba095e995d6d812777304dff6fb7c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107175/b303e8c735200a29854127b8569819766d17b83f760102329d008e626a1bae2a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107175/8e9e68fbef6b16dd5f24153a01c813f826ba118fbe470a3237e814c6d4d827ef.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107175/45decc613ab930408f2b3fe59ee67c2c95583baac0963da491282c129e5455fc.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Board Game",
+		"Arcade",
+		"Lifestyle"
+	],
+	"intro": "Ready, Aim, and pop your way through colourful bubble puzzle levels!",
+	"description": "Bubble Pop Party is a fun and addictive bubble-shooting puzzle game. Aim carefully, shoot bubbles, and match colours to pop groups and clear the board.\n\nBounce shots off walls, swap bubbles to find the perfect match, and drop large clusters with clever moves. Every level has a limited number of shots, so plan wisely, earn stars, and unlock new challenges!\n\nWith special bubbles, tricky obstacles, powerful boosters, and daily rewards, there's always something new to discover.\n\nHow to Play ?\nAim your bubble shooter and fire bubbles to connect matching colours. Pop groups of bubbles or remove their supporting connections to make entire clusters fall.\nEach level has a limited number of shots. Clear all the bubbles before running out of shots to complete the level and move on to the next challenge.\nUse wall bounces to reach difficult spots, swap between your current and next bubble, and discover clever ways to clear the board with fewer shots.\nDiscover new mechanics as you advance through the levels, and use clever combinations to overcome increasingly challenging puzzles.\n\nPowerful Boosters\nNeed a little help? Four special boosters can help you overcome difficult puzzles!\n\u2022 Bomb \u2014 Blast away troublesome groups of bubbles.\n\u2022 Rainbow \u2014 Use colour-matching power to clear bubbles.\n\u2022 Lightning \u2014 Unleash a special clearing effect.\n\u2022 Rocket \u2014 Fire a powerful straight-line projectile towards your target.\n\nChoose the right booster at the right moment to make the most of every shot!\n\nDaily Rewards & Lucky Spin\nReturn every day to collect bonus coins and special boosters. Spin the Lucky Spin reward wheel to win coins, Bombs, Rainbows, Lightning, and Rockets. Unlock more rewards as you progress, collect stars, and aim for higher scores!\n\nFeatures\n\u2022 1,400 Puzzle Levels \u2014 Enjoy hundreds of colourful bubble shooting challenges with increasing difficulty.\n\u2022 Simple & Fun Gameplay \u2014 Aim, shoot, match colours, and pop bubbles to clear the board.\n\u2022 Special Bubbles & Obstacles \u2014 Discover challenging mechanics including Chain, Stone, Ice, Web, Cloud, and Black Hole.\n\u2022 4 Powerful Boosters \u2014 Use Bomb, Rainbow, Lightning, and Rocket to solve tricky puzzles.\n\u2022 Limited-Shot Challenges \u2014 Plan carefully, make clever combinations, and complete levels before running out of shots.\n\u2022 Daily Rewards \u2014 Collect bonus coins and helpful boosters every day.\n\u2022 Lucky Spin \u2014 Spin the wheel to win coins and special items.\n\u2022 Stars & High Scores \u2014 Earn stars, improve your scores, and track your progress.\n\u2022 Online Leaderboards \u2014 Compare your scores and progress with other players.\n\u2022 Touchscreen & Controller Support \u2014 Play with Nintendo Switch\u2122 controllers or intuitive touchscreen controls.\n\u2022 Save Your Progress \u2014 Continue your adventure and replay previously unlocked levels.\n\u2022 Colourful Graphics & Music \u2014 Enjoy cheerful animations, satisfying bubble-popping effects, and lively background music.\n\nReady, Aim, Pop!\n\nJoin the Bubble Pop Party and enjoy 1,400 levels of colourful bubble-popping fun!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "318 MiB"
 }

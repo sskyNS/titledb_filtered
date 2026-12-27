@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140921/4408751bea7c1fbc1727d8d4b9b1ab62babedea8557167f9aaf5e427c69b54a8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140921/fe09e4e5ef86270d65196670294be06b6de5157af3449c9dc8858a47b6d7af8b",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4408751bea7c1fbc1727d8d4b9b1ab62babedea8557167f9aaf5e427c69b54a8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b47a4862f37e0d51515e6f06458352b3152efa2b4dcbad840b0271bf298f5d1b.jpg",
 	"publisher": "Gravenoire studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3e651cd56cc91ce74cebee7e02169af7bf30b354627af524010c61ce38c94ccb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0fdb1f5ed440b0c804fa0d8d69668b7665c29a40de1c3230745aaaa588df20b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d5f3254e92eb9d6eb77a9a8198ed0c5ca6c46ef003b843388701a6b05cfd94b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ab8115f2797ca3cb78ddd425e2a3f08f0d14b7f96a921fe025d03aeb1761601d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/67f0a7d26f9807f2c7d1f4ce8b9bb7a5327f7d731ebc2e4428f146e355ba231d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c55da3014cf11106c883bedb5acc73e245569514e7de64fc4e518a8bce14ab2d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140921/3e651cd56cc91ce74cebee7e02169af7bf30b354627af524010c61ce38c94ccb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140921/e0fdb1f5ed440b0c804fa0d8d69668b7665c29a40de1c3230745aaaa588df20b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140921/6d5f3254e92eb9d6eb77a9a8198ed0c5ca6c46ef003b843388701a6b05cfd94b.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140921/c55da3014cf11106c883bedb5acc73e245569514e7de64fc4e518a8bce14ab2d.jpg"
 	],
 	"releaseDate": 20261207,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "Lead your mercenary company through a vast fantasy world. Build your squads, explore dangerous dungeons, and forge your own legend!",
+	"description": "Welcome to Astralis: Dawnblades!\n\nTake command of the Dawnblades, an independent mercenary company, and embark on an epic adventure through a world of ancient magic, rival kingdoms, and forgotten legends.\n\nBuild Your Company\n\nRecruit heroes, develop their classes and specializations, and create powerful squads. Customize your characters with weapons, armor, and unique abilities to overcome increasingly dangerous challenges.\n\nExplore Dangerous Dungeons\n\nVenture into dungeons filled with enemies, treasures, unexpected events, and difficult decisions. Choose your path carefully, manage your resources, and decide whether to push deeper for greater rewards or retreat to safety.\n\nDevelop Your Stronghold\n\nBetween expeditions, return to your headquarters to strengthen your company. Upgrade your facilities, manage your equipment, craft powerful items, and prepare your squads for their next adventure.\n\nMaster Turn-Based Combat\n\nFace challenging enemies in strategic turn-based battles. Combine abilities, exploit enemy weaknesses, and discover powerful synergies between your characters.\n\nLooking for an additional challenge? Activate the optional Musical Active Time Battle (MATB) system to introduce musical timing and new combat possibilities.\n\nShape Your Adventure\n\nExperience a rich fantasy campaign spanning three acts, filled with memorable characters, mysterious lands, and meaningful choices.\n\nExperiment with different classes, equipment, squad compositions, and strategies. With numerous possibilities and replayable adventures, every journey offers new challenges.\n\nThe Dawnblades are waiting for your command. What kind of legend will you create?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "785 MiB"
 }

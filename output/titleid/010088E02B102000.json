@@ -1,21 +1,34 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142896/20d4489c70a45927a7d1351e29166e5e47145933f8cd4df77d49719d02930c1b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142896/3ec00b8981063d901e34defc5998eec3f0d0aa46977831643e452ca70cbc0ca8",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/20d4489c70a45927a7d1351e29166e5e47145933f8cd4df77d49719d02930c1b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/19d653b8beb2fb4f6ee726077a2b63f8d04109ab75d5c3b90806041456060952.jpg",
 	"publisher": "Diplodocus Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b4584d4613900839c1e7e4d379f9d05640d1e2b54a1d483678ed5a35d1eb32f1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbaaad6fbd8fe8c46458e2e4ea8998365de4e78c68b477b851f7ae8fd5d13465.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2508d9339967d678ecdc1764c09bf1b91247d5a4de756557fa83a32fedd92dac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e56c28999e2c536fc65820f680e71119ab15d39fe93c14e33799bd7539adc7bc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142896/b4584d4613900839c1e7e4d379f9d05640d1e2b54a1d483678ed5a35d1eb32f1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142896/cbaaad6fbd8fe8c46458e2e4ea8998365de4e78c68b477b851f7ae8fd5d13465.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142896/2508d9339967d678ecdc1764c09bf1b91247d5a4de756557fa83a32fedd92dac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142896/e56c28999e2c536fc65820f680e71119ab15d39fe93c14e33799bd7539adc7bc.jpg"
 	],
 	"releaseDate": 20261218,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Shooter",
+		"Action",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "Vector Trek is a twin stick shooter with a striking neon look and a elaborate level design in a \"Metroidvania\" style. Unlock new abilities, explore a connected, dense world and fight against mighty foes! Thanks to intuitive controls and a quick pace, Vector Trek is an intense, yet satisfying experience!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "122 MiB"
 }

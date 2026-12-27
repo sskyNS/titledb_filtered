@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139423/59881b00738791ce2c39ffe0f67117bc5c6dc24ef6d2cc2591e88e7434939098.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139423/f255c9fafea2ed61af8ae6cff00ee115646f5cb81130d43adbbf94ab55c7ad47",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/59881b00738791ce2c39ffe0f67117bc5c6dc24ef6d2cc2591e88e7434939098.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7dd095593d091c1295ef8078b3e055306f3072ef63058406b07da3c99d40391e.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ed8f05f2dfa81c9be473a4e53679ae57da8b3a0a5296d186b5df6bde8d11d988.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f062f74408dd09019d61ced52a50fa47a7db5bc0afb7b3dcd96f09a62e17cd79.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f9c2b206347ca08ed26532cd53245a429a3db45f1473adceab05c36f0668f46a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6a3413c1eeaf1f21f3783d570aef1cd1fe83e94aaa76c1e3d188b63f3491e10e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b0557da2d408ee2871caf2d10a1b9fdc0cf079e4b6592d0742e80e352f1beb57.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/29e3ff45fb93717ba2cc92a22acedcc14bdfc711cd859d2d1cb7291e47799d01.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139423/ed8f05f2dfa81c9be473a4e53679ae57da8b3a0a5296d186b5df6bde8d11d988.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139423/f062f74408dd09019d61ced52a50fa47a7db5bc0afb7b3dcd96f09a62e17cd79.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139423/f9c2b206347ca08ed26532cd53245a429a3db45f1473adceab05c36f0668f46a.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139423/29e3ff45fb93717ba2cc92a22acedcc14bdfc711cd859d2d1cb7291e47799d01.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Grab your notebook and dive into the investigation!",
+	"description": "Step into a city steeped in jazz-era glamour, where every room tells a story. Richly detailed interiors, cinematic camera angles and period styling bring each location to life, as if you've walked straight into a classic film.\nEvery scene is a puzzle waiting to be cracked. Search for cleverly hidden objects, follow chains of logic and interact with your surroundings. Any detail could be the key that unlocks the mystery.\nAt its heart lies a moving story of family, music and memory. Piece by piece, uncover what really happened to a legendary singer whose voice once filled the city's clubs.\nTalk to a colourful cast of locals, weigh their conflicting accounts and slowly rebuild the truth about the past.\nAnd you won't be searching alone. Your loyal dog is always by your side, sniffing out hidden clues, helping with the hunt and guiding you through the trickiest scenes.\n\nThe Collector\u2019s Edition includes:\n- 18 exclusive locations \u2014 unique levels with special sets of items and atmospheric retro-era details.\n- 12 mini-games + 18 puzzles \u2014 balanced content for fans of detective riddles and hidden object searches.\n- Music player \u2014 enjoy your favorite melodies anytime.\n\nThe Family Detective brings a gentle intellectual challenge, and gripping stories that stay with you.\nNo rush or stress, just a warm atmosphere, a loyal companion, and a mystery you\u2019ll want to solve.\nIt\u2019s the perfect format for a quiet evening alone or a leisurely family pastime.\n\nHidden Legacy is your personal retro-detective in the hidden object format, where every detail you find brings you closer to the main revelation.\n\nStart your investigation today! The magnifying glass, notebook, and faithful dog are waiting for you!",
+	"languages": [
+		"en",
+		"fr",
+		"de",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol and Tobacco Reference"
+	],
 	"dlcs": [],
 	"size": "601 MiB"
 }

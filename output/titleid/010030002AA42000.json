@@ -1,20 +1,29 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140019/fb57f20df0e209dc4e0e4bc08486cba629be69226906853486d0043896ae23f7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bfcdc674af5a4767b7eafc0c0d3eb00e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fb57f20df0e209dc4e0e4bc08486cba629be69226906853486d0043896ae23f7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3a94152ae30120315d3ff8fc162b2d225b3d1ff9b8df328897541a28f6830606.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/95d0baff44c7da5415fa7bb3d8314970866f2c2e4e7a86a7a1634484682d243c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9fe334859f5eb9954d3ae0dd531efa3bae3510a59b2d7c5947f4ca3cf860512.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/839293b03f90fa7bba2a73d3b373a96cd14b439bf8ef70c7dbd6e4ce5988c260.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140019/95d0baff44c7da5415fa7bb3d8314970866f2c2e4e7a86a7a1634484682d243c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140019/e9fe334859f5eb9954d3ae0dd531efa3bae3510a59b2d7c5947f4ca3cf860512.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140019/839293b03f90fa7bba2a73d3b373a96cd14b439bf8ef70c7dbd6e4ce5988c260.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer"
+	],
+	"intro": "Dash through a neon cyberpunk world in a fast-paced action platformer. Overcome deadly obstacles, fight futuristic enemies, and use your skills to survive each challenging stage.",
+	"description": "Race through a hostile cyberpunk world in a fast-paced action platformer where precision, reflexes, and combat skills determine whether you survive.\nMove across futuristic environments filled with hazards, enemies, and dangerous platforming sections. Jump between platforms, avoid deadly obstacles, and fight your way through each stage as the challenge steadily increases.\nEvery level demands quick reactions and careful movement. Learn enemy patterns, time your attacks, and use your mobility to stay one step ahead of the threats surrounding you.\nStep into a neon-lit future, push your skills to the limit, and prove that you can survive the machines and warriors standing in your way.\nFeatures:\n- Fast-paced 2D action-platforming gameplay.\n- Futuristic cyberpunk environments with a neon visual style.\n- Battle dangerous enemies across challenging stages.\n- Navigate traps, gaps, and other deadly obstacles.\n- Responsive movement focused on timing and precision.\n- Increasingly demanding levels that test your reflexes.\n- Combine platforming and combat to overcome each encounter.\n- A stylish sci-fi adventure inspired by classic action platformers.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "73 MiB"
 }

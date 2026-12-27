@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128157/8752576c266c78f0c9860ef55a9ffe20be0ad68e4a90d8cf7d6ee2042a8f048e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/14f53f6af7b14c44a4b062895389b5a4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8752576c266c78f0c9860ef55a9ffe20be0ad68e4a90d8cf7d6ee2042a8f048e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c81d93480f4d62441b03aa6fa15fb76e8e9985c49e84b5ccf831b0f5a344f862.jpg",
 	"publisher": "Frontwing",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/44104a77efd499f808e11cec93fb8805c2ea23c8d4decdadb9d0fd0950c897be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6a44353e5a66ecf03dee18360d40a2c1794541bb226593600fcb4ef5c8eb0caf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/99de44b04c96cf19cd6ae314e79953a0d2375fd7a0e17f636e3f70e5a6a64963.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/54339039ce17258c81418acb0424148da93411b08451b0e49856a48c22c68451.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ecc5011cd9bb4c57e7a7decfaaa9ef23a858285691a8c829a53b1e74594ac24.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da2422fc0d524095ac7fcd7a9abc00e681de8b03a2f6b02d7fe6a03287bddc8a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128157/44104a77efd499f808e11cec93fb8805c2ea23c8d4decdadb9d0fd0950c897be.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128157/6a44353e5a66ecf03dee18360d40a2c1794541bb226593600fcb4ef5c8eb0caf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128157/99de44b04c96cf19cd6ae314e79953a0d2375fd7a0e17f636e3f70e5a6a64963.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128157/da2422fc0d524095ac7fcd7a9abc00e681de8b03a2f6b02d7fe6a03287bddc8a.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation"
+	],
+	"intro": "This is a tale of how mages and humans learn to connect.",
+	"description": "<About This Game>\nA fantasy visual novel set in a magic school where humans and mages mingle. Follow Emil, a young human who despises mages, and Henri, a self-proclaimed \"bonehead\" of a mage, as they learn how to connect in spite of various anxieties and differing backgrounds.\nFeatures numerous beautiful characters designed by industry veteran Oyari Ashito!\n\n<Story>\nLilac Academy.\nA joint magic school established by Lilac, the Legendary Magus, who wished for a world where humans and mages could come together, hand in hand, in peace and harmony.\nOne day, in a rural village in the east, an admission letter arrives at the home of a sick mother and her child, Emil.\nHaving been treated badly by a mage in the past, Emil hates mages. However, upon learning that graduating from the academy would net a generous monetary reward, Emil resolves to enroll. The reason? Family comes before any grudge.\nAfter getting lost on the way to the academy, Emil meets Henri, who happens to be around the same age. The two hit it off, but that all falls apart once Emil realizes that Henri is actually a mage.\nDisgusted at this revelation, Emil tries to leave, but Henri insists on showing the way to the academy and forcibly casts a spell.\nHowever, the spell fails, and Emil is sent flying to an unfamiliar place. Thus begins Emil's turbulent academy life.\n\n<\"Lilac\" features>\n\"Lilac\" is a visual novel with characters illustrated by Oyari Ashito and a story written by Yuka Kono, who also wrote the original stage plays that the game is based on. It is developed by Frontwing, the same company that worked on visuals like the \"Grisaia\" series and GINKA.\n\"Lilac\" features:\n- Meticulous character designs from Oyari Ashito.\n- A tale of friendship between people of different backgrounds, anxieties, and aspirations for the future. Will their differences lead to conflict, or to friendship?\n- Two versions of the same story, either by an all-female cast (\"side Witch\") or an all-male cast (\"side Wizard\"), for you to choose from! The artwork, voice actors, and even minor details in the story differ between each version!",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.20 GiB"
 }

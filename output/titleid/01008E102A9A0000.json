@@ -1,20 +1,35 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139681/b317e12c72f51902e866d0e9c2b3cc73c0301de677172639fe2b5a8337d16d45.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139681/b522e6ee83f3108f92b22792e8a50d40fa9889c2af786fd8a0bfaeaa4b845fc6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b317e12c72f51902e866d0e9c2b3cc73c0301de677172639fe2b5a8337d16d45.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c26ba8eee4ffcfc8c11a4c63e462e3a467d304296b75e8db1eb8ed4c3aa2f26d.jpg",
 	"publisher": "17Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/66d19d6d2cd491169915b6e9585cc1925747e2b8bee90868c90f542171defa97.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/93e5f789d4f60bd85e991f2ee2f2d3b1a1c59a01329008a02b2067788d4e244d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce472455a051b463f00e8c726647968b0b8321b167110f3b193ab1566173b3fb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139681/66d19d6d2cd491169915b6e9585cc1925747e2b8bee90868c90f542171defa97.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139681/93e5f789d4f60bd85e991f2ee2f2d3b1a1c59a01329008a02b2067788d4e244d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139681/ce472455a051b463f00e8c726647968b0b8321b167110f3b193ab1566173b3fb.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Strategy",
+		"Party"
+	],
+	"intro": "Piece together colourful puzzles featuring charming anime girls, unlock new artwork and enjoy beautiful moments!",
+	"description": "Every puzzle piece brings you closer to a beautiful picture!\n\nEnter a world of charming anime girls, vibrant illustrations and relaxing jigsaw puzzles. Fit the pieces together to reveal detailed artwork full of colour and atmosphere.\n\nMeet captivating heroines in a variety of settings, from glowing city nights and cosy apartments to tropical waterfalls and stylish gyms. Every completed picture captures a different moment.\n\nTake your time, enjoy the details and unlock new illustrations as you progress. Simple, intuitive controls make each puzzle a relaxing experience.\n\nFeatures:\n- Engaging jigsaw puzzles featuring beautiful anime girls.\n- Colourful, detailed anime-inspired illustrations.\n- City nights, cosy rooms, tropical landscapes and more.\n- Charming heroines with unique looks and styles.\n- Unlock new artwork by completing puzzles.\n- Simple, intuitive controls.\n- Relaxing gameplay and satisfying progression.\n- Admire every completed picture in full detail.\n\nComplete the puzzles and collect a gallery of beautiful moments!",
+	"languages": [
+		"ja",
+		"en",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Partial Nudity",
+		"Sexual Themes"
+	],
 	"dlcs": [],
 	"size": "249 MiB"
 }

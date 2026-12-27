@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118134/b62bf2449283175ed1385d67c979f4e59aad0ae89b33033e3e91e3876955dc20.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118134/325016c10ece341c937203695138811f4327cbd81ee33d4d72caa15609c44713",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b62bf2449283175ed1385d67c979f4e59aad0ae89b33033e3e91e3876955dc20.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/48ec6819a2d0cd64b34c30d9b0c06f85da116df580ec444df761413eb965a49c.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4702f4fd543ae9ef672183d1db45c86dfdf0b53251ed3b6e74a59daccf9a922a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2c1bcb025f377a421bd6ab26d75e31486375cce5e653c64c42b8bc5aad292df9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/47e3eb88ac0913435ff22cab92a68ab80aba2210ce419fce8910ba8718e1faa9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3eadcf71247c40f6787fa8378f61585ecbd589d893d7eb8950585b28e3841990.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a9588a23d677736b7e819eaf5a43614f5b8b9c8f5783a33de0c685fcaaed914.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/61a0adc15e4ca606f542804fecf0e6af807f508ee8592bcd104c4773dc83aad8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118134/4702f4fd543ae9ef672183d1db45c86dfdf0b53251ed3b6e74a59daccf9a922a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118134/2c1bcb025f377a421bd6ab26d75e31486375cce5e653c64c42b8bc5aad292df9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118134/47e3eb88ac0913435ff22cab92a68ab80aba2210ce419fce8910ba8718e1faa9.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118134/61a0adc15e4ca606f542804fecf0e6af807f508ee8592bcd104c4773dc83aad8.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action"
+	],
+	"intro": "Three key adventures unite, paving the way for KINGDOM HEARTS III.",
+	"description": "*This product is also included in other bundle sets. Please ensure you do not purchase the same content more than once.\n*Players who own KINGDOM HEARTS HD 2.8 Final Chapter Prologue Cloud Version are eligible for a 50% discount for the Nintendo Switch\u2122 2 version.\n\nFeatures three titles leading up to KINGDOM HEARTS III:\n\n\u30fbKINGDOM HEARTS Dream Drop Distance HD: A full-HD remaster. Sora and Riku take the Mark of Mastery exam in preparation for their coming showdown with Master Xehanort.\n\n\u30fbKINGDOM HEARTS \u03c7 Back Cover (movie): An HD movie that tells the mysterious story of the Foretellers from the series\u2019 origins.\n\n\u30fbKINGDOM HEARTS 0.2 Birth by Sleep \u2013 A fragmentary passage \u2013 : A short episode that links to KINGDOM HEARTS III.",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "27.56 GiB"
 }

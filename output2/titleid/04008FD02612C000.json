@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111752/bfc1d5fada1de158efd4ca57dd28c0899505335b5b5c536e259a3cd08e430796.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b4483b60010845a8870ab043fe3e9706_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bfc1d5fada1de158efd4ca57dd28c0899505335b5b5c536e259a3cd08e430796.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9230b4f9ef038a289671dfe46fe6e68c57265086cd63e489df1685795724a8ce.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cf698b15069e082c583772b5b46f61e82259dd0da7247632442a6b81cbb2ac10.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8fdd67e73137569c3cbaf814bba269221f0c884fbfd3351b9db03301b7ecfa9c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15319b7c6925253014e4780f46ada07f7bcf3e1b06820f773e66fcbc5da6e4dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3e3e2968e78b3d5da438d99f77a5a5d53ec7532271705c22ae83b67394e5f975.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c9e2e22284ed94bea60ca8409c74a8f0c7ceef9b44f0e26898f660adccc04fc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d4fc0de341884bcbb036ef22b0c2af505bd880c587bfd49703770cfcb8bcb745.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111752/cf698b15069e082c583772b5b46f61e82259dd0da7247632442a6b81cbb2ac10.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111752/8fdd67e73137569c3cbaf814bba269221f0c884fbfd3351b9db03301b7ecfa9c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111752/15319b7c6925253014e4780f46ada07f7bcf3e1b06820f773e66fcbc5da6e4dd.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111752/d4fc0de341884bcbb036ef22b0c2af505bd880c587bfd49703770cfcb8bcb745.jpg"
 	],
 	"releaseDate": 20260903,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Aim to conquer Japan's CONVENIs!!",
+	"description": "\"THE CONVENI 2\" was released by HUMAN in 1997 for an 32-bit home console.\nThe graphics have been completely revamped from the previous game, the number of maps has increased, and the perspective has been changed to an isometric viewpoint, doubling the sense of scale. Game software has been added to the product items, and a welcome double-speed mode and a function to create original store markers have been added, resulting in a significant functional and system-wise upgrade.\nThis is a simulation game that you can enjoy without feeling stressed. Don't just aim to complete the game; try playing with more creative ideas.\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol and Tobacco Reference"
+	],
 	"dlcs": [],
 	"size": "305 MiB"
 }

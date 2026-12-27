@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133608/b3eebc84a30cfb7ab1382d5cfb7379fa13240832ab358b77b9185cf5bb6fba7f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c72167b5013643bf84c1023eb01500b5_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b3eebc84a30cfb7ab1382d5cfb7379fa13240832ab358b77b9185cf5bb6fba7f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c2ac534f0916dd7c122adbd275b4581c1dce8e81bf84f24c667069554f3c9aab.jpg",
 	"publisher": "Regista",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d1819b51a0d40be1f6ef04507f823a768f6edaf4a50d3c5ec241fca2d953aad8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3c2b024ffe5bed945585bb5c8f6a4fdb5d30fe56bebd9c8a05cb5ae35ad3bbdf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/563ad3336889e4b3231c2dde48073ceff15d27fec572e079c6ce74fe68e0a80c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e1776dfeb5c35a1d4f0b89663e2c901c312cbf84744c8a3b57a947089c632ebd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c465ae5cd894a6aafd71cee33b0c8b3115177497c02ad84f76c9678e1207a108.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c4c3627c0ccd14eee54f68052197391573baf589e64ff185964565039769e0de.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133608/d1819b51a0d40be1f6ef04507f823a768f6edaf4a50d3c5ec241fca2d953aad8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133608/3c2b024ffe5bed945585bb5c8f6a4fdb5d30fe56bebd9c8a05cb5ae35ad3bbdf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133608/563ad3336889e4b3231c2dde48073ceff15d27fec572e079c6ce74fe68e0a80c.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133608/c4c3627c0ccd14eee54f68052197391573baf589e64ff185964565039769e0de.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "A high-speed horror adventure set in a Japanese residential neighborhood!",
+	"description": "\u25cfGAMEPLAY\nThis game is an action-adventure.\n\nExplore the hidden Otherworld lurking within a Japanese residential neighborhood from a first-person perspective.\nEvade the urban legend known as \u201cNiconico-san,\u201d a smiling man who stalks the area,\nwhile searching for the items you need to escape and find your way out of this terrifying world.\n\nChases with the wandering Niconico-san are at the heart of the game.\nUse energy drinks to push your limits and experience a thrilling blend of fear and high-speed action.\n\n\u25cfSTORY\nA creepy rumor has recently been spreading at school.\n\n\u201cThey say there\u2019s a smiling man beckoning from inside a warehouse at the end of a certain alley.\u201d\n\nAnyone who sees him is said to be drawn into the warehouse and disappear without a trace.\n\nOne day, you find yourself with no choice but to take that very alley on your way home.\n\nAs you approach the warehouse, the door suddenly swings open, and a hand reaches out from inside.\n\nThe moment you are pulled in by that hand, your consciousness begins to fade. When you wake up, you find yourself in a terrifying Otherworld\u2026\n\nTrapped in this strange world, you must find the items needed to escape and make your way back to the real world.\n\nWill you be able to escape from this terrifying Otherworld?\n\n\u25cfNOTICE\nThis game contains AI-generated content.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "1.66 GiB"
+	"size": "1.90 GiB"
 }

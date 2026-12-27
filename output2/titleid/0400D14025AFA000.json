@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107567/fd3bf390f33cfafa4cb20fda5fcc6d9c0756abb67b07fec1367ef44dff259df7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0bda83ce59f74d22a8c83c8bc249fbe8_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fd3bf390f33cfafa4cb20fda5fcc6d9c0756abb67b07fec1367ef44dff259df7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c966d73a2ab195b7eaf030c8065663ba1b48460cff50cd0a2f9f332cce0cfc84.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7b5c5a46c9bc7a6120ffedecb325902e6dadc818fb9b4066fadac3f8c1e6527a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da0424e7e61d848f5a01bb4859b2355f65364c84f1d2f9d06bc06518a52ab116.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da9ccad4fcce5a57df51a0a50539b6d669c9399b4b9294db9961fbed285b8938.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e53ed92bd9c1862dd22aba4932bd36b7e3b140933e5f8ea2c69eae50ade0eca3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4dcfa785243bf6739ea091df826f70fc7eaea7bb2140091e9219d10276b30b2b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/13ef9a849ea62b899a8a61d7e6191b3f800b342644ab3b8764b4ef5e4fdc4d73.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107567/7b5c5a46c9bc7a6120ffedecb325902e6dadc818fb9b4066fadac3f8c1e6527a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107567/da0424e7e61d848f5a01bb4859b2355f65364c84f1d2f9d06bc06518a52ab116.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107567/da9ccad4fcce5a57df51a0a50539b6d669c9399b4b9294db9961fbed285b8938.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107567/13ef9a849ea62b899a8a61d7e6191b3f800b342644ab3b8764b4ef5e4fdc4d73.jpg"
 	],
 	"releaseDate": 20260716,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "The World of Syvalion, Changing with Your Play",
+	"description": "\"SYVALION\" is a shooting game released by TAITO in 1988.\nControl the mechanical dragon Syvalion, navigate through the complex maze, and defeat the boss waiting at the goal.\nWith maps and stories changing every playthrough, can you witness all 100+ unique endings?!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "159 MiB"
 }

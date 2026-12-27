@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137616/833bf1cd30868d2112139b1d09d80689b369dca71adcb406b7060f34802c62e2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0cd1249393984919acc6b91174232959_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/833bf1cd30868d2112139b1d09d80689b369dca71adcb406b7060f34802c62e2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3ae5770fe069746309104cae291d18c458c07d0adfb30a2a986af03071b814bf.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2234b4c452e6a412fa90f822b670be913f7c35ac98b94c2c3d74ffa55093e18f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74902336a5a56b3b0314b64f338b7280a86405d389bd30154a3b0588e5d2bcab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6fe11571af503f520865e2988a78f19f07982bfa01a7dd63a7c3958aed0b3700.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4619d532730ba26fc7c9471ad61d9fb18d4b20c5cec344834c950808a56bb1ae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/202b72355af6cba3875f03b279e23e9134fda412d16e9469748b059a45b6b937.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0c34bd7f02158a4c40ca1e378c4eb51c1e15708caf627822ca9fb2e3e68b505.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/2234b4c452e6a412fa90f822b670be913f7c35ac98b94c2c3d74ffa55093e18f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/74902336a5a56b3b0314b64f338b7280a86405d389bd30154a3b0588e5d2bcab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/6fe11571af503f520865e2988a78f19f07982bfa01a7dd63a7c3958aed0b3700.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137616/e0c34bd7f02158a4c40ca1e378c4eb51c1e15708caf627822ca9fb2e3e68b505.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Simulation",
+		"Communication",
+		"Video"
+	],
+	"intro": "Royal men.\nA secret they've never told anyone.\nUntil you.",
+	"description": "The court runs on rules.\nWho bows, who speaks, who is allowed to be seen with whom.\n\nThen you arrive, and the rules start to slip.\nA prince who drops the formal tone when you're alone.\nA knight who stays by your side longer than duty requires.\nMen who have spent their whole lives playing a role\u2026 and want someone who sees past it.\n\nIn Royal Secret Love: A Crown Between Us Boys, you step into an adult story about hidden desire, loyalty, and the courage to feel something real inside a palace built on appearances.\n\nEach day at court brings new encounters, and every one is shaped by your words, your instincts, and what you're willing to keep between the two of you.\n\nThese men carry titles, family names, and a reputation the entire kingdom is watching. Getting close isn't about pushing. It's about earning their trust one quiet moment at a time, until they finally let the mask fall.\n\nEvery choice matters. Say too much and a door closes for good. Say just enough and you'll meet a side of him nobody at court has ever seen.\n\nAs the story moves forward, rivalries sharpen, secrets threaten to come out, and the crown asks each of them to choose. Not every path leads to love, and not every ending is safe.\n\nThis is a visual novel driven by chemistry, atmosphere, and a connection worth every risk.\n\n\nFEATURES:\n\n\u25cf ADULT STORY DRIVEN VISUAL NOVEL: A mature romance about hidden feelings, duty, and the risk of being seen.\n\n\u25cf CHOICE BASED DIALOGUE: Your responses build trust or distance, and decide who opens up to you.\n\n\u25cf MULTIPLE ROUTES & ENDINGS: Different paths lead to very different outcomes, from secret devotion to painful goodbyes.\n\n\u25cf CHARACTER FOCUSED ENCOUNTERS: Princes, knights, and nobles, each with his own pride, pace, and walls to break through.\n\n\u25cf ROYAL PALACE SETTING: Candlelit halls, private chambers, and gardens where no one is supposed to be watching.\n\n\u25cf ANIME VISUAL NOVEL: Expressive anime boys art that brings every glance and every blush to life.\n\n\nThe kingdom can't know. Will you keep his secret?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "912 MiB"
 }

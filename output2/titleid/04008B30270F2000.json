@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000117765/88ef2de8bee275d2050627776286b09c7cea7b120489a27ccb6c20ccd05e4a01.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000117765/e1d1994f2cb7bdfc42c173cc18b7fcde3a92019c11ce0362bb03709b69b359af",
-	"publisher": "Silver Lining",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/88ef2de8bee275d2050627776286b09c7cea7b120489a27ccb6c20ccd05e4a01.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9c5a5193ddd1e7e89e2edee7780f44fc942e31207d502f72671876fa010821d4.jpg",
+	"publisher": "Silver Lining Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c1d6c323efd5d16de0333703de3b67137524cd2998697256e5bd94840c6907bf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/efd4a798f8bca29afac94ea5070faff4c02509eb0bf2973844b64f6d8a7dd460.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/985a3d561812a117bd1fd44453d406b9fea39ee4dc92b2f32fe5e48d1cc7e9fc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3cd10dcf301a3eb4501cd83ecd03f40a2145bc587416a4b694983991854f77b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0032e9f9604695c999b2957e663851f4af752a1a22c769b1f68e8a7c9cf40c2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dd2266a51e22ba5cee55c1bbc6cdfe7ad438a4e8af6aa490fd82891ce35ec5bb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117765/c1d6c323efd5d16de0333703de3b67137524cd2998697256e5bd94840c6907bf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117765/efd4a798f8bca29afac94ea5070faff4c02509eb0bf2973844b64f6d8a7dd460.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117765/985a3d561812a117bd1fd44453d406b9fea39ee4dc92b2f32fe5e48d1cc7e9fc.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117765/dd2266a51e22ba5cee55c1bbc6cdfe7ad438a4e8af6aa490fd82891ce35ec5bb.jpg"
 	],
 	"releaseDate": 20261014,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"RPG",
+		"Simulation",
+		"Lifestyle"
+	],
+	"intro": "The Witch's Bakery is a cozy Adventure RPG about a joyful witch who opens her bakery in modern Paris!",
+	"description": "The Witch's Bakery is a cozy Adventure RPG about a joyful witch who opens her bakery in modern Paris. She has one special power: she can see into people's heart and heal emotions through magic!\n\nYOUR DAILY LIFE AS A WITCH-BAKER IN PARIS!\nYou play as Lunne, who has just arrived in the city! Each day is split into three phases:\n\n- Daytime, where Lunne manages her bakery and serves clients with her team of friends.\n- Evening, where Lunne explores Paris, builds relationships, discovers the city's secrets and goes inside her friends' troubled heart.\n- Night, where Lunne rests, improves her magic, decorates her bakery and spends time in her cosy atelier.\n\nThe story progresses through the days as you earn experience, money, and fame, meet new friends and heal their heart.\n\nA COLORFUL PARIS IN A JOYFUL ADVENTURE!\nOnce your work day is done, you can visit several districts of Paris to meet with main characters, engage in activities to learn new skills, buy books for new recipes, etc.\nFrom typical streets of famous districts like Montmartre and the Grands Boulevards, to more intimate promenades known only by locals, Paris has many wonders to discover.Each district has its own characters, activities and shops!\n\nA STORY ABOUT EMOTIONS AND VULNERABILITY\nFor some people, their emotion is locked away so strongly than Lunne needs to go inside their heart to help them. She enters their \"Heart Palace\", a magical space where emotions and thoughts take shape. Lunne needs to guide the personified Emotion back to the heart. Inside the Heart Palace, Lunne discovers the person's deepest struggles and finds the key ingredient she needs to make a bread that will heal them!",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Language",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "2.97 GiB"
 }

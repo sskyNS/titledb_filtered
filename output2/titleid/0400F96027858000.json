@@ -1,21 +1,49 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121041/e052f884e604e3a4531377e481de5747238045a53e6d13a9103dcde8aa8698c4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121041/c31c6aae9ec6feaa86551b06cd6b27bc04a9518e55560946a9b5332db3b0e155",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e052f884e604e3a4531377e481de5747238045a53e6d13a9103dcde8aa8698c4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ebfec466164e6a66e28ebff9dbd3673aaf7092b3b1ed7cd8fa5893a6895e6669.jpg",
 	"publisher": "Red Barrels",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/131ed12264dff0759e7b2052f71a05358e06f61cdb05f71e9e2d62f4bc0966a5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c0e4196087013d9308fb234c7c9918e38fca0fb5aa32de2b55b6d05e6c280a96.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/76749e2ea59e4258cf91507ae5f11be9f5832597b5c5503d22c09d477c1d609b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5835da06ca73f75db1169dd9b105311120516a4476e6c904672c36326dbf190d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121041/131ed12264dff0759e7b2052f71a05358e06f61cdb05f71e9e2d62f4bc0966a5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121041/c0e4196087013d9308fb234c7c9918e38fca0fb5aa32de2b55b6d05e6c280a96.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121041/76749e2ea59e4258cf91507ae5f11be9f5832597b5c5503d22c09d477c1d609b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121041/5835da06ca73f75db1169dd9b105311120516a4476e6c904672c36326dbf190d.jpg"
 	],
 	"releaseDate": 20261027,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Multiplayer",
+		"Action",
+		"Other"
+	],
+	"intro": "Experience the mind-numbing horror of Outlast, this time with friends.",
+	"description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave\u2026 but will you be the same?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Drug Reference",
+		"Intense Violence",
+		"Sexual Themes",
+		"Strong Language",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "46.05 GiB"
 }

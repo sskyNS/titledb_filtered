@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139197/dabaffba59f7682c38fea292ba8cb58e23ae30f8378545a4345cb0d76ddcd891.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139197/8bac5c4f2b451201a73b51ef50a4baeedeca96d612adbae9dedf191d408f14d5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dabaffba59f7682c38fea292ba8cb58e23ae30f8378545a4345cb0d76ddcd891.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/92b028051f9b53c79c706e98255f3b990d493c75bdefa9791b7a505b9399b13e.jpg",
 	"publisher": "DEV 666",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/eb66cab4c29b72c419572311f302d23bf42471dcddb2ed495173e2506e2c8626.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/47236cc05b081c477621b283377a403ac50bb823d7db7504a6aa0ef7e9df5a6c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3bc17643d7810766757ec3f75b9fac1f2871f161dbac3de7326b0a7c67949d13.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0a0f160890dedeea84731f7a75cab10b16d952260c5eb48030aab6efe7e92a4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/562795212f800a24c023c47afaecf14d97648aad46b0378cfe3176edf6a49650.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0cd496725b00a1d09c11016f3ffe321e3daba1b7e3bc33f7d152cc5c8008a27a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139197/eb66cab4c29b72c419572311f302d23bf42471dcddb2ed495173e2506e2c8626.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139197/47236cc05b081c477621b283377a403ac50bb823d7db7504a6aa0ef7e9df5a6c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139197/3bc17643d7810766757ec3f75b9fac1f2871f161dbac3de7326b0a7c67949d13.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139197/0cd496725b00a1d09c11016f3ffe321e3daba1b7e3bc33f7d152cc5c8008a27a.jpg"
 	],
 	"releaseDate": 20261012,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Action",
+		"Puzzle"
+	],
+	"intro": "Trapped. Alone. And something is watching you.\nExplore the endless Backrooms, survive what lurks inside,\nand find a way out before it finds you.",
+	"description": "You weren\u2019t supposed to end up here.\nOne wrong step and reality is gone. Now you\u2019re trapped inside the Backrooms \u2014 an endless maze of empty rooms, buzzing lights, dark corridors, and places that feel disturbingly familiar.\nThere is a way out. Somewhere.\nExplore unsettling environments, search for clues, navigate confusing corridors, and stay alert. The deeper you go, the less you can trust what you see \u2014 and you may not be alone.\nESCAPE THE BACKROOMS\nFind your way through a labyrinth where every corridor can lead deeper into the unknown. Pay attention to your surroundings and search for the path forward.\nSURVIVE THE UNKNOWN\nSilence doesn\u2019t mean safety. Strange entities may be closer than you think. Know when to move, when to hide, and when to run.\nEXPLORE LIMINAL WORLDS\nWander through eerie rooms, endless hallways, abandoned spaces, and surreal environments inspired by the unsettling atmosphere of the Backrooms.\nSTAY ALERT\nEvery corner can hide a clue, a new path\u2026 or something you wish you hadn\u2019t found.\nCAN YOU FIND THE EXIT?\nEnter the Backrooms and discover how far you\u2019re willing to go to escape.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 12,
+	"ratingContent": [
+		"Horror"
+	],
 	"dlcs": [],
 	"size": "1.55 GiB"
 }

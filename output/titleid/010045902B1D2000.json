@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000143107/21abf1115add67078fe710b5ef4537070f38c054d70a457482dde574481a8e72.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000143107/243584ee68a2731ae4ae759a97425a6e4ff6da2e4ce473531a7f04ecc1338549",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/21abf1115add67078fe710b5ef4537070f38c054d70a457482dde574481a8e72.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/09fe21d26eab05f90b53a819f9349ba59b60b62763e7dfe85e1f0a928d081227.jpg",
 	"publisher": "DEV 666",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/228548633ead8f63378524e925e38070531fb94b0bb10958eb61a6ba88e7e2a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6c9c9704887709f3ef06cbdd69cf36dff5887ec063d7421d41c897b3042d161.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/13f25d894094738539cec33d5ee8975f1878d7fb1832afdcdc27fe85bfbc84ad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2d019b47a79806fd14fb1c029b6133dadacb6bd9a01669a086f591f9a240d011.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ef5bc0192614f23e597e6444b32faafd667bbc7577f259bab5ef0fe2eb8269aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da86c25a4bfd0831065b89fb048714f335748d2ca8612631bf71aa7c84cbe2b7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143107/228548633ead8f63378524e925e38070531fb94b0bb10958eb61a6ba88e7e2a3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143107/f6c9c9704887709f3ef06cbdd69cf36dff5887ec063d7421d41c897b3042d161.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143107/13f25d894094738539cec33d5ee8975f1878d7fb1832afdcdc27fe85bfbc84ad.jpg",
@@ -11,13 +17,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143107/da86c25a4bfd0831065b89fb048714f335748d2ca8612631bf71aa7c84cbe2b7.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Puzzle"
+	],
+	"intro": "One tiny needle. One enormous haystack.\nGrab your tools. Start searching!",
+	"description": "One tiny needle. A mountain of hay. An almost impossible challenge. Can you find it?\n\nFind the Needle is a fun and addictive search game that turns the famous saying \"finding a needle in a haystack\" into a unique interactive experience!\n\nWhat sounds like a simple task quickly becomes a real challenge. Somewhere inside a massive pile of hay, a tiny needle is waiting to be discovered. But don't worry \u2014 you have more than just your hands to help you!\n\nGrab a rake, fire up your vacuum cleaner, scan the area with a metal detector, or hire workers to help you search. Every tool offers a different way to tackle the challenge.\n\nWill you carefully search through the hay, rely on technology, or let a team of workers do the hard work? The choice is yours!\n\nKEY FEATURES:\n\nThe Ultimate Needle Hunt: Take on the classic challenge of finding a tiny needle hidden somewhere in a giant haystack.\n\nUse Different Tools: Search through the hay with a rake, clear it away with a vacuum cleaner, or use a metal detector to track down your target.\n\nHire Workers: Need extra hands? Hire workers to help you search and make the job easier.\n\nChoose Your Strategy: Experiment with different tools and approaches to find the needle.\n\nSimple Yet Entertaining Gameplay: Enjoy an unusual searching challenge that rewards curiosity, patience, and clever thinking.\n\nIt might look impossible, but every piece of hay you move brings you one step closer to victory!\n\nSearch. Dig. Detect. Discover.\n\nThe needle is out there. Are you ready to find it?",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "141 MiB"
 }

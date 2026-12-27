@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103577/592a80257ab9f1d845e64bc18be21a07d5d06bd45437fd2b463108f228a7d9df.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103577/78ca9cb8263bf25e9bec578e1d527574004a735aa58643e4840feb479d7f38dd",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/592a80257ab9f1d845e64bc18be21a07d5d06bd45437fd2b463108f228a7d9df.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a495a58df83007c721aa43b0b13d679a6bc5897513ade8a75c7c8e58fa670b36.jpg",
 	"publisher": "NEOWIZ",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f8d4f7170dade2715b599ff296aae8f484d63a4e2466dad2bd4caca461daf93e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2b11b5790a0865b68ba9683aaeb1c4d00f5ffccd79817aac4fd5e250e5534138.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8aae869d14f45fbbe82c926877b82d49007ed35da31a5fc15eb51b9f84098ce8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5d09c4d69c4f89415bf7a379eb27f96b804892b387622fc746099493f3d94024.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c5eb231a8b9708b6652e729155d6996f75d7c506dcf8a9d538d577a6bdc7d089.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/edd4f31533d7306ca4ff849a53ca732ee6ce74988adc7f49051cb8032fd4d38a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103577/f8d4f7170dade2715b599ff296aae8f484d63a4e2466dad2bd4caca461daf93e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103577/2b11b5790a0865b68ba9683aaeb1c4d00f5ffccd79817aac4fd5e250e5534138.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103577/8aae869d14f45fbbe82c926877b82d49007ed35da31a5fc15eb51b9f84098ce8.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103577/edd4f31533d7306ca4ff849a53ca732ee6ce74988adc7f49051cb8032fd4d38a.jpg"
 	],
 	"releaseDate": 20260805,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "The Full Truth Unraveled",
+	"description": "The ultimate soulslike experience arrives on Nintendo Switch\u2122 2. Lies of P: Complete Edition includes the multi-award-winning base game and the Overture expansion, delivering the full saga of Krat\u2019s downfall and the legendary secrets that birthed the Puppet Frenzy.\n\n\u25b6THE DEFINITIVE KRAT CHRONICLE\nExplore the full breadth of a world soaked in the style of the Belle \u00c9poque. From the blood-stained streets of a collapsed city to the opulent mansions and eerie landmarks of its peak, unearth the complete history of its puppet industry. This edition combines the original narrative with the Overture prequel expansion, offering a comprehensive look at the figures and tragedies that doomed Krat.\n\n\u25b6BATTLE WITH AN EXPRESSIVE ARSENAL\nMaster a unique combat system of weapon crafting, parrying and gadgetry. Combine the base game\u2019s versatile weapon-making system, mixing blades and handles, with an arsenal of Legion Arms and progression choices for a truly expressive experience. Create devastating combinations to overcome the city's most formidable bosses and twisted mechanical horrors.\n\n\u25b6A SYMPHONY OF CHOICE AND CONSEQUENCE\nIn a world built on deception, your decisions determine your humanity. Engage with a deepened \"Lying System\" where choices made in the past ripple through the present. Whether you are comforting a soul in despair or seeking vengeance alongside the Legendary Stalker, every action shapes the narrative, leading to multiple unique endings that define the future of the franchise.\n\n\u25b6OPTIMIZED FOR NINTENDO SWITCH 2\nWitness the darkly elegant world of Lies of P in stunning fidelity and performance optimized for the Nintendo Switch 2. This edition includes all post-launch quality-of-life updates, new difficulty modes, new challenge modes, and the seamless integration of the Overture expansion content.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "37.56 GiB"
 }

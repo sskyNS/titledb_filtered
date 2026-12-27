@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140481/262c01bf279b85f9f84b2f1ff50dd2e57aaaafeb065772770a034ab64695e28f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140481/11236335e8dee3381da99eeb2dda0308cec98a92afd686d016baa4e7ef3093b6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/262c01bf279b85f9f84b2f1ff50dd2e57aaaafeb065772770a034ab64695e28f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/54d000bb717b6d0eb80ca77c7b9fc777cc68a43f0a4b1efba02b33e40fd20065.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/02b524faa69c0493e4522d964c491a3e0db77850e9d70ecb961f46ce99bcb474.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e1b2ed737fba29508cf4b22b0d2897c9907a4ed55e1a2d33b1dcac399766aba8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/543322a7ed23f982396d7a131522c3e7e33798d2e0c5e6f8f54b10ed34334706.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/46a188796052f43401aee2c38276c80ef5f80b7b273844d52445b35cdb506026.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eff00f3d904391043c1288034da1d5af53908c834ca9bb10d3dc1de07e85a8a4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0b1c9fb681e2949900420dae9c33797c9a5db737749869f8800a96f35cf8b9d7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140481/02b524faa69c0493e4522d964c491a3e0db77850e9d70ecb961f46ce99bcb474.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140481/e1b2ed737fba29508cf4b22b0d2897c9907a4ed55e1a2d33b1dcac399766aba8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140481/543322a7ed23f982396d7a131522c3e7e33798d2e0c5e6f8f54b10ed34334706.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140481/0b1c9fb681e2949900420dae9c33797c9a5db737749869f8800a96f35cf8b9d7.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Simulation"
+	],
+	"intro": "Restore the former glory of Border Town in an open-world sandbox RPG set in a fantastical realm.",
+	"description": "Explore the world, craft tools and weapons, cultivate fields, and socialise with your neighbours while dealing with dark forces that threaten to destroy everything you have built.\n\nBorder Town was once a peaceful and tranquil paradise, but it has become a ruin due to the full-scale invasion of orcs.\nThe villagers scattered in fear, leaving only an old man who remained, harboring hopes of rebuilding the village.\nOne day, you unexpectedly faint in the forest by the town, thus beginning an adventure intertwined with the fate of it.\n\nExplore this world without restraint. Cross through different scenes such as jungles, wetlands, snowfields, and deserts, overcoming the unknown challenges brought by the alternation of day and night and the dark environments underground.\nFace threats from various fantastical creatures, encounter NPCs with different personalities, and experience one extraordinary story after another.\n\nAfter communicating with the villagers and building relationships, you can recruit them to join the team for the town\u2019s reconstruction.\nEach villager has a unique profession, ranging from farmers to miners, lumberjacks, and even bunny girls.\nAnd they will become important helpers in your efforts to build the town.\n\nPlayers can choose to explore and play in this world freely in their preferred way, whether it\u2019s cultivating farmland, raising animals, chopping trees, mining, gathering resources, building houses, or even accepting guild commissions to hunt monsters.\n\nThe game features over 600 unique items, including various crops, equipment, tools, weapons, gears, and materials. Players can plant a vast array of crops and cook them into various delicacies, or create workbenches, build houses, equipping themselves with more powerful weapons to face the impending enemies.\nWhile managing the village, don\u2019t forget your primary duty as an adventurer! Head to the adventure guild to take on quests, prepare supplies, and traverse forests, snowfields, and deserts to eliminate monsters. Explore abandoned camps to find treasures, restore them as strongholds, and defeat goblin enemies, snowmen, and stonemen guarding the minerals.\nPurchase treasure maps to unlock clues, dig for hidden precious treasures around the world, and let the world know your adventure legend!",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"Mild Language",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "247 MiB"
 }

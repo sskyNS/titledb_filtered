@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000120896/aff320d52f5192dd00aa0b5133b58835c81e2acc5f16f8f5b82f350e4ec87c9a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5573e38a7ff84d65b74978f1609ca531_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/aff320d52f5192dd00aa0b5133b58835c81e2acc5f16f8f5b82f350e4ec87c9a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/edcf054a6e681aa83c5d76bc9271e5d19fd722f1a5bac1e9d4d2e56d4cbb7472.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e333d3735f40b73a878e7b9a96ef1f58e1debc7e78a2bdce508a44ac34686223.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fdb7eb36ec076d5baff039e85dc6cf1e22d2c325344c40f2406a4e8ba9a672e4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4eaee2c3693f1f992819cb975c644e72d633ea3fbd599252e3bf93afe948d72.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/77242c4befada0034c896d11869f3fa09538b1b7e5aeed514048f4780d841d0d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b332bc7d41c702227aa56a50f0071a1a7ccd5f0d2558fdca609e746e61b6be72.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01154a098c57c141d673d504192edf51ce5546b0caf5ed2b5644d4e6bce5ae9e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120896/e333d3735f40b73a878e7b9a96ef1f58e1debc7e78a2bdce508a44ac34686223.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120896/fdb7eb36ec076d5baff039e85dc6cf1e22d2c325344c40f2406a4e8ba9a672e4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120896/a4eaee2c3693f1f992819cb975c644e72d633ea3fbd599252e3bf93afe948d72.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120896/01154a098c57c141d673d504192edf51ce5546b0caf5ed2b5644d4e6bce5ae9e.jpg"
 	],
 	"releaseDate": 20260521,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "The Big Excite Series finally begins!!",
+	"description": "\"TAG TEAM WRESTLING\" is an action game released by Technos Japan in 1983.\nEnjoy the world of professional wrestling as you control the hero wrestler and aim to become world champion.\nQuick move selection and the skillful tag team work unique to tag matches are the keys to victory!\nSometimes brawls spill out of the ring, and unexpected intruders might even show up!?\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "104 MiB"
 }

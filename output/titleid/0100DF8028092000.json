@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000124289/b3b0993da17b68454e8861f65173629fc249251d29f53d77175e318e9a59a070.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9a0d0785ff404353a5963b6ed97ebc22_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b3b0993da17b68454e8861f65173629fc249251d29f53d77175e318e9a59a070.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cc2478bab50d1c2750d91a89e2322301032408e3d4730eb608f85bd81787503a.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cbf1b58f8d47ab87387fe06cf35dd2648f209c88905b640942cf87bd4a4f6a92.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c4f58cac1e3768daea4271c95ae4979af7022e3b25ca1697e7d0125ca819504a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a54d3b592e5e29454bc725a510d26cda04b9da9763e1e6c98ec0e3feee5f337.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4c73bb77f3242d6a4c014f4b34ba7cb35739bbb67daef2bf8d9bed89016b52ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/846606812508bd30a7597279de43c85a42e22e3a90d09bca95c725bc401980f7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3b53c03a879b414c658d14de175c25e940febe1cdc4627c6b4b8621e18f47ad2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124289/cbf1b58f8d47ab87387fe06cf35dd2648f209c88905b640942cf87bd4a4f6a92.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124289/c4f58cac1e3768daea4271c95ae4979af7022e3b25ca1697e7d0125ca819504a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124289/5a54d3b592e5e29454bc725a510d26cda04b9da9763e1e6c98ec0e3feee5f337.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124289/3b53c03a879b414c658d14de175c25e940febe1cdc4627c6b4b8621e18f47ad2.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Simulation",
+		"RPG",
+		"Strategy"
+	],
+	"intro": "They used to terrify you. Now they're irresistible.\nHunt the spirits, unlock their dark side, and make one your boyfriend.",
+	"description": "Something is haunting these streets, and it's not what you'd expect.\n\nGraveyards, abandoned mansions, empty roads lit by something that shouldn't exist... and somewhere in the dark, they're waiting for you to find them.\n\nBattle the spirits lurking in every shadow. Weaken them. Capture them. And watch as something dangerous and beautiful takes their place.\n\nEvery spirit you catch transforms into a dark anime boy with a personality pulled straight from the other side.\n\nBuild affinity, unlock dates, and discover what these guys are hiding beneath the darkness. The stronger the spirit, the more intense the guy waiting on the other side.\n\n\nFeatures:\n\n\u25cf HUNT & CAPTURE: Explore haunted locations and battle spirits in light combat encounters. Weaken them, catch them, add them to your collection.\n\n\u25cf DARK TRANSFORMATION: Every captured spirit reveals a unique dark anime boy form, each with his own look, personality, and secrets.\n\n\u25cf DATING & AFFINITY SYSTEM: Go on dates, make choices in visual novel style, and build your bond to unlock exclusive scenes and illustrations.\n\n\u25cf CHARACTER COLLECTION: Yanderes, ice-cold heartthrobs, seductive charmers, the mysterious... each spirit becomes someone completely different and completely unforgettable.\n\n\u25cf MULTIPLE ENDINGS: Your choices and affinity levels shape the outcome. Who gets close enough to unlock everything?\n\n\nThe dark ones are waiting.\nAre you brave enough to go looking?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "1.08 GiB"
 }

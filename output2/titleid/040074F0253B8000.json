@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105634/69755d684a02ac32c5557c92050aecaeaa895f4b1cd5d22f5c944d59150c1478.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105634/857ba5de783351b8143d2b2e3af14bb30cd748ef6d71f122c4de3519bfb4ee3b",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/25928d7109173cb0e56d6cf3f912bcef0d1370bbd757c6e344d18c0bd6947fb1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/95d57ac895f2821437997ee0640b93ca09ffbd0f02d11c4b8e7a5b3fa8b72db7.jpg",
 	"publisher": "Electronic Arts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f9c2436ea01c79a98d98535dd42ef5998c94caccf89b2232fde164e92987a56b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ef691f71d009e3ddf30bca29ae0959c65541ec5df7382a0ad68ee867f992582c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d9a118520a01a90800f54e2ed9cd388aa45262906604fc374a31e15811be0d10.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/06cd2ec96700127ab70d140be4938876c65f3bc5d79d35ef0988e9cc093c89d8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/407077253273bd527750d3e1d55197fd65564fd36ba37e3f75e61f95c4426571.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105634/f9c2436ea01c79a98d98535dd42ef5998c94caccf89b2232fde164e92987a56b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105634/ef691f71d009e3ddf30bca29ae0959c65541ec5df7382a0ad68ee867f992582c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105634/d9a118520a01a90800f54e2ed9cd388aa45262906604fc374a31e15811be0d10.jpg",
@@ -10,13 +15,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105634/407077253273bd527750d3e1d55197fd65564fd36ba37e3f75e61f95c4426571.jpg"
 	],
 	"releaseDate": 20260813,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports"
+	],
+	"intro": "Make the Holidays Legendary",
+	"description": "Bring The Good Ol\u2019 Game to today in EA SPORTS\u2122 Madden NFL 27. Re-live 30 years of football memories in Madden 97, take on the coldest event of the year with Zero Chill, and prepare for the postseason across game modes. It\u2019s your league, so run it your way. Madden NFL 27 is powered by the all-new Persona Engine that transforms Franchise into a reactive, always-evolving league where every NFL athlete has a distinct, realistic personality that informs their motivations, demands and reactions. Gameplay gets physical with more precise control from authentic WR/DB battles, new short-yardage mechanics, defensive coverage improvements and new strategic pre-play settings and controls. Build your NFL legacy on a deeper progression path in the new Superstar G.O.A.T. Career Journey and control your roster with more customization with Ultimate Team Captains.",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Lyrics",
+		"Users Interact",
+		"In-Game Purchases (Includes Random Items)"
+	],
 	"dlcs": [],
 	"size": "57.42 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116712/26db10cf470c7ed0c76282323b09b4f9b80907c92cbf5dbb24b2e63f6e57aaa2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cb4cd0714f0d4ba09a9ae827e2c23629_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/26db10cf470c7ed0c76282323b09b4f9b80907c92cbf5dbb24b2e63f6e57aaa2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/192c5a57466b26a882300df95bed2692202d0a06887dafc02a42275270f203ac.jpg",
 	"publisher": "THQ Nordic",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8ed079c7947f19ee154930942f8a247c6b0edc0156391ed6bbad66c7db4915de.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/31f3fde8bd235e97ab35fda66d87895f4d21f9cead0ff8349cfe0c18783a56c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2244866a75efd8ee44ab2f26e139db83636c51314a5eeb3a23012a3f57f12245.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9099eb80b60e7a462e49fbab550042fd343e45e27926469412a2167ae9a22ae1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a9f2afaa457af19cfb2395cdcecc19e0cbb1a6ea662d796c7a1d6de63bee5e41.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3c3421ec35d684ffd1a85eb8b1f2e3de27daedf34da024c9613e1027c2059bfd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116712/8ed079c7947f19ee154930942f8a247c6b0edc0156391ed6bbad66c7db4915de.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116712/31f3fde8bd235e97ab35fda66d87895f4d21f9cead0ff8349cfe0c18783a56c7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116712/2244866a75efd8ee44ab2f26e139db83636c51314a5eeb3a23012a3f57f12245.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116712/3c3421ec35d684ffd1a85eb8b1f2e3de27daedf34da024c9613e1027c2059bfd.jpg"
 	],
 	"releaseDate": 20261006,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Explore a reimagined Wasteland, full of Disney's timeless characters and stories.",
+	"description": "Disney Epic Mickey: Rebrushed brings the magic of Disney to life in a vibrant 3D platformer. This beautiful remake sends Mickey Mouse on an epic journey through Wasteland, a realm of forgotten Disney characters. As Mickey, you will dive into a fantastical world and, armed with paint and thinner, shape your adventure and the fate of this alternate world.\n\nEvery stroke of your magic brush matters! Use paint to restore beauty and harmony or thinner to alter your environment and uncover hidden secrets. Your choices influence Mickey's destiny and change the outcome of this artistic odyssey. Will you become the epic hero Wasteland needs?\n\nEncounter various iconic characters like Oswald the Lucky Rabbit, Walt Disney\u2019s first creation, as you travel between lands in Wasteland. Collect virtual Disney pins, tackle creative challenges, and uncover secrets, all while exploring classic platforming levels inspired by animated films and shorts.\n\nOriginally envisioned by Warren Spector, reimagined by Purple Lamp, Disney Epic Mickey: Rebrushed employs state-of-the-art visuals and improved controls to breathe new life into a beloved classic. Experience new movement skills for Mickey, such as dash, ground pound and sprinting. The game\u2019s compelling story makes it an unforgettable adventure for long-time fans and newcomers alike. Join Mickey Mouse and unravel the mysteries of Wasteland in this homage to Disney's legacy.\n\nOn Nintendo Switch\u2122 2, the adventure shines brighter than ever with: Higher resolution visuals, improved framerate, mouse-style controls using the Joy-Con\u2122 2 controller and includes the Costume Pack DLC",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "14.27 GiB"
 }

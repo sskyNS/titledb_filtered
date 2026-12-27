@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000121438/6977b223a044fae41be639934fe9c4523c46d7007c04a72c88e7dff6cdb48ddd.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000121438/6a511b31cb8947b63e5807440701c9ae4cd3843e219fdd9ac82e1d68dc2abc45",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6977b223a044fae41be639934fe9c4523c46d7007c04a72c88e7dff6cdb48ddd.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/52a014c99bdc6d2b6925c6040b082f81f465f8030b9b9838ff05ae80d273ec1a.jpg",
 	"publisher": "Critical Reflex",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4ad7eb3a0581e9675c2b742721afd80a4c0eb7fa2739f7280ce61c4b4018c540.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08e0a5fda3dbd3ecbb28d56fa60e21daea30b44ad008c6a11a185ce1641c82b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5f9c93258fce3ac28dcc80c22dd2d3ea91b5c96a343eae87f2dce73687b969d6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d64bc981fc01a8e612cd0c0aa216091d680a621d9c623606792b2954690280dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/65ea33682935846ec8ba7a42f13b82d4d8bbfa13faf1a3c19cf21b99a2d5a4ec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/79445567aae1088631083f992f112819f04e46b3a0fa6a726bf06024c30518b4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121438/4ad7eb3a0581e9675c2b742721afd80a4c0eb7fa2739f7280ce61c4b4018c540.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121438/08e0a5fda3dbd3ecbb28d56fa60e21daea30b44ad008c6a11a185ce1641c82b6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121438/5f9c93258fce3ac28dcc80c22dd2d3ea91b5c96a343eae87f2dce73687b969d6.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121438/79445567aae1088631083f992f112819f04e46b3a0fa6a726bf06024c30518b4.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Other"
+	],
+	"intro": "Cooked on both sides. As always",
+	"description": "Eggs: perfection in two parts. The simple whites. The sublime yolk. Each the lesser without its partner. Chorus and verse. A symphony of flavor. The catchy tune reminding us of warm baths and late-night movies. The elevator music to whatever lies beyond.\n\nCooked on both sides. As always\n\nEmbrace the truth in Arctic Eggs, or the Tale of the Modern Odysseus. Slip into the boots of a humble Poultry Peddler, stripped of rank for crimes forgotten. Pan in hand, set forth and feed the hungry inhabitants of this humble habitat. It\u2019s all in the wrist.\n\nSUBSCRIBE NOW TO EGGS+\nWhat are fish but eggs with extra steps? What is bacon but pigs without the fluff? How long should one cook a cigarette? Such questions have plagued poets and kings since man claimed fire. Perhaps in your journey you\u2019ll find the answers. Or like, at least the answers for YOU, dude. That\u2019s what matters most.\n\nTOUCH LIVES\nEveryone has a story. All you have to do is listen. Or don\u2019t. You can just click real fast to get to the cooking parts. It\u2019s not like we\u2019re watching you. YOU bought the game. You can play it now YOU want. I mean, who am I to tell you what to do? Not really my vibe.\n\nREALISTIC PHYSICS\nThe game isn\u2019t hard. Cooking is.\n\nCan you cook an egg on top of Mount Everest? I am not sure. But perhaps that\u2019s irrelevant.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Strong Language",
+		"Suggestive Themes",
+		"Use of Tobacco"
+	],
 	"dlcs": [],
 	"size": "1.62 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000120196/41131bd1e69d3d052e835d688ffea3af0476202791dc0256b03d34483abe3c4c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b9a1859efd9945be91fe73f7a1e262cb_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/41131bd1e69d3d052e835d688ffea3af0476202791dc0256b03d34483abe3c4c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f3b207ae4ecb624e3be93b8a6ce16eeaa3c438c640cd3ab50863294bb6271c16.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f10a048d2cc3e3dbedd6d8ff104916747c08812a70c4fc6814d7566a972caf6b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/20ff0a4ec98aec45a24d95d88ad9c6c508bcf296d35a28ddf88ace1b4bc45b87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e5ea4b14e35593367e0fb8a5a778e891ec5bb7f4362808cbe51490f28987eb2c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d4f194772bc413b4755de8650577360452f937c601b408575981e8a479073de6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/854119a14648d8ab7a832a6a70250e2f3b31ed772109de341ef308eceb7ad8b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/48b2850d69db2e7bc98e6c6f2894e1b07b9bbdd55be22e4c94dff7fe706f44bc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120196/f10a048d2cc3e3dbedd6d8ff104916747c08812a70c4fc6814d7566a972caf6b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120196/20ff0a4ec98aec45a24d95d88ad9c6c508bcf296d35a28ddf88ace1b4bc45b87.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120196/e5ea4b14e35593367e0fb8a5a778e891ec5bb7f4362808cbe51490f28987eb2c.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120196/48b2850d69db2e7bc98e6c6f2894e1b07b9bbdd55be22e4c94dff7fe706f44bc.jpg"
 	],
 	"releaseDate": 20260618,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "Stop the BEMs from building enemy rockets!",
+	"description": "\"SPACE CYCLONE\" is a shooting game released by TAITO in 1980.\nShoot down the BEMs (insect cyborgs) as they appear in the sky and invade by warping from meteor to meteor. Don't let the BEMs land! They will construct rockets to launch into the sky and blast you with their deadly Cyclone Shots!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "104 MiB"
 }

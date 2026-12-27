@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098973/4c02a7ceaaacde0b7f51cde1e58b3b575ff2ed94a7c7530e4631b40d0f26413d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098973/d95bf88fc72723693a42928083a3376454f1f1b045737afdda46a553053a5b88",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7f550aa4329acbc1b590f952413b4d680caaf054ac49635971ff1234503f554a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2a97fef804b498ea67c0a912ec5a85acdfefb4bffb988cfaf892f694626bcce8.jpg",
 	"publisher": "Kepler Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b85139eeeab4be22fa75b732ee0d7d90df00abc3a1a885bf7f9cf430a70ee67d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/68971db75aa5a7553e951b2efe7c2e01b71235e663a8de721e64310e31cfb6ab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5cdf1ba88b17447d0a086663011e86625c7f08ebf95ee1412bf72778033e26fb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/00e8b61ebfaa64b0c36bc5d2bcc517512935b97eef9a8bf003bd997f03d10d59.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e4ea0dc575cf901ca93b0bbc28d8fe7bc7321827824a083de67bcfce9b1a536b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7a39b311c1be41abc70cbb0fc6bebb8975b062df1371467bd1af12b43a790122.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098973/b85139eeeab4be22fa75b732ee0d7d90df00abc3a1a885bf7f9cf430a70ee67d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098973/68971db75aa5a7553e951b2efe7c2e01b71235e663a8de721e64310e31cfb6ab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098973/5cdf1ba88b17447d0a086663011e86625c7f08ebf95ee1412bf72778033e26fb.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098973/7a39b311c1be41abc70cbb0fc6bebb8975b062df1371467bd1af12b43a790122.jpg"
 	],
 	"releaseDate": 20260903,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Puzzle",
+		"Multiplayer"
+	],
+	"intro": "We are one!",
+	"description": "Grab a friend and launch into Orbitals, an intergalactic 2-player co-op adventure set in a wholly new retro anime world.\n\nTeam up as Maki and Omura, two inseparable explorers with a whole lot more determination than experience. You\u2019ll brave the perils of space in search of help for their crumbling station home, now trapped within a supernatural cosmic storm.\n\nOur duo must venture beyond the storm and into the unknown in a desperate bid to save their home. It\u2019ll take brains, bravery, and teamwork to make it through!\n\nThat Retro Anime Feeling!\nOrbitals captures the warmth and style of classic Japanese anime, brought to life with hand-crafted cinematic cutscenes from Studio Massket, full voice acting in English, Japanese and 6 other languages, and an original soundtrack that channels the magic of the era.\n\nA Puzzle Adventure Made for Co-op\nBuilt from the ground up for asymmetric 2-player co-op, either in local split-screen or online with Nintendo Switch\u2122 2 GameShare (or using the Orbitals Global Friend's Pass), Orbitals rewards smart teamwork and clear communication. Use each character\u2019s unique tools to open the path forward, overcome danger, and meet out-of-this-world creatures and characters on a bombastic adventure.\n\nExplore Beyond the Storm Wall!\nPilot your ship through the perilous asteroid fields and discover mysterious abandoned stations filled with a variety of puzzles and dangers that only two explorers can overcome together. As you navigate uncharted areas, close collaboration is vital \u2013 remember, you can only save your home by working together!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Animated Blood",
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "13.45 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121766/3f3ff4bd4ce42896a0aaaefd506b150e1eff8d0f675c3933f49e53e8da3c196c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f79e2d1d2b404f4291b8faac596cd58b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3f3ff4bd4ce42896a0aaaefd506b150e1eff8d0f675c3933f49e53e8da3c196c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bac880ac9df6ec8519f6134e9fa2af901878f30817ecccf0bdeb2ca8fdddaeae.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a810187d48aa3d2d493a395a707d365abcbe42f02f95090330c8d5bb1a83b4ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/69e4187d387654bfe2de2627e88af5815b0af3529bbe078f944bef21ccfa9f4a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/df7485331889e028f5599bbd6b9cbef5d34369d63e9d320bd8d35daba745a924.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6b5ac2ef09bb8f05f73bd89831582422dc08900c39bd9653a1f77640d3fd901.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/713093b536c2f98629716c38e6f58e2a7c86dc6ffd5a018fdcdcc09a88169da2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6a5864b5b8aa79391048743f0b9d08f06558ec49c9acca23f9dc13701941b04f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121766/a810187d48aa3d2d493a395a707d365abcbe42f02f95090330c8d5bb1a83b4ac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121766/69e4187d387654bfe2de2627e88af5815b0af3529bbe078f944bef21ccfa9f4a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121766/df7485331889e028f5599bbd6b9cbef5d34369d63e9d320bd8d35daba745a924.jpg",
@@ -11,13 +17,17 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121766/6a5864b5b8aa79391048743f0b9d08f06558ec49c9acca23f9dc13701941b04f.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Triple the fun with two different game modes and a battle mode!",
+	"description": "*The game includes only the Japanese version. In-game text is available in Japanese only.\n\n\"Mezase! SENKYU-OH\" was released by SEIBU KAIHATSU in 1996 for a 32-bit home console.\nThis is a puzzle game where you connect 4 or more of the same type of \"Colored Ball\" falling from the top of the screen to clear them.\n\nEasy to control, anyone can experience the thrill of massive chain reactions!\nIncludes a mode for testing your true abilities!\n\nVictory over unique characters participating in the \"SENKYU tournament\" and become the ultimate \"SENKYU-OH\"!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "201 MiB"
 }

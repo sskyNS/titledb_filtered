@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000114705/51e05206b0d23758bdc32563ec2f1b913cc242daa3a1dec92220a50991462874.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000114705/7059027621f835a2a118d4a0bf37a9c827ca9f7a3c5f67093d5c8a403c1c86ce",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/51e05206b0d23758bdc32563ec2f1b913cc242daa3a1dec92220a50991462874.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/af778a9329db0123dd4e3975cee84cee6a46c2e36ba8c1637051e1b195a3dd6d.jpg",
 	"publisher": "Jackbox Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/775b01da1752594b0546b066522ed86f9d476a14e3935414af0b1ee69bc77237.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/738fa0b452db71f401482e2b7870a7795b39e5ba973250fa527b50e3a86f990b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c6e9e2dadf89a504ea6ac047014f971b16b765b6644dd12e0e3c0c5cec438513.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8df46093e396b64c95c023d91625f386cfe83aac69626fcdbc9590493cd801b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/968f0ba26c2bbf204467318092f994101eb0a86bffa9f7aee214374d65d42f9a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e49273fd7d7fc22feca54fd4bfc350dda7cb13fbf82544942c35b2f5629ea02.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000114705/775b01da1752594b0546b066522ed86f9d476a14e3935414af0b1ee69bc77237.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000114705/738fa0b452db71f401482e2b7870a7795b39e5ba973250fa527b50e3a86f990b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000114705/c6e9e2dadf89a504ea6ac047014f971b16b765b6644dd12e0e3c0c5cec438513.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000114705/7e49273fd7d7fc22feca54fd4bfc350dda7cb13fbf82544942c35b2f5629ea02.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Party",
+		"Communication",
+		"Multiplayer",
+		"Other"
+	],
+	"intro": "The ultimate party escape with 5 absurdly funny games for your game night!",
+	"description": "Escape to a world of hilarity with The Jackbox Party Pack 12!\n\nOur team of Chicago comedians and party wizards set out to create all-new concepts that bring the thrill to holiday gatherings, dinner parties, game nights, and happy hours. Travel between joke-writing, photo alteration, absurd disputes, and fact battles to create a night perfectly suited to your crowd.\n\nWe\u2019ve tailored this pack to help you shake off your humdrum day and make your game night run like a dream. Only one person needs to own the game in order for all to play! Use your phones or web-enabled devices as controllers to make it easy to join and get started.\n\nThe Jackbox Party Pack 12 arrives just in time for the holiday season and can be enjoyed on any night that deserves a special touch. Is it a Monday? Kick the week off right. The day you went to the dentist? Show off your clean smile. You have a bunch of stuff due tomorrow? Tomorrow can wait!\n\nLearn more about these five games:\n\nWe Forgot a Card (Design, Joke-Writing): A game where you craft ridiculous greeting cards for weird occasions with the option to purchase them IRL. You\u2019re running late to your big event and you stumbled upon a shop with limited options. Time to get creative!\n\nMegaPals (Speed, Guessing): A mind-melding game that celebrates friends both old and new! See how connected you are with your pals through impulsive wordsmithing and explosive match-ups. How well do you know how your fellow players think?\n\nDebate and Switch (Presentation, Head-to-Head): A game of dispute and discussion where light-hearted topics meet lively debate. Persuade your fellow players to side with your silly and strongly held opinions in this town hall talk-\u2019em-up tourney!\n\nIdol Factions (Teamwork, Trivia): An action-packed battle of facts where two teams race to sort answers into the right categories. You'll need to think fast and yell loudly to sort the answers that just keep coming!\n\nHyperface (Head-to-Head, Photoediting): A game where you take selfies or use stock photos and warp them in wild ways in order to respond to bizarre prompts like \u201cyour face when you\u2019ve just seen a bear.\u201d Smudge, yank, squash, and draw on photos to create one-of-a-kind masterpieces meant to be shared!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Suggestive Themes",
+		"Violent References",
+		"Users Interact"
+	],
 	"dlcs": [],
-	"size": "1.05 GiB"
+	"size": "1.41 GiB"
 }

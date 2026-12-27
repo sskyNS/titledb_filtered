@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000137375/df1fe08e5422f18a17ae3c12906c8ea4c05b5f9e4469fa93e74c6f03047ef038.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bf15c83559cd46e9832a205706ea6f23_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/df1fe08e5422f18a17ae3c12906c8ea4c05b5f9e4469fa93e74c6f03047ef038.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0f8420dff0f3d4548d82fceb42dcada700fe03b2db6f6a3e328ca4742e52dbc4.jpg",
 	"publisher": "Waku Waku Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/203ced462bf4bf464c7be64f7d3cd7fe469c672b5ed9b6bce90acbd630cfcdf6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/54520ce922a756701243b1e95a36c11bfe1c14ef43f08fd579243d66b20eae08.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/162eb57f293c6478c89f227a2d3306e5f31707f418fc54db639f6bcb49a2ebcc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/47f78cdd0b20a676c3282498c281b8b61a526a44221f20d86eff466a8a235df0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9e6459ca05bc2a86c2eb921e9ec4f8a6b7dfc611ea642ef4ac8468359d779283.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/836110ca8b624d5da3478b792480ac06c357501b5a869150df2ad5e7d22645a9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000137375/203ced462bf4bf464c7be64f7d3cd7fe469c672b5ed9b6bce90acbd630cfcdf6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000137375/54520ce922a756701243b1e95a36c11bfe1c14ef43f08fd579243d66b20eae08.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000137375/162eb57f293c6478c89f227a2d3306e5f31707f418fc54db639f6bcb49a2ebcc.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000137375/836110ca8b624d5da3478b792480ac06c357501b5a869150df2ad5e7d22645a9.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "A 60-minute adventure where the only thing you can do is glow.",
+	"description": "Glow Box is an adventure game where you'll play from the perspective of a machine capable of nothing more than emitting light. Gameplay lasts approximately 60 minutes. Glow on.\n\nGlow Box is an adventure game where the only thing you can do is glow. Play from the perspective of a machine capable of nothing more than emitting light--the only means you have to communicate with the mysterious visitor who stumbles upon you.\n\nWithin the main game, there are no text input options, nor any choices to select. Instead, the game progresses solely through a text-to-speech function that allows you to \"hear\" your visitor. The only method available to you for responding is flashing your light on or off, in the hopes that your message gets across.\n\nGameplay lasts approximately 60 minutes. Glow on.\n\n\n\u25a0About the Nintendo Switch\u2122 2 Version\nThe Nintendo Switch 2 version features the following enhancements over the Nintendo Switch\u2122 version:\n\n\u30fbSupport for mouse controls when using Joy-Con\u2122 2",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "84 MiB"
 }

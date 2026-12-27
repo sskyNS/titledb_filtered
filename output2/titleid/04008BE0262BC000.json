@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112477/99d3f9086b7b97984916c93456752d6981d56dcab942421cf71cd45836a62b72.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bb9a6fc27ef5495092fef99c002472d4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/99d3f9086b7b97984916c93456752d6981d56dcab942421cf71cd45836a62b72.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8ed6d0ce8ebac55d272881f5e00b6685eb8b8fcdfd57693c2db8e9aaddf7cb32.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/dcd91fed263b37c5cba3d0f6cb85da95a5e06f8e2aece1bba4e4f5a9402a3e51.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cf340c61911f166b8bede7891ef6cb24af418dd2a21ffa3f7fb2185ed743fe64.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/20f549a9ec68ebd111b9b8dc786ee4de8b6cc19f9a3dee4a6cc31c69f58aee77.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30dd7ffc90bfffe1ddb64c30374351de229ce37c8e583c6f6b2a4e47f2bb0c32.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dbd6100e81567f606d1808afff125f8f5e6bf7b4dcc1710c6249a8ed6f207241.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8b4b15bb39b94888b7f33a49d00781958f9745dcf9f839cffba6e4646d7d0785.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112477/dcd91fed263b37c5cba3d0f6cb85da95a5e06f8e2aece1bba4e4f5a9402a3e51.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112477/cf340c61911f166b8bede7891ef6cb24af418dd2a21ffa3f7fb2185ed743fe64.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112477/20f549a9ec68ebd111b9b8dc786ee4de8b6cc19f9a3dee4a6cc31c69f58aee77.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112477/8b4b15bb39b94888b7f33a49d00781958f9745dcf9f839cffba6e4646d7d0785.jpg"
 	],
 	"releaseDate": 20260603,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "The Unknown Journey Continues",
+	"description": "The second game of the FINAL FANTASY VII remake trilogy.\n\nAfter escaping from the dystopian city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a vibrant and vast world \u2013 sprint across grassy plains on a chocobo and explore expansive environments.\n\n\u25a0 Story\nThe lifestream represents the very cycle of life and death, where all life emerges from the planet and returns to its embrace. However, the Shinra Electric Power Company ruthlessly drains the planet of its very essence, the lifestream, and processes it for industry as \"mako.\"\n\nAfter overcoming countless fierce battles in the mako-powered metropolis of Midgar, ex-SOLDIER Cloud Strife and his companions step out into the wider world. Riding across grassy plains atop chocobos, they embark on an uncertain path, beginning their fated journey across the planet.\n\nAt the same time, SOLDIER First Class Zack Fair walks through the wastelands outside of Midgar. Wounded and weary, he drags his battered body forward while supporting his dear friend Cloud, who is delirious from mako poisoning. Beyond the veil of death, an ominous rift tears the heavens above.\n\nMeanwhile, the Wutai interim government leads the Shinra Resistance Committee in a declaration of war.\n\nIn a grim procession, mysterious black-robed figures carry the remains of Jenova, the alien entity infamously known as the cataclysm from the stars and the catalyst of our plight.\n\nSensing the threat to the Planet itself, the fearsome guardians known as Weapons awaken and rise from the lifestream.\n\nThrough the machinations of Cloud\u2019s sworn enemy Sephiroth, the strands of destiny intertwine and are reborn again.\n\nFINAL FANTASY VII REBIRTH is the highly anticipated new story in the FINAL FANTASY VII remake project, a reimagining of the iconic original game into three standalone titles by its original creators. In this game, players will enjoy various new elements as the story unfolds, culminating in the party\u2019s journey to \u201cThe Forgotten Capital\u201d from the original FINAL FANTASY VII.\n\n\u25a0 Save data bonuses\nCustomers who have save data from the different components of FINAL FANTASY VII REMAKE INTERGRADE can claim the following bonus items:\n\nSave data from the FINAL FANTASY VII REMAKE INTERGRADE main story:\nSummoning Materia: Leviathan\n\n Save data from FINAL FANTASY VII REMAKE INTERGRADE INTERmission:\nSummoning Materia: Ramuh",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Mild Suggestive Themes",
+		"Use of Alcohol and Tobacco",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "91.52 GiB"
 }

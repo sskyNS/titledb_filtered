@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111667/4b1db1e7e92aec47f458428449a7057fbfb86f0650ab90dd4631e7caaba299f2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111667/7ae84c5b83b33a794d41a55ccdf7a901ec4712278511ced65584725e6973fc7a",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4b1db1e7e92aec47f458428449a7057fbfb86f0650ab90dd4631e7caaba299f2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/98e9d5f5d8d761b0aea86c2d72293ec8e75c7be732799e46174f7fb77da95fdb.jpg",
 	"publisher": "Annapurna Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6ad39264da4fa4978ce9e2a5d6a4c1014bc9e65c6332b7bded0db28d7638a9cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/edb17f544ab6334819b8c909ea54c3775b11c532b34db7d8164b4fc9cc64976b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a09a1a35b27d07eedbc8c818d0658c4f46fd32b45591f1428379f3e2ced724cb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/631b4f22e62667ce796c0acb61d2b58714ddfadab81b97eb56d8867f206f3712.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/73f755f9d3323b175f7ed05d60ee1830255965807b7e4e7bfcb4590a5498d1d7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3f812aa73bfb52a1ab01a06589f0d5b1dc9a6ce7e29d35ddb53a9bdc3982ade3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111667/6ad39264da4fa4978ce9e2a5d6a4c1014bc9e65c6332b7bded0db28d7638a9cf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111667/edb17f544ab6334819b8c909ea54c3775b11c532b34db7d8164b4fc9cc64976b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111667/a09a1a35b27d07eedbc8c818d0658c4f46fd32b45591f1428379f3e2ced724cb.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111667/3f812aa73bfb52a1ab01a06589f0d5b1dc9a6ce7e29d35ddb53a9bdc3982ade3.jpg"
 	],
 	"releaseDate": 20260407,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Music",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "In this turn-based RPG musical, join pop singer Cadence as she recruits an ensemble of musicians on her quest for stardom.",
+	"description": "After being shut out of the Noteworthy Song Contest, Cadence realizes that her solo act might not be enough for the judges. As she travels across Note to the Rock City of Durandis, the EDM City of Lumina, and more, Cadence fills out her band with eclectic and powerful musicians from lands afar. But something's brewing in the distance...the Harmonic Convergence is playing havoc with the world's musical energies, and dark forces are working behind the scenes to disrupt Note's natural harmonies. It wasn't in the set list, but Cadence and the others need to step up and make sure music itself still has a future on stage.\n\nIn People of Note, experience turn-based combat like never before: each battle is an interactive musical performance with evolving combat conditions, real-time rhythm-based attacks, and genre-bending mashup attacks!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Use of Drugs"
+	],
 	"dlcs": [],
 	"size": "13.31 GiB"
 }

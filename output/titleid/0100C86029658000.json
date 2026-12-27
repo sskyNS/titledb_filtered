@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142365/8c3f811a124eabc3a3d7a553797b41a55812ea0f20c829f75bae7a6c3f038428.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/66ac86a2b9134d1a81a56d0cae10603c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6d625cf7890c667117426450c007dc18f89b9503a1f6214eb8a45fa1715548a6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b3f5569250e2fdb1e636474be8d29a4c931c58f8f14c206acc7c26b2bad3f812.jpg",
 	"publisher": "KAYAC",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f16b628ded79e17970c59b81f6fab9cc31f774ea00910727451043ff5f81c308.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/40a54bf318733ecce82c3ff09d76430d5b3a2c73c9772fe0354c9f24ace27e43.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5f339d1c024b98b91569f1727bf8a5996b667e0cc9323e3fac911de614b6db85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/19f7bdd337a7896e0a0455abbc4b9636614ef0620f5f16acfee6d467a31e6ea5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/965ee5e1cf91d2f22006a53ed1a14582aef4fc15aa98134e456cdee0fa049960.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ee1eb087e3071185f6332a020ae01ef4ce5d92bd7ff04fe734edb3ede34f7a32.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142365/f16b628ded79e17970c59b81f6fab9cc31f774ea00910727451043ff5f81c308.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142365/19f7bdd337a7896e0a0455abbc4b9636614ef0620f5f16acfee6d467a31e6ea5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142365/5f339d1c024b98b91569f1727bf8a5996b667e0cc9323e3fac911de614b6db85.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142365/ee1eb087e3071185f6332a020ae01ef4ce5d92bd7ff04fe734edb3ede34f7a32.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Arcade",
+		"Action",
+		"Platformer"
+	],
+	"intro": "A shooting run game!\nUse the recoil to fly forward!\nBlast your way to the goal!",
+	"description": "Line up the enemies and take them all down with one shot for a Multi Kill!\nThen take on Infinity Mode, trigger Fever Time, and break the records!\n\nFly too high and it'll be difficult to control. But stay too low and it'll be difficult to aim. Every shot sends your gun spinning through the air, so find the perfect timing to take down the enemies. But be careful: if your gun falls off the stage, it's over!\n\nTake aim and snipe the Jackpot at the end for up to x1000 rewards! Unlock new guns, from pistols to bows and grenade launchers.\n\nThink you've mastered the stages? Upgrade your gun in Infinity Mode, keep your combo going, and see how far you can go!\n\nFeatures:\n- Flip and launch your gun across every stage\n- Take down multiple enemies in one shot to score Double or even Triple Kill!\n- Snipe the Jackpot at the end for up to x1000 rewards\n- Unlock a variety of guns\n- Challenge yourself in Infinity Mode, upgrade your gun, and trigger Fever Time!\n- Easy controls that anyone can pick up\n\nPick up your gun and see how far your timing can take you!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "159 MiB"
 }

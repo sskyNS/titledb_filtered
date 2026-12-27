@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102924/071715da6d704966b68d975e0098eb743eac19652d400757d286a897341bbe52.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/06f4961b08114d5a90f25b0864a96636_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/071715da6d704966b68d975e0098eb743eac19652d400757d286a897341bbe52.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/af08dc4ffb78360ad9eb2c41e7a82bf5c50330caa6938652dbb852cd07d7e2d5.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4dcd7eff71894a3702eb3f84ecdb5c2817131923b75e23cd80fc4d38137580d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2f5015950f391ca9ee008ffdafd5fac7f4d6495b05bf1f900d90f79f3a11bfb8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/230f2a5bc8a87ead1447be8230033b5be2b6410854bb3602b71d348d687f5d7a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e113af498771a7d35c37225d8a556b77e7c742153a92ce8de0b078082d685100.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d3d20584cd92c7aa7257da18408a13986941d2002ea6916f3ac1737756970e0f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8322633f9b44ce47448cb2957229f279e8b1624632d79d055126965a8465e2c1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102924/4dcd7eff71894a3702eb3f84ecdb5c2817131923b75e23cd80fc4d38137580d1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102924/2f5015950f391ca9ee008ffdafd5fac7f4d6495b05bf1f900d90f79f3a11bfb8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102924/230f2a5bc8a87ead1447be8230033b5be2b6410854bb3602b71d348d687f5d7a.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102924/8322633f9b44ce47448cb2957229f279e8b1624632d79d055126965a8465e2c1.jpg"
 	],
 	"releaseDate": 20260205,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "And once again, the battle of the Dragon Ninja begins...",
+	"description": "\"NINJA GAIDEN II: THE DARK SWORD OF CHAOS\" was released by TECMO in 1990 for an 8-bit home console.\nIn this side-scrolling action game, the Dragon Ninja, Ryu Hayabusa, fights with his katana and ninjutsu to stop the resurrection of an evil god.\nThe title gained worldwide popularity for the thrill of conquering demanding stages with ninja actions, combined with cinematic \"Tecmo Theater\" cutscenes that look just like a movie.\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "115 MiB"
 }

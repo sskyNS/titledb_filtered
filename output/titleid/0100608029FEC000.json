@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136306/efcc815dfef0f2127608a70e8bd10acad61527256faafae686b1d041eb5d2ac9.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a564ba801cdd498c8580fad507e3943f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/efcc815dfef0f2127608a70e8bd10acad61527256faafae686b1d041eb5d2ac9.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e46570ae018bf2e73778cb856d1dc63da0752f95ab07734c153daeb1aed5ae7a.jpg",
 	"publisher": "Hamgames",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/691307b390e0d7833798a58b01ff506b9b85d060d3ff2ec1cb0acc4ceb5b61af.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b5342299747aa52ecbc2131d04dd63084452e53239c33cbb94ca127326cb185e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/adb7704b54d32edee1f4addf314eddd972fccc288a297e40ab8b695e73768673.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/385f9de33fafc9a50ff71e6776b2c3499dfdd3e583c10091872c337c4957863c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/699fa534dda887c7d481dddceac4ff6778ae002b6e539d1f66c52123660599a2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f8de848ffc65081139cb9181bb682dbf94dfa5c586fb48066c5bb559dfca27e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136306/691307b390e0d7833798a58b01ff506b9b85d060d3ff2ec1cb0acc4ceb5b61af.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136306/b5342299747aa52ecbc2131d04dd63084452e53239c33cbb94ca127326cb185e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136306/adb7704b54d32edee1f4addf314eddd972fccc288a297e40ab8b695e73768673.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136306/0f8de848ffc65081139cb9181bb682dbf94dfa5c586fb48066c5bb559dfca27e.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Party",
+		"Action",
+		"Sports",
+		"Strategy"
+	],
+	"intro": "Was that \u201coops\u201d really an accident?",
+	"description": "Team up and take on a variety of minigames!\nBut watch out\u2014there are traitors among your teammates, secretly trying to make the team fail.\nThe SHIKKARIANS are the cooperative team. Work together to reach the target score!\nThe UKKARIANS are the traitor team. Pretend to help while secretly getting in the way!\nReach the target score, and the SHIKKARIANS win!\nMiss the target, and it\u2019s time to vote on who the traitors are!\nUnmask every traitor, and the SHIKKARIANS pull off a comeback victory. If even one goes undetected, the UKKARIANS win!\n\u201cDidn\u2019t that move look a little suspicious?\u201d\n\u201cNo, I just messed up! Honest!\u201d\nWatch what everyone does during the minigames to uncover the traitors!\nGreat plays and suspicious slip-ups get everyone laughing and guessing.\nEnjoy thrilling minigame showdowns that\u2019ll have everyone saying \u201cOne more round!\u201d every time you play!\n\u3008UKKARIANS Features\u3009\n\u25c6 12 minigames packed with \u201coops\u201d moments!\n- Block Tower:\n  Take turns dropping blocks and stacking them without toppling the tower! Could there be a reason behind that risky placement?\n- Team Jump Rope:\n  One player swings the rope while the others jump! You\u2019re trying to get in sync, but somehow the timing just isn\u2019t right\u2026\n- Frantic Track Relay:\n  Carry, rotate, and connect pieces of track to get the train to the station! Wait\u2026 isn\u2019t that piece facing the wrong way?\nThere are plenty of other minigames to enjoy, including quizzes and sports.\nDon\u2019t get so caught up in your own moves that you forget to watch your teammates!\n\u25c6 Play solo or with up to 8 players!\nUp to 8 players can play together on a single system.\nAdd computer-controlled players to play on your own or with a smaller group.\nGather your family and friends for a party full of laughter and suspicion!\n\u25c6 Lots of ways to dress up! Show off a look that\u2019s all your own!\nMix and match 50 accessories and 50 faces to create your own character! Choose from hats, hairstyles, animal-inspired designs, and more.\nWill you go cute or totally goofy? Pick your favorite look and join the fun!\nBut watch out\u2014even the cutest character could be a traitor!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"pt",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 8,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "344 MiB"
 }

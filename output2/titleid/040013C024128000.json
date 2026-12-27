@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100114/c7dcfae0398febc8586cc0fa1d6c0cb3485fdd460fa845f30c11058c65d4b577.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/08fde3ac754e452b8845fadc34992d67_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c7dcfae0398febc8586cc0fa1d6c0cb3485fdd460fa845f30c11058c65d4b577.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dfb3a248d92dd2997b69a216d676f4d95b9ff51184db74f983d54745d937648a.jpg",
 	"publisher": "KOEI TECMO AMERICA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/02b4de6c8a860266132fc11eb7531993f6711163d71b944731f1b79cc1f9cf02.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/81e566dbacd2223e5f1393f3c07ed157106aaf2834616a5baeaa178e05da1201.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f70f5794a0fc12417fcffea52246364ebf4e273028377f6cedb6bc586d3d90f8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/47fae01c96e3e768aa750d01e2bc530ca1a8afcfd92262900fc57ace82628f32.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d7d8001d3d2fe47e9a1358c0084bd4b1f7d925a84569ce4efb580bc7cbc692cd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5ce0a889492636fab5ecf9a195f3d358a7352059d95c7592de9e1115d92a52c6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100114/02b4de6c8a860266132fc11eb7531993f6711163d71b944731f1b79cc1f9cf02.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100114/81e566dbacd2223e5f1393f3c07ed157106aaf2834616a5baeaa178e05da1201.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100114/f70f5794a0fc12417fcffea52246364ebf4e273028377f6cedb6bc586d3d90f8.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100114/5ce0a889492636fab5ecf9a195f3d358a7352059d95c7592de9e1115d92a52c6.jpg"
 	],
 	"releaseDate": 20251113,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "The story of a group of friends discovering things they have never seen before.",
+	"description": "This edition includes new stories, playable characters, and features that have been added to \"Atelier Ryza: Ever Darkness & the Secret Hideout.\"\n\nThis game depicts the coming-of-age story of an ordinary girl named Ryza and her friends as they come in contact with alchemy and set out on a grand adventure involving the secrets of the island they call home.\n\nNew features added in the DX version:\n\u2022 Three new playable characters\nAgatha, Kilo, and Romy are now available as playable characters.\n\n\u2022 A new story featuring Kilo and Bos\nThis side story follows Bos as he is chased into the Underworld and meets Kilo before reuniting with Ryza. You can also explore as Kilo!\n\n\u2022 A new after story\nThis story features Ryza, Agatha, and Romy and takes place between the events of Ryza 1 and Ryza 2. Having remained on the island, Ryza now teaches the local children as a substitute teacher and must search for them when they sneak out on an adventure.\n\n\u2022 A Custom Combat mode\nSelect monsters to face and set their levels. You can also change monster behavior, the speed of battle, and other settings.\n\n\u2022 All additional content from the original game\nIncludes both free and paid content, such as swimsuit outfits, photo mode, and additional maps.\n\n\u2022 Improved in-game functions and usability\n\u3000- Increased basket and container capacity\n\u3000- Additional graphic options\n\u3000- Improved UI/UX\n\u3000- Improved graphics\n\n\u2022 Link save data from \"Secret\" series games for bonuses!\nYou can link to both the original and DX versions, allowing you to obtain useful items for your adventure.\nNote: \"Ryza 1 DX,\" \"Ryza 2 DX,\" and \"Ryza 3 DX\" all feature different save data requirements and bonuses.\n\nNote: This game is also available for purchase as part of a set. Be careful not to make duplicate purchases.\nPlease check the official \"Atelier Ryza DX\" site for details.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Mild Language",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "15.57 GiB"
 }

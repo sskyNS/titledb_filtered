@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135898/b7c1623bac738c05e32e07900c73345182830fa8436085d777e8b254e460e78b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2d37c2fb98da4134a6ceaf1f7cd00ed2_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7c1623bac738c05e32e07900c73345182830fa8436085d777e8b254e460e78b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/beb258d6bb5782b2b882037b6238683728ce4917a08e4b7fc2a659abb1ad8758.jpg",
 	"publisher": "Downmeadowstreet",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/41bdcc035c57f1f6e7750cea31333210b61848c30bb991adb8275708a3f38b35.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d590d9ded2cafe28ff89a158f64e61e824f579bb8d827bfa9c9f7965d33e92b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8ee5b3a7b3305deadde2d7c94e836628bf1be777041e298b2d83f8d736409bf1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/de586d9508448b2011cba8a3c5d3d878c83f2c3fe1b49cb92c27106bbc59e09a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/51f4b6e453ea382f903abc95109ee73f6f1bd7a91cf15d4bc81ffbc738a51e7d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c825c6b0e8f31d0adf4e8c71c807992032b23bcfd3d8616b32480bbeeb6f5132.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135898/41bdcc035c57f1f6e7750cea31333210b61848c30bb991adb8275708a3f38b35.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135898/d590d9ded2cafe28ff89a158f64e61e824f579bb8d827bfa9c9f7965d33e92b6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135898/8ee5b3a7b3305deadde2d7c94e836628bf1be777041e298b2d83f8d736409bf1.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135898/51f4b6e453ea382f903abc95109ee73f6f1bd7a91cf15d4bc81ffbc738a51e7d.jpg"
 	],
 	"releaseDate": 20261010,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Aventure",
+		"Autre"
+	],
+	"intro": "Vous ne devriez probablement pas \u00eatre ici.",
+	"description": "Vous avez d\u00e9couvert une prison abandonn\u00e9e.\n\nNaturellement, vous avez d\u00e9cid\u00e9 de l'explorer.\n\nRusty Prison: Horror est un jeu d'exploration angoissant o\u00f9 vous parcourez une prison oubli\u00e9e, recouverte de rouille, \u00e0 la recherche d'objets int\u00e9ressants. Explorez des cellules obscures, des pi\u00e8ces \u00e9tranges, des couloirs d\u00e9labr\u00e9s et des endroits qui auraient sans doute mieux fait de rester ferm\u00e9s \u00e0 cl\u00e9.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 12,
+	"ratingContent": [
+		"Horreur"
+	],
 	"dlcs": [],
 	"size": "206 MiB"
 }

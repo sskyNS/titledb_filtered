@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000132786/387a687ee87d43a53d9e3a8a813012fb423fb1e2abca9c2252edaaf5a57e6e67.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000132786/9303463f1428b497d3ec8096d3f4a266331ab561329b0cd79ef9bedce651c5d8",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/387a687ee87d43a53d9e3a8a813012fb423fb1e2abca9c2252edaaf5a57e6e67.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ae08f8bed09d1462f86242a8c32df5ba9fc67758cfa277c3186f3b1bd000a1ce.jpg",
 	"publisher": "Happy Player",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/70024ba05f2e81577a7c8b7ae082b648647559e5b49b08b1ed1f9b238abd676f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b1d2893719dc04c3ab3e0d42b9e6214fb28193f0aeeaa763d0962b1718e17bc6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abde018451aee076dd3440ba90158013f98f6582a6ff9de06cd939e3b8cc51b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f44f3066193e603f2a37076529967f3e3caf762fce7d0d3558b249cf9c7f5757.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c7c9f6931c5315c6d7157bb8e1c808987b6e27423ccb6193ec84b5048d9c0779.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/43e774f08ac30e61d86f7842d97eb01cc399003155d006e936a05452e9364bd9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132786/70024ba05f2e81577a7c8b7ae082b648647559e5b49b08b1ed1f9b238abd676f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132786/b1d2893719dc04c3ab3e0d42b9e6214fb28193f0aeeaa763d0962b1718e17bc6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132786/abde018451aee076dd3440ba90158013f98f6582a6ff9de06cd939e3b8cc51b0.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132786/43e774f08ac30e61d86f7842d97eb01cc399003155d006e936a05452e9364bd9.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"RPG",
+		"Adventure",
+		"Board Game"
+	],
+	"intro": "Build lethal decks, chain massive combos, and halt the enemy march!",
+	"description": "Cubic Cosmos is a thrilling fast-paced roguelike card game. Build an unstoppable army of pawns, chain together massive combos, and enjoy endless possibilities!\n\nMix and Match Countless Exciting Strategies\n \u2022 Create an army of unstoppable pawns and build up their attributes to beat down the strongest of bosses!\n \u2022 Chain together abilities to unleash awesome combos, take endless turns, and deal massive damage... anything is possible!\n \u2022 Team up pawns to unlock incredible synergies and clear whole battlefields in a single shot!\n\nBuild an Unbeatable Deck\n \u2022 Combine cards and Relics to build an unstoppable deck.\n \u2022 Clear runs to unlock 12 different heroes across 3 classes with unique abilities.\n \u2022 With 240+ cards, create lethal combinations that are unique to you!\n \u2022 Explore unique effect combos with 50+ equippable Relics.\n \u2022 Tons of random events make each run a new adventure.\n\nRise to the Challenge in Multiple Game Modes\n \u2022 Endless Adventures: With fixed and random boss fights and daily challenges, you'll find new thrills in every run!\n \u2022 Scaling Difficulty: Prove yourself in 10+ difficulty levels and emerge stronger than ever.\n \u2022 Mastery Mode: Are you a true master of the cosmos? Put your perfectly crafted deck to the test in this high-pressure game mode.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood and Gore",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "785 MiB"
+	"size": "1.05 GiB"
 }

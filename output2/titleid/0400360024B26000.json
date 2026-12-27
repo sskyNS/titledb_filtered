@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102900/e7077b260376251f9c77108288008cc655cfda3f40fb4010e3eae5edf4bcdf07.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a45057e26082497ca4905b773a598365_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e7077b260376251f9c77108288008cc655cfda3f40fb4010e3eae5edf4bcdf07.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f7c1407003fcacacfb6ea09d16cc3932edc479a48d0b4d7d1f116eeffb543c98.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/be0346ecb63b81eae6a94fdff49d502369c1e588c175a45d69bef8d6e14a100b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2932716e9eaa71be07793611d791b59222b64ddecf71c4c9232dd6b20a8d5e83.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bfb06e26d0c61882b95bd638bd21ebf5ca908e9faac896d8eb2c2d1db47c55a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/77f8283df0c646cb9683fcf2e917b5b36eb5fd731cc69f202c2b76e65ae81d85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/989ee83668461bc573f7f5841506dc1bada78272b8d334551b11d2c68125be6a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/68dc47a8bb1c1d000c15f462ebd0dcacbdb318628aea2941ccf2654349dd9914.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102900/be0346ecb63b81eae6a94fdff49d502369c1e588c175a45d69bef8d6e14a100b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102900/2932716e9eaa71be07793611d791b59222b64ddecf71c4c9232dd6b20a8d5e83.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102900/bfb06e26d0c61882b95bd638bd21ebf5ca908e9faac896d8eb2c2d1db47c55a3.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102900/68dc47a8bb1c1d000c15f462ebd0dcacbdb318628aea2941ccf2654349dd9914.jpg"
 	],
 	"releaseDate": 20260205,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Sports"
+	],
+	"intro": "Ride COOL, fly high\u2014DIGITAL boarder!!",
+	"description": "\"Cool Boarders\" was released by UEP SYSTEMS in 1996 for a 32-bit home console.\nIt is a snowboarding game that uses 3D graphics to capture the pure excitement of racing down snowy mountains at breakneck speeds.\nExperience the thrill of navigating cliffside courses, show off your skills with jumps and tricks, and master your own unique style through a variety of runs!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "410 MiB"
 }

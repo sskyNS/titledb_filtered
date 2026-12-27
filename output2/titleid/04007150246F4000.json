@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101621/f3b78055f8bf6db7b5a13712361423dc596f526a5ae8ab4e6d634b6ba1fcbfa7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101621/b85212e1ff7ded68d6ec393c2c4e9af4e99ce43e50795a3810d8b9c3f87b5e77",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f3b78055f8bf6db7b5a13712361423dc596f526a5ae8ab4e6d634b6ba1fcbfa7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/02e545afbc005e840ac5f790a4ee93ea94fb46297400584c5ead880a3ce395e5.jpg",
 	"publisher": "Aspyr",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6d36f1680e912a685184e9f3ec0aee67014942cdcdb3b3b04b0e07396faace13.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d51f9aead78f62e29813b8007679dc9e4d455da332833642fea370e86bc5e1b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/68538b8aae77a2599e0de78d7ef056a9e48087ac3378cd6ea19cb9cb97cefe53.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9ef03edbf3dd46abd736e422b59badc26598e28cc61888e155ab00833b3f1b69.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/de42a22f49132a51a5a939731d6be5eca438e4a7252cd28d5a9523299f95d752.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f2085214343a91dddbf14882db94f8be451cdac189643577f830902cd45cbea5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101621/6d36f1680e912a685184e9f3ec0aee67014942cdcdb3b3b04b0e07396faace13.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101621/4d51f9aead78f62e29813b8007679dc9e4d455da332833642fea370e86bc5e1b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101621/68538b8aae77a2599e0de78d7ef056a9e48087ac3378cd6ea19cb9cb97cefe53.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101621/f2085214343a91dddbf14882db94f8be451cdac189643577f830902cd45cbea5.jpg"
 	],
 	"releaseDate": 20261110,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Multiplayer",
+		"Action",
+		"Adventure"
+	],
+	"intro": "DreamWorks Shrek 2 Remastered: The cult-classic, button-mashing co-op adventure is back with all your favorite characters and improved graphics.",
+	"description": "Journey through the fairytale kingdom of Far Far Away from Shrek\u2019s swamp to Fiona\u2019s castle and everywhere in between, in a classic action-adventure experience inspired by the DreamWorks Animation movie. Play solo or with up to three friends in co-op, take control of your favorite Shrek heroes as you smash, throw and kick your way against iconic characters from the franchise.\n\nImproved graphics: Everything has been rebuilt with better textures, enhanced UI, 4K resolution and cutscenes.\n\nNew features: Create timeless snapshots using the new Photo Mode and unlock cheats in Cheat Mode to make your playthrough a seamless experience.\n\nUp to 4-player Couch Co-op, Online or Mixed: A cozy, team-based co-op action-adventure game, playable solo or up to 4-Player Couch Co-Op, Online Multiplayer, and Mixed Online Multiplayer & Couch Co-Op.\n\nImmersive levels straight out of a fairytale: From Shrek\u2019s swamp to the castle of Far Far Away, relive iconic moments from the movie featuring beloved characters and hidden Easter Eggs.\n\nSwap heroes at any time: Swap your hero to battle enemies, conquer bosses, and solve environmental puzzles using their unique abilities to advance in the story.\n\nTravel back to a nostalgic era of gaming for some pick-up-and-play casual fun.",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Comic Mischief",
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "7.17 GiB"
 }

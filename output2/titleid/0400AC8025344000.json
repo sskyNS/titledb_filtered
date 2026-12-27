@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105511/3a496efecbf8818c1bd9a95b65ebb899fd58429d0bfa3936de66a79201d79970.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105511/c2de68856aaa346c87df78991aa405016eaf51282b4abde23b191da12d342289",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3a496efecbf8818c1bd9a95b65ebb899fd58429d0bfa3936de66a79201d79970.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0514759da37251bb0a5a37407033c8beace4893d068848939d12b58b358a8183.jpg",
 	"publisher": "Atari",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8653e5250bbe4e3695032040317ded6605d573c9f80630636e33cd1da1e11eac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cc3441c3609047c007ba48bab3772f4720943d86320aa24b27ecc7d4723685b3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/559b5a1dc20ddb42e39aa0f09359cb97521bfd44029c327fed4e091f19662901.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/098b04246703fcc0e7d73f764d6531c727720e1a7f784f267b8d8b0f99484650.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/81741715ec9419284aee9a28f42a8db64f7add2f2cc03eeae1c2c8e67ec02668.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0454edffcf6d2f8f4b5112aae832edd8abd52e854a1d818dbd5a8f72f260a4bd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105511/8653e5250bbe4e3695032040317ded6605d573c9f80630636e33cd1da1e11eac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105511/cc3441c3609047c007ba48bab3772f4720943d86320aa24b27ecc7d4723685b3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105511/559b5a1dc20ddb42e39aa0f09359cb97521bfd44029c327fed4e091f19662901.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105511/0454edffcf6d2f8f4b5112aae832edd8abd52e854a1d818dbd5a8f72f260a4bd.jpg"
 	],
 	"releaseDate": 20260429,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Action",
+		"Adventure"
+	],
+	"intro": "Descend into Total Chaos, a gripping nightmare that blurs the line between reality and madness.",
+	"description": "Once a bustling haven for coal miners, Fort Oasis is now a crumbling wasteland, its eerie silence broken only by a cryptic radio transmission beckoning you toward the island\u2019s heart\u2014the forsaken mines. But as you delve deeper into the island\u2019s desolation, the path forward becomes twisted and uncertain, unraveling unsettling truths hidden in the encroaching darkness.\n\nScavenge for scraps and craft makeshift weapons to defend yourself against the horrors that lurk in the shadows. Unearth fragments of forgotten lives scattered across the island and piece together the chilling mystery of Fort Oasis\u2019s demise. Every discovery brings you closer to a truth that threatens to shatter your sanity.\n\nKey Features:\n\nImmersive Atmosphere: Explore the nightmarish ruins of Fort Oasis across nine harrowing chapters, each plunging you deeper into its oppressive, decaying world.\n\nEnvironmental Storytelling: Uncover the island\u2019s darkest secrets and confront your own fractured past through cryptic notes, haunting visuals, and unsettling encounters.\n\nCrafting for Survival: Build and upgrade weapons using scavenged materials to stand a chance against the relentless terrors stalking you.\n\nFace Nightmarish Foes: Engage in desperate battles against horrific creatures, each with their own deadly behaviors and strategies.\n\nResource Management: Navigate a deep inventory system where every item matters\u2014your survival hinges on careful choices and quick thinking.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "8.79 GiB"
 }

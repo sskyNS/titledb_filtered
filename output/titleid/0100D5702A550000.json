@@ -1,21 +1,34 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138059/4d1e2e63229266b54c461f6fb7fe6801fd4189eee963e857e9d5165c11a09c4f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/130277efb16145d7b7dea014ef3bfc32_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4d1e2e63229266b54c461f6fb7fe6801fd4189eee963e857e9d5165c11a09c4f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fe1ef5643760d448e78f919ed61c1ef68159f2239f682cd61e193a52b21f229f.jpg",
 	"publisher": "TT",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f48fad6223f7f9bec95cd8bb33cab4df12d1cef466dcb71e254c9f7e44d536e1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/82e107f0ad34b1a898d8ada914ddf3f752432ad800630782934e784b2f9627a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/387f19d6e69df4330fa625b0690c6f64fc52d0ece574d7b8f76d2030ae188090.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b705ec091982f2b44619a6823d97b450fdff62e22c72044bf5dbd57fcba77b62.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138059/f48fad6223f7f9bec95cd8bb33cab4df12d1cef466dcb71e254c9f7e44d536e1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138059/82e107f0ad34b1a898d8ada914ddf3f752432ad800630782934e784b2f9627a1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138059/387f19d6e69df4330fa625b0690c6f64fc52d0ece574d7b8f76d2030ae188090.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138059/b705ec091982f2b44619a6823d97b450fdff62e22c72044bf5dbd57fcba77b62.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Study",
+		"Training"
+	],
+	"intro": "Can you place the right Hangul?",
+	"description": "Ever recognize a word but forget how it looks in Hangul?\n\nTurn the words you see in your fan life into a fun way to learn Korean!\n\nThis fill-in-the-blank Korean quiz game uses illustrations to help you complete Hangul words. Start with words connected to the things you love and get familiar with Korean one letter at a time.\n\nHow to play:\n\u2022 Look at the illustration and the partially completed word.\n\u2022 Choose the Hangul character that fits from four options.\n\u2022 Place the character in the blank to complete the word.\n\u2022 Compare similar-looking characters and find the perfect one.\n\nScenes from cheering at a live show, fan events, and dance choreography bring each word to life. Even familiar words can feel fresh when you see them written in Hangul.\n\nWhether you love K-pop or are just starting to explore Korean, each question is easy to try in a spare moment. Turn \u201cI\u2019ve seen that!\u201d into \u201cNow I get it!\u201d and add a little Korean learning to your fan time.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "208 MiB"
 }

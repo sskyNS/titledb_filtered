@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104906/352b0b653b92561708c89b72b99ab3261e295dd9498ea08b16b933898f259b1e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104906/ce287d5ff02b775f76f8021cf1f860ec9cb6c50a03555177f983e32d0036385a",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/352b0b653b92561708c89b72b99ab3261e295dd9498ea08b16b933898f259b1e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/91cdfb6261b13e89f21d2c02e08617a58bacb74ec0e93fc940ef9d8a6bb24314.jpg",
 	"publisher": "Devolver Digital",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/dd280003a5119e66d841376b77bc0e06aba2589863da16f3f3e82584d8d2d718.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/142b99e05bb84530e71aecbb88bb46e82d16902e3dcfa8695e485f0730a7a80f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/020136a3b5f7b3823c1f4e3e0912fb27fff1d23e92d983671e0ec06c6ad056ff.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c0cfaa768c68cfc85d1b03425b4429b0e473a03f1e566f084048cdea38ec26aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7013a6d69d3e998dbda22a6461710497ceeac0d026556469b4c522a651b5f7cc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9fe19ecb21f7ed6efb6cfec4d2d932b4e0848648a53b30d8099908d9618ae22e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104906/dd280003a5119e66d841376b77bc0e06aba2589863da16f3f3e82584d8d2d718.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104906/142b99e05bb84530e71aecbb88bb46e82d16902e3dcfa8695e485f0730a7a80f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104906/020136a3b5f7b3823c1f4e3e0912fb27fff1d23e92d983671e0ec06c6ad056ff.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104906/9fe19ecb21f7ed6efb6cfec4d2d932b4e0848648a53b30d8099908d9618ae22e.jpg"
 	],
 	"releaseDate": 20260429,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Platformer"
+	],
+	"intro": "Escape a flooded city overrun with surreal horror in this action side-scroller.",
+	"description": "Possessor(s) is a fast-paced action side scroller with combat inspired by platform fighters, a story told through dangerous characters, set in a deep interconnected world ready for exploration.\n\nPlay as Luca, the host, and Rhem, her less-than-cooperative counterpart, as they explore a quarantined city ripped apart and flooded by an interdimensional catastrophe. Their only hope of survival is by learning to co-exist.\n\nA Fractured World\nPossessor(s) takes place across the interconnected sprawl of a destroyed mega-city, from collapsed skyscrapers to an abandoned aquarium, all riddled with secrets. Hauntingly beautiful 3D environments form a stunning backdrop over which hand-drawn and animated characters, and mysterious sci-fi horror action take center stage.\n\nA Complex Narrative\nChoose multiple paths in an open-ended world structure as you look to uncover the truth behind the catastrophe. Meet a cast of engaging characters, each with their own heart-breaking story to follow in the aftermath of the devastation.\n\nA Precision Engagement\nGameplay is centered around tight, fast-paced platforming with a range of unique movement abilities that extends to its tense, precise, combat. Balance ground and air attacks, replete with combos and juggles as you encounter a variety of deadly enemies and challenging bosses. Find and unlock a wide array of powerful weapons and upgrades to bolster your arsenal and explore previously inaccessible areas.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.22 GiB"
 }

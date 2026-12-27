@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118404/54ca1a70cf7e044c2f4af0b10fe08ca063c52d151ee5af42dee75fc3fb0eb7ed.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118404/d38703934cdac590e8906bf01022a1bcfdb83cb582a6a5030830edbc658d9e64",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/54ca1a70cf7e044c2f4af0b10fe08ca063c52d151ee5af42dee75fc3fb0eb7ed.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/672fdbb2126436e7933f6dda50571bc7b75a324196cea6eb3bbe496b5574b792.jpg",
 	"publisher": "NEOWIZ",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/52ba19362e31298c2102421c7bcb3fe16199eeab4554246dd17f973a7dde6784.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2b4141756c672c739da3ccade96147b46d27bbe395c997d483b37d34d1fc02e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d488c3de8bb0cc69cff37c5f9a0c09e6224f5321031d89a7f4d5c74321a902c5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5def7e5cf632bb5d5d00d13ea8afbea65afb1a2b8b9c00436f3154b0d822e8b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ff3ad75ffe2723b72f93c799bb577d184b1310d54b05a2897da99acd01ef9f74.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/02000ee71c93dd372d3f34411a095896f7e1404ef0fffacbbf41ac65536cb55f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118404/52ba19362e31298c2102421c7bcb3fe16199eeab4554246dd17f973a7dde6784.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118404/2b4141756c672c739da3ccade96147b46d27bbe395c997d483b37d34d1fc02e9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118404/d488c3de8bb0cc69cff37c5f9a0c09e6224f5321031d89a7f4d5c74321a902c5.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118404/02000ee71c93dd372d3f34411a095896f7e1404ef0fffacbbf41ac65536cb55f.jpg"
 	],
 	"releaseDate": 20260917,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "Shatter reality in this action roguelite. Solo or 4-player co-op combat.",
+	"description": "Shape of Dreams is an action roguelite that combines hack-and-slash combat, MOBA-style team play, and strategic choices.\nJourney through ever-changing worlds, from scorching lava fields and blizzard mountains to starry cosmos.\nDodge waves of enemies, land precise skill shots, and overcome each battle with quick decisions.\nPlay solo for a tense, skill-based challenge, or team up in up to 4-player co-op, where different combat styles come together to create powerful synergies.\nCombine ever-changing skills and upgrades to carve your own path of progression, and challenge the dream world in a new way with every run.\nNo two challenges are the same, and no fixed build or strategy will always carry you to victory.\n\n9 Travelers, Each with a Distinct Combat Style\n\nFrom swift close-range assaults and precise skill shots to wide-area attacks and supportive playstyles,\neach Traveler approaches combat in a different way.\nBuild around your chosen Traveler\u2019s combat style and face enemies in a new way with every run.\n\nSolo and Co-op, Two Ways to Fight\n\nWhen playing solo, dodge incoming attacks, land your skills with precision, and shape your build through your own decisions.\nIn up to 4-player co-op, combat becomes even more dynamic.\nWhen different Travelers\u2019 abilities and builds come together, powerful combinations and explosive synergies emerge\u2014ones that could never be created alone.\n\nCreate Your Own Build\n\nUse ever-changing choices to alter your attacks, enhance your abilities, and discover unexpected combinations.\nEven with the same Traveler, the build you create can lead to a completely different combat style.\nThere is no single answer.\nBuild your strategy from the choices presented in each run, and take on challenges that may seem impossible.\n\nA Dream World Full of Variables\n\nThe dream world is full of changing variables.\nFour difficulty levels, distinctive boss encounters, and Lucid Dream modifiers demand different tactics and build choices with every run.\nRather than following the same familiar path, try new combinations that adapt to each changing situation.\nThe more you play, the more powerful strategies you will discover as you break through the dream world in your own way.\nThe dream awaits.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Comic Mischief",
+		"Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "2.92 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000109876/11885e0884bfcb836246ae6badd405415460af20ec56cc168be493c3ea94621a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/372a7c34b0b24a7e857a65e71d5118f0_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/11885e0884bfcb836246ae6badd405415460af20ec56cc168be493c3ea94621a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c50a96af2396d0811e14378e19e52b28cb63ea913e1fb3919351c5a90e741843.jpg",
 	"publisher": "THQ Nordic",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/82f0c6105b01895ed6a0b4d1955ee5d0fb8f381c1d094e3c7d47277a4c1f970a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5305652639495c646f274331a1372f8f7d304856d52b7070a0e479bccfba38a0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0913ec912293a6caed9b2e9f2f7c0afa4a1bb9bbd56b3d9559533c864ead9861.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abb10df0d25701a056b42c5d3281e6d7f2fd5ca2a04a764cb53ffdd07bd8700e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b714cadb079fc766103dba7d9a56a0b3be0d61c5d1b18fe84ed69e0a6c0c7c4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/636bfb1e4278b24ddffd6b8346d90eada82f73698c5f4d198e5e2184e8a1455d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109876/82f0c6105b01895ed6a0b4d1955ee5d0fb8f381c1d094e3c7d47277a4c1f970a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109876/5305652639495c646f274331a1372f8f7d304856d52b7070a0e479bccfba38a0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109876/0913ec912293a6caed9b2e9f2f7c0afa4a1bb9bbd56b3d9559533c864ead9861.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109876/636bfb1e4278b24ddffd6b8346d90eada82f73698c5f4d198e5e2184e8a1455d.jpg"
 	],
 	"releaseDate": 20260213,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Other"
+	],
+	"intro": "Go through hell together!",
+	"description": "WHAT IS REANIMAL?\nThe original creators of Little Nightmares\u2122 & Little Nightmares\u2122 II have returned to take you on a more terrifying journey than ever before. In this co-op horror adventure game, you play as a brother & sister who go through hell to rescue their missing friends. Exploring by boat and on land, you must use your wits to survive, work together to escape the hellish island, and the dark secret that haunts you.\n\nHORROR WITH HOPE\nIn this unsettling tale, the emphasis is on tension and thick atmosphere, as you join the two orphans on a desperate search for hope and redemption in the direst of circumstances.\n\nACROSS A DARK AND TWISTED WORLD\nTraverse an intriguing but terrifying world, where the main path is only one part of the fragmented story. Discover all sorts of mysterious locations on your perilous journey, each with its own story to tell.\n\nA DREAD-FILLED ADVENTURE\nTarsier Studios is bringing their unique visual style to bear on a whole host of new twisted monsters and broken, yet resilient, child characters. Fragments of the children's troubled past have been used as inspiration for their character design, and for the monsters that now torment them.\n\nSHARE THE SCARE\nNobody should be forced to go through hell alone! Fully playable in single player and local & online co-op, REANIMAL has a shared, directed camera, designed to maximise claustrophobia and tension.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Partial Nudity",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "9.05 GiB"
 }

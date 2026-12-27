@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw2691d4e1/products/D70010000139308/heroBanner/9d30ad13a40308d67a46c7acb46209f4539ae05ee57cae7f6244360cf00bb4ad.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw962e371c/products/D70010000139308/squareHeroBanner/af4612def4ce82e161296a4acebe3fcd997ab07c3cf6cf354f5a540c42c206d3.jpg",
-	"publisher": "\u30cf\u30e0\u30b9\u30bf\u30fc",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5952b5464fc980cb86161574eb2cd949576a5f5cbbfd20c3f121bc6eb2a14aeb.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7ee752fc5e40f427856dc89c1a3d622712f584bb3ee52ba8cd7ea60d9184ea3c.jpg",
+	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2e38eb41c03a3c998edaa4d6205f92e419bca64ce5db1fa9b282fe7aebe6484d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/439d4d97175b03cc5e653b36bff0398e2df5981ea95482252e874def12015a44.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6897ba796247c616c123b86c7c6ebf9a58a92079ddbb1f6482783c17a0978abc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d6f50fc6da7ca399246c4865acad5859d8940faea38a789b19b567ef49e53892.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/545f23f42484f1aa34de2ad536f4af9ad8ea081af779f7a736a20ed2aba2b079.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/89af0eb6f83dd8b2f95fddf0fc71c8e398e0561df9b5f79362fb82b5d603bdb2.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw6ba6f833/products/D70010000139308/screenShot/2e38eb41c03a3c998edaa4d6205f92e419bca64ce5db1fa9b282fe7aebe6484d.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw4a3d4bea/products/D70010000139308/screenShot/439d4d97175b03cc5e653b36bff0398e2df5981ea95482252e874def12015a44.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw384139f2/products/D70010000139308/screenShot/6897ba796247c616c123b86c7c6ebf9a58a92079ddbb1f6482783c17a0978abc.jpg",
@@ -10,14 +16,26 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw300db590/products/D70010000139308/screenShot/545f23f42484f1aa34de2ad536f4af9ad8ea081af779f7a736a20ed2aba2b079.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw82e3e221/products/D70010000139308/screenShot/89af0eb6f83dd8b2f95fddf0fc71c8e398e0561df9b5f79362fb82b5d603bdb2.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"releaseDate": 20261210,
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Evade the missiles!",
+	"description": "\"SPACE CHASER\" is an action game released by TAITO in 1979.\nControl your spaceship to erase all the dots in the map while avoiding incoming missiles.\nWhether you use the terrain in the center to dodge them or spend fuel to accelerate away, shaking off the missiles offers a special kind of thrill.\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "Unknown"
 }

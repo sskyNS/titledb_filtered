@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000116866/04b4e07b04377e1b978c1c5b9ea5c3da896e2da4a653addb979ba0d6ab70c5b2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c4731788350348e5a2ee676270970910_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/04b4e07b04377e1b978c1c5b9ea5c3da896e2da4a653addb979ba0d6ab70c5b2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f72aef1f5050892ce2bb491082e8b6301ce1568e095ca15dc536ca0afb8ddcf5.jpg",
 	"publisher": "D4 Enterprise",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/550270b956fb8b3973859306de8baa368e29b82368c97ef664d1458b59bacd13.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9862045e792a827e4b2ba1760f1ec757a1f2daa069450caf9b6087f20cdd604c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c7379a14e21690db5d728bd6d4c3228221208ad3e840c4f43bc12dd0eeff4088.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3dd0517853516be8faf3e15ffb3b512e75617d4ffd090965e9c9eee9140e5d82.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d162c5505a28959591eb9044717f1805f5e8d40d4ae714ac0964105d297a1ef.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116866/550270b956fb8b3973859306de8baa368e29b82368c97ef664d1458b59bacd13.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116866/9862045e792a827e4b2ba1760f1ec757a1f2daa069450caf9b6087f20cdd604c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116866/c7379a14e21690db5d728bd6d4c3228221208ad3e840c4f43bc12dd0eeff4088.jpg",
@@ -10,13 +15,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116866/4d162c5505a28959591eb9044717f1805f5e8d40d4ae714ac0964105d297a1ef.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter"
+	],
+	"intro": "City Defense Shooter: Protect the World from the UFO Invasion!\nDefend our cities from the alien swarm.",
+	"description": "Retro Arcade Action: Defend the World!\nOriginally released in 1983, this classic shooter puts you in command of global defense. Maneuver your turret left and right, launching bullets and floating mines to intercept relentless UFO attacks.\n\nClear each stage by destroying a set number of enemies. But beware\u2014the mission ends if you lose all your lives or if every city under your protection is leveled.\n\nSix iconic cities stand between you and the invaders: NYC, LON, TKY, MOW, PEK, and PAR. Be careful\u2014dodging a bullet might mean letting a city take the hit instead. The secret to victory? Stay on the offensive! To minimize damage and save the world, you must take the fight to them.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "38 MiB"
 }

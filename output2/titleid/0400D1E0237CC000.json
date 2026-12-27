@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097756/29e212a61e622133e16904cc8dcb80fe1df1f52b3beb53d5e1ba5bc0d64736a6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097756/0ac6792d8edf7d2818913b9d372daad7b7e5e11f9f3fa6745621f7634c1bfb73",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/29e212a61e622133e16904cc8dcb80fe1df1f52b3beb53d5e1ba5bc0d64736a6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dcf24206ef4981620c8032e842ff7d4e6c7ab8216be336b036cf637c839d2e66.jpg",
 	"publisher": "CAPCOM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f2281afb00a5c32aecdc1cf752b3a54368d836fce7c6de31f1045ff088397915.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c4b268c6dc5de561a184dae4c1913fe12bbe7c61cdc8a9467548db31f021df23.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2326aad24c8911c9b0252b42d18608a422b80f1f5a2d9b998196b26db4522a69.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cf4b5344614c09079e0e70b839b522b599d2c92e0b4339e14f83f435be2d6a24.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/03c7d68aa8d72150c90eab531400693df164da22b063dfe920fa4ddf2d5b4f63.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/47c64acb428b22f89531408121bd963e061be216c043ed01f8ad017c3cdee468.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097756/f2281afb00a5c32aecdc1cf752b3a54368d836fce7c6de31f1045ff088397915.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097756/c4b268c6dc5de561a184dae4c1913fe12bbe7c61cdc8a9467548db31f021df23.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097756/2326aad24c8911c9b0252b42d18608a422b80f1f5a2d9b998196b26db4522a69.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097756/47c64acb428b22f89531408121bd963e061be216c043ed01f8ad017c3cdee468.jpg"
 	],
 	"releaseDate": 20260313,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Adventure"
+	],
+	"intro": "The third entry in the Monster Hunter Stories RPG series is here!",
+	"description": "Twin Rathalos, born in a twist of fate.\n\nMonster Hunter Stories is an RPG series set in the Monster Hunter world, where you can become a Rider, raising and bonding with your favorite monsters.\n\nThe Story\nAzuria and Vermeil: two countries, on a path to destruction.\nWhen all hope seems lost, an egg is found. Inside is a Rathalos, a species thought to be extinct.\n\nBut this quavering light of hope is quickly extinguished, giving way to the darkness of despair.\n\nBorn from the egg is not a single Rathalos, but twins, bearing the Skyscale marking that hearkens back to the disastrous civil war of 200 years prior.\n\nThe natural world teeters on the verge of destruction, with countless monster species facing extinction. In the shadow of these dark times, the flames of war rekindle.\n\nTwo countries, and two Rathalos.\n\nA Rider and their trusted Rathalos, buffeted by the winds of fate, set out on a journey for the truth.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Suggestive Themes",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "27.71 GiB"
 }

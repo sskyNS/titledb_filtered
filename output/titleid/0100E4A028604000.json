@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126113/3626c658ebe84a05765622d19bb5fb2c59176f85cfeee9e803d0b027f1a94902.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126113/6f77ad524d1e67255a04a15ce308230b34ea7cd9eadc983253cfa5a13f5a5937",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3626c658ebe84a05765622d19bb5fb2c59176f85cfeee9e803d0b027f1a94902.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7df98a53d8f1b135e2c9f937ee85b043c859c665d365bba5f655d50be99798fb.jpg",
 	"publisher": "QubicGames",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2742814c9fdb4d12afcbc3cf477933fdd334a1e3d3adb985fba353db01034f80.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0650afc83dbb5dad65c2f032844ac5b95e8d8cc8dfc9fb0a289f3d984de98a2c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7cc9b084f7ef6c0c76eb56c37e380a2a8a5a85fa7097e0e4322d9f8385bbb7a5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abb004d0bc97f5f14d4a2043c8d4f4cff1f8c0bb9e9f40828eb3b8346097521f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1db16f6037fb85d652ef9196b18c2306843d23098c084354fd3798216329654e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3abddfd703e668909b21f26dfcd80ebd40d550e942749a725f495d0bb2eb6d90.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126113/2742814c9fdb4d12afcbc3cf477933fdd334a1e3d3adb985fba353db01034f80.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126113/0650afc83dbb5dad65c2f032844ac5b95e8d8cc8dfc9fb0a289f3d984de98a2c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126113/7cc9b084f7ef6c0c76eb56c37e380a2a8a5a85fa7097e0e4322d9f8385bbb7a5.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126113/3abddfd703e668909b21f26dfcd80ebd40d550e942749a725f495d0bb2eb6d90.jpg"
 	],
 	"releaseDate": 20261128,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Shooter",
+		"Other"
+	],
+	"intro": "Smash, scavenge and fight your way through the zombie apocalypse!",
+	"description": "SMASH YOUR WAY THROUGH THE APOCALYPSE\nThe world has fallen to the infected but there's still plenty worth saving... and even more worth smashing! Explore abandoned streets, ruined buildings and forgotten corners of a world left in pieces. Grab your Breaker Tool, tear through obstacles and collect useful materials hidden among the wreckage. From broken furniture to piles of junk, almost everything is an opportunity to gather resources and move forward.\n\nSCAVENGE, REPAIR, REPEAT\nWood, metal, spare parts and other supplies are the keys to making progress. Gather what you need, trade materials and put abandoned machinery back to work. Repair damaged equipment, reconnect pipes and wires and find missing components to get old systems running again. Sometimes the best way forward is to smash something. Other times, you'll actually have to fix it!\n\nGEAR UP AND FIGHT BACK\nOf course, the zombies haven't gone anywhere! Fight off infected enemies as you explore, then prepare for tougher encounters by upgrading your weapons, equipment, and Breaker Tool. Discover new gear, merge matching items to improve your equipment and unlock powerful perks that make you stronger. The better your gear, the more you can break, collect and survive!\n\nEVERY DAY IS A NEW SURVIVAL STORY\nFollow missions, meet survivors and discover new areas as you make your way through the aftermath. Search for valuable supplies, help restore damaged locations and take on different objectives along the way. Need a change of pace? Try your hand at fishing before heading back into the action. Just don't get too comfortable. The infected don't take days off!\n\nFEATURES:\n\u2022 Destructible Environments - Smash objects, clear obstacles and collect valuable resources\n\u2022 Zombie Combat - Fight infected enemies and prepare for tougher encounters\n\u2022 Resource Gathering - Collect wood, metal, electronic parts and other useful materials\n\u2022 Exploration & Missions - Discover new locations and complete story objectives\n\u2022 Repairs & Crafting - Gather materials to repair machines, equipment and damaged structures\n\u2022 Interactive Puzzles - Connect pipes, match wires and solve different repair challenges\n\u2022 Survivor Encounters - Meet characters and help them survive the apocalypse\n\u2022 Extra Activities - Trade resources, complete additional tasks or go fishing!\n\u2022 Breaker Tool Upgrades - Increase your breaking power to destroy tougher obstacles\n\u2022 Weapons & Equipment - Upgrade your gear and strengthen your survivor\n\u2022 Powerful Perks - Unlock useful bonuses to boost your abilities\n\nThere's always something to smash, something to fix and another zombie to fight!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence",
+		"In-Game Purchases (Includes Random Items)"
+	],
 	"dlcs": [],
 	"size": "733 MiB"
 }

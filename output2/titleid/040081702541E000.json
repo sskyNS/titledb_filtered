@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105788/5264636d939bbf2345f5c40c0301b06881a15f87372677f31bf457c1d0cd08ce.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105788/16527c46e4fb8590553cb9fc89571e42d5c0363b42d816a40f0f2059807f4d23",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5264636d939bbf2345f5c40c0301b06881a15f87372677f31bf457c1d0cd08ce.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2734cc258ea70aa0acc387767473e3146a583e73aa257e2e4a64cba5c84ab4f6.jpg",
 	"publisher": "KOEI TECMO AMERICA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7d1ee696e9e24e1b299601396e5343205ab3aff922ac3a80e596d3efae7c1bd3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/43d9d49677afb113c205a0798d19c353601b2052b8232bb62ba5807c94202626.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2de9676c9b55dfa2a626d363e2b3db363811a6983dd264638d656856f08c2956.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/faebfd2770c82370e16519eb7f8a70d434c151bc523dab52939f29f8b49c2465.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b93e329263cd26936df257c0f40ec21ab26eaae3cd021e86a5358d5f93033a60.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a2adaa289fa343167e7fcf23de579b8b87a22d31ebb3c22d9c210e8d896a3e71.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105788/7d1ee696e9e24e1b299601396e5343205ab3aff922ac3a80e596d3efae7c1bd3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105788/43d9d49677afb113c205a0798d19c353601b2052b8232bb62ba5807c94202626.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105788/2de9676c9b55dfa2a626d363e2b3db363811a6983dd264638d656856f08c2956.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105788/a2adaa289fa343167e7fcf23de579b8b87a22d31ebb3c22d9c210e8d896a3e71.jpg"
 	],
 	"releaseDate": 20261001,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"RPG"
+	],
+	"intro": "A Warrior Worth a Thousand Reforged.",
+	"description": "A striking revival of DYNASTY WARRIORS 3 and DYNASTY WARRIORS 3: Xtreme Legends, which established the foundation of the entire series. The complete cast of more than 40 officers and numerous battlefields beautifully recreated using Unreal Engine 5. Experience even more enjoyable and thrilling action as you aim for the peak of 1 vs. 1,000!\n\nAbout DYNASTY WARRIORS 3\n\nPlay as more than 40 different officers in the world of the Three Kingdoms, taking on thrilling and tactical battles of 1 vs. 1,000 on vast battlefields. \"DYNASTY WARRIORS 3\" was the first game in the \"DYNASTY WARRIORS\" series to feature mechanics that would become a mainstay for the series, such as True Musou Attacks, two-player simultaneous play, and the officer development system. It was also the first game in the series to sell more than one million copies.\nThe \"DYNASTY WARRIORS 3: Xtreme Legends\" expansion featured new stories for seven officers, including Lu Bu, Meng Huo, and Yuan Shao, as well as bodyguard customization, new weapons, and four types of challenge modes, providing even more gameplay to enjoy.\n\nNote: A separate product titled DYNASTY WARRIORS 3: Complete Edition Remastered Digital Deluxe Edition also exists. Be careful not to make duplicate purchases.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "28.71 GiB"
 }

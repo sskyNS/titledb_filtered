@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126945/6e92320f297b83ddd05cd82d0fa8c8d5b0a133949bebac26c8487be8ee9512ff.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126945/2e73037f1bca635e6de327f69a989526bcde20215513fa2a16a1fa646e9d40f3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6e92320f297b83ddd05cd82d0fa8c8d5b0a133949bebac26c8487be8ee9512ff.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a90f2d23b7070677c2f6de95d9228311fd636f5ac611385bfba251eaf2fe7bf1.jpg",
 	"publisher": "Penguin Pop Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/afe0862dff0dbf8a182d731cca1e4aeccfcf6d4888ab55d7014ee15a764479d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/78fc1bd17c3c20ac73d106ebfb96a1852afebf285a095bc97034f4c6445f79bb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/41c3422f68cecb4ead92d6404a60393b5c32e1bc480e72951864e00c42732f72.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e17f0c4613778d6cebef4a273bdc8e3e7541c0a3abd890dfe0499e4e7942a374.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c94026913cff623c99f04aa06eee2e523d6c53761a1c1b60b905fa1a4834064b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d48722790b849e833da07b427be12fd0ecc49f90228e4086ad2785dcab868d6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126945/afe0862dff0dbf8a182d731cca1e4aeccfcf6d4888ab55d7014ee15a764479d4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126945/78fc1bd17c3c20ac73d106ebfb96a1852afebf285a095bc97034f4c6445f79bb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126945/41c3422f68cecb4ead92d6404a60393b5c32e1bc480e72951864e00c42732f72.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126945/4d48722790b849e833da07b427be12fd0ecc49f90228e4086ad2785dcab868d6.jpg"
 	],
 	"releaseDate": 20261103,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Other"
+	],
+	"intro": "The cats are back to win your heart - and your vote!",
+	"description": "In a world where talking cats control the U.S. government, President DJ Nibbles is running for re-election - and you've been hired to stop him at all costs. Who cares that you're a random ride-share driver who didn't even know an election was happening? That doesn't mean you can't run the purrfect campaign!\n\nCan you handle the world of Presidential politics? Do you even know what a campaign manager does? Will you find love or heartbreak with your candidate? Leading the purrlitical revolution is up to you!\n\nBecause wouldn't things be better if humans weren't in charge?\n\nWith a script that's over 100,000 words long, Cat President 2 is a visual novel packed full of romance, humor and cute pictures of cats. Fans of the first game and newcomers alike are sure to enjoy this game! Cast your vote today!\n\nFeatures:\n* Enjoy a utopian society where humans no longer control the government\n* Romance a cat (but not in a gross way)!\n* Make tough decisions and unlock 20 different endings!\n* Look at lots and lots (and LOTS) of cute animal photos!\n* 25% more cat puns than the original game",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "971 MiB"
 }

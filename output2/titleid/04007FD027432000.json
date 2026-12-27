@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119027/21fa947ba38ec3843b8c59cca491049ed2a566377dc0180948196078ff792136.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119027/14156c1bffc19bcb45f1a891d5ae8e7da75dd3ab681982b62b3924d7265f7bcd",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/21fa947ba38ec3843b8c59cca491049ed2a566377dc0180948196078ff792136.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0d01fc9d9180e73daa5c3691fcc841e4b569a06b46d50dfab837b245296ea94a.jpg",
 	"publisher": "Game Source Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/319d55b36ba8bc4bbb349a1abf5e12b4a2c3f9b42ed3784958a865ed558e935a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/23b157e08552c3f9c5c7d74f01d045f31931c5919e7a2460c06d6dffef52e1e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c93831648eb6984007962fdd857be9948ef651b3c67671f598556a82a58014cb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3092be9828a08446e34c270d3e69d97a2341558265ca0f3ea70e26469beba214.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c7832f347d49dd2013a366b572c9e453f524096d41683d109e9ea71e4248291f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eb9bed51cc863b67098d00345a0dae97298cdaa32e2d94bbad7b6187e35715d2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119027/319d55b36ba8bc4bbb349a1abf5e12b4a2c3f9b42ed3784958a865ed558e935a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119027/23b157e08552c3f9c5c7d74f01d045f31931c5919e7a2460c06d6dffef52e1e7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119027/c93831648eb6984007962fdd857be9948ef651b3c67671f598556a82a58014cb.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119027/eb9bed51cc863b67098d00345a0dae97298cdaa32e2d94bbad7b6187e35715d2.jpg"
 	],
 	"releaseDate": 20261014,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG",
+		"Music"
+	],
+	"intro": null,
+	"description": "Ratatan is a rhythm roguelike action game that combines rhythm games and side-scrolling action, with online co-op gameplay supporting up to 4 players.\nAn intense battle unfolds with over 100 characters fighting in a massive melee.\nDefeat the enemies by riding the rhythm of Ratatan\u2019s catchy, toe-tapping soundtrack in this delightful, heartfelt adventure!\n\nWelcome to Rataport!\nIn the vast and tranquil sea, there is an island as lively as a toy box. The name is \"Rataport\"\nOn the island, a strange animal-like creature called Ratatan lives happily with their friends.\nDespite their different appearances and personalities, they share a common dream.\nWhich is go to \u201cThe Everafter\". And meet \"The Goddess\" who is said to live in there.\nAs heroes who carry the hope of all, the Ratatans embark on a journey to The Everafter.\nNo matter how many times they failed, they will never give up and dreamt of meeting her one day.\n\nRhythm action\nFeel the beat and use rhythm sequences in time to order your Cobuns in the direction you want them to go.\nSince the Ratatans can be moved freely, your judgement to decide where to give orders, where to position the ratatan, and when to retreat is critical.\n\n2D animation\nWe want to emphasize the unique performance of 2D animation and put lively personality into the action.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Mild Language",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
-	"size": "3.16 GiB"
+	"size": "1.70 GiB"
 }

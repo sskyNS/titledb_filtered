@@ -1,21 +1,35 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138418/4ef661eb3adc11fa083ea88a3b6b1f91ba37ebe93af860c5540fc0abaa5e14ae.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/73a066ebadea4b6ea5d927bac639e3d8_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4ef661eb3adc11fa083ea88a3b6b1f91ba37ebe93af860c5540fc0abaa5e14ae.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/df5ee1754b309018e6f4e3c9a2b6da200b00152da91212018b256a02e41af79a.jpg",
 	"publisher": "MASK",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/754aca56383f4fbff7f3e889dd5f68aecc3bd0033862f303785694ff7d6b1d20.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8fc2280b313aa4d04ae8b947446d91a51095b88006641f7dda7896110e09baae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/859f94266b0e1de747744d1b54e7b08083920544f68f81f683495f27515e7f5b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97cd39fe1c95007e3b0aa04a603520b24f9c90f38ccac645cd64b5228608b975.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138418/754aca56383f4fbff7f3e889dd5f68aecc3bd0033862f303785694ff7d6b1d20.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138418/8fc2280b313aa4d04ae8b947446d91a51095b88006641f7dda7896110e09baae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138418/859f94266b0e1de747744d1b54e7b08083920544f68f81f683495f27515e7f5b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138418/97cd39fe1c95007e3b0aa04a603520b24f9c90f38ccac645cd64b5228608b975.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Education",
+		"Training",
+		"Party"
+	],
+	"intro": "Take a cozy break with cute glasses girls",
+	"description": "Ready for a relaxing little puzzle break?\n\nEnjoy charming illustrations of laid-back girls who look great in glasses, from quiet reading time to relaxing at a caf\u00e9 or taking a nap. Compare the two pictures and find the subtle difference hiding among the details.\n\nHow to play:\n\u30fbLook closely at the two pictures side by side\n\u30fbFind one spot in the picture on the right that differs from the left\n\u30fbTap the difference to clear the puzzle\n\nThe simple rules make it easy to enjoy, even if you are new to puzzle games. It is perfect for a quick break, a little downtime, or whenever you want to slow down and relax.\n\nA great fit for:\n\u30fbPlayers who love cute girls with glasses\n\u30fbFans of cozy, soothing illustrations\n\u30fbSpot-the-difference fans\n\u30fbAnyone looking for a quick casual game\n\u30fbPlayers who want to test their observation skills\n\nTake your time admiring each girl\u2019s expressions and gestures, or race to find the answer as quickly as you can. Enjoy a relaxing solo session, or turn the search into a fun challenge for a livestream audience.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "217 MiB"
 }

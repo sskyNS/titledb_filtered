@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000111337/b069d53a52dd9b5cee93f2d52d7b348661fb7de17c83e595c58415febdc74ec0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000111337/71066e746e3175638780810152f73f57c1b441faf22e34dd544727bfab55275a",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b069d53a52dd9b5cee93f2d52d7b348661fb7de17c83e595c58415febdc74ec0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c4cc585981acb64abea4b68b25b69d38cd7101b8f03cd5731bd8b8650e109f5f.jpg",
 	"publisher": "Funbox Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/812c1a6979fc58ff778d903398ee1d75416420f69723b99d87f2707d15a6a44d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b11b0b1b1351d5572b58b4ea237ac0696915bbaa76315bf8892225b5b77bd927.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bcbeec18e41ed26dd67c415a8b4e70a6a8ed9f5e45612936b1e79adefc382d18.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0d61d763e2f182bc709214a47cdf118a5d01ce409892b1c89cc230b617f9dbd9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0bb267db7b87824230f8f15c8f31390bca2fc052a98b879b92790fbe2530b001.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/13d936f3d5dc9ccfd56f663ef0847c4a421ff102e5e4312dfdd9aafc1a4624f2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000111337/812c1a6979fc58ff778d903398ee1d75416420f69723b99d87f2707d15a6a44d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000111337/b11b0b1b1351d5572b58b4ea237ac0696915bbaa76315bf8892225b5b77bd927.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000111337/bcbeec18e41ed26dd67c415a8b4e70a6a8ed9f5e45612936b1e79adefc382d18.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000111337/13d936f3d5dc9ccfd56f663ef0847c4a421ff102e5e4312dfdd9aafc1a4624f2.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Multiplayer"
+	],
+	"intro": "A thrilling football penalty shootout and freekick game",
+	"description": "The ultimate football penalty and freekick experience with a strong focus on visuals, replay value, and gameplay depth. With smooth touch and controller-based input, players can draw shot trajectories or swipe to save goals. As players progress through offline tournaments, they can customize their players, select unique footballs, and unlock powerful abilities.\n\nPlay single or local multiplayer head-to-head on the same console. Play in Tournament mode in structured online competitions with brackets, live ranking and progression rewards, with full customization (players, team kits, and footballs).\n\nSwipe to shoot / drag to save gameplay, Dynamic slow-motion replays, Free Kick Mode with moving walls, stat-based player upgrade system.\n\nGoal Celebration Effects: Fireworks, confetti, and stadium lighting effects when goals are scored. Impact Effects: Visual and audio feedback for high-power shots \u2013 including smoke trails, shockwaves, and impact flashes.\n\nFeatures:\n\u2022 Teams & Players \u2013 100+ teams to unlock, Customizable kits and logos, Editable plyer names, power stats: aim, curve, speed, save reflex.\n\u2022 Player Abilities \u2013 Power shot, curve mastery, goalkeeper shield, shot prediction, Invisible ball: rare power-up that temporarily makes the ball invisible to the goalkeeper.\n\u2022 Progression system \u2013 Coins and unlockable for winning matches, stat upgrade and gear purchases.\n\u2022 Global and Regional Leaderboards \u2013 Track and compare performance with friends and players worldwide.\n\u2022 Tournaments - 20 Offline Tournaments (Progressively unlocked) with daily challenges and rewards.\n\u2022 Environments \u2013 Stadiums Day/night, Indoor arena for practice, Tournament presentation scenes.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "608 MiB"
 }

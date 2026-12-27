@@ -1,22 +1,36 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000096609/9cf01cb93cbd95d56b28e8d3fe96f5a578937fc6e05a80852c6c9293e40f8292.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8527ba89458c47159cc4f9b9bf6bbc5b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/13ffe565cd46fc55dd34a9ad72400722a6351b995fd9c20951f20280c1730f78.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6c713e0c171d48afc3ebb9570b28a7a1324176bbecb55e07468816db1057714c.jpg",
 	"publisher": "Clickteam",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/66e1a3d17e0ba34828a7bc4f13c9bff339d5aa91d9f2975f5d18ee853ec22633.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b117707dfae936a9c539d69200d0414f0791ce47bcf0c34a7ef5b755f4d7e536.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a04db21b9494461601a3c3f089117e70c552dd87cf44c6694ba38b51c16933d3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c521781bc62c8804e388d5d156a966cae90cc9c9bfa75e84874c401649056ac2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/467bf038619e25d1b673a96fe9c720b923975f1f297c867a236de078388dee06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000096609/66e1a3d17e0ba34828a7bc4f13c9bff339d5aa91d9f2975f5d18ee853ec22633.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000096609/b117707dfae936a9c539d69200d0414f0791ce47bcf0c34a7ef5b755f4d7e536.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000096609/a04db21b9494461601a3c3f089117e70c552dd87cf44c6694ba38b51c16933d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000096609/c521781bc62c8804e388d5d156a966cae90cc9c9bfa75e84874c401649056ac2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000096609/467bf038619e25d1b673a96fe9c720b923975f1f297c867a236de078388dee06.jpg"
 	],
-	"releaseDate": 20261001,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261008,
+	"category": [
+		"Simulation",
+		"Arcade"
+	],
+	"intro": "POPGOES is an official Five Nights at Freddy's spinoff series developed by fans!",
+	"description": "\"POPGOES is an official Five Nights at Freddy's spinoff series, produced by Scott Cawthon and developed by fans as part of the \"\"Fazbear Fanverse Initiative\"\".\n\nmyPOPGOES is a short and simple resource management minigame, where you take care of an extremely needy weasel named Popgoes. Housed in an adorable plastic LCD toy, your new pixelated best friend will need pizza, fizzy drinks, and only the best entertainment provided by Freddy Fazbear himself. And if Popgoes doesn't receive what he desperately needs, he passes out. Or maybe he straight up dies. Up to your imagination.\n\nFeaturing...\nSimple but quite addictive \"\"survival\"\" gameplay, with super minimalistic controls!\n\nLots of familiar faces from the POPGOES and Five Nights at Freddy's game series!\n\nA nostalgic theme, with practically all gameplay happening in a 2000s plastic LCD toy!\n\nWhat's in this version?\nPlayable challenges in the base game style, like the Sticky, Expire, and Blind modes!\n\nEntirely new minigames, like Longest Popgoes, Fishing, and Topping Juggle!\n\nUnlockable playable characters, stickers, character sheets, diary entries, and more!\n\nAnd don't be misled by this game's surreal premise and its modest gameplay - it is a canon entry in the POPGOES timeline, with real lore implications, unlockable character information, and plenty of interesting story tidbits! If you're a fan of the POPGOES series, then give it a go!\"",
+	"languages": [
+		"en",
+		"es"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "580 MiB"
+	"size": "1.12 GiB"
 }

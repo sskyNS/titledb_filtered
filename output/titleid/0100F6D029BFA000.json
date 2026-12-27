@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw03a979b3/products/D70010000134700/heroBanner/c5ad6f7712b0e703ab59494a457d2675c9d6f79dd18b84f9bfc0994310f5c98f.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwac109f7d/products/D70010000134700/squareHeroBanner/3467c9dcb8c4a8ec04b4c79e8c2ccbb5dc51952d5ef57ee06b8ef401dd946aa3.jpg",
-	"publisher": "\u30a8\u30f3\u30bf\u30fc\u30b0\u30e9\u30e0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9ee24b9402f17453d2125b4c12c02392b8bd07d578dfb43019dcf2c8161c58d4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0b1513c4b242653df38ce86d3af83ba59b2042f638baddc99239b552d85e1f87.jpg",
+	"publisher": "ENTERGRAM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2dd3eeae439c07e0478942db55eacc0bfb60f01d06e29fdc672f440bc2f27228.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/925956ebd6de78958d1038cf2991453ac5114f1c5e46e581a35192c489fb39fd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/022ca4a64583997ecbe19a83c8a76e9b1dac5f75f401e50a324b9b5caebdea95.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/958de2bc39b3daee63d56cd1c5ea1dbd4adb74b2682899b236bab46e7b8d1e7b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd96954c04572381a3330ddc07ffa71d4fd977f487728049287264036b1d7b85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bf3e8da4c461a01c338fee79b912a1654416e327e3b93558a9f55248e0eda192.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwaff825c0/products/D70010000134700/screenShot/9336572f4638e7a8ca26a6d4ebe317a6c46a841b0229dace51b99619fbfd7467.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw19132578/products/D70010000134700/screenShot/d6a8bdedb5015b3858553795f50c061026aa6e36e24756c57858266244c3b736.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwf443f2c8/products/D70010000134700/screenShot/39b256b3d0172181b80c73e7ef574a4787faa4fdf9ae337a50b859691c30fb39.jpg",
@@ -10,14 +16,22 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dweb464e45/products/D70010000134700/screenShot/bf4ccdf24ecbe8f8ea482594aeddcc012ee8d9e800e27897179e3b121863d707.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw8451d1a9/products/D70010000134700/screenShot/fbf6de9b26ebe66591df475eaff55455e69d79b00700ec4fb370f05bb259c6c3.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261224,
+	"category": [
+		"Simulation",
+		"Strategy"
+	],
+	"intro": "Blending the depth of a full-fledged card game with roguelike deck-building!",
+	"description": "Unleash \"Anything Goes\" Combos with Card Power\nCharge up for devastating one-shot kills!\nGenerate cards for relentless combo attacks!\n\n\u2022Positional Elements Bring New Strategy\nMany cards affect specific ranges, making character positioning crucial!\nMove to dodge enemy attacks.\n\n\u2022Unique Cards That Define Your Deck\nIn addition to cards that provide an immediate effect, there are also cards with lasting effects, as well as cards that can negate enemy actions!\n\n\u2022Two Characters, Two Playstyles\nChoose your hero from two distinct characters, each with their own unique gameplay style.\nDive into the dungeon!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "315 MiB"
 }

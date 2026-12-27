@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103973/40dd2b6d46dda181724cfa581fc2e2b0138c1e16ce9b90294959f3972f197af0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/355c429e958d4211b22e005ebd87edee_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/40dd2b6d46dda181724cfa581fc2e2b0138c1e16ce9b90294959f3972f197af0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/48742babeb43b0a875922c935539dab5167463a0a44b6ea62c8afa5917cb030b.jpg",
 	"publisher": "MAXIMUM ENT FRANCE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c3f4cdd9b49b68b50d7cf6b5c511f6fbf83dfdbcf50831ca249922ca1d76d071.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/684342b3b75829f2543824c25f763e9fabc834e3c36054232ebe439f38d6e3b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97ed145fdfc210f2a29696ddda7ba87cad4636dcbad6b419e5c5cef40759c42f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/329fc566875f23cdf69a64bb2944c91011a1bc6430d1a1d979ec0070448e165a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e6b2f7b673661effb1e6b6c8df94a827b598d8e497245684038b71eeb77f941c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc1d1d4ac2a6845849387198f68d5a1f6387f4bf90a08cf4422e865f8e6a905a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103973/c3f4cdd9b49b68b50d7cf6b5c511f6fbf83dfdbcf50831ca249922ca1d76d071.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103973/684342b3b75829f2543824c25f763e9fabc834e3c36054232ebe439f38d6e3b1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103973/97ed145fdfc210f2a29696ddda7ba87cad4636dcbad6b419e5c5cef40759c42f.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103973/bc1d1d4ac2a6845849387198f68d5a1f6387f4bf90a08cf4422e865f8e6a905a.jpg"
 	],
 	"releaseDate": 20251118,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Simulation"
+	],
+	"intro": null,
+	"description": "Squirrel, meet gun. As the neighborhood\u2019s most obnoxious rodent, develop a knack (and a love?) for crime and mayhem in pursuit of golden acorns in this nutty sandbox shooter and puzzle platformer. Fight tooth, claw, and gun to escape a secret underground facility and defeat the Agents.\n\nFight tooth, claw, and gun\nDiscover what an erratic squirrel is capable of with a gun in its paws (or just its paws) and how far how far this fuzzy fiend will go to collect its acorns. Escape a secret underground facility and defeat the Agents. Upgrade your weapons and locate the other secret bunkers to take down elite bosses, even blow up a tank. Swap out weapons to try your paw at all 12 types of enemy takedowns.\n\nSolve Intricate Puzzle Rooms to Collect Golden Acorns\nNavigate unique puzzle challenges to collect all the golden acorns by getting creative with how you use your arsenal of weapons, using weapon recoil to give yourself a boost. Collect enough golden acorns to unlock hidden sections of the game.\n\nHave Some Nutty Sandbox Fun\nExplore the world from a squirrel\u2019s eye view or cruise around in your toy car. Harass the neighborhood or ask for nice pets from curious passersby. Help them out in exchange for goodies (or simply mug them), and unlock cosmetics to create your squirrely style.",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "5.07 GiB"
 }

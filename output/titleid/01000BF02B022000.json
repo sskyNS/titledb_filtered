@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142421/6e2defb4851d6365abe2a1584daa32c77d1e40104c4a03bc1474dbc1965bddf4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142421/03803792723067b8821b5f34b6b2e77d1f099d9a7bde4b8ae07ec90effa3a266",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6e2defb4851d6365abe2a1584daa32c77d1e40104c4a03bc1474dbc1965bddf4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8a07dd3335c85e1df32cbe65f4ea3130ff7ebe1b12a8bc02dd2d424428127637.jpg",
 	"publisher": "GazeGames Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e02e3b29bfb6bfa0b87edc4afbcd9edea587738507b420ae9df4c66822820a6f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/51be0887bf45445281357642ecc40ecd5067d05ec208faa81214149542bed96f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1fe508cf69abd684d01e3fde888c47ea18e6fa98be19c9f1314aef911bdd6aa7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6448a4cafb3fbb600f7d6b80f570e1fdd2b1c4a8e4804c5fb4cc0150c7f6b286.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ea9d6cf54de3079b0c4a2579a54b43a780be5aabca71cde12f0a5a44a5ae72dc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142421/e02e3b29bfb6bfa0b87edc4afbcd9edea587738507b420ae9df4c66822820a6f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142421/51be0887bf45445281357642ecc40ecd5067d05ec208faa81214149542bed96f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142421/1fe508cf69abd684d01e3fde888c47ea18e6fa98be19c9f1314aef911bdd6aa7.jpg",
@@ -10,13 +15,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142421/ea9d6cf54de3079b0c4a2579a54b43a780be5aabca71cde12f0a5a44a5ae72dc.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Shooter",
+		"Action",
+		"Simulation"
+	],
+	"intro": "This is no ordinary firefight \u2014 it\u2019s a night operation. Gear up, pick your weapon, and engage in combat under cover of darkness. Survive the night. Make your mark.",
+	"description": "Every operator has a role, a style, and a purpose. In the darkness, every choice matters.\n\nAssault \u2014 leads the charge and holds the line.\nSniper \u2014 strikes silently from the shadows.\nTactical \u2014 controls the battlefield and outplays the enemy.\nCQB \u2014 dominates close-range firefights.\nAnti-Armor \u2014 brings overwhelming firepower.\nMobile \u2014 strikes fast and disappears without a trace.\nBreach \u2014 breaks through and clears the way.\n\nEvery night operation is different. Plans change, enemies adapt, and chaos takes over. But one rule remains: hesitation gets you killed.\n\nVictory belongs to those who move first, trust their instincts, and strike before the enemy knows they're there.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "4.56 GiB"
 }

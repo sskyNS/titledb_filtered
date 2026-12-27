@@ -1,20 +1,43 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130093/2e09a54d9a63d37b2249dd444076dc2a4a6add68e7733ba5b4228eef6fe4764f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130093/c1ecdb5bc14f6bd330268d42f2b1588d0047466ec0c396dcc11228201a50485d",
-	"publisher": "Silver Lining",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2e09a54d9a63d37b2249dd444076dc2a4a6add68e7733ba5b4228eef6fe4764f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1dc4bd639e96f232f25cf11de015d4016de17a6bcf4b4ae35ece953120708bfa.jpg",
+	"publisher": "Silver Lining Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6907cdc76c34eb39b4a6bf43f6634d0596037844fe48888a659101a704536fa6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/046629b8f480f1d532217a63d6212c80a1e773861a5342f31f1e8a88da254d08.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fed501dbd7da0f8b11b9fe21af13e3ccebb2ab0a38481c576694d424c5e35ead.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130093/6907cdc76c34eb39b4a6bf43f6634d0596037844fe48888a659101a704536fa6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130093/046629b8f480f1d532217a63d6212c80a1e773861a5342f31f1e8a88da254d08.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130093/fed501dbd7da0f8b11b9fe21af13e3ccebb2ab0a38481c576694d424c5e35ead.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Multiplayer"
+	],
+	"intro": "The Original Supermarket Simulator.\nOver 4 million Players Worldwide!\nStock Shelves, Serve Customers and Run Your Business.",
+	"description": "Design your store, optimizing for efficiency and aesthetics. Determine where products are displayed, manage your aisles, and ensure a smooth shopping experience for your customers.\n\nOrder stock using an in-game computer. Unpack goods, organize them in your storage room and place them on shelves, fridges, and freezers.\n\nScan items, take cash and credit card payments, and ensure customers leave satisfied with their shopping and checkout experience.\n\nNavigate the complexities of a real-time market. Buy products when prices dip and determine the best-selling prices to balance customer satisfaction with profit margins.\n\nAs you accumulate profits, consider reinvesting. Expand your store's physical space, upgrade interiors, and continually adapt to the evolving demands of the retail world.\n\nPersonalize your shop to make it unique. Customize your floors, paint your walls, put category signs up and more.\n\nNot every customer visits your store personally. Receive online orders from customers, ready their packages and deliver them personally.\n\nTired of paying delivery fees or looking for the discounted prices? Visit local markets to get the best deals.\n\nMake your store shine. Clean your flood, take out the trash and polish your windows to make your store squeaky clean.\nNot everyone is a paying customer. Use security tools like cameras and alarm antennas or hire security guards to keep your store safe from shoplifters.\n\n\"Supermarket Simulator\" is a chill first-person simulation where every detail of running a supermarket comes alive.\n\nIn \"Supermarket Simulator\", every decision matters. Will you rise to the occasion, transforming a modest establishment into a retail powerhouse, all while balancing customer satisfaction, and finances?",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Mild Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "2.56 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128897/7cce1e24f71216246f3b65a12e6cf6c967cb8de3e68207b89f96838bf829e4fe.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2947a7cb9af347548bb5b4b320360103_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7cce1e24f71216246f3b65a12e6cf6c967cb8de3e68207b89f96838bf829e4fe.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c4e16a5d6b546d763407999cd95398800ac457cde22e85ccbe78625ef9079900.jpg",
 	"publisher": "Fireshine Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4ff13dd2f7e09dafe4a63375e3c39a435215927044ec16d9685068f6366609d3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f923afa4f8d4dd95e45373813ffc8cc7484adf13db6e338d7b509145513c4f75.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8d6f17763280b64f0beeec11d8c0702554685f25bea455cfa128040b6177f36.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abba5f5fd1d4f8d848885a82ab11131ca51f8377d938c0b710d60bb512e6a4dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f4a56502a6158ff4c8cdf3f709b1cd73dd333fe3293e317d9599d00a718a3d43.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/220cde49f46f05282b2695f2db0e8e5a0ecd5ea3429bba388d31ff06d772fc35.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128897/4ff13dd2f7e09dafe4a63375e3c39a435215927044ec16d9685068f6366609d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128897/f923afa4f8d4dd95e45373813ffc8cc7484adf13db6e338d7b509145513c4f75.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128897/e8d6f17763280b64f0beeec11d8c0702554685f25bea455cfa128040b6177f36.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128897/220cde49f46f05282b2695f2db0e8e5a0ecd5ea3429bba388d31ff06d772fc35.jpg"
 	],
 	"releaseDate": 20261117,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Fighting",
+		"Platformer"
+	],
+	"intro": "Become the all-powerful Gunboat God in this fluid shoot 'em up.",
+	"description": "Gunboat Goddamn! Get ready to shoot quickly, dodge even faster, and get to blasting in a chaotic 2D side scrolling shoot \u2018em up featuring guns, a whole boatload of freakin\u2019 enemies, and rad tricks. It\u2019s up to you to get the hull out of this unknown place to get back to the Citadel in the sky. Here\u2019s to hoping you\u2019ve got a plan to go with that Gunboat!\n\nMaster 100\u2019s of frantic \u2018just one more go\u2019 missions as you hone your skills to become the all-powerful Gunboat God. Return with new weapons, abilities, and quick fingers to push your high score ever higher.\n\nGunboatin\u2019\n\nWhat would a Gunboat be without\u2026 GUNS! Good job you\u2019re surrounded by water because you\u2019ve got a hell of a lot of FIREPOWER!\n\nCannons, lasers, bombs and\u2026 [checks notes] THE VAPORIZER?! Expand and upgrade your artillery in multiple ways including unique super moves, bigger explosions, and harder-hitting shots.\n\nBoss Killin\u2019\n\nWhat the hell is that?! Looks like the depths of the ocean contain great evils, thankfully you\u2019ve got greater artillery.\n\nTake on challenging bosses in multi-phase battles that put your surfing, shooting, and smashing skills to the ultimate test. It\u2019ll take quick control and mastery of your gunboat to put those\u2026 things, back where they belong, leagues beneath the surface!\n\nWave Shreddin\u2019\n\nWhat\u2019s better than shooting stuff? Looking cool while you do it! Dash, crash, and bash enemies who get in your way.\n\nTransform your gunboat on the fly to plunge to new depths and soar to new heights. With mines below the surface and acid rain above, it's up to you to take control of the damn situation, now ain\u2019t the time to buckle under pressure!\n\nCrocodile Befriendin\u2019\n\nIt\u2019s dangerous to go alone, thankfully you\u2019ve got Yeti, the best crocodile mechanic and all-round good guy you could ask for!\n\nAid him on his journey to crank up your Gunboat to the max and you can bet he\u2019ll do his darndest to get you back home.\n\nFEATURES:\n- 180 levels of rootin\u2019 & tootin\u2019 fast & fluid shootin\u2019\n- 20+ mission types including Collision Course, Outlast and errr.. Boil?\n- 70 enemy types gunning for your hull\n- 8 different guns to master with their own level ups\n- 10+ abilities, augments, powers for your ride\n- 1 talking crocodile!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"pl",
+		"zh-Hans"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "404 MiB"
 }

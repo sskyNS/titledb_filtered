@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128688/bc19fecb19afe02cd913038420aaec0755c31c89f5a5f99a668b4ca435b01230.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1c2de36d39d448418d64fdd34ecd7b49_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bc19fecb19afe02cd913038420aaec0755c31c89f5a5f99a668b4ca435b01230.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b0b4d6bfa4865dbb125d9d9592951b2ca938b340e45fb6fc5307ee2ebb2845f8.jpg",
 	"publisher": "Fellow Traveller",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b47bcd605ee1ded5df067a24a54a11438551dd8f66907c6290bb25312cc21c7c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42a7163e442a433c4fbd782cd9667fb5c6553d34dcad27b0872f8d8c3825c059.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b364e15323435ff7d4b21e9c2bc732115e3781cf3f9850525476fb52155f742.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/96dde75f1baf0b07084f93a8cd2d0394bb18f463affae1ab196bc1166a1e3716.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/45bf39ba5739931027f5015fc99c420155ad2a56b9b60d709691392c4de10635.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b0f550d3ebe31bcbab72b337a0df3c6eec42e49885d3b6e7a95ac560442b9ca3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128688/b47bcd605ee1ded5df067a24a54a11438551dd8f66907c6290bb25312cc21c7c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128688/42a7163e442a433c4fbd782cd9667fb5c6553d34dcad27b0872f8d8c3825c059.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128688/4b364e15323435ff7d4b21e9c2bc732115e3781cf3f9850525476fb52155f742.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128688/b0f550d3ebe31bcbab72b337a0df3c6eec42e49885d3b6e7a95ac560442b9ca3.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Other"
+	],
+	"intro": "A magical genre-bending romp that defies all description, including this one.",
+	"description": "Well what do we have here? Streetwise tough looking for answers, huh. Well, answers we got, assuming you've got the second half of our agreement? Excellent. Love the satisfying click of an opening briefcase. Come on in, pal. Here's all the \"dirt\" we uncovered on this \"Titanium Court\":\n\nSo, lotta people have heard of this game, but not a lot are coming clean about what it actually is. Most of the witnesses we \"interviewed\" just said it was \"a fanciful rabbit-hole of unending delights\" or some crap like that. Real coy operation they got going on over there, I'll tell ya what. Don't worry, we did manage to shake a few facts out of them. Here you go!\n\nTitle: Titanium Court\nDeveloper: AP Thomson\nPublisher: Fellow Traveller\nNumber of players: 1\nPlay time: 6-30 hours.\n\nNow as for the genre we were having a lot of trouble pinning that down from testimony alone, so we \"acquired\" a copy to see what was up. (Hey what's a private investigation without a little bit of larceny, right?) Anyway, we sent it down to forensics. Let's look at what they have to say.\n\nForensics Report:\nTitanium Court appears to be some kind of match-3 tower-defense roguelike. Or maybe it's a tower-defense puzzle strategy card roguelite? I hesitate to call it a deck-builder because you don't really build a deck but you do sometimes draft a variety of upgrades. Oh, there's also a lot of text but we skipped all of that. Not our department.\nEnd Forensics Report\n\nYeah, I don't know what to make of that either. Maybe this is something the kids are into nowadays? I asked my cocky teenage son but he just rolled his eyes and made some kinda inscrutable hand gesture I can only assume he learned after getting too much screen time. Takes after his old man too much, little punk.\nOh, one more thing. Now I'm not trying to scare you, pal, but during the course of our investigation some clown delivered this box of unmarked bullets directly to our doorstep. Maybe they thought they were sending some kinda message, but it'll take more n' that to scare off our crew. My bet is this is just an unrelated prank, but I've included the bullets anyway, here at the end.\n\nBullets:\n\u2022 Puzzling Battles: Swap and match the battlefield terrain so it falls in your favor, or against it.\n\u2022 Puzzling Narrative: While you\u2019re here, could you help the Court\u2019s residents search for their missing queen? And could you help their queen search for her missing keys? And could you help the audience search for the Point? You can? Great!\n\u2022 Diverse and fulfilling career options: Warlord, Arsonist, Celebrity, Insurance Fraudster. Your time within the Court will qualify you for many of these exalted and lucrative positions.\n\u2022 Fully interactive shower: for certain definitions of \"interactive\" and certain definitions of \"shower.\"\nAnyway, that's all the info our investigation turned up. Can\u2019t imagine what you\u2019ll do with it, hehehe, but next time you need some dirt on an inscrutable critically-acclaimed independent videogame, you know who to call.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Drug Reference",
+		"Fantasy Violence",
+		"Language"
+	],
 	"dlcs": [],
-	"size": "526 MiB"
+	"size": "603 MiB"
 }

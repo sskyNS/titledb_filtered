@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000109310/591cf783f216def59dc1536fdeebc47457aca2598a18ebe8dc9a7bd875415831.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4aec61592e7d4647858617d07de76ce8_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/591cf783f216def59dc1536fdeebc47457aca2598a18ebe8dc9a7bd875415831.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/08389927d05602fb89c4814010355ad127292b7c5a191a86d250892675c5c60e.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1b3e0886f03c9c54e58d6eef3afd982839c48c0aa24722013c9c8f7372756cd9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2fbca0a9e7523e01413d14dedf84c87bf42535bf353497652f3e63c153cf4fdc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e81c50bb62567e3ac04be79dab1e958cfd9a0e93b1d2e8c21aadd8e6a901a7c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74314d5d53a89d3b05d9cf36d6c49ad0c41e748269063c942e7d0a8594afb399.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1ed38dd466272f02a6d0d497bed03ce2f9065fff8a62ae3e2d86cdc76a1d75e8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c79e2f3b06e1f0e5610eb2779aa076157cf548b92f5e4e3b8e3e7c1d40ed0eca.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109310/1b3e0886f03c9c54e58d6eef3afd982839c48c0aa24722013c9c8f7372756cd9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109310/2fbca0a9e7523e01413d14dedf84c87bf42535bf353497652f3e63c153cf4fdc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109310/1e81c50bb62567e3ac04be79dab1e958cfd9a0e93b1d2e8c21aadd8e6a901a7c.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109310/c79e2f3b06e1f0e5610eb2779aa076157cf548b92f5e4e3b8e3e7c1d40ed0eca.jpg"
 	],
 	"releaseDate": 20260101,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "In 1979, and again in 2026, the Invaders are returning!",
+	"description": "\"SPACE INVADERS PART II\" is a shooting game released by TAITO in 1979.\nThe enemy Invaders have returned more powerful than ever, having acquired new tactics like splitting and receiving reinforcements from UFOs!\nWith added features like the Rainbow Bonus to aim for high scores, this title is long beloved by skilled experts looking to hone their abilities!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "146 MiB"
 }

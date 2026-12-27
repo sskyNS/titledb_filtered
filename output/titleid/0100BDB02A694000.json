@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138528/5879b096de4e35c43ff8a858973c49b882395895a230b1f0362e9f4158e78fe3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138528/7098ef202f6d435b4d27874678ec95f3e004d1ee9a3f7c45a1be25aaca97e2b9",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5879b096de4e35c43ff8a858973c49b882395895a230b1f0362e9f4158e78fe3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e68ba8e5de47d8eac598d2fe104bf36d789afd11552a7cb42ac145680a8bcc8e.jpg",
 	"publisher": "Pix Arts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2ce6e1096ab51904d1e3a264463d10ea755c47ac498c31a03c81bd2dc1ee1689.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2a95e29353c326963f21f9a1095185f4f14560272c3c974d2c06613b2112fe9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c8a9dd96d20060bb819bd97a0f948a75867eb70f580c4fa65edeac36ce52a274.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74416f72ee950e9738d3b44726b180ef4f4b29f2a4704812f21f15763152fa6c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2795225cfe47e334379e27ee7d8ea45b1baa425237d20dba4fa9e0d87a82a190.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3de714a55d45dce29afd93de6a3a0802680d8a64a03f5e917b8e10a8de78af06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138528/2ce6e1096ab51904d1e3a264463d10ea755c47ac498c31a03c81bd2dc1ee1689.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138528/c2a95e29353c326963f21f9a1095185f4f14560272c3c974d2c06613b2112fe9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138528/c8a9dd96d20060bb819bd97a0f948a75867eb70f580c4fa65edeac36ce52a274.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138528/3de714a55d45dce29afd93de6a3a0802680d8a64a03f5e917b8e10a8de78af06.jpg"
 	],
 	"releaseDate": 20261016,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Racing"
+	],
+	"intro": "Race through paradise. Own the podium.",
+	"description": "Speed across sun-soaked island resorts in this fast-paced top-down rally racer. Tear through coastal roads, palm-lined circuits, and resort backstreets as you climb the ranks to become the ultimate rally champion.\n\nFeatures:\n\n- Island Resort Circuits \u2013 Race through vibrant tropical courses inspired by beautiful island resorts\n- Full Car Roster \u2013 Choose your ride from a selection of unique vehicles\n- 3 Game Modes \u2013 Compete in multiple ways to prove your skill\n- Garage Customization \u2013 Personalize your car to match your style\n- Podium Finishes \u2013 Battle for the top spot after every race\n- Local Leaderboard \u2013 Chase the best times and challenge your friends\n- Save System \u2013 Jump back in anytime, right where you left off\n- French & English Language Support\n\nGrab the wheel, hit the coast, and race your way to victory in the most scenic rally on the island!",
+	"languages": [
+		"en",
+		"fr"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "680 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138755/00db548627d95b4e89af2bbbb3354e82d78000f33eaf3abdb2d21767c51c83a2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e2a9c88ac6884b359499418407d89752_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/00db548627d95b4e89af2bbbb3354e82d78000f33eaf3abdb2d21767c51c83a2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d5382283b2eb037f3c2267ac9d76abbdad209abac0941b771743b6f4eaa66686.jpg",
 	"publisher": "Max Interactive Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d5d2f5279bbda7182247e5f05cd13171dae7f645ca2333d28c69aa18690841f9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f7eb95008b08e46fb4d806bdb5980f15af4f0b1a5477f07934cb5621af0b9631.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a414d891caa40377cb53577880170fed95e07b611393775c0d760f81431ee5e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/beecacf99f7c79e51c2201861072395e42cf2b170e4790a509a8a49b82636cbe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/769d031a55400a9a5c252903361ac51b4eedbde3c7855a46cf6fab6b7de1fee8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c9295fa31a89a4ca0c61a6e76fd8030363d8f035d1904abb0e05be2b1cc12227.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138755/d5d2f5279bbda7182247e5f05cd13171dae7f645ca2333d28c69aa18690841f9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138755/f7eb95008b08e46fb4d806bdb5980f15af4f0b1a5477f07934cb5621af0b9631.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138755/a414d891caa40377cb53577880170fed95e07b611393775c0d760f81431ee5e3.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138755/c9295fa31a89a4ca0c61a6e76fd8030363d8f035d1904abb0e05be2b1cc12227.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Board Game",
+		"Education",
+		"Study"
+	],
+	"intro": "Solve crossword puzzles, spell words, collect cards, and discover fascinating facts",
+	"description": "Word Bee is a hybrid crossword and word-spelling puzzle game. Complete each level by finding the correct words, collect cards along the way, and unlock interesting facts as you progress.\nWith 500 handcrafted levels, timed challenges, collectible cards, helpful hints, and daily rewards, Word Bee offers a relaxing yet rewarding word puzzle experience for all ages.\n\nFeatures\n\u2022 500 Crossword Levels\nComplete 500 word puzzle levels, each featuring its own crossword-style board.\n\u2022 50 Interesting Facts\nDiscover 50 interesting facts as you progress through the game.\n\u2022 Collect Fact Cards\nComplete levels and collect cards to unlock new facts and background artwork.\n\u2022 55 Unique Backgrounds\nUnlock 55 different backgrounds, each connected to one of the featured facts.\n\u2022 Timed Challenges\nSome levels challenge you to find all the words before time runs out.\n\u2022 Lucky Spin & Daily Bonus\nReturn every day to claim bonuses and try your luck with the Lucky Spin.\n\u2022 Helpful In-Game Hints\n(a) Hint \u2014 Reveals a random letter on the crossword board.\n(b) Hammer \u2014 Reveals a specific letter of your choice.\n(c) Gift \u2014 Spend gems to unlock additional assistance.\n(d) Dictionary \u2013 provide the meaning of the solved words.\n\u2022 Letter Shuffle\nShuffle the available letters into a new arrangement to help you spot words when you get stuck.\n\nTest your spelling, expand your vocabulary, unlock fascinating facts, and complete all 500 Word Bee challenges!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "245 MiB"
 }

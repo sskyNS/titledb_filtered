@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101325/77c526860c82a467bb91363af45a323a771ac7a45d579639c6ac4534024fdc31.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/da677d9aab5043528cab5ece0f754b0b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/77c526860c82a467bb91363af45a323a771ac7a45d579639c6ac4534024fdc31.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/43baccbfc172e06cce51a53747343b055832f12363de9318001e06662076109a.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/425e53d6d7cd687468b2c63380524f96addc8c52e0965a1db396d99a560e1a87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/941ac48e492d0be01c8c036dece13748ac54a2b442d97a705d06a5c2612ce85a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e5ed73ca5bb4084e3be547edfb359f23f2b3f4b4330512322de5beaea56f7724.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/67d69b29cfc3a18fbb47212f3fa13e9f30b2d4308e434ea611b2d3e56c6c8d2f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c7685257323cb24bce1a1b694aa1c15d470c03194fe2127b29d7a3e5e67e912a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d32a9009f6559e782bccb7ed93205e36db0582090143e0572f0c8608e42b7f3f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101325/425e53d6d7cd687468b2c63380524f96addc8c52e0965a1db396d99a560e1a87.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101325/941ac48e492d0be01c8c036dece13748ac54a2b442d97a705d06a5c2612ce85a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101325/e5ed73ca5bb4084e3be547edfb359f23f2b3f4b4330512322de5beaea56f7724.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101325/d32a9009f6559e782bccb7ed93205e36db0582090143e0572f0c8608e42b7f3f.jpg"
 	],
 	"releaseDate": 20260219,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Training",
+		"Other"
+	],
+	"intro": "A pro-grade game construction tool!",
+	"description": "\"Dezaemon\" was released by ATHENA in 1991 for an 8-bit home console.\nIt is a game creation tool that allows you to produce your very own original shooting game .\nYou can design characters and backgrounds using pixel art, compose music with an 8-bit sound engine, and create a wide variety of enemy patterns by adjusting various parameters!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "131 MiB"
 }

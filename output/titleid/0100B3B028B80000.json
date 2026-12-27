@@ -1,21 +1,32 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128603/557532e5ef7efbe73b2ca03930311280854b424a9fc48e2c6e54945c5245accc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/acbaeb2ed807474b93acab6adbee229d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/557532e5ef7efbe73b2ca03930311280854b424a9fc48e2c6e54945c5245accc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1ffa150fab7e592f2d2ef3de665d9766749aa681c3926a4e3f8ea9d7940cf90f.jpg",
 	"publisher": "Afil Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/551007a8f7164b819876a01410f09fbda290c3e97f8ead9f8693171a52724a55.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/60f48c6d99c5328a0509b91bc83f773dd68c5a83f0a85a0e6b8c47def500f90b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/16204de4950c9ccda597b64cc588223f338c5091c0f299b7f8f30863e8aa778d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5e88ac9666ad4322d8ad659be7ceb01c31bdc27c6bcbcb83d9ca7db10ba7e175.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128603/551007a8f7164b819876a01410f09fbda290c3e97f8ead9f8693171a52724a55.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128603/60f48c6d99c5328a0509b91bc83f773dd68c5a83f0a85a0e6b8c47def500f90b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128603/16204de4950c9ccda597b64cc588223f338c5091c0f299b7f8f30863e8aa778d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128603/5e88ac9666ad4322d8ad659be7ceb01c31bdc27c6bcbcb83d9ca7db10ba7e175.jpg"
 	],
 	"releaseDate": 20261021,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Strategy",
+		"Other"
+	],
+	"intro": "Slide, Deliver, and Save Pizza Day",
+	"description": "Get ready for a delicious, fun, and fast-thinking adventure in a world where every delivery needs to be perfect. In Chico\u2019s Delivery, you control an adorable pizza-delivery bird that slides endlessly across the environment, turning every stage into a clever and irresistibly addictive puzzle.\n\nBut reaching the destination is only part of the challenge. Every table has a counter that decreases with each movement you make, creating a strategic race against time and against your own mistakes. Carefully plan your route, choose the perfect path, and figure out how to serve every table before the orders expire.\n\nThe biggest twist comes from the way Chico moves. Once he starts sliding, he only stops when he collides with a wall, obstacle, or environmental object. This turns every movement into an important decision where predicting trajectories and thinking several steps ahead becomes essential for success.\n\nAs the journey continues, new mechanics make the puzzles even more creative. Use pizza teleporters, deal with rising tables, take advantage of directional arrows, and learn how to manipulate the environment to create perfect deliveries. Every level introduces a fresh situation that demands observation, logic, and strategy.\n\nWith cute visuals, a cozy atmosphere, and clever challenges, Chico\u2019s Delivery offers the kind of relaxing and satisfying experience that makes you want to play \u201cjust one more level.\u201d It is the perfect balance between accessible puzzles and increasingly strategic decisions.\n\nPerfect for fans of logic games, casual challenges, and adventures full of personality, Chico\u2019s Delivery transforms simple pizza deliveries into a fun, charming, and surprisingly strategic journey.\n\nObserve the stage, slide through the perfect route, and make sure no pizza arrives late.",
+	"languages": [
+		"en",
+		"pt"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "69 MiB"
 }

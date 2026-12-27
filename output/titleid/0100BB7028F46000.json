@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130136/74747abd199591d9640a2096c1a4907bc0337239a8e7014388d31287638734f7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130136/49a3574ca6e86dba5c74980983e4bed5af1bfd660dcc9113e64bbd23825063f1",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/74747abd199591d9640a2096c1a4907bc0337239a8e7014388d31287638734f7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/176caee4fd871d8b80c23560c0a7550bdfdefc00cd344726abace2489eab4dd7.jpg",
 	"publisher": "CONSANN REAL ESTATE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9c04a41c45af99ca571414d0d50721dab59e15d22287cbbedccc7e41aa6e200e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bafa472bee6039c544c78f0021912cea94f9ee5651bd001262a7fe2b34900906.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a31c1cd9266ccb06ceb912eebbec8fd6171336ed9bce1a8387ffc0859bdbfa6a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d09475e8bc6043904c8d2cbc625161aa14c64e489f6d11382de9ea7f9247066.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9a9ce9736b64441ead2b9da4c0d7b7e69c71dafe02c9e018a26d7f106bb642ae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d4a2fcd4d6c5cf5f0e925a83565ca5e83c4796d753020b7f494416c971edb2c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130136/9c04a41c45af99ca571414d0d50721dab59e15d22287cbbedccc7e41aa6e200e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130136/bafa472bee6039c544c78f0021912cea94f9ee5651bd001262a7fe2b34900906.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130136/a31c1cd9266ccb06ceb912eebbec8fd6171336ed9bce1a8387ffc0859bdbfa6a.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130136/1d4a2fcd4d6c5cf5f0e925a83565ca5e83c4796d753020b7f494416c971edb2c.jpg"
 	],
 	"releaseDate": 20261219,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Action",
+		"Strategy",
+		"Adventure"
+	],
+	"intro": "Command three unique spacecraft, complete challenging objectives, and defeat powerful enemies across the galaxy.",
+	"description": "Take to the stars in an action-packed arcade space shooter where every mission brings new threats and intense battles!\n\nPilot your combat spacecraft through dangerous sectors, engage enemy squadrons, defend allied ships, intercept hostile fighters, and destroy fortified enemy installations. Complete challenging missions and prove your skills in fast-paced space combat.\n\nCHOOSE YOUR FIGHTER\nTake control of three unique spacecraft, each designed for a different combat style:\n\u2022 FALCON \u2014 A balanced fighter offering reliable performance in any engagement.\n\u2022 VIPER \u2014 A fast, agile interceptor built for high-speed pursuits and aggressive dogfights.\n\u2022 BULWARK \u2014 A heavily armored assault ship designed to withstand enemy fire and deliver powerful attacks.\n\nEarn credits by completing missions and purchase additional spacecraft to find the fighter that best suits your playstyle.\n\n12 MISSIONS. ONE WAR TO END.\nTake on 12 challenging missions featuring diverse objectives, including destroying enemy squadrons, protecting allied vessels, escorting transports, surviving waves of attackers, and assaulting heavily defended space stations.\n\nMASTER THE BATTLEFIELD\nImprove your piloting skills, dodge incoming fire, target enemy weak points, and adapt to changing combat situations. Complete optional objectives to improve your mission results and earn rewards.\n\nYOUR MISSION STARTS NOW\nLaunch into hostile space, command your fighter, and battle the enemy fleet across dangerous sectors. Earn credits, unlock new spacecraft, and face the ultimate challenge in the final mission. The fate of the frontier is in your hands.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "192 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000124568/c02135d2e0cc662cbad04e4df69f8142058885e0720840e979059ea75fbbc77f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000124568/457b106f622d144000473cd09c5884cc369945796a718ca1021b72cc79e6c786",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c02135d2e0cc662cbad04e4df69f8142058885e0720840e979059ea75fbbc77f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d1d9cb8d9149ba848580c9a83b82429ad0e8bb2f1afc08af9ac72f315250491d.jpg",
 	"publisher": "Sabotage Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4d1d422c4a5abba0b207d77c4a077e0dd2c6480dc3fe22e9ade0dff1b9908d20.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/837c800d95ecfc6f41b9441614535a85ce45987700ace65928e9054f759e3cc5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd54e9d9dabfe65ec2a235e1140f56f78d377412a95b5e2f84bfd6e56bb822e5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/00e3a32e7cf1b4c63e0bafb3b54caaebb410dee8b008f0b21022588ecb90176d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ac873a39ed231ff0807a3dd8ca6b40938e5f1c4292514eb760d43950d408557f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/29e84ad9a4f56a989f708191476051ce38ce14afcb26c2cd4ccfc047f0b8c23e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124568/4d1d422c4a5abba0b207d77c4a077e0dd2c6480dc3fe22e9ade0dff1b9908d20.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124568/837c800d95ecfc6f41b9441614535a85ce45987700ace65928e9054f759e3cc5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124568/fd54e9d9dabfe65ec2a235e1140f56f78d377412a95b5e2f84bfd6e56bb822e5.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124568/29e84ad9a4f56a989f708191476051ce38ce14afcb26c2cd4ccfc047f0b8c23e.jpg"
 	],
 	"releaseDate": 20260608,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"RPG",
+		"Adventure"
+	],
+	"intro": "Embark on a journey of peril and wonder as a Solstice Warrior in this turn-based RPG inspired by the classics",
+	"description": "Sea of Stars tells the story of two Children of the Solstice who combine the powers of the sun and moon to perform Eclipse Magic, the only force capable of fighting off the monstrous creations of an evil alchemist known as The Fleshmancer.\n\n\u2022 Engaging Turn-Based Combat - Timed hits, combo attacks, boosting, damage types and spellbreaking.\n\u2022 Unshackled Traversal - Swim, climb, vault, jump off or hoist up as you traverse the world seamlessly.\n\u2022 A Story Rich Adventure - Dozens of characters and story arcs will take you on a captivating journey.\n\u2022 A World You Can Touch - Need a change of pace? Go sailing, cooking, fishing or find a tavern to relax.",
+	"languages": [
+		"ja",
+		"en",
+		"fr",
+		"es",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 3,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "5.26 GiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140933/b3c8aaf189fe629dff392ced9ad9a6ebf00bd71f3ef86f634b2b0df48a2c5b0c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140933/3aebbd5067937c6427ef516fb993fd3007e09fc6fd2df50f8b5ae91e6aaa4c38",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b3c8aaf189fe629dff392ced9ad9a6ebf00bd71f3ef86f634b2b0df48a2c5b0c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/364f65c600ab7ded4bd998ccd40ddaeeaad5030cfd2662670e5dcbb828ccb2b5.jpg",
 	"publisher": "Entity3",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9c9b8cb8ca3d40485fd2d61ef0612dc9bc772c4ab9ef07cb841c39f1b4fafe20.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0a46ead162a7ad87268ea5795893a9ead621bfe75db70c4a29b463511f388feb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30961f3b2420cc42d0d48eb90ec41605a37357e34f20e67fd897e529bbc3d3d6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f581d599b75d02a359974812469e7ceced0dbb7ab30aad615296d54d7b7126db.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/378fd75390855dea852450f17fc93ee9090a7e3771f8c7cbddd683ebc9555c78.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140933/9c9b8cb8ca3d40485fd2d61ef0612dc9bc772c4ab9ef07cb841c39f1b4fafe20.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140933/0a46ead162a7ad87268ea5795893a9ead621bfe75db70c4a29b463511f388feb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140933/30961f3b2420cc42d0d48eb90ec41605a37357e34f20e67fd897e529bbc3d3d6.jpg",
@@ -10,13 +15,19 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140933/378fd75390855dea852450f17fc93ee9090a7e3771f8c7cbddd683ebc9555c78.jpg"
 	],
 	"releaseDate": 20261212,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Strategy",
+		"Arcade"
+	],
+	"intro": "Beat the queue and escape",
+	"description": "Plan your escape and get every passenger safely onto the right bus in this colourful puzzle challenge.\n\nTap groups of passengers to send them moving in the direction shown, but think carefully before making your move. Other groups can block the way, and choosing the right order is the key to clearing the puzzle.\n\nOnce passengers escape the puzzle area, they head to the waiting zone and queue for buses matching their colour. Keep the queue under control, make space at the bus stops and avoid getting stuck with passengers who have nowhere to go.\n\nEach stage brings a new layout to solve, with different group sizes, directions and passenger colours creating increasingly challenging situations.\n\nSimple to play but packed with tricky decisions, every puzzle is about finding the right sequence, managing the waiting area and getting everyone on their way.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "224 MiB"
 }

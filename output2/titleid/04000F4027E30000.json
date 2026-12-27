@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123411/35e529ec86300d7ab14cf96baf54f5ca582a0e53d0aa6a0c6310e718dfa8039b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/23af45d8604e4d05859b7fc134843d35_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/35e529ec86300d7ab14cf96baf54f5ca582a0e53d0aa6a0c6310e718dfa8039b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bd80c651112616c94f8b01219a24210531840ea71b3c1ca580076362626e687b.jpg",
 	"publisher": "FURYU Corporation",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a88fcae1ecea2c0bbc3cd099f9d3c5f8a13e4532a0e6e1445c8da50db66b1170.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8de7e94edb9fcfb28937f6425e40d61215ab63f08def02d26d90c43d9532f70e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9277dc94a18c40c03821ee95f065b91ad5f9f4a82a66c581a323602c8652c956.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a7891f9b0ff5015edeaa13f7bd3ebc317ca8adf6081d32924be0eb46faf8bde8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bf6601d6d27a10b29e046da5edb55e40f149663aa7806ad817eb3e15f046bcae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1cbb41bb739d174aa33727112aa451cbb41e39e4521ba03d435c4ed2c487e2be.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123411/a88fcae1ecea2c0bbc3cd099f9d3c5f8a13e4532a0e6e1445c8da50db66b1170.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123411/8de7e94edb9fcfb28937f6425e40d61215ab63f08def02d26d90c43d9532f70e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123411/9277dc94a18c40c03821ee95f065b91ad5f9f4a82a66c581a323602c8652c956.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123411/1cbb41bb739d174aa33727112aa451cbb41e39e4521ba03d435c4ed2c487e2be.jpg"
 	],
 	"releaseDate": 20260826,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"RPG",
+		"Other"
+	],
+	"intro": "A fashion game packed with the latest trend items!\nEnjoy styling, modeling jobs, and even romance as you aim to become the No.1 model, the \"Top of nicola\"!",
+	"description": "As a rookie model, you set your sights on becoming the No.1 model, the \"Top of nicola,\" at the \"nicola Show,\" a special runway held once a year!\nTake on dream jobs such as magazine modeling, TV appearances, and brand image modeling, and grow as a model with fashion that expresses your unique style!\nYou'll also produce two fellow models and help energize the small agency you belong to!\nFashion, work, romance, and friendship\u2014a sparkling life where you can enjoy it all awaits!\n\n\u25c6 Trendy items and detailed hair & makeup!\nThe fashion collection is supervised by the hugely popular magazine nicola! It's packed with a wide variety of clothes, from the latest trend items to princess styles and Harajuku fashion! Adjust clothing and hairstyle colors, the size and placement of facial features, makeup intensity, and more to enjoy realistic fashion exactly the way you want!\n\n\u25c6 Take on your dream jobs and aim for the top!\nMagazine jobs let you experience everything from styling an outfit to match the theme, to photo shoots and article layouts! As your model rank rises, you can take on special jobs such as appearances in dramas and variety shows, with photos shot from different angles against 3D backgrounds! Aim to become the No.1 model, the \"Top of nicola\"!\n\n\u25c6 Produce your fellow models and help your agency thrive!\nCoordinate and produce the models at your agency to help it grow! As everyone develops, the agency level rises too! Aim to become the No.1 agency!\n\n\u25c6 Go out with boys who catch your eye and your model friends!\nWork together or go out to become closer, then take videos and photos together and post those fun memories on social media! You can style the boys and your model friends too!\n\n\u25c6 Online features to enjoy with friends!\nConnect to the internet and share your model! Show off your favorite model and enjoy taking two-shot photos with your friends' models!",
+	"languages": [
+		"ja",
+		"en",
+		"fr"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "3.99 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123108/279e4f411daa93657ba9acf07cbc47cadfd4a402556277a06edfe996b0b58c85.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123108/9deb2cfe7909136b94753c6439a946bb2e9150031838d4129c2d45b49beafe0f",
-	"publisher": "Silver Lining",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/279e4f411daa93657ba9acf07cbc47cadfd4a402556277a06edfe996b0b58c85.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5b4486b030700297856992c8d7707eba50f25429e056fd7e45ad3840b651603c.jpg",
+	"publisher": "Silver Lining Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c5d64baa02da813ac29eaabbe0c06a1c7129aec2c80e78838f9d0768ad5648b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1497e4028a3899eff97a75bee58480b1c48f79e7adcc7870a001a8849cc0fae8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/960931fee8bf7182e14558ca9e6d759d10ae3dedad21257e621ba1684a82fd27.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08b802983f4acf720e6d22c46b7dee4ede42676c7a678d7eac73ded3ffbc6bbe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/90f9190f65455da9c31eb157aa8e3344b50ab3683521eeeed6acdb9699795ccb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8c434ee5aa777c9f35d04c1bc6bc77bf1284ac798b004845a81a0bde3f4155b9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123108/c5d64baa02da813ac29eaabbe0c06a1c7129aec2c80e78838f9d0768ad5648b1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123108/1497e4028a3899eff97a75bee58480b1c48f79e7adcc7870a001a8849cc0fae8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123108/960931fee8bf7182e14558ca9e6d759d10ae3dedad21257e621ba1684a82fd27.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123108/8c434ee5aa777c9f35d04c1bc6bc77bf1284ac798b004845a81a0bde3f4155b9.jpg"
 	],
 	"releaseDate": 20260630,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"RPG",
+		"Lifestyle"
+	],
+	"intro": "Momento is a cozy room decorator with a twist: the objects you choose will alter the course of the story!",
+	"description": "Momento is a cozy room decorator with a twist: the objects you choose will alter the course of the story! Decorate your room, choose which items are important to you, and discover how these choices play out over the course of a lifetime.\n\nBegin in childhood, picking out toys that represent your dreams for the future. Follow those dreams into adulthood, exploring wildly different settings and themes. Uncover stories of heartbreak, wonder and love, and learn the significance behind the sentimental treasures that follow you throughout. Pay close attention - some objects may be more than they seem at first glance.\n\nClick your way through a delightfully tactile world, switching on lights, leafing through books, petting adorable animals, and more! Collect items and furniture in story mode to play with in the endless creative mode. At the end of it all you return to the very beginning, to discover new endings, fresh twists in the path, and explore an evolving story of love and loss.\n\nEmbark on a journey where the objects you choose to keep influence the life you lead.\n\nFeatures:\n\u2022 Decorative freedom: There\u2019s no right or wrong way to arrange your space!\n\u2022 Choices matter: Watch small decisions ripple over a lifetime!\n\u2022 Explore freely: Search every nook and cranny of the level. There\u2019s surprises behind every corner!\n\u2022 Creative mode: Unlock items and furniture to decorate your own room in creative mode!\n\u2022 Easter eggs: Solve puzzles to uncover special rewards.\n\u2022 Gorgeous vibes: Immerse yourself in relaxing scenery and lovely music!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol Reference"
+	],
 	"dlcs": [],
-	"size": "1.00 GiB"
+	"size": "900 MiB"
 }

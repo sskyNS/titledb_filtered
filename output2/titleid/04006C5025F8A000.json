@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111119/7c5bcf1b1cd2d27c72326bd6c6c6f7f631a7b968d9fbb429c0eed11849c8bc1d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1631196763b849d4b156147671ee2752_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7c5bcf1b1cd2d27c72326bd6c6c6f7f631a7b968d9fbb429c0eed11849c8bc1d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0c95ca255d6a256d897b8d175c9c68c5c6ea4a7e9ba82285f66ec1562c3daf52.jpg",
 	"publisher": "Bandai Namco Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5b3ca76c58d49711a198a6c6d9ad686d797a4a6670f0a4f638ac5fe80857ffb3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fe3aa56796aa86760fa6ec8185fc2c39a11632fe17fef9bdd29fe8b3e92950ee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97edbf1230011b06f8718cbb328c14328ed4416d6af4f3f566d1866eacf576db.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8f58a7bf4260d8b32468b3edefe38c8a9269e5b8b542d6333f7fb3981c2b880b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4b86e654b83365f4397b807057c13dbc957c9c9b8c5e8f5b7e07d5540aacb52.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1111579c5471980d3e6515e7c685d8a2549e3ed16aed9cc33eae56ae15bb40e6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111119/5b3ca76c58d49711a198a6c6d9ad686d797a4a6670f0a4f638ac5fe80857ffb3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111119/fe3aa56796aa86760fa6ec8185fc2c39a11632fe17fef9bdd29fe8b3e92950ee.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111119/97edbf1230011b06f8718cbb328c14328ed4416d6af4f3f566d1866eacf576db.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111119/1111579c5471980d3e6515e7c685d8a2549e3ed16aed9cc33eae56ae15bb40e6.jpg"
 	],
 	"releaseDate": 20260710,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "Time to Evolve.",
+	"description": "Digimon Story Time Stranger is an RPG with monster-taming elements that explores the deep bond between humans and Digimon in an epic story that unravels the mystery of the world\u2019s collapse.\n\nEmbark on an adventure that spans across the human world and Digital World, collecting and raising a diverse array of Digimon to fight in turn-based battles.\n\nAn Epic Story of Connection\nTokyo, Japan \u2013 An agent of a secret organization encounters an unknown creature shortly before a city-leveling explosion. They then reawaken eight years in the past...\nTake on a mission to uncover the mystery of the world\u2019s collapse, where chance encounters with unique characters will shape your journey across time and parallel worlds - and change fate itself.\n\nAdventure Between Worlds and Time\nJourney between the parallel human world and the Digital World: Iliad where Digimon reside. Explore the Digital World and its intricately detailed realms and discover all of its secrets.\n\nStrategic Turn-Based Battles\nEnjoy dynamic turn-based combat that combines strategic elements with evolved battle components. More than 450 Digimon and deep customization options provide limitless ways to approach the challenges of battle and reveal the strength of the bonds formed with your Digimon.\n\n*This product is the Standard Edition. A Deluxe Edition and Ultimate Edition are also available. Please be careful of duplicate purchases.\n\nThe Nintendo Switch\u2122 2 version has two available modes:\n\u30fbQuality Mode: 4K & HDR, up to 30 FPS\n\u30fbPerformance Mode: Full HD, up to 60 FPS\n*4K & HDR output in TV mode is only available if your TV supports 4K & HDR.\n*HDR gameplay is also available in handheld mode.\n\nREGARDING THE DEMO\nGet a glimpse of the story with the opening chapter of Digimon Story Time Stranger in this demo. Save data from this demo can also be transferred to the full version of the game.\n\nComplete the demo and gain access to the Central Town - Adventure Trial mode to explore select areas and dungeons of the Digital World: Iliad.\n\n*Central Town - Adventure Trial data cannot be transferred to the full version of the game.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Language",
+		"Suggestive Themes",
+		"Use of Alcohol",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "13.83 GiB"
 }

@@ -1,21 +1,40 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000117966/f11fc35382e3e8d7d344e45da723150dc931f65b1061044495b683a042977b61.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/57dc26e3e0b54e8fbd5ef84ec5474bb8_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f11fc35382e3e8d7d344e45da723150dc931f65b1061044495b683a042977b61.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7e34cc969863d45d6994dbd07224c64c19b9913c66937aff12c189b696006a5f.jpg",
 	"publisher": "THQ Nordic",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/393a3f7e8a41f8325625e955b9e8cab9091d67718f6afd012f14376440e35a00.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/37743a429fd217bde8243bb0120cae954ed3c9b6d93b1bec0f69f7d79ea25609.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/91bb3dbe185a9d5fa48f5cb70c921baefde0f591f93eee2f965626390ff3686f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c95c5e31bf3194c5d8b131bbb0f5d80bddebed08f35c871665be1d3ae6c9e09f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117966/393a3f7e8a41f8325625e955b9e8cab9091d67718f6afd012f14376440e35a00.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117966/37743a429fd217bde8243bb0120cae954ed3c9b6d93b1bec0f69f7d79ea25609.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117966/91bb3dbe185a9d5fa48f5cb70c921baefde0f591f93eee2f965626390ff3686f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117966/c95c5e31bf3194c5d8b131bbb0f5d80bddebed08f35c871665be1d3ae6c9e09f.jpg"
 	],
 	"releaseDate": 20261103,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Music",
+		"Party",
+		"Multiplayer"
+	],
+	"intro": "Celebrate the 50th anniversary of Dancing Queen and the great return of ABBA. Choose from a collection of 32 ABBA classics and perform them in 7 different game modes.",
+	"description": "THANK YOU FOR THE MUSIC\n\nCELEBRATE THE UNFORGETTABLE MAGIC OF ABBA\n\nSing your heart out with USB Microphones or via your smartphone with the Let's Sing Companion app.\n\nCelebrate the 50th anniversary of Dancing Queen and the great return of ABBA.\n\nParty solo or with your friends to some of your favourite classics from the band's repertoire! Choose from a collection of 32 ABBA classics and perform them in 7 different game modes.\n\nTurn your living room into a stage and let the lights find you!\n\n- Sing with your favorite band!\n- Karaoke-Game on Next-Gen-Consoles\n- A strong playlist with 32 songs from ABBA: 31 popular classics from the 70s and a new hitsong from the new album Voyage\n- The best way to perform the ABBA classics with friends! With the microphones and your smartphones, up to eight players can join in on the fun in the Let\u2019s Party mode.\n- Seven exciting game modes: Legend, Classic, Mix Tape 2.0, Jukebox, Feat., World Contest and Let\u2019s Party\n- Iconic ABBA outfits to dress up your Avatars in",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Lyrics"
+	],
 	"dlcs": [],
 	"size": "7.79 GiB"
 }

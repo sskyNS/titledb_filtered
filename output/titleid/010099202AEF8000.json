@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141953/223e197c81f197ac2f9580939a4a49f2fc718075be051c90265386c10ae29e3a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8867fa47e79842a28f5adae381b10279_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/223e197c81f197ac2f9580939a4a49f2fc718075be051c90265386c10ae29e3a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b501bba649a58ab726ca301e6c96aa9679a91a546a403287a580d9246b6e73e8.jpg",
 	"publisher": "17Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e29bd2427009ffb4c0a982f597d06b653f8f78cb3697933b3a19341c050f2c46.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4be1dfd2c3b287b2a2f7c2a94d53c857585d53dd1193de4de067df9f98f38ff4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/91c5f0356cdc461648f9849fbdd906a4a2b228d8858cfdd700543a1be2193552.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c0f1254c18189c18561148d0436965b44b7a4c3983a2d481f1e3996c95ea14a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2e5c9ce973cdd8bc2e5d71abbc37a01a3ed32113ed1d7882816fc1fecdd46c9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141953/e29bd2427009ffb4c0a982f597d06b653f8f78cb3697933b3a19341c050f2c46.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141953/4be1dfd2c3b287b2a2f7c2a94d53c857585d53dd1193de4de067df9f98f38ff4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141953/91c5f0356cdc461648f9849fbdd906a4a2b228d8858cfdd700543a1be2193552.jpg",
@@ -10,13 +15,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141953/c2e5c9ce973cdd8bc2e5d71abbc37a01a3ed32113ed1d7882816fc1fecdd46c9.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Simulation",
+		"Other"
+	],
+	"intro": "Find all the hidden panties, explore colorful locations, and unlock a gallery of charming anime girls!",
+	"description": "**Ready to test your observation skills? Get ready for a fun and unexpected hidden object adventure!**\n\nDive into a colorful and entertaining hidden object game where your main goal is to find all the hidden panties!\n\nExplore detailed locations filled with a wide variety of objects. Panties can be hidden anywhere \u2014 among furniture, clothes, decorations, plants, and everyday items. Carefully examine every corner of each scene, as some hidden items are surprisingly tricky to spot!\n\nComplete levels, discover hidden objects, and unlock beautiful new images featuring charming anime girls in a special gallery. Build your collection and enjoy stunning illustrations!\n\nEach level offers a new scene, interesting details, and cleverly hidden objects. Test your observation skills, sharpen your attention to detail, and enjoy relaxing gameplay without any rush.\n\n**Features:**\n\n- Fun and addictive hidden object gameplay focused on finding hidden panties.\n- Colorful and detailed locations filled with objects to discover.\n- Cleverly hidden items that challenge your observation skills.\n- Charming anime girls featured in beautiful illustrations.\n- Unlock new images and expand your special girls' gallery.\n- Collect and admire your unlocked artwork.\n- Simple and intuitive controls.\n- Relaxing gameplay with no pressure or rush.\n\n**Can you find all the hidden panties and unlock the entire gallery?**\n\nLook closely \u2014 every discovery brings you one step closer to your next reward!",
+	"languages": [
+		"ja",
+		"en",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Partial Nudity",
+		"Sexual Themes"
+	],
 	"dlcs": [],
 	"size": "220 MiB"
 }

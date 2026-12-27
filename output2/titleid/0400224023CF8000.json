@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099001/9ae72ac7f74c88402c487ec67dce1a89ae355e1e01e751b5d5d690f44809692c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b0baa5538d994db98c8f43ac7aded8f5_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9ae72ac7f74c88402c487ec67dce1a89ae355e1e01e751b5d5d690f44809692c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/acb563e142aac88b5a0799a9d1e0d0ef0fed699a0999558438d6e04aea2e69e9.jpg",
 	"publisher": "Dragami Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/115f85becd2f432147af319b65a385d980dd81ed21ce8ea2f4b34d32c8fdde06.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08cc0de1562d1b5343802c4f5174d6eb689162732e8ccf7729a381dfb20cc53f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/604cd942ee53d32b0bcbe558e8c37267992e6addd9a436b34ba53446bf6b4fd1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5e0220059416bd0694930f37d556acc646ba5b3ad261700e71e4f9cfc7c67b81.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f91046d9578040243720f499accd6b9050083f342ed1f30dc008656f0dc56d75.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f59344e9ff71a20d05074c68176a5005ff1168fe29a0ea550f1753fffd59e263.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099001/115f85becd2f432147af319b65a385d980dd81ed21ce8ea2f4b34d32c8fdde06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099001/08cc0de1562d1b5343802c4f5174d6eb689162732e8ccf7729a381dfb20cc53f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099001/604cd942ee53d32b0bcbe558e8c37267992e6addd9a436b34ba53446bf6b4fd1.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099001/f59344e9ff71a20d05074c68176a5005ff1168fe29a0ea550f1753fffd59e263.jpg"
 	],
 	"releaseDate": 20250925,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Strategy"
+	],
+	"intro": "This is the memory of  battles of those who will inherit the Stars.",
+	"description": "From the development team behind \"GOD WARS\" comes a new generation of robot SRPG to Nintendo Switch\u2122 2.\nThis is the complete version that includes the main game as well as all previously released DLC.\n\nCommand a unit of \"Stella Gear,\" humanoid weapons created using the technology of an ancient galactic civilization, and defend Earth from invasion by the mysterious lifeforms known as \"Relayer.\"\n\nThere are a total of approximately 100 cutscenes that are played when units battle each other.\n\nThe stage maps are also rendered in high-quality full 3D.\n\nThere is also \"Hate,\" which indicates how likely you are to be targeted by the enemy, a wide variety of skills, and special attacks such as the pincer attack \"Backstab\" and the special move \"Big Bang.\"\n\nUse a variety of strategies to lead the battle to victory.\n\nDLC included in this game\nTerra's Astoria NEXT\nSun's Amaterasu NEXT\nMercury's Petasos NEXT\nUranus's Herschel NEXT\nMilky Way's Galaxy Star NEXT\nHalley's Comet NEXT\nMintaka's Al-Jauza NEXT\nAlnilam's Epsilon NEXT\nAlnitak's Zeta NEXT\nMars's Neo Mars NEXT\nVenus's Amatsu-Mikaboshi NEXT\nLuna's Selene NEXT\nJupiter's Feretrius NEXT\nSaturn's Quadriga NEXT\nPluto's Tenmu Asuka NEXT\nNile's Dog Star NEXT\nEight's Trident NEXT\nSpin-Off Stories",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Language",
+		"Mild Blood",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "11.92 GiB"
 }

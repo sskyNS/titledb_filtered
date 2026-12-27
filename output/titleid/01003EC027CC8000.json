@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000122849/21745b8338655438f89e4a7a0af8dd90e6bc3abe9f929d84d7ab21c603237f4b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000122849/2d3261d9302757450ca8f9e39ad325a0dcef0a763095244837e6c3b2afa3f13c",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dd053d9aa6faad0dd01996c36938139230278c44a3502ebde1db8002260497bf.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1a86ab5b98e1d8210b4095083c960f1f0f9268d05829ac80fe91fa9fe3a2f9f0.jpg",
 	"publisher": "Ghost Ship Publishing",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bf084168971668d93d84057422bd95dcbf17717c0027efb433e985e136a403d0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f2ee082eb4033b81ad46d731ba7ac17c572ae0171dac6cc81e56fda91f6f2d7d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b6cac23051f8a696fb9e1c5331f3b458704a8d7e9344fde2d05bfd10a7a6de1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e33a32810c4776326acc084f16986745dc9b8c847a7c85c7cc5f62c01e21c116.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b2d4b4c149ef339af99b22f21a672d6a96dcca4dd0bbc8a58db91b3aac9e1e30.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/27a35a56dd669fdab64aba888724ba36aff32f9b6a73814988b0153af90b03fa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122849/5b2af54fb6b2a9202685289c2fbd56e4cd9852fbec2b7d423ffd018bd0d15f76.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122849/aab32983da7a87bb3625afd83da667d5ada6f43ea53d18e40f09ff90783736d6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122849/64f1819369458b054cde8f1535e367eb5b45a18c62de1b63ad036d0d156a6692.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122849/40c502ab150c1b43af86a197528b2d1a621a744ccdadb5b2821c4e2a8f6e1697.jpg"
 	],
 	"releaseDate": 20261009,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter"
+	],
+	"intro": null,
+	"description": "DEEP ROCK GALACTIC: SURVIVOR is a single player survivor-like auto-shooter. Take on hordes of lethal aliens, mine riches, and unlock powerful upgrades to survive, as you wield the full arsenal of Deep Rock Galactic. It's one dwarf against all of Planet Hoxxes!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood and Gore",
+		"Drug Reference",
+		"Mild Language",
+		"Use of Tobacco",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
-	"size": "1.49 GiB"
+	"size": "2.14 GiB"
 }

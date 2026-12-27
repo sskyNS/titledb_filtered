@@ -1,21 +1,29 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140475/84ec60c211c7935de251d5bcb54132e689b72d7b0ce2062bcf69176303e265f2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f6c8cd6b59764ae1b8ea438fd04a7b2e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/84ec60c211c7935de251d5bcb54132e689b72d7b0ce2062bcf69176303e265f2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/48032b7f21268e14af345033356ff89050d0a710624f18b82046a53e82292e45.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0d0d30c4865aa31ae78613e3e166bb6ee97e99b45457a631d6c8b24f8624ddd4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d5df4c7551738b2877200f1f44cd77c2a924b45c0ae5de04131f787de77f9fb3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c00d3f2df4e1eb4cffdee8940606fb70d66e005992c9370ecdbeb55afaaa96f0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/574478ee9b1c0c76e9a0e38f802d22c9bc168a0859f5fca78a4a4a3d86e2635f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140475/0d0d30c4865aa31ae78613e3e166bb6ee97e99b45457a631d6c8b24f8624ddd4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140475/d5df4c7551738b2877200f1f44cd77c2a924b45c0ae5de04131f787de77f9fb3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140475/c00d3f2df4e1eb4cffdee8940606fb70d66e005992c9370ecdbeb55afaaa96f0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140475/574478ee9b1c0c76e9a0e38f802d22c9bc168a0859f5fca78a4a4a3d86e2635f.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Guide colorful squares through clever paths in a relaxing puzzle experience.",
+	"description": "Guide colorful squares through a world of clever routes and satisfying logic puzzles. Study each layout, plan your moves, and find the correct path as the challenges gradually become more complex.\nEvery level invites you to think ahead and experiment with different solutions. Connect the right routes, avoid mistakes, and use careful positioning to keep the flow moving toward the goal. Simple rules make the game easy to pick up, while later puzzles demand greater focus and precision.\nWith a bright, clean presentation and relaxed pacing, the experience is designed to be enjoyable whether you want a quick puzzle or a longer session of brain-teasing challenges.\nFeatures:\n- Colorful logic-based puzzle gameplay.\n- Guide squares through carefully designed routes.\n- Plan each move and connect the correct paths.\n- Increasingly challenging levels that test your reasoning.\n- Simple controls and easy-to-understand mechanics.\n- Relaxing gameplay with no need to rush.\n- Bright, polished visual style.\n- A puzzle experience focused on logic, precision, and satisfying solutions.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "66 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000112391/530c3c41d5635893b66c8ff7e63c4e4cecc3c5dda91d3a8bb5c64309abe5e7ce.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000112391/4155f75346f9c8d8096c04b97ef9a4fa5c96f15ea7d944123f9d9416d136adf0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/530c3c41d5635893b66c8ff7e63c4e4cecc3c5dda91d3a8bb5c64309abe5e7ce.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/03432e36339fe012c64123e3000de24e9175528b64511c8d6ff75f388917265c.jpg",
 	"publisher": "Auroch Digital",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fa1b80c340c793b270a2972b2c55a4311dd73a8c878ebbc5d149bba07d3cb33d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8b5e4c11d966767f5862d35316bfb0f7ae1a37dc2df34bebe38129b02082b92d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5f320b388f704d495c2f01a299f6b98223d6e46da99c7cfceaabfe9dfb3e0fcd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/77d3f858775fe21e95d5ae638dee3e860c4f12600d72ca8cf57b9687e45aff8d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2a912b8ddf2bc85d0214c8852820f2ce19526194a792210b40e2b992f1e5131e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fcfb0cd548e83f34961f6bd982fedd26339f1658c8e80cb31ba7abadfe0a0113.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000112391/ef4d9da81e7e5e48ebf9420cb8ee449727bbf0afc542b32d3398bfe6dacd2306.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000112391/a29a1ed32fa165df6803839d18748210ae1a7af5c30e82c99e1b3c4473c3fb22.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000112391/f8831b2f9e81334b366bbccb9d418fc7a6d6e74fe3333545e7edbe04855affa2.jpg",
@@ -10,13 +16,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000112391/b2dfe606f8f0e98adf4999b2cde649001532c5c2d6d649818786a77ac07a8e41.jpg"
 	],
 	"releaseDate": 20261110,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "Warhammer Survivors is a fast-paced roguelite survivors' game, pitting a host of iconic Warhammer characters against endless hordes of enemies from multiple Warhammer factions.\n\nDeveloped by Auroch Digital (Warhammer 40,000: Boltgun) in partnership with Warhammer and poncle (Vampire Survivors), discover the universes of Warhammer 40,000 and Warhammer: Age of Sigmar in all its pixel glory in this new surviv-a-ton.\n\nFEATURES\n- Fast and frantic Survivors gameplay.\n- A roster of iconic characters from the Warhammer 40,000 and Warhammer: Age of Sigmar universes, featuring Warhammer 40,000: Boltgun\u2019s very own Malum Caedo!\n- Multiple modes and stages from across the grim, dark 41st Millennium and the Mortal Realms.\n- An arsenal of familiar weapons, such as the Boltgun, Astartes Chainsword, Whirlwind Axes and easter eggs such as the humble pot of Nuln Oil.\n- A mighty cache of passives and power-ups to aid in enduring against the monstrous legions.\n- Esoteric secrets to uncover and collectables to collect!\n\nUNLEASH DESTRUCTION ACROSS TWO UNIVERSES\nChoose your universe and engage in frenetic battles across the open and ashen plains of Aqshy to the tight and confined corridors of an abandoned Space Hulk. Every stage is a new arena of slaughter, each with its unique enemy faction... and secrets to uncover.\n\nLEGENDARY CHAMPIONS\nSelect from a roster of renowned champions from both the Warhammer 40,000 and Warhammer Age of Sigmar universes. Play as the mighty Space Marine Sternguard Veteran, Malum Caedo, and the lightning-forged Stormcast, Neave Blacktalon, among a host of others. Each character comes with unique weapons and starting stats \u2013 no two survivors play the same.\n\nAN ARSENAL OF ICONIC WEAPONS\nWield an arsenal of iconic weapons drawn from the armouries of the far future and the Mortal Realms. Eviscerate Tyranid hordes with a chainsword, or pulverise enemies with the unrelenting Bolter... and, if all that doesn\u2019t work, drown them in a pot of Citadel Nuln Oil paint.\n\nMix and match weapons with power-ups and evolve them into devastating new forms to create screen-clearing storms of bullets, blades and magic.\n\nENDLESS HORDES\nObliterate the skittering, beady-eyed Skaven and their horde of warp-addled abominations or stand your ground against the ravenous Tyranid swarm and its myriads of monstrous Xenos Bioforms. Bring your weapons to bear against the endless hordes of these factions (and more) from the Warhammer 40,000 and Warhammer Age of Sigmar universes!\n\nMETA PROGRESSION\nDeath is not the end for these champions of endless war. A growing roster of unlockable characters, weapons, abilities and rare relics will increase your odds of survival.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
-	"size": "489 MiB"
+	"size": "964 MiB"
 }

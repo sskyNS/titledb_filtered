@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000134351/286a18d19728a1c0d168c383d6eeed3375bf30c5b73dc992975d5611e832e9f6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7405074648c54b19b9db17a2ff8a429f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/286a18d19728a1c0d168c383d6eeed3375bf30c5b73dc992975d5611e832e9f6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a813a938bcaca8219c1f310de0e0588b92c028c1d2834c28e0a300c7843ed6b8.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f1476e0e9dbe910953b4f3378bdf3f7faea6afea219e6eb7c75db43e288505cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7094a323b862105d06835564745096dc36dfb8b5f990fc7e4b904719be4fdf54.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6680649d147aff9841816da170e78f2cc066cd566cef7c4f183ffb9f0f1ece11.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d1aff335f0fc504f2f2d9002355b0c8bb6a4d36b86b6b2f65faf2ad0902fe52a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cc769dc744a110322671bad4bd788a8c55bfc01fb9d463189aef865f461b0409.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4c9fba565d47fbe15c9de9446a8482a21921f19c75804b932011391cf1489e21.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134351/f1476e0e9dbe910953b4f3378bdf3f7faea6afea219e6eb7c75db43e288505cf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134351/7094a323b862105d06835564745096dc36dfb8b5f990fc7e4b904719be4fdf54.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134351/6680649d147aff9841816da170e78f2cc066cd566cef7c4f183ffb9f0f1ece11.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134351/4c9fba565d47fbe15c9de9446a8482a21921f19c75804b932011391cf1489e21.jpg"
 	],
 	"releaseDate": 20261001,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Take back the Heart taken by \"Beluga\"!",
+	"description": "*This title uses the Japanese ROM, but all in-game text is in English, as the game was originally designed with English in-game text.\n\n\"Chack\u2019n Pop\" was released by TAITO in 1985 for an 8 -bit home console.\nControl \"Chack'n\" skillfully to take back the Heart inside the maze taken by \"Beluga\".\nThe Technique of character \"\u30b3\" to run along walls and ceilings to evade enemies, the Technique of Hanabi to detonate bombs simultaneously... By using various advanced techniques, \"Chack'n\" can defeat \"Beluga\".\nWith just a single technique, \"Chack'n\" can do an amazing job!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "76 MiB"
 }

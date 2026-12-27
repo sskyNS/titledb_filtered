@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141059/3ef67710a09cd24df735d1f2fefd0579e54b0fc708cea8a6154d15a319414116.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141059/913e08af3e70fced37b2f622a68b8f7387237d53e7aaa75a343f65f43ef423c6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3ef67710a09cd24df735d1f2fefd0579e54b0fc708cea8a6154d15a319414116.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/df23b3cece6341fc00d8300bbf4f7bcbaa7a5f80898c2c748ea336ef60f8a08d.jpg",
 	"publisher": "Gotcha Gotcha Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7d494706182d5e901322db02f155f7523d5b2ace27b6dd1b309f87bea1f6e9b2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5eee8b077155290d7a80982b73bd4fc2f7b0914c6efb6fef3c58691c613a6dbd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d3ab62ec69c1e1504f4af6655f58422d78dc6ce0594ddcfc90f98e7eb150a2f6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1eb9beeb522b9983c01eb10688f4697fde124de1c7dd1bf953c224621098cced.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4568bbf89e44ae958544a99e766fea385967147b21ffa287c1a66559f0deec78.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141059/7d494706182d5e901322db02f155f7523d5b2ace27b6dd1b309f87bea1f6e9b2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141059/5eee8b077155290d7a80982b73bd4fc2f7b0914c6efb6fef3c58691c613a6dbd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141059/d3ab62ec69c1e1504f4af6655f58422d78dc6ce0594ddcfc90f98e7eb150a2f6.jpg",
@@ -10,13 +15,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141059/4568bbf89e44ae958544a99e766fea385967147b21ffa287c1a66559f0deec78.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"RPG"
+	],
+	"intro": "Escape a mysterious facility filled with blood and madness.\nJoin Enri in this survival horror action game.",
+	"description": "\u25a0About Purgatory -NARAKU-\nThis is a survival horror action game in which a young girl \"Enri\" tries to escape from a mysterious facility filled with blood and madness.\n\nThe story begins with many mysteries, and the mysteries are revealed little by little as the game progresses. The game includes elements such as escaping from monsters, searching for items, and solving puzzles.\n\nYou must evade the creatures pursuing you while searching for a way out of the strange facility.\n\nA suffocating sense of confinement. Fear that draws closer with every passing moment. And a truth that slowly reveals itself as you explore.\n\nExperience the tense and unsettling survival horror of Purgatory -NARAKU-.\n\n\u25a0More Content, A Deeper Horror Experience\nPurgatory -NARAKU- was originally released as a free horror game by game creator Nama.\n\nWith its unsettling atmosphere, unpredictable story, and tense exploration, the original game became a favorite among many players.\n\nThe remake faithfully preserves the appeal of the original while rebuilding the experience with expanded content. Once again, players will descend into an escape filled with fear, uncertainty, and the unknown.\n\nThe game has been completely remade using RPG Maker MZ, with improved visuals and controls for a smoother and more accessible experience. It also introduces a variety of new content, including new characters, story elements, and endings.\n\n\u30fbNew Characters and Character Episodes\nDiscover new characters and additional episodes that further expand the world and reveal more about its cast.\n\n\u30fbNew Endings\nExplore new story developments and uncover even more of the truth hidden within the facility.\n\n\u30fbRedesigned Puzzles\nSome puzzles have been completely reworked, offering a fresh challenge even for players familiar with the original game.\n\n\u30fbImproved Visuals and Controls\nEnhanced graphics and refined controls provide a smoother and more immersive gameplay experience.\n\nWhether you're discovering Purgatory -NARAKU- for the first time or returning after playing the original free version, the remake offers a newly expanded experience with plenty of surprises waiting to be uncovered.\n\nThis game was created using RPG Maker MZ and can be enjoyed on Nintendo Switch\u2122.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "410 MiB"
 }

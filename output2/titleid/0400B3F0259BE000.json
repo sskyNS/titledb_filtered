@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107233/b52597d519f95e03612fd18255a6d58377e875afb5e3f3de5edb4fd4c4293771.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107233/37f41a1e7e0b7c2d0239bc10c633ac5df8a9a41a887249440cbee8dcabcf1703",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b52597d519f95e03612fd18255a6d58377e875afb5e3f3de5edb4fd4c4293771.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/df0f6adc1f4d58e534a2df201bb25b9cd7c69080696966aa6a9f55f300d79f3a.jpg",
 	"publisher": "SNK",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/dbdee9948e56e22be905462a45ae457f7752acf0471c3cac0ecc3f522e40b2c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/789a2b0cc635009833d68de3776ec85d122da3e9b22b14393f7b498d6852ddd6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/51e9f9148f918564d5117156f20d0e0c3e6ccc874bc8737f4215d880a2345461.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a985a12ce30eba5ae3334586ac7d8f8a07dba93b52b113691aae88e4019198ef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/16650fb402d087c5883000358dd3d0bfa6476d3a11295e212fc4bbddd3a87cdd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4f386154ba28740a852365a7045720c217ab967045243e18565cbf1e414db180.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107233/dbdee9948e56e22be905462a45ae457f7752acf0471c3cac0ecc3f522e40b2c7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107233/789a2b0cc635009833d68de3776ec85d122da3e9b22b14393f7b498d6852ddd6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107233/51e9f9148f918564d5117156f20d0e0c3e6ccc874bc8737f4215d880a2345461.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107233/4f386154ba28740a852365a7045720c217ab967045243e18565cbf1e414db180.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Fighting"
+	],
+	"intro": null,
+	"description": "SNK's beloved Fatal Fury series first hit the market in 1991, spearheading the fighting game boom of the 1990s that swept the industry thereafter. Now, the latest in the series\u2014FATAL FURY: City of the Wolves\u2014is set to arrive on Nintendo Switch\u2122 2 !\n\n\u25a0All-new REV System supercharges the excitement!\nIntroducing the REV System, a brand-new toolset that offers unique offensive options from the moment the battle begins! Use REV Arts, REV Accel, REV Blows (while S.P.G. is active), and more until you hit your limit and the REV Meter overheats. The all-new REV System\u2014fight at full throttle and supercharge the excitement!\n\n\u25a0Two control schemes\u2014fun for newcomers and veterans alike!\nChoose from two control schemes: Arcade Style is based on precise, technical inputs, while Smart Style lets you perform flashy special moves and combos using directional inputs and single button presses. From fighting game newcomers to seasoned veterans, there's plenty of fun and excitement to be had\u2014tailored specifically to your level!\n\n\u25a0Strive for supremacy in EPISODES OF SOUTH TOWN, a single-player RPG mode!\nIntroducing \"Episodes of South Town\" (EOST)\u2014a solo RPG adventure where you'll square up against contenders under various fight conditions, earning XP and other rewards for your efforts. Level up your fighter, build out a diverse kit of skills, and dominate the opposition on your way to the top. Dreams and ambitions run rampant in South Town; now is the time to chase the city's crown and carve a legend all of your own!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Suggestive Themes",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "32.22 GiB"
 }

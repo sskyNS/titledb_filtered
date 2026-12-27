@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136759/1bd6dc976b82fcd437c444eb03b71d45a2beda3daeefb243ebaeab4c654c001c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/6a48131293de47e4a052091392ecddb9_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1bd6dc976b82fcd437c444eb03b71d45a2beda3daeefb243ebaeab4c654c001c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6b2ed55197f0d2980f9f6f184f7b19c63aeb24aec2678e9866b8cb5692a4f4f2.jpg",
 	"publisher": "STP WORKS",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/46d9cabc7e9f3b95a2cec3644b27e2686c72269af35a0b7c7885b3f2ed75db3b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dce4be44a551c717e9a8cd78559d8852ee3fc44606f5032233b78f507fe86ba6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5e2259fa2e794e530532af3edcae4e3b09f4918fc7d3c7c70b0cf00961e05e81.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d63df4d660d5e6aeedc177ea29ec5ac766432251cefe60d1c1c78ec2ad714c8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/266cc608d4b653ae203a5327dea6ca31cf6f62fce75ad4409d71891b43b30df8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136759/46d9cabc7e9f3b95a2cec3644b27e2686c72269af35a0b7c7885b3f2ed75db3b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136759/dce4be44a551c717e9a8cd78559d8852ee3fc44606f5032233b78f507fe86ba6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136759/5e2259fa2e794e530532af3edcae4e3b09f4918fc7d3c7c70b0cf00961e05e81.jpg",
@@ -10,13 +15,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136759/266cc608d4b653ae203a5327dea6ca31cf6f62fce75ad4409d71891b43b30df8.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Party",
+		"Shooter",
+		"Action"
+	],
+	"intro": null,
+	"description": "Game Overview\nExperience the thrill of a Japanese festival with a unique twist! This online co-op game combines the fun of \"Ball Scooping\" (like goldfish scooping, but with balls!) and \"Shooting Gallery\" games. Scoop up balls and launch them at prize targets to win a variety of goodies and items. The items you snag can boost your money, trigger special events, and more!\n\nMultiplayer\nDive into the action with Quick Match, which automatically connects you to available games for spontaneous fun. Or, team up with your friends using Friend Match for a private party. Of course, solo play is also fully supported, so you can enjoy the game at your own pace. Up to 4 players can play together!\n\nLeaderboards\nCompete against other players on the leaderboards to see who can progress the furthest in events.\n\nCooperative Events\nTake part in exciting co-op events like monster hunts and mini-games such as \"Barrel Drop.\" Monsters scale in difficulty based on player strength, offering increasingly challenging encounters. The tougher the monster, the better the rewards!\n\nUpgrades\nPower up your gameplay with a wide range of upgrades! Unlock shotguns, gatling guns, expand your scooper's size, boost its durability, and much more.\n\nPrizes\nThe more you collect a specific prize, the higher its level becomes, increasing the amount of money you earn from it.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "728 MiB"
 }

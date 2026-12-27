@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112382/378c517f1214a216ec93e4a8a6e3647388d9dbfa649c064f156bcc2d610ba143.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112382/8b27f2eed655618b00627177f910145aad46b9a8135d645874e74591eb34dbec",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/378c517f1214a216ec93e4a8a6e3647388d9dbfa649c064f156bcc2d610ba143.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6cb74e79746974de7635fdf87e5d2e2b3f885011c93e148476d4e1372bc97d01.jpg",
 	"publisher": "Trailmark Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/13116824e920ffc949a7286140125acdbefbb7c9ee0e96ff1d193f0fc232dc7f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5201a1de40f04ec2ac12440deffbb04be0b821455c9066543cdfbf36fe554c8e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/611f917211974dab3c6a5bf9165fbc50a956a5ef906540477b13429641b716e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6d700f195038871fac06f5bc943270b234ce1f162847575f0f1cb15140aec87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7838516b0868aaa208221f9ad17df66a3225b3bffdb34f9423addd356691e2b3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a29df31ba5ac2eb1adb33ade6e21bae15e24d9485d4f620f40df0d5ef6b9e008.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112382/13116824e920ffc949a7286140125acdbefbb7c9ee0e96ff1d193f0fc232dc7f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112382/5201a1de40f04ec2ac12440deffbb04be0b821455c9066543cdfbf36fe554c8e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112382/611f917211974dab3c6a5bf9165fbc50a956a5ef906540477b13429641b716e9.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112382/a29df31ba5ac2eb1adb33ade6e21bae15e24d9485d4f620f40df0d5ef6b9e008.jpg"
 	],
 	"releaseDate": 20260904,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Fighting",
+		"Action",
+		"Multiplayer"
+	],
+	"intro": "Arcade Beat \u2019Em Up Action with the Turtles + New Ninja Edition Content",
+	"description": "Re-experience the 2017 arcade classic with 3 additional stages and 6 additional boss battles! Take control of Leonardo, Michelangelo, Donatello or Raphael in this classic beat-em-up inspired by the cult favorite Turtles in Time. Play with your friends through local co-op and dominate the Foot Clan to foil the Shredder\u2019s maniacal plan.\n\nThe Ninja Edition includes TWO NEW PLAYABLE CHARACTERS:\n\u2022 Master Splinter\n\u2022 Casey Jones\n\nThe Ninja Edition also includes performance upgrades for Nintendo Switch\u2122 2\n\u2022 Resolution and frame rate upgrades\n\u2022 Improved graphics quality for richer environments and more detailed visuals\no Reflection effects enabled for more realistic surfaces and environmental depth\no Anti-Aliasing enabled for smoother edges and cleaner character models\no Enhanced lighting system for improved atmosphere and visual realism\no Dynamic shadows enabled for greater depth and more lifelike scenes\n\u2022 Faster loading times for reduced wait times and improved play flow\n\u2022 HDR support for expanded color range, brighter highlights, and deeper contrast\n\n--\n\n\u2022 Re-experience the Classic Arcade Game: with 3 additional stages and 6 additional bosses never-before-seen in the classic 2017 arcade\n\n\u2022 Play as the 4 Turtles: From the 2012 cartoon featuring Leo, Mikey, Donnie, and Raph. Dominate the hordes with your favorite Turtle\n\n\u2022 Defeat Waves of Enemies: battle through 6 stages including Dimension X and Coney Island, 13 boss battles on your way to defeat your arch-nemesis Shredder in his own lair\n\n\u2022 Unleash Turtle Power: a special super attack unique to each Turtle that devastates waves of enemies; Summon mutant support to clear enemies by picking up a special collectible\n\n\u2022 Local Co-Op: Play with a friend in 4-player local co-op",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "4.61 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000136117/5c72e475b8bdd614076230d1ba038777fba73a605483756ea9a06a214da6ffc5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/df6ac1ee453341359d79483492fe3372_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5c72e475b8bdd614076230d1ba038777fba73a605483756ea9a06a214da6ffc5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5dc5da40c7c744b757312626ffee7d930cf9866af273f7e64767552fae3c829d.jpg",
 	"publisher": "NIPPON COLUMBIA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ca29960f348eff3061e7d5db0a56e570349a27323554705b3349a21a76980fe2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/85fbe928ef74bc47e453a0310950e4ce608d3d24ea39349b48b27be40b150e19.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e30fd7d9a45f614a2c1bbf2cae11259af0fea1092c5b21f3f8394fd515a9357b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ddab8be2ac945cde15b297f11df82069408774e4cd03873efcb568d2f08acb75.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/403c824cbe1aa17bc60fbdcfc0c0ed763913394c32281839b7f2b0b2380fd143.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e7f015e72e8fba060bbbfef5c1e1faff4016ffb06b2cad07a52f01b81af8e83.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136117/ca29960f348eff3061e7d5db0a56e570349a27323554705b3349a21a76980fe2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136117/85fbe928ef74bc47e453a0310950e4ce608d3d24ea39349b48b27be40b150e19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136117/e30fd7d9a45f614a2c1bbf2cae11259af0fea1092c5b21f3f8394fd515a9357b.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136117/8e7f015e72e8fba060bbbfef5c1e1faff4016ffb06b2cad07a52f01b81af8e83.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Fighting",
+		"Party"
+	],
+	"intro": "The \"SAI-KYO-OH\" series is popular with kids and spans books, anime, and more! Now it's coming to the Nintendo Switch\u2122 2 as a fighting game!",
+	"description": "Get Ready for Fantastic Battles Across Space and Time!\nBattle it out in matches where you control the ultimate insects, mammals, dinosaurs, dragons, and more!\n\n\u3010Take on the challenge with two types of battle modes!\u3011\nEnjoy action-packed clashes solo or with friends!\n\n\u25c6 Challenge Battle\nPlay solo with a specified beast and different rules for each stage!\nMake your way through a total of 50 stages to unlock special character colors and other rewards!\n\n\u25c6 VS Battle\nWith three styles of battles to choose from, VS Mode is tons of fun for up to four players!\n\n[Survival]\nThis is a free-for-all battle between four players, where the winner is the last one standing!\n\n[Team Battle]\nForm teams of two and work together to take down the other team!\n\n[King Battle]\nOne giant beast takes on three opponents in this thrilling battle mode!\n\n\u3010What makes this game so special?\u3011\n\n\u25a0 Action-packed battles using easy-to-learn controls!\nAnyone can jump into the fray with intuitive controls that allow you to attack with a single button press!\n\n\u25a0 Kingify and trample your opponents!\nLand attacks to fill up your King Gauge!\nOnce it's full, turn giant and make short work of your rivals!\n\n\u25a0 Grab Soulgems to gain an advantage!\nSoulgems containing the power of all kinds of beasts will appear during battles!\nActivate their powerful effects to turn things around in an instant!\n\n\u25a0 Defeat doesn't mean it's over! Keep throwing meteors!\nDefeated players can still participate in battle!\nAttack other players by throwing meteors into the fray!\n\n\u25a0 Use GameShare to play against your friends!\nThis game is compatible with GameShare, so you can play locally or online using GameChat!\nWith just one copy of the game, you can jump right into the action with up to three friends nearby or online!",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "1.59 GiB"
 }

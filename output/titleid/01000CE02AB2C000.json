@@ -1,21 +1,33 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140402/db574629fd897bcf3a6a68453e6478142566108382a6db00c776d37ef2380cb8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cd39efbb10c44ad49b4e4f818166fec6_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/db574629fd897bcf3a6a68453e6478142566108382a6db00c776d37ef2380cb8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a987335169fb2de924e596a299ed176a0a85febedbe510fb21fe4ae900bef390.jpg",
 	"publisher": "kids room",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/321b90fdd308c4795a48f4fc5d110b978e8363812e0852ed462c66f9aaabf158.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/502fe413a719af38ac3c31bb5d9e3aa405a160770f43c545d9c61e96413f190c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6fc7e49f9c749aa4f5dee051c9f5784669c566f7b7ed9ff31791c763e5b22976.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/145e45cd7c4d933b61d11ceca0c8fee353af9ee6e44f43c4d9b62eaa348448c1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140402/321b90fdd308c4795a48f4fc5d110b978e8363812e0852ed462c66f9aaabf158.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140402/502fe413a719af38ac3c31bb5d9e3aa405a160770f43c545d9c61e96413f190c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140402/6fc7e49f9c749aa4f5dee051c9f5784669c566f7b7ed9ff31791c763e5b22976.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140402/145e45cd7c4d933b61d11ceca0c8fee353af9ee6e44f43c4d9b62eaa348448c1.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Board Game",
+		"Party",
+		"Education"
+	],
+	"intro": "Chop down trees, dodge slimes, and explore the forest!\nUse numbers as clues to identify dangerous tiles.\nA pixel-art puzzle game for kids and adults alike!",
+	"description": "Kids Minesweeper is a pixel-art puzzle game where you use numbers as clues to figure out which tiles are safe.\n\nCut down the trees covering the forest and investigate one tile at a time.\nWhen you cut down a tree, you may uncover a wooden sign carved with a number.\n\nEach number tells you how many slimes are hiding in the eight surrounding tiles.\nUse the numbers as clues to identify safe tiles and continue your expedition without running into slimes.\n\nYou can also place markers on tiles you suspect are dangerous.\nDeciding which tiles to investigate and which ones to mark is the key to success!\n\n\u25c6 Aim for Level 100!\n\nChoose any level from 5 to 100.\nAs the level increases, the board grows larger and your expedition becomes more challenging.\n\nLevel 5: 5 \u00d7 5 = 25 tiles\nLevel 100: 100 \u00d7 100 = 10,000 tiles\n\nEven if you encounter a slime, you can try again as many times as you like.\nChoose a level that suits you and work your way toward mastering the game.\n\n\u25c6 Explore a Pixel-Art World!\n\nEverything from the game screen and characters to the wooden signs and text features a consistent pixel-art style.\n\nEnjoy character animations as you chop down trees, move between tiles, encounter slimes, and advance to the next level.\n\n\u25c6 A Puzzle Game for Kids and Adults Alike\n\nThe rules are simple, but the further you go, the more you\u2019ll need to think.\n\nRead the numbers, anticipate danger, and find a safe path forward.\nPut your deduction skills to the test and embark on a forest expedition to conquer Level 100!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "78 MiB"
 }

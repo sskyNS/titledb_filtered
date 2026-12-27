@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139872/25cf1d02519a0a2bc51dcdf1a372aa502f0a4523ae78b9f50860d6e413ba7601.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139872/296a668fb39f4b5e19589858fce495d1010b90ceef94bf8be7f6832741262b63",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/25cf1d02519a0a2bc51dcdf1a372aa502f0a4523ae78b9f50860d6e413ba7601.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4a7c9b31d63f497d6e91411f412d0eaf2813da372891c6cd498fbfbb1e0ba788.jpg",
 	"publisher": "Pix Arts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ae57c1a49d94f28a644ceab76c533c6b4fb9a6a573ccedcde685410611e9291e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b61d1293c04beb4b96466f37c93923829ab4ce9954f72dd911f6e81f1fa335ba.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3b1575db761f393c5e779ca1cde4ee303f1be9d088ca74c590735a58573fb42b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aead28875b90cd9c86eaba3c1b94cc7ccc8a486d15e511b64a47e53209cd9b48.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eb1db9e2194af247e74a934c3c290a84ce9df53b106ba45a5bab06ace96bf2f5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6c5e2690ebce1908a02b23b22b4f7d273bcc8036ca18598e4b4925b6a50fa99a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139872/ae57c1a49d94f28a644ceab76c533c6b4fb9a6a573ccedcde685410611e9291e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139872/b61d1293c04beb4b96466f37c93923829ab4ce9954f72dd911f6e81f1fa335ba.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139872/3b1575db761f393c5e779ca1cde4ee303f1be9d088ca74c590735a58573fb42b.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139872/6c5e2690ebce1908a02b23b22b4f7d273bcc8036ca18598e4b4925b6a50fa99a.jpg"
 	],
 	"releaseDate": 20261023,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Board Game",
+		"Strategy",
+		"Puzzle",
+		"Multiplayer"
+	],
+	"intro": "Push. Shove. Line them up.",
+	"description": "High above the stars, an angel and a devil circle a gleaming board and fight the oldest argument there is \u2014 with clouds.\n\nTake turns flying around the board's edge, pick a row or a column, and hurl your cloud in from either end. Your cloud lands on the first square and everything in its path slides along one place. Run out of room and the cloud at the far end is shoved clean off the edge, where it bursts in a shower of light.\n\nMake a full line of your own clouds \u2014 across, down or corner to corner \u2014 and you win.\n\nThe catch is that nothing ever stays where you put it. Every throw your opponent makes can push your careful row apart, or nudge one of your own clouds into a line you never planned. A board that looks lost can turn in a single shove. There are no safe squares, only the ones your rival hasn't reached yet.\n\nTwo house rules keep the fight moving: nobody may play the same throw three times running, and nobody may answer a throw by shoving the same line straight back. No stalemates, no endless tug of war \u2014 just position, pressure and the nerve to commit.\n\nPlay your way\n\nSet the board up how you like it before each match:\n\n- Grid size \u2014 3\u00d73 for a quick knife fight, 4\u00d74 and 5\u00d75 for real strategy, or 6\u00d76 for a long war of attrition\n- Board starting fill \u2014 begin on an empty board at 0%, or dive straight into the chaos at 30%, 60% or 90% full\n- Pick your side \u2014 take the angel's white clouds or the devil's thunderheads; your opponent takes the other\n- Who plays \u2014 each side can be a player or the console, so play head to head, take on the machine, or sit back and watch two AIs fight it out\n- Four levels of opponent\n\nBeginner, Rookie, Experienced and Expert. Even the gentlest opponent thinks several moves ahead and sets traps of its own \u2014 the harder levels simply stop making mistakes. The Expert sees six moves deep and does not forgive a loose cloud.\n\nFeatures\n\n- One or two players, side by side on the same console\n- Four board sizes and four starting fills \u2014 sixteen ways to set up a match\n- Four difficulty levels with a genuinely thinking opponent\n- Diagonals count, on every board size\n- Your record against the console is kept for each board size\n- Instant rematches \u2014 win, watch the board clear, and go again",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "429 MiB"
 }

@@ -1,21 +1,33 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136380/1f6f2a5a1c9bc01f7fe732b12149139a0671e7c7353e9b384455e32ce8fb6394.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/09d2ca8a4a8a43ba8912d87d05c62f22_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1f6f2a5a1c9bc01f7fe732b12149139a0671e7c7353e9b384455e32ce8fb6394.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c6e0415aab88e308d3604e8a9ad114bd7243ebf99fa1babb466722fa0a5902b9.jpg",
 	"publisher": "TT",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4be3ba31af197f53a23c24c07704f6ebf96242de4fa63d6bac797ebabcc9cc09.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd4996502669d1b82f81ec89ca8236e9cff7fc2a4afe7cc031afc1e72a832522.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c7246999208849e55a86adafb2cd54d3485d342f0c444d450c193e28ddde90e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30fec85d997657ebc9c0bcd687d1f311179749bd0e72390eb4889e3fdb933011.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136380/4be3ba31af197f53a23c24c07704f6ebf96242de4fa63d6bac797ebabcc9cc09.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136380/fd4996502669d1b82f81ec89ca8236e9cff7fc2a4afe7cc031afc1e72a832522.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136380/1c7246999208849e55a86adafb2cd54d3485d342f0c444d450c193e28ddde90e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136380/30fec85d997657ebc9c0bcd687d1f311179749bd0e72390eb4889e3fdb933011.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Study",
+		"Party",
+		"Communication"
+	],
+	"intro": "Ready to test your school smarts?",
+	"description": "How much do you remember from the classroom? Put your everyday school knowledge to the test in a fun quiz for up to four players.\n\nThe rules are easy!\n\nRead each question carefully and choose the answer you think is right from four choices.\n\nQuestions cover eight school subjects: language arts, math, science, social studies, English, music, physical education, and home economics.\n\nWith plenty of questions to enjoy, it's a fun way for kids to review what they learn at school\u2014and for adults to refresh knowledge from years ago.\n\nPlay solo and take your time, or challenge family and friends in a match for up to four players. It's also a great pick for parties and game streaming.\n\nKeep learning as you play and aim for the title of quiz champion!",
+	"languages": [
+		"en",
+		"ko",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "367 MiB"
 }

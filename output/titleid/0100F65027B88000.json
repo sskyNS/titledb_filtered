@@ -1,20 +1,36 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000122299/25dbe01e64f6a66780697e1f02f554a5b8c9a21169fad28131ed71a7ab8cc677.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/eeac81b70c8d44a3973520a812a3d6e3_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/25dbe01e64f6a66780697e1f02f554a5b8c9a21169fad28131ed71a7ab8cc677.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4b9f75aa7a0cd4154e1d34a554d1dca84902a49fe4bec6ebb519b54def216742.jpg",
 	"publisher": "HuneX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bab8dcd5c54e9677567d7f03031da7df814e27165f49514f941231a9e10025bf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/87c02ab179b7a51763f8469cd29b2bb19d2be622a16d5ab61559f582b3df9ff1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7385df2c764786a0439ff3e79d3ce5c39654aad8d6dedb778a97fac16d040f18.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122299/bab8dcd5c54e9677567d7f03031da7df814e27165f49514f941231a9e10025bf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122299/87c02ab179b7a51763f8469cd29b2bb19d2be622a16d5ab61559f582b3df9ff1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122299/7385df2c764786a0439ff3e79d3ce5c39654aad8d6dedb778a97fac16d040f18.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": null,
+	"description": "\"Meiji Tokyo Renka\" (also known as \"Meikoi\") is a historical romance fantasy game in which the main character travels back in time to the Meiji era and meets\u2014and falls in love with\u2014great figures from history.\n\nThis is the story of Mei, a high school girl who suddenly finds herself transported through time to a mysterious version of Meiji-era Tokyo, where supernatural beings known as mononoke roam. There, she becomes romantically involved with famous historical figures from the era.\nThese sweet yet dramatic stories, centered on the male leads and their relationships with Mei, pick up where the last game left off. As the characters face new incidents caused by mononoke, their bonds deepen, unfolding into richly emotional and romantic tales.\n\nNew romances with historical figures unfold in a slightly mysterious version of Meiji-era Tokyo, now brought to life in high definition.\nThe game also includes one of its signature features: 3D Love Voice. These immersive voice performances enhance the romantic scenes with each character.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Mild Blood",
+		"Mild Fantasy Violence",
+		"Mild Language",
+		"Mild Suggestive Themes",
+		"Use of Alcohol and Tobacco"
+	],
 	"dlcs": [],
 	"size": "2.10 GiB"
 }

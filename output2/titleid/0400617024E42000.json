@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103824/1b9770663e8ad0c3e8b71dc066c9e8924de69783b99701f0cc2cf2e92600b4e2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/14136f9a4fca4f7783b31cbe38d0adaf_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1b9770663e8ad0c3e8b71dc066c9e8924de69783b99701f0cc2cf2e92600b4e2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/abd2e3d0c39c38807bb0737c2ba6999177fb89794c92c738adf68f5edc00ebc9.jpg",
 	"publisher": "KOEI TECMO AMERICA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b7dc121f29c653c3a0d624ca49b2aa2411ee60757f5e0e04e47d816a59ddf31e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ddc4239f14856b8b5bceef9186f92ba913097f203c5646942aa0cb7d12e323a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d46471b67abff8939c671c327a3dc22072f4c0d8a6940e02b9c9eeefae86e99e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/27c5128e979bb014f47220326f940eecd85c225dd2fef21ab7744fc05b692933.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ae1c6cdfe607a1f961a5ca5e1d5efd004ca0afd216116e666af77c0c7b69e1c3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103824/b7dc121f29c653c3a0d624ca49b2aa2411ee60757f5e0e04e47d816a59ddf31e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103824/ddc4239f14856b8b5bceef9186f92ba913097f203c5646942aa0cb7d12e323a1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103824/d46471b67abff8939c671c327a3dc22072f4c0d8a6940e02b9c9eeefae86e99e.jpg",
@@ -10,13 +15,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103824/ae1c6cdfe607a1f961a5ca5e1d5efd004ca0afd216116e666af77c0c7b69e1c3.jpg"
 	],
 	"releaseDate": 20260122,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG"
+	],
+	"intro": "Become immersed in exhilarating battles as a nameless hero in the Three Kingdoms",
+	"description": "Become immersed in exhilarating battles as a nameless hero in the Three Kingdoms.\n\n\u30fb The most exhilarating action in the series' history\nTension-filled battlefields where you clash against massive armies stretching as far as the eye can see. How will you handle the onslaught of enemies? Your military prowess will serve you well as you fight in tandem with your allies in tactical battles unique to the \"DYNASTY WARRIORS\" franchise and experience the most exhilarating action in the series' history.\n\n\u30fb A new version of the Three Kingdoms from the perspective of an original protagonist\nThe story of the Three Kingdoms is set in the vast mainland of China where the convictions of different heroes intersect. Experience this magnificent and alluring world through the eyes of the original protagonist, a \"nameless hero.\"\n\nNote: The product \"DYNASTY WARRIORS: ORIGINS Digital Deluxe Edition\" is also being sold. Please confirm that you have selected the correct product before making your purchase.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Language",
+		"Use of Alcohol",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "21.65 GiB"
 }

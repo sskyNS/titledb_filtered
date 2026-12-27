@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000118338/34aabe7d371913c636a7c10a7a31e21bd24e947d0880e26be2fe0225a908c6b8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bfd44b67a36343bb873b733456299c74_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/34aabe7d371913c636a7c10a7a31e21bd24e947d0880e26be2fe0225a908c6b8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1b41c68828434cf314a1bfed4c27a033108a856d6cd233911be3577de7c1a658.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a873d2133d06ece1c4e35dac46f6f1589d71d55c4be0cf61eebc28dec5a1f2a6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5cb71b03d42af9eff12164a996c71b368373b33eafe933576f2788de3ed62567.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1b80617912a24af936ec02919d34c8a84f0fea810437e11b898efd19e5bcca1b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fb88197ecbfee41416bcec182af1b663346839a3611bc7c4f1694816803697d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8835751ca76c349ed90970eb71d672264a1a1fd013041f0592fe6e4b81ffc5c3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2dcb0d1f7d4316f6309006e7b300508a2b5765c72829cb5120c465cd7295ec24.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118338/a873d2133d06ece1c4e35dac46f6f1589d71d55c4be0cf61eebc28dec5a1f2a6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118338/5cb71b03d42af9eff12164a996c71b368373b33eafe933576f2788de3ed62567.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118338/1b80617912a24af936ec02919d34c8a84f0fea810437e11b898efd19e5bcca1b.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118338/2dcb0d1f7d4316f6309006e7b300508a2b5765c72829cb5120c465cd7295ec24.jpg"
 	],
 	"releaseDate": 20261225,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Simulation",
+		"Arcade",
+		"Multiplayer"
+	],
+	"intro": "Football Legends 2026 \u2013 Pure Football Fun for Everyone!",
+	"description": "Grab your controller and feel the thrill of the pitch right from the opening whistle!\n\nFootball Legends 2026 brings dynamic action, spectacular goals, and pure arcade football fun.\nIt is the perfect choice for a quick match on the go or an exciting soccer session with friends and family.\n\nKey Features:\n\n* 3 Action-Packed Modes: Jump straight into the action with Quick Match (random teams), set up your dream duel in Single Match, or lift the trophy in Tournament mode!\n\n* Local Multiplayer & Solo Play: Challenge your friends on the couch in local multiplayer or hone your skills in single-player mode.\n\n* 16 World-Class National Teams: Lead football powerhouses to victory, including Spain, Brazil, Argentina, France, Germany, England, and more.\n\n* Unlockable Achievements: Celebrate your greatest moments, stunning goals, and tournament triumphs with in-game achievements.\n\n* Fast-Paced, Pick-Up-and-Play Gameplay: Intuitive controls and snappy arcade physics ensure that players of all skill levels can score incredible goals from minute one.\n\nPick your team, take the field, and become a pitch legend in Football Legends 2026!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "1.62 GiB"
+	"size": "1.71 GiB"
 }

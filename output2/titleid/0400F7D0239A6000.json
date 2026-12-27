@@ -1,21 +1,40 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098324/ecd34507c574e8be94774800a50d47c11f38a03f728dddc45c3daf2583779738.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/24abfb6e5e36498f9e3057a7f2e919c9_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ecd34507c574e8be94774800a50d47c11f38a03f728dddc45c3daf2583779738.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e79e1acd7ac46715580c8d268d175bb1f626ccad1641bb578ec53028968504c3.jpg",
 	"publisher": "FuturLab",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c638cef547e9408d3894ee981c251e76188fc375b40a9a263c0fefdbdfda0e13.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e7d7b6fd7eba3feb0247fae35c520ded27fdba06b6908c64d0eb4808af4da06.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/719b3c432a10f0cdfe19688efeb871d3beaf4263218667c75f8c764c460f75da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2fb15d7c6672520871e08004676c5312fece443b19cb8dc4b98e03215139de69.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098324/c638cef547e9408d3894ee981c251e76188fc375b40a9a263c0fefdbdfda0e13.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098324/7e7d7b6fd7eba3feb0247fae35c520ded27fdba06b6908c64d0eb4808af4da06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098324/719b3c432a10f0cdfe19688efeb871d3beaf4263218667c75f8c764c460f75da.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098324/2fb15d7c6672520871e08004676c5312fece443b19cb8dc4b98e03215139de69.jpg"
 	],
 	"releaseDate": 20251023,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Simulation",
+		"Multiplayer"
+	],
+	"intro": "PowerWash Simulator is back, satisfaction is a spray away!",
+	"description": "Craving more to Clean?\n\nThe jobs and water keep flowing in PowerWash Simulator 2. Play through a fresh new campaign, uncovering more of Muckingham\u2019s mysteries. Plus, venture even further out to brand-new grime-coated locations like Sponge Valley, Power Falls and Lubri City.\n\nAlongside new locations and jobs, you\u2019ll also find a new job type. Multi-stage jobs will unlock different areas of a job \u2013 from vehicle interiors to entirely different rooms, your to-do list keeps growing.\n\nTools of the Trade\n\nReach new heights of power washing professionalism with a range of new tools to help you achieve a spectacular sparkle, high and low. Realise even your loftiest cleaning ambitions with the help of an all-new abseiling rig and cherry picker or stay grounded with a grime busting surface cleaner for large areas.\n\nNo Place like your Home-base\n\nKick back and relax in your home-base after a hard-days-cleaning. Make the place yours by collecting furniture and trinkets to spruce it up along the way, then invite your power wash pals over to check out your pad.\n\nYou didn\u2019t think we\u2019d leave your furry friends in the van, did you? Your pretty kitties are the purr-fect distraction for when you\u2019ve pressed paws on work for the day.\n\nSoap-erior Washing\n\nWatch your worries melt away with each swipe of your power washer. Cleaning feels even better in PowerWash Simulator 2, with enhanced soap that clings to stubborn stains and annihilates dirt.\nClean in Split-screen!\n\nSatisfaction on the double! Share campaign progression online together for the first time. In addition to online play, split-screen co-op has entered the chat. Team up and take on the dirt with twice the wash-power, from the convenience of one screen.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "12.84 GiB"
 }

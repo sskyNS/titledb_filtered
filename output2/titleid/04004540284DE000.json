@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125707/edf1796b22c697529e9dbb53ea53c65281cbec4d8dff3b14fe888eec4b3ff72d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0515ecfe8c3f4ae9bd737494f8a595e0_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/edf1796b22c697529e9dbb53ea53c65281cbec4d8dff3b14fe888eec4b3ff72d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/929c37b038c865a19b53faaaa53c096091e5e6713a0d386f7fca68f831eb09e8.jpg",
 	"publisher": "NIPPON COLUMBIA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8349ad13217f02b3830c4872e933a8d1cddc2d9728032f15f8302b1544905a8f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8023cb106123cca2e49b093f5b65cc72330950ffb294dc36828450f75eb957d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/273f638ff8a9b4caacb338f6fd6c83a4191109f9bf4327b25a1ae4738eb0dd05.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8fa36418b77a710b73d2b2fc76d48d6aa7a3f7b1744a544c104f43f570fbf163.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f395cd2221c80c904d520654bfef753f60579982ef785817420d0180b58aa57a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b32aa1379ac1928b3136e894d6b5480e677f438f4f0a7d070dde3a159ab28e78.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125707/8349ad13217f02b3830c4872e933a8d1cddc2d9728032f15f8302b1544905a8f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125707/e8023cb106123cca2e49b093f5b65cc72330950ffb294dc36828450f75eb957d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125707/273f638ff8a9b4caacb338f6fd6c83a4191109f9bf4327b25a1ae4738eb0dd05.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125707/b32aa1379ac1928b3136e894d6b5480e677f438f4f0a7d070dde3a159ab28e78.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Communication",
+		"Simulation"
+	],
+	"intro": "Help the Sumikko take care of onsen inns!\nLet's make wonderful inns for all to enjoy!",
+	"description": "\u25a0Help the Sumikko take care of the onsen inns!\nIn this game, together with the Sumikko, your goal is to help multiple busy and severely short-staffed onsen inns and turn them into bustling establishments!\nDo your best to make the onsen inns a fun destination by assisting visitors, cleaning, unlocking new facilities, and more.\n\n\u25a0Add more fun places to visit and turn your inns into popular destinations!\nReceive coins from guests and use them to expand the inns by opening shops and game areas. Level up your facilities to earn more coins, and use those coins to open even more facilities!\nEnjoy seeing your options broaden as you progress and feel a sense of accomplishment as your inns become lively hot spots!\n\n\u25a0Admire the adorable Sumikko as they enjoy relaxing in the onsens!\nWatch plenty of adorable moments as the Sumikko relax in the onsens or take it easy in their rooms. Plus, when you decorate the inns with furniture and various items, the Sumikko will react in different ways depending on the item!\nEnjoy spending time with the Sumikko at the inns you've decorated to your liking.\n\n\u25a0Fun minigames that will make time fly!\nHave fun playing simple minigames that'll get you hooked, like fishing, ring tossing, and claw machines!\nIn addition to earning different items to decorate the inns as prizes, you can also exchange \"Onsen Medals\" for various costumes and stickers.\n\n\u25a0A wide variety of items that you'll want to collect!\nThis game is full of adorable items and furniture, plus tons of costumes, stickers, and more to collect!\nHave fun dressing up the characters in your favorite outfits or creating your very own unique \"Sticker Book\" by arranging the stickers you've collected however you like.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "646 MiB"
 }

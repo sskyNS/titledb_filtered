@@ -1,20 +1,35 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138138/b54424201d6a647e72cce9ec5f8218fe4e7c255230e9907701c4bc9c92500290.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2980650f7f2f49bb9e98addcb0ce58cc_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b54424201d6a647e72cce9ec5f8218fe4e7c255230e9907701c4bc9c92500290.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0b205f366946b11e528683479950f8476579ee473bda2b4ad4b069e57af6f37c.jpg",
 	"publisher": "17Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d92d0eb4688d6704c6d9a298d81e3d7f613c81a6106a9593155c1c5241b6df56.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2fed8e7899301f5596e2871a68f3482cd1fb97f85394428db0981a5b0e32e120.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/af12046ab2646c9e08e09ed3fa6b7568f8b283d4c18c3e427db6ee107fa90c95.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138138/d92d0eb4688d6704c6d9a298d81e3d7f613c81a6106a9593155c1c5241b6df56.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138138/2fed8e7899301f5596e2871a68f3482cd1fb97f85394428db0981a5b0e32e120.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138138/af12046ab2646c9e08e09ed3fa6b7568f8b283d4c18c3e427db6ee107fa90c95.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Strategy",
+		"Party"
+	],
+	"intro": "Every piece brings you closer to a beautiful masterpiece!",
+	"description": "Dive into a captivating world of stunning jigsaw puzzles featuring beautiful catgirls with charming feline ears and tails. Piece by piece, reveal gorgeous, realistic anime-inspired artwork, explore unique characters and unlock breathtaking new images as you progress.\nFrom glowing neon nights and luxurious pools to charming caf\u00e9s, every puzzle brings a new scene to discover. Enjoy beautiful characters, vibrant colours and intricate details that make every completed picture a rewarding experience.\nSimple, intuitive controls and soothing music create the perfect atmosphere to relax, unwind and enjoy every moment.\nFeatures:\n- Addictive and easy-to-play jigsaw puzzle gameplay.\n- Gorgeous, realistic anime-inspired artwork featuring beautiful catgirls.\n- A variety of charming characters, outfits and stunning locations.\n- Unlock beautiful new images as you complete puzzles.\n- Smooth, intuitive controls for effortless gameplay.\n- A perfect balance of challenge and relaxation.\n- Relaxing music to enhance your experience.\n- Admire every completed masterpiece in stunning detail.\nPiece by piece, discover a world of beauty, charm and delightful puzzles!",
+	"languages": [
+		"ja",
+		"en",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Partial Nudity",
+		"Sexual Themes"
+	],
 	"dlcs": [],
 	"size": "239 MiB"
 }

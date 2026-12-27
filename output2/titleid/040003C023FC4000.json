@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099705/1a97532158b654a9be624b8ebf9fdbaa92bc07eb8a4a63066f7183b61dfe519e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099705/646a29dfe75bd560aeb8615309740407fbfc696d001bec5f37a774ff6425eea3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1a97532158b654a9be624b8ebf9fdbaa92bc07eb8a4a63066f7183b61dfe519e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a9f5de4790146f00c6d81a21d21491ea716678075b0129fcf293345c3af2c3ac.jpg",
 	"publisher": "WB Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/80c5ee893d7c57362e8944a2f79729d4707a5b6b804b69f4e14b9470624e2879.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b7483722bbda1507af1c9fc9d6f9da8ec911034e7deb401c27f0a4f1108c9da8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fa535893cb5de69b7677acc7d61b0d49221c3c0ccca8a2596544c8aa70033e5c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a78bb1d1d698f8ae9e18d27de6081e1b7cc65053d472fd9211cb676e429c3354.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9da671192ee9b1d2cc0088c5a5c95ce545486633df5c6516b7a9ae82223fba9c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d8c5f60e930695c7e6ee75539f80e0a3709a8b616e2bf86624d8ed64cd010add.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099705/80c5ee893d7c57362e8944a2f79729d4707a5b6b804b69f4e14b9470624e2879.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099705/b7483722bbda1507af1c9fc9d6f9da8ec911034e7deb401c27f0a4f1108c9da8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099705/fa535893cb5de69b7677acc7d61b0d49221c3c0ccca8a2596544c8aa70033e5c.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099705/d8c5f60e930695c7e6ee75539f80e0a3709a8b616e2bf86624d8ed64cd010add.jpg"
 	],
 	"releaseDate": 20260918,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action"
+	],
+	"intro": null,
+	"description": "Full base game includes:\n\n\u2022 Main Story\n- Bruce Wayne\u2019s journey from origin to legend as he trains with The League of Shadows, becomes the hero of Gotham City, and forges a new family of allies with Jim Gordon, Catwoman, Robin, Nightwing, and Batgirl. Confront an ever-growing threat from across Batman\u2019s Rogues Gallery as you face The Joker, The Penguin, Mr. Freeze, Poison Ivy, Bane, and more.\n\n\u2022 7 Playable Characters\n- Batman, Jim Gordon, Robin, Nightwing, Batgirl, Catwoman, and Talia al Ghul each bring unique skills and signature gadgets as you uncover crimes, complete challenges, and explore an immersive Gotham City full of secrets and surprises.\n\n\u2022 100 Suits\n- Inspired by Batman\u2019s 86-year legacy, you\u2019ll find an array of Batsuits alongside individual outfits for every playable character.\n\n\u2022 20+ Vehicles\n- A range of Batmobiles and Batcycles to drive around Gotham City's open world in style. Including iconic rides like the legendary Tumbler.\n\n\u2022 250+ Batcave Props & Trophies\n- Customize and display a wide range of items to personalize your Batcave and celebrate your achievements.\n\nAre you ready to build the legacy of the Dark Knight?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Crude Humor",
+		"Fantasy Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "23.69 GiB"
 }

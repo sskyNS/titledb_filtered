@@ -1,20 +1,27 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140702/a088c9ffa6ba3e15ed07713b54d93c01a0665f5784ad38d114f74f894701f48f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b02d13d9dd614eaf80681e267c727743_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a088c9ffa6ba3e15ed07713b54d93c01a0665f5784ad38d114f74f894701f48f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b11128b853b5119f13d4111f49e0375635c5a7d9cd441d92ea094a1e85daa3bf.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/707f7ee47c525a9be701eda2f9a8bd31066249b7292d4a313b03bbe67f6aeef1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0e4bf35fff77a45a407a1f134753c578d491d0016662e44b94fb80271b63a59a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b071dfbd4e6ddacd4e51f5c7c2f445f9dc2bd4e29107199c91588ce19c8a1c89.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140702/707f7ee47c525a9be701eda2f9a8bd31066249b7292d4a313b03bbe67f6aeef1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140702/0e4bf35fff77a45a407a1f134753c578d491d0016662e44b94fb80271b63a59a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140702/b071dfbd4e6ddacd4e51f5c7c2f445f9dc2bd4e29107199c91588ce19c8a1c89.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Match sparkling jewels, trigger satisfying cascades, and complete colorful objectives across a magical puzzle adventure.",
+	"description": "Match brilliant jewels, trigger dazzling cascades, and journey through a colorful world filled with magical puzzle challenges. Swap gems to create matches, complete level objectives, and build powerful chain reactions as you progress across the adventure map.\nEach stage introduces a new challenge to overcome. Collect specific jewels, reach target scores, and plan your moves carefully to complete every objective before you run out of turns. Create larger matches to unleash special gems and combine their effects for spectacular clears.\nEarn stars for strong performances, collect coins, and unlock new stages as your journey continues. Helpful boosters can give you an extra advantage when a puzzle becomes especially difficult, while cascades and chain reactions reward smart planning with satisfying bursts of color.\nWith bright fantasy visuals, accessible Match-3 gameplay, and increasingly challenging levels, the adventure offers a relaxing experience for casual players and a rewarding challenge for puzzle fans.\nFeatures:\n- Classic Match-3 puzzle gameplay with colorful jewels.\n- Swap adjacent gems to create matches and clear the board.\n- Complete a variety of level objectives.\n- Trigger cascades, chain reactions, and special gem effects.\n- Earn up to three stars on each stage.\n- Collect coins and unlock new levels across the adventure map.\n- Use boosters to overcome difficult challenges.\n- Increasingly demanding puzzles that reward careful planning.\n- Bright fantasy presentation with a magical adventure atmosphere.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "69 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122136/a238154e6f742524ad8f999ce2b6df8f28d1295471afa1fea061f91a741a6c98.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122136/7086380cdc4ed0b8b08ea84248dc5a077cccff2c416428543ca3a12309fd52ca",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a238154e6f742524ad8f999ce2b6df8f28d1295471afa1fea061f91a741a6c98.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2ad8c9ad9b6571a8eb2622307d8c0f6c396bceaafcda5b4d61368fc3971946b1.jpg",
 	"publisher": "Bohemia Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5d06cfd785784721b355fd0a7378100bf6cae5d32c236b42250768ad894a5013.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9a63e541cfec4f4a07e2375070d5c2e655f6c12bfe82c9b6f4d970490fbe1091.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6c08c06c58d667b050c71083c0f4e2d84873770beb4b22d07e15ac28a5c7abd3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0266fd0c72b5b0d2d30d963e5317fb320e0992fa04abbf917a891d6cdf0a73d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4edbfcb7ff1ea3b3c069520fb0ba7f554782694f6c8d13915ab0e279e7d6c40c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/93a3f3ed4697d3c27cc9a79d57a78ab2a99d3fc381baafa40337d442813df9d7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122136/5d06cfd785784721b355fd0a7378100bf6cae5d32c236b42250768ad894a5013.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122136/9a63e541cfec4f4a07e2375070d5c2e655f6c12bfe82c9b6f4d970490fbe1091.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122136/6c08c06c58d667b050c71083c0f4e2d84873770beb4b22d07e15ac28a5c7abd3.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122136/93a3f3ed4697d3c27cc9a79d57a78ab2a99d3fc381baafa40337d442813df9d7.jpg"
 	],
 	"releaseDate": 20260820,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter",
+		"Simulation",
+		"Multiplayer"
+	],
+	"intro": "DayZ is a gritty open-world survival hybrid-MMO. DayZ: Cool Edition brings the whole experience together: the base game bundled with the Livonia and Frostline expansions.",
+	"description": "Built for Nintendo Switch 2\u2122\n\nDayZ: Cool Edition offers the definitive handheld DayZ experience, alongside the tabletop and TV modes supported by Nintendo Switch 2\u2122.\nThe game also supports Nintendo Switch 2\u2122 features, including:\n\u25cf\tGyro aiming\n\u25cf\tJoy-Con 2\u2122 mouse controls\n\u25cf\tTouchscreen inventory management\n\u25cf\tDLSS\n\u25cf\tVRR\n\u25cf\tFull Pro Controller support\nPlay with up to 60 players per server, with custom community servers powered by Nitrado.\n\nThree Unique Terrains\n\nBase game - Chernarus - 230 km\u00b2 of post-Soviet countryside, the original DayZ\nLivonia expansion - Livonia - 168 km\u00b2 of dense forest hiding a darker secret\nFrostline expansion - Sakhal - an 83 km\u00b2 volcanic archipelago where the cold will kill you before anything else does\n\nThis Is Your Story\n\nDayZ is a hardcore, survival-focused multiplayer sandbox. Thrown into post-apocalyptic wastelands, you have a singular goal: survive. There are no missions or quests. Your story will be written by facing the unpredictable challenges created by the environment, the infected, and your interactions with other survivors. Every decision is yours. This is your ultimate survival story.\n\nSurvival of the Fittest\n\nYou will be dropped into brutal post-apocalyptic lands filled with a violent \"infected\" population. You and up to 59 other players are among the immune few, competing or cooperating to gather limited resources.\nWill you team up with strangers and become stronger together, or play as a lone wolf to avoid betrayal?\n\nNo Skill Trees but Your Own\n\nThere are no map markers, mini-maps, or waypoints. You must navigate using your instincts and knowledge of the landmarks.\nDiagnose your own illnesses and find the right treatment, or manage your immune system to recover. Search every building for your next ration, bandage, tool, or weapon.\nLoot is life here, but death is permanent. When you die, you lose everything and start from scratch!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "16.22 GiB"
 }

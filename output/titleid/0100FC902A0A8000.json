@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136612/8af7b0718e4b5a508534a145769220f54dc826240012b410f06137aab496afde.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136612/47cfc85bd771d41d62a46a6e47903cc129800bc59d87e53dd77a493b0c1ee04f",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8af7b0718e4b5a508534a145769220f54dc826240012b410f06137aab496afde.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8e12003a051c9f4b7c7737e7c29a9f299d6167598748c5592a6d08425ef74fc3.jpg",
 	"publisher": "Sobaka Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ab8d6df30d2b1a6fc0b5fd69db91d428e68c97bf65ff9803f18de41d0dc07b6c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/14ae9212c916112d0d4683fb33d960d947fc8c591d68468468b4ead8d3d81fb5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b7b3f7cd0f4cd741ead687f2366c74ab76924282589b08a8344653098bfadd7e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4e586e5d84555b635cf624828406ec3fada8086770c625bdf1f8295611b66f54.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/38ba6e236659cc6af54bf6e0ee590fdfabb6c55d8742bac300a2c445411ce83e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136612/ab8d6df30d2b1a6fc0b5fd69db91d428e68c97bf65ff9803f18de41d0dc07b6c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136612/14ae9212c916112d0d4683fb33d960d947fc8c591d68468468b4ead8d3d81fb5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136612/b7b3f7cd0f4cd741ead687f2366c74ab76924282589b08a8344653098bfadd7e.jpg",
@@ -10,13 +15,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136612/38ba6e236659cc6af54bf6e0ee590fdfabb6c55d8742bac300a2c445411ce83e.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Other"
+	],
+	"intro": "1 elevator, 1 building, endless floors. Each step: closer to exit or madness",
+	"description": "To find yourself in a world of your own nightmares, you only need to step into the wrong elevator.\nUse the items you find, fight the creatures of your mind, embrace the absurdity of your situation, and decide: will you escape this nightmare, or drown in it forever?\nA dark story told with irony and humor, heightening both the absurdity of the events and the fragility of the human mind. Sometimes, laughing at horror is the only way to cope.\n\nGame Features:\n- Nonlinear plot driven by constant choices\n- Blend of everyday realism and psychedelic horror\n- Mental state scale that influences available decisions\n- The choice to play as a sane or unstable protagonist. A serious story delivered with humor\n- Battles with monsters representing inner fears and psychological struggles\n- Key items for critical situations\n- Multiple story branches and endings",
+	"languages": [
+		"en",
+		"de",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "438 MiB"
 }

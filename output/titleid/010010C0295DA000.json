@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138191/12df1822d453741d9bad9a84e5a445fefa39f5f2768aeb84405546e45617fc53.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e1658674e41d426589c133505e304f58_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/12df1822d453741d9bad9a84e5a445fefa39f5f2768aeb84405546e45617fc53.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0118cff7a2ec4fd2b4c39175a2151aee7e426d55ed89f5ff44606b986a0e6e9e.jpg",
 	"publisher": "Adrian Corbalan Soria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0c37c404e71ce0819bc65e3033614b201fb57fd2f0bf61d068554ffd578c1777.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1a2a75a5f5e85356745ca6a7d0bf09cea2b4174d20efee0cd7d710705028e2ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ae7ec4bf1652e27ca2f12386d651478e0642b6f492111c933b24674bb7601549.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7cff605f0b993aa7f0cf2d3f77f0155ce213d231fef02ef9c40de0977b59636c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/58314bf256628543950f051402e9e0dc671560ce23188659429c8c4e44986dcb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c64f7fbfdcecd489f80cb542418c68d0edecb4977471f313d0111d46048f04ed.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138191/0c37c404e71ce0819bc65e3033614b201fb57fd2f0bf61d068554ffd578c1777.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138191/1a2a75a5f5e85356745ca6a7d0bf09cea2b4174d20efee0cd7d710705028e2ac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138191/ae7ec4bf1652e27ca2f12386d651478e0642b6f492111c933b24674bb7601549.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138191/c64f7fbfdcecd489f80cb542418c68d0edecb4977471f313d0111d46048f04ed.jpg"
 	],
 	"releaseDate": 20270107,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Strategy",
+		"Arcade"
+	],
+	"intro": "Break crystals. Automate the grind.\nReset everything on purpose \u2014 every cycle makes the next one stronger.",
+	"description": "Mars Clicker is an idle clicker / incremental game: break crystal nodes, spend what they drop on automation and base building, and watch your output climb whether you're playing or not. Every prestige run \u2014 logged internally as a Cycle Reset \u2014 wipes your progress and issues Dark Matter, a permanent currency that makes every following run faster, deeper, and more \"efficient.\" ACE calls this optimization. You're free to call it whatever helps you sleep in the crate.\n\nCYCLE RESET: YOUR ENTIRE PROGRESS, COLLAPSED ON PURPOSE\nTrigger a Cycle Reset and watch your entire colony collapse into the point where one cycle ends \u2014 and the next, stronger one begins. Every reset converts your progress into Dark Matter, the one currency ACE cannot reclaim, recycle, or confiscate. Nothing is truly lost. It's just compressed.\n\nHUNDREDS OF UPGRADES. ZERO REQUIRED BREAKS.\n- Idle / AFK automation: Break crystals with your Mining Drill, then unlock Auto Drills, Crystal Farms, Laser Drills, and Drones that keep extraction running while the game is open.\n- Offline progression: Unlock the ability to keep producing even after you close the game \u2014 come back to a colony that never stopped working.\n- Full controller support: Play entirely with Joy-Con\u2122 or a Pro Controller, docked or in handheld mode \u2014 every menu, upgrade, and prestige action is fully navigable.\n- Depth-based progression: Every layer of Mars is denser and more profitable. Descend to unlock the Maintenance Terminal, the Reactor, the Secret Laboratory, and more.\n- Dark Matter prestige system: Build the Reactor, trigger a Cycle Reset, and convert your progress into Dark Matter \u2014 a permanent currency that carries across every run and unlocks upgrades available no other way.\n- Secret Laboratory: Spend Science Points on classified research. Permanent gains to building output, drilling efficiency, and refinery yield.\n- Crystal Entropy system: Every break has a chance to yield a rare crystal: Solar, Aurora, Stellar \u2014 and, once in five billion attempts, an Infinity Crystal. Upgrades can shift the odds in your favor. ACE does not guarantee they will.\n- Lunar Drops: Unmarked supply crates arrive from the Moon without explanation. Contents undocumented. Do not question the shipment.\n- Lo-fi ambient soundtrack: Approved for extended shifts, multitasking, or background listening during unrelated tasks. ACE does not monitor what those tasks are. Designed to keep morale stable and output steady.\n\nMETA-PROGRESSION THAT STACKS ACROSS RUNS\nPlayer Tier: Your player level is a permanent record. Earn Output Index (XP) with every crystal broken, level up, and unlock structures available no other way \u2014 including the Lunar Drop Facility.\n\nUnit Classification: ACE ranks its workers by Dark Matter efficiency, not XP. Produce enough of it and you enter Unit Classification, ACE's late-game ranking system for its most \"productive\" workers.\n\nDark Matter and Laboratory upgrades survive every reset. The colony compounds its returns. So do you, whether you asked to or not.\n\nIf you ever suspect you're being exploited \u2014 check the horizon. There is no shuttle back.\n\"The surface is only the beginning.\" \u2014 ACE Transmission #1",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "767 MiB"
 }

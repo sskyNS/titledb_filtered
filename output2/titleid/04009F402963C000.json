@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133791/6ec9ce825d262a8de514b5cda8fdfd61953b5f11ce5cd48636f36e21baac5171.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133791/6235384315795e43c6aa4804c09c9a9f098048ac17f9b944d0372874b2e6c53b",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6ec9ce825d262a8de514b5cda8fdfd61953b5f11ce5cd48636f36e21baac5171.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bb989ce3c704a485c37055b60ef97d6082c123d61f8c0a6e856ccd9bfb149d49.jpg",
 	"publisher": "KalypsoMediaGroup",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/dad4fc74589d6c3e1f7f6514aea629efd09e5b8a6b72ab2b81774f892979f409.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9fc714796c5a9904dab56333156713bc72a69aae2554b6535b160f662968903c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1741bde097543e41602807fbd305f7e8803d13c008bf590956667cc9ba95fc8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c7e4af4e7ab9b6d6b9e050106d430e7156c671c91c5f00bda88ba8f5ddc53c6a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f985961346c3c036028531bf22b55df412c7a7c4ce512d56d52614f83a8e0e2a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad589f1a37e032f90e3e9f4c62c1a1ce779f18effdcdeb51f411aba55038c643.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133791/dad4fc74589d6c3e1f7f6514aea629efd09e5b8a6b72ab2b81774f892979f409.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133791/9fc714796c5a9904dab56333156713bc72a69aae2554b6535b160f662968903c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133791/f1741bde097543e41602807fbd305f7e8803d13c008bf590956667cc9ba95fc8.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133791/ad589f1a37e032f90e3e9f4c62c1a1ce779f18effdcdeb51f411aba55038c643.jpg"
 	],
 	"releaseDate": 20261215,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Strategy",
+		"Multiplayer",
+		"Other"
+	],
+	"intro": "ALARM! You have been selected for a mission which will shape the fate of the entire world.",
+	"description": "Commandos: Origins \u2013 Deluxe Edition delivers a unique experience for fans of the series, delving into the rich history of Commandos, a genre-defining series for the real-time tactics space, and adding some extraordinary goodies along the way.\n\n\u2022 Legacy Skins: With this package, the 6 Commandos of Commandos: Origins can change their visuals to reflect the classic style of Commandos 2: Men of Courage.\n\n\u2022 Digital Calendar: With 12 unique motifs from the game, this digital calendar brings some Commandos spirit into your everyday life.\n\n\u2022 Original Soundtrack: Let the 15 carefully crafted symphonic tracks of the original soundtrack carry you away into the challenging WWII settings of the game.\n\n\u2022 Unique 3D-Print Template: Print your own Green Beret bust with this exclusive 3D-Print Template.",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 2,
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "14.67 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110989/849d0b9e2c7a3b2c722d63304f35b2562871e369a0e5a9fc9c50bba15ee3fdd8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/318f101b73444ee1879d4a70d64b4cc8_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/849d0b9e2c7a3b2c722d63304f35b2562871e369a0e5a9fc9c50bba15ee3fdd8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0d84de1a689b4d272972d7a5376482b0719487a9bcfc7c8a5ce3ac98784cba10.jpg",
 	"publisher": "Cygames",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d16dd28202f7ab5e72e84887db56409b87bf2640237a75b5f68b76c70e1704e2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/21b60155d1d1883dc649af65a5cb37f72cbf761b6567dbff051f05531b48985e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2d8631cd18685d3070d74112fcdf3c526cda9b554890d20b128f013e8510d0da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/48a525120ef4bd0ea7372ef80a42016d5c15fd1a051683813e1c63ecb911173a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1ffb2def359bf98ad16eaf5b400da00417944dd1b118dab1ee6b229cb1180aaa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dd378715d78d32b1bc1b28fe7a372d8821b4c985f06cc57bbf9bd8fef3ea51d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110989/d16dd28202f7ab5e72e84887db56409b87bf2640237a75b5f68b76c70e1704e2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110989/21b60155d1d1883dc649af65a5cb37f72cbf761b6567dbff051f05531b48985e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110989/2d8631cd18685d3070d74112fcdf3c526cda9b554890d20b128f013e8510d0da.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110989/dd378715d78d32b1bc1b28fe7a372d8821b4c985f06cc57bbf9bd8fef3ea51d3.jpg"
 	],
 	"releaseDate": 20260916,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Fighting",
+		"Action",
+		"Party",
+		"RPG"
+	],
+	"intro": "The definitive fighting game experience for beginners and veterans alike!",
+	"description": "Forge your glory in the flames of battle in Granblue Fantasy Versus: Rising, now on the Nintendo Switch\u2122 2!\n\nStay Focused on the Battle, Not the Controls\nWith the introduction of Smart and Super Ultimate controls, players of all skill levels can enjoy the thrill and excitement of fighting games. Leverage intuitive handling with Smart and Super Ultimate controls that let you unleash combos with just one button, or take full control of your character with Manual controls!\n\nA Skybound Roster of 40 Characters\nAll 40 playable characters, each with their own distinct playstyle, come unlocked\u2014including characters from the hit action RPG Granblue Fantasy: Relink - Endless Ragnarok, also available on the Nintendo Switch\u2122 2!\n\nMore than Just a Fighting Game\nOne-on-one combat isn't the only way to enjoy GBVSR\u2014Embark on a journey through the skies of Granblue Fantasy in the action RPG-inspired Story Mode, unlock gorgeous illustrations in the journal, create dioramas in the Figure Studio, experience truly unfettered gameplay with crazy, powered-up versions of characters with Super Ultimate+ controls, or unwind with online multiplayer party games in Grand Bruise Legends! Newly added Partners will also be there to cheer you on through thick and thin.\n\nLocal Communication & Crossplay Support\nPlayers can face off head-to-head against nearby Nintendo Switch\u2122 2 consoles via Local Communication, or online featuring crossplay support with other platforms for matches and Grand Bruise Legends!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Mild Language",
+		"Suggestive Themes",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "36.78 GiB"
 }

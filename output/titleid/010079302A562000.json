@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138102/f068bc752d759a1ef0cc33f6d1d1b49c53932123cdf389d94cefa0935cc34ea2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4d1ac329e01b4fd8ad842dfdc239279a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f068bc752d759a1ef0cc33f6d1d1b49c53932123cdf389d94cefa0935cc34ea2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/64d01b3729378da80212c0295c0057a7ee0171deb28546c6991a30c41b017dde.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0fedc2f3d15ef3c71fa0438967b1ee8f00c75f1e2c56d251279f37b05615f0d5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/372c52fd4f4c939efecea9d239aa499e11f9faafec6b2113ee75789013ea76e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8eb4f3ce383ea52851c9af52ce6a9886cc53b84637918f0a672fc1b0845be7b7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8be43358e4a3a2e3dcdcca7c8b46c88bab8701614a4c34d345a848840d6603c0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ee29e93d722511c08f1c7aa7f1285b0d535d54c76375cd434272e578df2f64f9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e5c98839502e670e902fd517069f3955066f3401c83c3253ae416efb4872f9f0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138102/0fedc2f3d15ef3c71fa0438967b1ee8f00c75f1e2c56d251279f37b05615f0d5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138102/372c52fd4f4c939efecea9d239aa499e11f9faafec6b2113ee75789013ea76e7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138102/8eb4f3ce383ea52851c9af52ce6a9886cc53b84637918f0a672fc1b0845be7b7.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138102/e5c98839502e670e902fd517069f3955066f3401c83c3253ae416efb4872f9f0.jpg"
 	],
 	"releaseDate": 20261225,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Board Game",
+		"Lifestyle"
+	],
+	"intro": "Your Magical World of Colors!",
+	"description": "Pick up your brush and awaken your inner artist!\n\nIn Magic Canvas: Coloring Book, every outline transforms into a fairy-tale adventure, and colors burst to life at your fingertips.\n\nChoose your favorite shades, create unique masterpieces, and enjoy endless creative fun!\n\n5 Magical Themes to Explore:\n\n* Princesses & Joyful Girls \u2013 design royal gowns, sparkling tiaras, and charming castles!\n* Adorable Animals \u2013 bring cute puppies, playful kittens, and fluffy forest friends to life!\n* Exciting Vehicles \u2013 add bright colors to fast cars, mighty trucks, and soaring planes!\n* Mighty Dinosaurs \u2013 journey back to prehistoric times and paint majestic giants!\n* Underwater Wonders & Mermaids \u2013 dive into deep-sea realms filled with friendly sea creatures and enchanted mermaids!\n\nRelax, Create, and Have Fun!\n\nPaint at your own pace with soothing, relaxing music that sparks imagination and brings calm after an active day.\n\nNo stress, no rush, and zero mess to clean up \u2013 pure creative joy at home or on the go!\n\nPick your favorite palette and let the coloring magic begin!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "231 MiB"
 }

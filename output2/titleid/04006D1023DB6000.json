@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099153/5413317e516cfbe19cb0e61ded9dc183eb497d8f23e742de16a9fd82b54c3966.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b40f819419ba42688c96ed2e9af078b0_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5413317e516cfbe19cb0e61ded9dc183eb497d8f23e742de16a9fd82b54c3966.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cd7793aaabef41b2a1989c1f3e81a40a0f370b3a6cf24e5d2874567f525b79f3.jpg",
 	"publisher": "Klei Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3e9c08f1106df39f4d5cc49a8b05be6d42af31e0f5a5c91cf53bef5390339692.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/78449e59a366d00e7988eefc1980aadea2e139fd12dcef562e836995badd30d7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2ccac1a25886e1c9d0d998cf9c201e2594ec394e1058d992d51d86d4ec02097d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/748cbe280fab327fccea6179e7b6a802640f4695a904121dc772009cc783f59e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce131a6761012151a506125867b942733de1eb872a4f0c2363ea84bdc4f8f397.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b5f6f4a8c748e8551923c11c08a919daa0c3d607d4524e8b8143f20ffd6fa936.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099153/3e9c08f1106df39f4d5cc49a8b05be6d42af31e0f5a5c91cf53bef5390339692.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099153/78449e59a366d00e7988eefc1980aadea2e139fd12dcef562e836995badd30d7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099153/2ccac1a25886e1c9d0d998cf9c201e2594ec394e1058d992d51d86d4ec02097d.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099153/b5f6f4a8c748e8551923c11c08a919daa0c3d607d4524e8b8143f20ffd6fa936.jpg"
 	],
 	"releaseDate": 20260303,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG",
+		"Multiplayer"
+	],
+	"intro": "Fight solo or with up to 3 friends to crush corrupted beasts, master your weapon, and upgrade your gear to defend your safe haven.",
+	"description": "The world has been thrown into chaos, and it's up to you and your friends to battle the corrupted beasts of the Rotwood. Upgrade your gear, choose your preferred weapon, and hone your skills to defend your safe haven.\n\nRotwood is about getting better, getting stronger, and taking on challenges you once thought impossible. Featuring rich and varied fighting mechanics, play solo or co-op with up to three other friends to battle your way through the Rotwood and its increasingly frenzied inhabitants.\n\nComplex and Rewarding Combat: Button mashing and decent gear will only get you so far. You will need to make use of your skills and whatever you can gather before venturing too far into the Rotwood.\n\nBattle Bosses: Gather your friends and equipment then set out to face each boss on their own turf. Collect the rewards, get stronger, and master your weapon to take on bigger, badder bosses and their minions.\n\nA New Hunt, Every Time: Each time you venture out into the Rotwood collect and combine interesting powerups and abilities offered throughout your hunt. Choose your gear and strategize your choices to create insane builds that probably shouldn't be allowed.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "2.36 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000117162/c7621e58f308463f43347724a6f65b740a2e72b8eb690991e58cc2f62edeeec3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4310e57a5e77448baa2410a605311125_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c7621e58f308463f43347724a6f65b740a2e72b8eb690991e58cc2f62edeeec3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/990b244fe98d9c4cd6c5d615309a4d2e1b04d1925be6be3b56826165e3a827f8.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/521cb0ed7307f444660bbbfe674d0bb1666127a13c97f55ca8901b7fb9a0455b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bf771469cac42cfd6412114f444c5a9de951ad83bca3337cf86b4c540c44482e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/555cd27c0abdf83170600dd5fc825f7f3117e0de53d925b84399cf62f34ed5e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed3c709cdefb701d68f5d947d1a39c490bebd2d73f82b5b5dba7398e7574f068.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9df34a973426c194c8c3b4a0fdc512c05982601174a36b011e90582414677e28.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a81238d66806bf6aaf4f5ed936d29190d3b80f41e24da7472cf334e6cb7ebda3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117162/521cb0ed7307f444660bbbfe674d0bb1666127a13c97f55ca8901b7fb9a0455b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117162/bf771469cac42cfd6412114f444c5a9de951ad83bca3337cf86b4c540c44482e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117162/555cd27c0abdf83170600dd5fc825f7f3117e0de53d925b84399cf62f34ed5e7.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117162/a81238d66806bf6aaf4f5ed936d29190d3b80f41e24da7472cf334e6cb7ebda3.jpg"
 	],
 	"releaseDate": 20260416,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Racing"
+	],
+	"intro": "THE SPIRIT OF CHAMPIONS RACES ON!!",
+	"description": "\"KONAMI GT\" is a racing game released by KONAMI in 1985.\nKeep a close eye on your fuel gauge as you race through checkpoints, aiming to conquer all 6 grueling stages.\nWith beautiful, shifting scenery\u2014from coastal highways and arid wastelands to plains bathed in the sunset\u2014push the pedal to the metal and blast toward the finish line in a shower of glory!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "82 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139218/9880f6be518db0dbb55dbeb947349daf2dcf639d1c98ddcfbb7e8bfedd7a7d06.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139218/3cb6b09c1e116d530ed97f08f82a5be461b4b3322f8576bd93a86ad95967b510",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9880f6be518db0dbb55dbeb947349daf2dcf639d1c98ddcfbb7e8bfedd7a7d06.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dffb9a7157635dc32a20df1265f770165e1b16c2031b2530303b1e63330ebcb9.jpg",
 	"publisher": "NAITO Tokihiro's Game",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/02ab387506aff1e402fce8a2c33e0f578c20752ab3adcc52d7a33dcf6cd4d8b3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/046516b18950d00d945107c98e66bd79708758b7417f205d4edf4c356abc6210.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b99f6d688c49ef5ddb39b1873740c3c1409b460c18ad30eb23ea137290ec6e5d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5cf658e4dcf95999a2aa986d9c72e9f268f58f90d0aa27ca3c3dd2ff91f79101.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/298dbe77f5c8e5f253940e1fe2bc88c2114c697b3b4b2aa1ba2120488dacbec6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f67380c32b67f4428ccbb30860cea6580320fe285b8a7ff0219684693e2db62.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139218/02ab387506aff1e402fce8a2c33e0f578c20752ab3adcc52d7a33dcf6cd4d8b3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139218/046516b18950d00d945107c98e66bd79708758b7417f205d4edf4c356abc6210.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139218/b99f6d688c49ef5ddb39b1873740c3c1409b460c18ad30eb23ea137290ec6e5d.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139218/9f67380c32b67f4428ccbb30860cea6580320fe285b8a7ff0219684693e2db62.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Shooter",
+		"Action",
+		"Puzzle"
+	],
+	"intro": "A fantasy shooter where exploration and puzzle-solving are the keys to victory. Set in a magical world rendered in meticulous pixel art, uncover the secrets hidden in every",
+	"description": "Save the world through the discoveries that lie beyond the adventure\nThis is a \"puzzle-adventure shooter\" that fuses the thrill of classic retro shooters with deep puzzle-solving. Simply defeating enemies won't restore peace to this world. Your wits and courage are the key to reawakening the lost order.\n\nWorld: High Fantasy Shrouded in Darkness\nThe story takes place in a high-fantasy world suddenly overrun by hordes of monsters. From familiar foes like slimes and kobolds to creatures of the dark like zombies and vampires, a wide variety of enemies stand in your way. Choose to play as a male or female warrior and set out on a harrowing journey to save the world.\n\nFeature: Mysteries That Awaken Your Power\nThe only way to power up your character is to solve the mysteries hidden throughout each stage. Solve as many as you can and claim the ultimate power! Remember the joy of suddenly scoring bonus points with a secret trick in a classic game? That same surprise and sense of discovery is scattered across every stage. Observe, experiment, and enjoy the thrill of finding hidden power-ups with your own hands.\n\nVisuals & Sound: Retro \u00d7 Modern\nThe Golden Age of Pixel Art: Superb pixel art by Skipmore, evoking the 8-bit/16-bit era. Amid the nostalgia, lighting and shadow effects built with modern technology add depth to the world of adventure. The sound features melodies that capture the texture of FM synthesis, along with driving chiptunes that fire up your adventure.\n\nRecreating the Limits of Vintage Hardware: Retro Modes\nIncludes game modes that recreate the hardware of various personal computers from the 1980s. Color limitations are faithfully included, and in Retro PC mode's Origin, the sound is recreated using only beeper on/off toggling. Enjoy the unique look and feel of each machine.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "320 MiB"
 }

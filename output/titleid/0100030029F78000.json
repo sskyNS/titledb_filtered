@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136095/3140b4f19970de68c3d973b1030797c8e55acc70b13f8f79f18802f2964506c1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ab43254034c048e28535b3c46482ee98_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3140b4f19970de68c3d973b1030797c8e55acc70b13f8f79f18802f2964506c1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6786289f658656b821829a90d8372f421136e9938288fc4371bdbfd94dd847a1.jpg",
 	"publisher": "STP WORKS",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0aea3d492d63e652fba7cd3c10ff6d78a93d2f15ba06fc896d11aca882655072.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/64e35e0998c9b846af08b1d675a756eba5f794e409c54aca78eb9a03f38fcaeb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f9a87e6b9a03aaf752489fce8b9838b204becb821bd9414c49016250cebf4284.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f785e30e6d87e55b207c67294faf4107c6cca8312b867dddb779fb9b637c887.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/004757976955876f75d10365fb36846866f2e5985c587a5821bc1f2a585ab377.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136095/0aea3d492d63e652fba7cd3c10ff6d78a93d2f15ba06fc896d11aca882655072.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136095/64e35e0998c9b846af08b1d675a756eba5f794e409c54aca78eb9a03f38fcaeb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136095/f9a87e6b9a03aaf752489fce8b9838b204becb821bd9414c49016250cebf4284.jpg",
@@ -10,13 +15,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136095/004757976955876f75d10365fb36846866f2e5985c587a5821bc1f2a585ab377.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Shooter",
+		"Party"
+	],
+	"intro": "Do you love French fries? Then this game is for you! A game where you push out fries with French fries to create a set of a burger, fries, and a drink.",
+	"description": "Game Overview\nDo you love French fries? Then this game is for you! A game where you push out fries with French fries to create a set of a burger, fries, and a drink. The goal is to fulfill as many orders as you can before you run out of HP. It's a challenge you wouldn't want to miss!\n\nStick to sound effects\nWe have recorded the actual sounds of fries from a famous fast food joint to use as sound effects in the game. You can enjoy a realistic and immersive potato sound experience.\n\nOnline Multiplayer\nEnjoy both random and friend matching. You can experience a once in a lifetime meet in a random match, get excited with inside jokes in friend matching, and of course, it's also possible to play solo. Play as you prefer, and you can play with up to 4 people at the same time.\n\nLeaderboard\nCompete for scores with French fries lovers all over the world.\n\nUpgrade\nYou can enhance various abilities using the money earned from playing the game.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "452 MiB"
 }

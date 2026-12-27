@@ -1,21 +1,35 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000134741/6468c12cfb25534da8a65d5004ed1f5ab732846ac0acd4a31f4ce1215f48166d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c94ffcb231394934a6f7298f4ee66042_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6468c12cfb25534da8a65d5004ed1f5ab732846ac0acd4a31f4ce1215f48166d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/306c556f30609a91ba46d0d0f57f0bf5e2f5b9e2f2b81fd78aee8d5142ac28b4.jpg",
 	"publisher": "GHRIAN STUDIO",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3f07c44e242811fd5e2e3efb9946ed3d0c391741bdc7cb13854453cc162cf280.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a5f7a3c27c38070607d3be2b68bc56d2078f918de779479d2c9f7de1eb006c4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f29531efda760b8429c9e852a7c6f2c3c38b6843a481d1faba2be0f7d60122c2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/369d577142481496b3ddc29cf609290fd3f79346e99199451da0bb7a9106ac05.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134741/3f07c44e242811fd5e2e3efb9946ed3d0c391741bdc7cb13854453cc162cf280.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134741/5a5f7a3c27c38070607d3be2b68bc56d2078f918de779479d2c9f7de1eb006c4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134741/f29531efda760b8429c9e852a7c6f2c3c38b6843a481d1faba2be0f7d60122c2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134741/369d577142481496b3ddc29cf609290fd3f79346e99199451da0bb7a9106ac05.jpg"
 	],
 	"releaseDate": 20261027,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Strategy"
+	],
+	"intro": "Claim the heights, dominate the lands.",
+	"description": "With the walking fortress Burggeist at your command, fight back the enemies and build \"the Tower.\"\nBurggeist is a real-time action strategy that features the use of height differences and the terrains as part of your tactics.\nMove around the field, quickly analyze the situation, choose the effective move to create and defend your Tower.\n\nSTORY\nYears have passed since Lucile had become motionless. Her husband Ignace, a mathematician from Galacia, was in search of the cure but still completely in the dark.\nOne day he caught his stepdaughter \u00c9toile writing to someone and receiving the messages out of nowhere in her notebook.\nAfter some back and forth, the \"someone\" wrote to her, \"To free Lucile, you shall build a tower that reaches the heavens.\"\n\nALISCANS\nA vast no man's land, Aliscans.\nPlayers can roam freely around diverse landscapes of Aliscans. Through various encounters and discoveries, you'll get access to a variety of abilities that will further expand your combat strategy.",
+	"languages": [
+		"ja",
+		"en",
+		"fr"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.32 GiB"
 }

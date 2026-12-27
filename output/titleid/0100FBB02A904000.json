@@ -1,20 +1,35 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139364/3820f241c15c90d3ae7a3a8e74430be67fd8633d4491c66ec1b6fe64ce5aed4a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3f7a0cb0fcb640b5a55882c7fc456304_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3820f241c15c90d3ae7a3a8e74430be67fd8633d4491c66ec1b6fe64ce5aed4a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1459df6a9ae3d2adcadc9e3908f0cbaeeeb3a742a4371170f81655d0ccc278ca.jpg",
 	"publisher": "17Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/40a669c7f0315823f99be062309d670090ab672585ada1ff7ff417f1512ceb2e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc85799bb76d00d89db25e60e71573ad2c877be48a650b217e34003b72c3271e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b1bcdaff4daa86ca856a429fff2d88b0b36f5ebd3934c6f687faca5cd39502d0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139364/40a669c7f0315823f99be062309d670090ab672585ada1ff7ff417f1512ceb2e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139364/bc85799bb76d00d89db25e60e71573ad2c877be48a650b217e34003b72c3271e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139364/b1bcdaff4daa86ca856a429fff2d88b0b36f5ebd3934c6f687faca5cd39502d0.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Strategy",
+		"Party"
+	],
+	"intro": "Enter a world of dark fantasy, enchanting beauties, and captivating puzzles!",
+	"description": "Step into a mysterious world of dark fantasy, where beautiful women, magical creatures, and enchanting landscapes come to life through stunning jigsaw puzzles.\n\nPiece by piece, reveal gorgeous anime-inspired illustrations featuring captivating fantasy heroines, from mysterious sorceresses and elegant vampires to powerful warriors and enchanting demon girls.\n\nExplore atmospheric locations filled with magic, moonlight, ancient castles, and mystical beauty. Each completed puzzle reveals a breathtaking masterpiece and unlocks new artwork waiting to be discovered.\n\nWith intuitive controls, beautiful visuals, and relaxing gameplay, Dark Fantasy Girls offers the perfect escape into a world of fantasy and mystery.\n\nFeatures:\n- Beautiful jigsaw puzzles featuring stunning dark fantasy heroines.\n- Gorgeous anime-inspired artwork with intricate details.\n- Discover enchanting sorceresses, vampires, demon girls, and fantasy warriors.\n- Unlock new illustrations as you complete puzzles.\n- Explore mysterious castles, magical worlds, and atmospheric locations.\n- Simple and intuitive puzzle mechanics.\n- Relaxing gameplay with a satisfying sense of progression.\n- Admire every completed illustration in full detail.\nEnter the darkness, uncover its beauty, and complete your collection of enchanting fantasy masterpieces!",
+	"languages": [
+		"ja",
+		"en",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Partial Nudity",
+		"Sexual Themes"
+	],
 	"dlcs": [],
 	"size": "243 MiB"
 }

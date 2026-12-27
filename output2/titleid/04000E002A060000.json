@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000136502/2b6b768439113e40f76701dcdcb07b325cc86ef4faf715d058ac756fcbb89e8d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f79908e9f23844a1af6eb999143bb4c4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2b6b768439113e40f76701dcdcb07b325cc86ef4faf715d058ac756fcbb89e8d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/31486f60600cf149e9651df54951e3461b892d69a6c42568fccaea2e22a46930.jpg",
 	"publisher": "Headup Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/282dbc5e267f163232dff04ca8937599e91561f812041ce89b1e79997ed0487c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/118ae96967fc72b5f4f78babd107d8df4e2253bbbf05b223c9406c4eefc5bd71.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/28518eab9d272d29b01aadcbe9e67b152522a1c5a31291b311b188948d4e9384.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aaba96bd8d2cd421a385529ccc4a9863a91cefdab00af734247fe924fff00baa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5294929886b2069bd25693c6c872641f4eb41b67186924d7e3d794ebeec65395.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d3492355e8c9ecf8947629159b7c41d87935c261e5e973eda96e7f3f00a5dce7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136502/282dbc5e267f163232dff04ca8937599e91561f812041ce89b1e79997ed0487c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136502/118ae96967fc72b5f4f78babd107d8df4e2253bbbf05b223c9406c4eefc5bd71.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136502/28518eab9d272d29b01aadcbe9e67b152522a1c5a31291b311b188948d4e9384.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136502/d3492355e8c9ecf8947629159b7c41d87935c261e5e973eda96e7f3f00a5dce7.jpg"
 	],
 	"releaseDate": 20261019,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "On the evening of the fall of the Berlin wall, a young woman plunges headlong into a parallel dimension to find her missing work colleague who has disappeared under mysterious circumstances. While the checkpoints in East Berlin are still being overrun by crowds of people, Nora escapes from this world, into unknown layers of time and into an unknown fate.\n\n\u2022 Profound story: Experience a classic story-driven first-person shooter with about 4 hours of gameplay\n\u2022 Tight atmosphere: Dive into a lovingly designed world full of mystery and lynchesque surreality\n\u2022 Deadly danger: Enemies lurk around every corner - defend yourself with 5 different weapons\n\u2022 Unique setting: Berlin at the time of the fall of the wall meets a surreal industrialized city\n\u2022 Experimental soundtrack: Synthesizer, acoustic instruments and melancholic vocals\n\nBerlin, 9th November 1989: The streets are full of people. After four decades of division, thousands of cars are rolling across the inner-German border. The Wall is finally open!\n\nAt the same time a man disappears in a secret research facility near East Berlin. His goodbye message reaches you too late. You drive back to the office, where the State Security has already destroyed all records of the research project. The complex is deserted and empty.\n\nThe search for Walter takes you deep into the center of the facility - right into the heart of the universe, where time seems to stand still. The dark secret lurks - well hidden - behind the curtain. In the end, it is horrible insights and the questions of responsibility that make you dive deeper and deeper into a strange, surreal yet familiar world.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"pt",
+		"ru",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "8.72 GiB"
 }

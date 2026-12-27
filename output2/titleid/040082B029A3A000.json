@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000134017/00a0c5edef61f838b2df2afb23bcd9d799b3cbbdd2db9cafbd43591664aeed5c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000134017/a142be516440d53b660beb19263b48c33f01bf38f9f9fcdb9cc3b02aa0c048a2",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/00a0c5edef61f838b2df2afb23bcd9d799b3cbbdd2db9cafbd43591664aeed5c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0868a0d40305b89fa9b4c6030f8c8192e367735ffabd5ae9b8c3c5892aa799cf.jpg",
 	"publisher": "Critical Reflex",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3da9cf216497fe27e5f5e4bae4889fcc213be3dc694cdccf6ea71776c70a91e4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/63064a141679eff075c52f4917c6c1e0f80b98235789443b00472ec85a1c1265.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b0982eb486466d1609e8c91d2419b4084107c3772c696a46cad78907fd72c53d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d2e5b51afa1ca21a224dc831e9855f140bfbbe8d98b9f747c51178c0eb879828.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/efa2f61b1e8dcfa38a11755acbe356dc1a89b73ca9f7d8254af387b794a9a48f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a18c8d620fb196f16eb6f8c42928606b5cbf6bb45f26815a2866d23562b9c051.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134017/3da9cf216497fe27e5f5e4bae4889fcc213be3dc694cdccf6ea71776c70a91e4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134017/63064a141679eff075c52f4917c6c1e0f80b98235789443b00472ec85a1c1265.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134017/b0982eb486466d1609e8c91d2419b4084107c3772c696a46cad78907fd72c53d.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134017/a18c8d620fb196f16eb6f8c42928606b5cbf6bb45f26815a2866d23562b9c051.jpg"
 	],
 	"releaseDate": 20261110,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Adventure",
+		"Simulation",
+		"Platformer"
+	],
+	"intro": "Taking place over one sweltering summer...",
+	"description": "The Tanuki Festival is just a month away, and the shrine is in disrepair. Follow Pon, a well meaning, if a bit lazy Tanuki with a part-time job at the Post Office, as he works to restore the shrine before summer ends. Deliver packages, make friends, and get the shrine ready for the big festival!\n\nTaking place over one sweltering summer...\n\nDeliver packages\nHop on your BMX and deliver letters and packages to the quirky inhabitants of TANUKI\u2019s fictional Japanese island. Packages vary in size, weight, and shape so it'll be up to you to strategise how you approach each delivery.\n\nSushi Chef, Sumo Wrestler, Baseball Pro!\nAs you build up friendship and loyalty with the inhabitants, they'll ask for help with a range of different activities. Take part to unlock items and rewards that will help with the shrine's restoration.\n\nThe Island Is Your Playground (or Pon'y Hawk!?)\nHop on Pon\u2019s BMX and explore the island on two wheels. Launch off ramps, grind along rails, and string together tricks and combos as you discover new paths, radical heights and everything in between.\n\nRestore the shrine to former glory\nYou've been tasked with getting the Tanuki Shrine ready for the Great Tanuki Matsuri at the end of summer! Turn your earnings from deliveries, activities and over 100 BMX challenges into a shrine you\u2019re proud of: build, upgrade and make it your own.\n\nWith the Tanuki Festival just around the corner, Pon must restore the shrine to its former glory. Help him earn cash, befriend the local townsfolk, and prep the shrine for the festival of a lifetime.\n\nBMX your way into the hearts of all the townsfolk as a mail delivery Tanuki! You've got one month to save up enough to restore the shrine for the Great Tanuki Festival. Deliver packages, compete in sports, make sushi, and much much more in TANUKI!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "1.00 GiB"
+	"size": "622 MiB"
 }

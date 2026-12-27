@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131670/fbb35b7470bf619ee3f5a4807898eefd09c4b569f095754524da0b21b29a5f5c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c948190984594434a7ffad1843a27e6f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fbb35b7470bf619ee3f5a4807898eefd09c4b569f095754524da0b21b29a5f5c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/91914f9477afe49f6a5d9fac23c596211d474f6d719f8372fd1b3560b112a621.jpg",
 	"publisher": "ToastieLabs",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/40efd006c4c97fd80435bff2fbb5aa2cd900657076d374b2fc10e1428b01451f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e740c940769f2996c868377d45ff370bb3eecff8873e32f963a04da6f5a2eef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/86486a558fbaaec91e9c02f61cbb85b42588268b390a6d49a3b8a37fad1df6ea.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/236e7d1b05824b8ed5a7e35076f25a44881db3a649b0cae1a54c4939524371d7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d7f6af2f41f4c5964672fa2a0ff392875496816414a3f40a3a141cd76d14e167.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e48cb59881e021b29b927843f43dec74b115643d9a6d66d3074bfd20d9146b31.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131670/40efd006c4c97fd80435bff2fbb5aa2cd900657076d374b2fc10e1428b01451f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131670/8e740c940769f2996c868377d45ff370bb3eecff8873e32f963a04da6f5a2eef.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131670/86486a558fbaaec91e9c02f61cbb85b42588268b390a6d49a3b8a37fad1df6ea.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131670/e48cb59881e021b29b927843f43dec74b115643d9a6d66d3074bfd20d9146b31.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Other"
+	],
+	"intro": "A relaxing coloring-by-numbers game. Enjoy completing a variety of images with different themes, levels of complexity, and sizes.",
+	"description": "The objective is quite simple: each level contains numerous uncolored pixels, and it is your job to color them in. Each pixel is numbered; this number corresponds to a color in your palette. Select a color from the palette and paint each corresponding pixel. Correctly color all pixels in a level to finish it!\n\nColoring Pixels is a great way to wind down; you can just sit back and relax. With 180 levels, you can have hours of fun. This collection contains 8 themed books:\n\nWinter Holidays - Images of everything Seasonal for the winter months, not just Christmas!\n\n7 Advent Books - Play during December to get the full Advent experience! 1 image will unlock every day between the 1st and the 24th of December, like a true Advent calendar!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "264 MiB"
 }

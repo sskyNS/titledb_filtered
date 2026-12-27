@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000099330/565b12cb68146bb30d5bdc6adf7d7d06d8b3c5eb9ee849e94499dab0cbbd6648.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b3d42df4dce04457b7fe7ffda384a34b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/565b12cb68146bb30d5bdc6adf7d7d06d8b3c5eb9ee849e94499dab0cbbd6648.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dd4812afa8a194bafd612cbb705d7f2ab7b186dd3a31407d04c0e257d18a1b8f.jpg",
 	"publisher": "Lunaria Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/993f3ae05d5a9bd46147b4e97390dfdde456ad61a5b3e497397c8d2f618a4b7c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2b1abdba7f9e47759e84902df1f3d14fd0f082cb4225c89460abd78e84fe8994.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/60c07d5bf7a59095a5709cfa9c2670a8696d3787b4eda220e5b291ace661685e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c321d4d2685d9c4187586abe65cda891cf966eda20e23fb1dc1814b1fea81637.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/07d3d5f95a7b560c1074b89ec08edae88383c69b20f88bf5ae156a431e70f9ca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2f1756c03a113383d9798b446bebb12d02ff1295164d1a41ff21d27ffc28a129.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/993f3ae05d5a9bd46147b4e97390dfdde456ad61a5b3e497397c8d2f618a4b7c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/2b1abdba7f9e47759e84902df1f3d14fd0f082cb4225c89460abd78e84fe8994.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/60c07d5bf7a59095a5709cfa9c2670a8696d3787b4eda220e5b291ace661685e.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000099330/2f1756c03a113383d9798b446bebb12d02ff1295164d1a41ff21d27ffc28a129.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Simulation",
+		"Other"
+	],
+	"intro": null,
+	"description": "Five customers haven\u2019t spoken in years. Tonight, they\u2019ve booked the same table under five different names.\nIt is the caf\u00e9\u2019s final evening, and Irene has five bookings for one table. The people who arrive used to be friends. Now they bring careers that haven\u2019t gone to plan, jokes that no longer land, and an old promise none of them knows how to keep.\nIn The Last Table Before Closing, join caf\u00e9 manager Irene for a night of awkward reunions, wry humour, and conversations that finally get to the point. An old recording and objects kept in the caf\u00e9 reveal why the group fell apart and how much was left unsaid. Amid the rain, the cups, and a few lingering looks, listen closely before you answer.\nThis visual novel is told in the first person, with Irene appearing in the illustrations. Choose the tone of some conversations, respond at crucial moments, and solve sliding puzzles connected to objects in the story. Wrong answers lead to short alternate endings with the chance to try again.\n\nFeatures:\n\u2022 12 chapters featuring a cast of eight adults.\n\u2022 12 sliding puzzles woven into the story.\n\u2022 33 short alternate endings and one main conclusion.\n\u2022 24 achievements linked to story objects.\n\u2022 12 special illustrations at the ends of chapters.\nThere is still one table waiting. What will they dare to say before closing?",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "691 MiB"
 }

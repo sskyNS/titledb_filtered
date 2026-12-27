@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000119324/6657bcbbf696ce61331991a2d9b5b4cba8476afa58c9890671f2a4a759d8f750.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e633fa097640475abf92456f9faa049f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6657bcbbf696ce61331991a2d9b5b4cba8476afa58c9890671f2a4a759d8f750.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8c229046ee3d450480ddd9b52b2a33dd7737da9af3df6d2d14c3c4b2c38c1e79.jpg",
 	"publisher": "Raw Fury",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3d1b09e3c1c6e15dc22614a6b415850d34c7f813e940a27f703923a2dbc245cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a4b9bef0635bf4888e6e21833bf06ab4ef7daa8400a03116db9bcbce50db416.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/69092b386a9ce5b290598294b720e69e33aafe67af92f0f82c3bd43bdf35e204.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/267270c72a50352f1f5f2a47a20394b2e733881fcd0032bf02d0b5afd2afb136.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f3fed8df20b3bccd1adb5a5a740df87882debc005087c558fe20c6c9f009f31c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fcdf9218626dc40ef15fbaed5db13ef8e1da1dece9497609ca62e0ffc1f17547.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000119324/3d1b09e3c1c6e15dc22614a6b415850d34c7f813e940a27f703923a2dbc245cf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000119324/5a4b9bef0635bf4888e6e21833bf06ab4ef7daa8400a03116db9bcbce50db416.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000119324/69092b386a9ce5b290598294b720e69e33aafe67af92f0f82c3bd43bdf35e204.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000119324/fcdf9218626dc40ef15fbaed5db13ef8e1da1dece9497609ca62e0ffc1f17547.jpg"
 	],
 	"releaseDate": 20261125,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"RPG"
+	],
+	"intro": "Chop, boil, fry, torch, pour, sizzle, slice, and skewer in our cozy cooking game!",
+	"description": "Ready to battle for the title of top eatery? Yes, Chef!\n\nYou\u2019ve just inherited your grandma\u2019s once-famous meatball restaurant in the cozy town of KuloNiku. Now it\u2019s up to you to bring it back to glory as the top eatery! Take on eccentric orders from townsfolk, serve delicious meals, and restore your family\u2019s legacy.\n\nBeware\u2014there\u2019s fierce competition from the town\u2019s flashiest rival: Souper Starz, run by the menacing rockstar chef, Stella!\n\n- Chop, boil, fry, torch, pour, sizzle, slice, and skewer, and more with immersive, tactile controls that tickle your brain and make your stomach growl!\n- Want to add an extra punch of garlic or a sprinkle of salt? Go for it. You\u2019re the chef \u2013 find multiple ways to prepare your customers the perfect dish and rack up those juicy tips!\n- Opt-in to special, timed festivals to earn vouchers and redeem them for unique items!\n\n- Rival chefs want KuloNiku's restaurant top spot, and there\u2019s only one way to settle things: Meatball Brawls!\n- In these thrilling culinary duels, you\u2019ll go head-to-head to impress a panel of judges. It\u2019s not just about speed - it\u2019s about strategy, creativity, and mastering every step of the cooking process.\n- Play mini-games to impress both the judges and the crowd watching live, who will issue on-the-spot requests to boost your score!\n\n- Keep things fresh! Unlock new tools and cooking stations, purchase higher-quality ingredients, and discover brand-new recipes to keep your menu exciting.\n- Personalize your restaurant with fun decorations in a variety of styles - even buy full sets! Decor isn\u2019t just cosmetic; some items give gameplay perks to impress your customers.\n\n- An eclectic cast of characters wait for you in KuloNiku - No matter friend or rival (or both??), they've all got stories to discover.\n- Raise your friendship levels with a cast of companions to unlock special hangout locations, hand-drawn illustrations, and fun decorations!\n- Uncover the mystery of your eye-raising past, save your grandmother's restaurant, and grab the top-eatery title with the help of your new cooking-comrades!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"zh-Hans",
+		"zh-Hant",
+		"th"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "907 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137917/0df9c9662a740cf00283d3dbf075eb7aab3a2e4140a17ccdda0d9c6e4d368b3e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3fec58c3d1e74dd09207595ca014347a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0df9c9662a740cf00283d3dbf075eb7aab3a2e4140a17ccdda0d9c6e4d368b3e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2873abfb7f92757a27bd21467f17ed013e142adcda40a1b00205d8e31730c3b4.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/927b06459e3cdbbd0eeed1f6ce4669b90186714fbd389f3e1eb31b8780e7b514.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a98f3b830ddab16b153adb08f6fc98684de3d43f5f5f23ac8a346e476d6d912e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/55ed2eb1549e13078a89006104099b119dce5b084dd106087fd876cc18043f03.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/71709387d66f6481ddb2c7ca4974079c2d5c2dff3e72de9c16f73d1580ec692b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15fcc7fdca16dcc0dd1808116ee8f31d8246aedf1f96b0cbfb8fb31c7eaef141.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bcef725e15eaa4db6eae577dbbb249a6d2b6f795957853bf66b1a5bf7f296e3e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137917/927b06459e3cdbbd0eeed1f6ce4669b90186714fbd389f3e1eb31b8780e7b514.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137917/a98f3b830ddab16b153adb08f6fc98684de3d43f5f5f23ac8a346e476d6d912e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137917/55ed2eb1549e13078a89006104099b119dce5b084dd106087fd876cc18043f03.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137917/bcef725e15eaa4db6eae577dbbb249a6d2b6f795957853bf66b1a5bf7f296e3e.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Simulation",
+		"Puzzle",
+		"Training"
+	],
+	"intro": "The squad needs someone to cheer for, and they picked you.\nWin their games and unlock exclusive images!",
+	"description": "Game day is coming and the campus cheer squad is missing one thing: someone who can keep up with them. Head to the field, the locker room and the bleachers, where every routine is a chance to get a little closer.\n\nTake on a mix of minigames, from rapid-fire quiz rounds to reflex and timing challenges, while the girls cheer you on, tease you when you slip and celebrate every win. Clear them to push the story forward and unlock new images for your gallery.\n\nThe bubbly captain, the shy new girl, the rival who swears she isn\u2019t impressed. Each one has her own vibe and her own way of showing she likes you.\n\nSo, can you keep up with the squad, or will they leave you on the bench?\n\n\nFEATURES:\n\n\u25cf A MIX OF MINIGAMES: Quiz rounds, reflex tests and timing challenges keep every session fresh. Beat them to open up the gallery.\n\n\u25cf UNLOCK EXCLUSIVE IMAGES: Every win earns you a new picture of the squad. Fill the gallery and see every side of them.\n\n\u25cf A SQUAD WITH ATTITUDE: Cheerful, competitive, shy or sassy. Each cheerleader reacts to you in her own way.\n\n\u25cf MULTIPLE ENDINGS: How you play decides how the season ends. Play again and find out what you missed.\n\n\u25cf A SECRET AT QUESTION 150: Make it that far and the girls have a special surprise waiting just for you.\n\n\nThe pom-poms are up and the stands are full.\nThe squad is waiting for their MVP.\nReady to show them it\u2019s you?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "291 MiB"
 }

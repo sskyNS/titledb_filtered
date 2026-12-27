@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140927/f0e83d385ac10dd59078d318a5a1a80217e48b197e781cca482dbd509ca52f9a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140927/5e29ee33a138d97ed6356d451fe41b6bf8cca9e00c1f8d1eebda2262b44b2d89",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f0e83d385ac10dd59078d318a5a1a80217e48b197e781cca482dbd509ca52f9a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d50151ba100057a8efcdf38fcc52cfb91eeeb428d778814af0ee77e5fa3a00f8.jpg",
 	"publisher": "Achimphang Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/44ee61ad0384c17093b86052f4986b0de2ecc0f4a71210e4e2bcfb97c5148d85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3acfafa0770f31544ce88319a90c4048b8030c823af7db413359954997a26f60.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/521fe3b6afcccd3b9452c2105fb31780689c010a1da17c1f7ade2792a59019df.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cccc22b28bb1f33211614969e1c5fb428f5b698fd379fef444d396b17c33c35f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ac18f3bb5d8585bdda2cfba2ec3661dc6e6fa48db9cb38304e171de0a0d217ce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5cfd34191ab480c404d0c1a8439536cf0efa727416fdc326235741036d7ad061.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140927/44ee61ad0384c17093b86052f4986b0de2ecc0f4a71210e4e2bcfb97c5148d85.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140927/3acfafa0770f31544ce88319a90c4048b8030c823af7db413359954997a26f60.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140927/521fe3b6afcccd3b9452c2105fb31780689c010a1da17c1f7ade2792a59019df.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140927/5cfd34191ab480c404d0c1a8439536cf0efa727416fdc326235741036d7ad061.jpg"
 	],
 	"releaseDate": 20261218,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation",
+		"Puzzle"
+	],
+	"intro": null,
+	"description": "Your duty as a South Korean army officer just began.\nYou must check out mysterious anomalies to finish this endless night.\n\nThis is a game about the harassment and systemic problems of the South Korean military in the past.\nSome of the anomalies hide clues about what happened here.\nPiece them together and uncover the truth behind a soldier\u2019s tragedy.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.19 GiB"
 }

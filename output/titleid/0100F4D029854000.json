@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138989/498bab153873fe742a8d92399b717fe3295b15f88d55c6426bd82be29a94c139.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/485e702bed194229bbfd7452887dde0d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/498bab153873fe742a8d92399b717fe3295b15f88d55c6426bd82be29a94c139.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cd93cf794c54f6702bfacc8f9628c07d886a91d187743e7ca8aa674da6a7a397.jpg",
 	"publisher": "Afterburn",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5d6a1aa2a18849cc52cbb4273faf66f6a6621ae9ce41936f411e4bd4f4e722b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/19d244c53ad1258dd4a333a246eb089543c910888e62651db9d044f7a6ae3475.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b2df27e2e192561f9fb117434029875f6f0804c1d92fc823ead3e45d811f75dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1442c58b9688983c6dd8a5d4d8f9feb327fdce552cc7250e32cc8080078dc1fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7c9378eafdce613e43ae4f757bdaf123780b7f3a24b027d861e6411898541195.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/960e6a7bb7c975871cc0f1b2003b5ca74438db77694bc33a83bf2fb185ceeaa3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138989/5d6a1aa2a18849cc52cbb4273faf66f6a6621ae9ce41936f411e4bd4f4e722b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138989/19d244c53ad1258dd4a333a246eb089543c910888e62651db9d044f7a6ae3475.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138989/b2df27e2e192561f9fb117434029875f6f0804c1d92fc823ead3e45d811f75dd.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138989/960e6a7bb7c975871cc0f1b2003b5ca74438db77694bc33a83bf2fb185ceeaa3.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Sports",
+		"Board Game",
+		"Strategy"
+	],
+	"intro": "Lead a team of puppy soccer players, solve 170+ challenges and score goals in this cozy tactical puzzle game!",
+	"description": "Pup Champs is a cozy tactical puzzle game from the makers of Railbound and inbento. Use your wits to become a coach, guide a team of adorable pups and solve over 170 hand-crafted challenges!\n\nPLAN YOUR ACTIONS\n\nPosition your players just right, clear their passing lanes, avoid hazards, outsmart the opponents and lead the pups to victory.\n\nBECOME A PUZZLE CHAMPION\n\nEach chapter brings in unexpected challenges - balls get stuck in the mud, monkeys mimic your movements, bunnies react to passes, and more! Where some players see an obstacle, a skilled coach can spot an opportunity...\n\nA STORY ABOUT BONDS\n\nIn between solving puzzles discover a tale of friendship and sports told through interactive motion comics. As a retired soccer coach use your experience and wits to help out a bunch of clumsy pups come together and form a great team!\n\nFOR PUZZLE NOVICES AND EXPERTS ALIKE\n\nWe designed Pup Champs to be accessible to everyone. A series of carefully crafted puzzles will guide you to shine on the field and score game-winning goals. Want an additional challenge? We've got plenty of bonus levels to satisfy you!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "345 MiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000143691/e96f5369594b299cf3d0844c6ff7aac40f3a5da770e5dc84174c814bbef694e1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000143691/0d4e8d595dfb12467cd81368e29096e2aba7a1169a5b1499779ef90d2277b868",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e96f5369594b299cf3d0844c6ff7aac40f3a5da770e5dc84174c814bbef694e1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/779002e1eb79e1fc8fe39753755c1e9b90e6f3ab914b2175f79ff71130431c14.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d8a9ae48d7ed1ad1ac5a45d51c927a2196f8dac777d9ff84e84c0eaed9fa73c1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ac4eb3cde9caa03bb49bbb154cab0071324a027fcdc49c8cec4a6fe9cef21403.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e8a7fdd74cd339afc39ab35fa5f1fb378f69d0b833d52d271f8bea9789fcc05.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dc5eb0e04f2b8b6b8365776890b6cdece6d9cabfb8cd9ffa9bba78641911ce4b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/72c113dc75d5343ad8b45228016528da3b9d451b3e79ba3a077fe5b9f19d55b2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143691/d8a9ae48d7ed1ad1ac5a45d51c927a2196f8dac777d9ff84e84c0eaed9fa73c1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143691/ac4eb3cde9caa03bb49bbb154cab0071324a027fcdc49c8cec4a6fe9cef21403.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143691/1e8a7fdd74cd339afc39ab35fa5f1fb378f69d0b833d52d271f8bea9789fcc05.jpg",
@@ -10,13 +15,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143691/72c113dc75d5343ad8b45228016528da3b9d451b3e79ba3a077fe5b9f19d55b2.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Board Game"
+	],
+	"intro": "Embark on a journey to Myth, through space, time, and imagination in Let's Travel: Welcome to Land of Creatures from Legends!",
+	"description": "Visit the land of legendary beings and meet them all. Learn more about elves, fairies, dryads, and many others.\nDiscover enchanting hidden object scenes set in a magical atmosphere.\nBattle dark magic in Match 3 levels with exciting new features.\nThe mesmerizing world of Let's Travel: Welcome to Land of Creatures from Legends awaits you!\n\n- 100 challenging levels with evil Knights and Castles, Ghosts and Elementals!\n- Open the new Magic Hidden Objects Album!\n- New Endless Mode! Test your skills in the Endless Challenge!\n- Familiar gameplay with new features!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "331 MiB"
 }

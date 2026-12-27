@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130076/689f2fa831c529ccb52e00d4deec72de68863f8d69dd790ccef2e01191f6c265.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130076/77b269c7f8eb304bd7a5bfcee6747307557faa68b0ca264fd61a627ab6250fc5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/689f2fa831c529ccb52e00d4deec72de68863f8d69dd790ccef2e01191f6c265.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/43238a683748e29aa8438a6c182ec79dbdede41a8e34df4285ae0669109514ca.jpg",
 	"publisher": "Fellow Traveller",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/12e31f3e804b9b9c573b815e1fb48ab760e39b7bda2842b173ba596d2106824a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d26ffe96a00dceb47e0c9164239f0f6acf7b88e1806c6293bbbdbb9091689aab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fdceab31db1d944f5bb49f576dc7655dd0ab8d86eb69353c19ae64a0b188bc21.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d22a1fd53c21f5e2f528bcb0ec2a2bb10ecd252f50fb46c12c207be6ae2a5de1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/50567e7dae66a32fb445d4a093c13c450d0c773cf3afbfae1fd38bc2c6ccf28e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08470d96d931bea1c2e604b75f0d8b1329aa7229793b6c67076cc7d4368f11c9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130076/12e31f3e804b9b9c573b815e1fb48ab760e39b7bda2842b173ba596d2106824a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130076/d26ffe96a00dceb47e0c9164239f0f6acf7b88e1806c6293bbbdbb9091689aab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130076/fdceab31db1d944f5bb49f576dc7655dd0ab8d86eb69353c19ae64a0b188bc21.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130076/08470d96d931bea1c2e604b75f0d8b1329aa7229793b6c67076cc7d4368f11c9.jpg"
 	],
 	"releaseDate": 20261209,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Puzzle"
+	],
+	"intro": "Inspect and process parcels and packages in this parcel inspection simulator!",
+	"description": "Receive and sort deliveries, examine labels for mistakes, and automate to maximise warehouse efficiency. Upgrade and expand your warehouse to build your parcel empire!\n\nINSPECT\n\u2022 Examine parcel labels for weight, destination, cargo type and more.\n\u2022 Key-in or scan barcodes, and dissect parcels for contraband.\n\u2022 Approve or deny parcels against ever-changing criteria.\n\nAUTOMATE\n\u2022 Automate label inspections using advanced processing and detection machines.\n\u2022 Increase warehouse throughput using conveyor belts and storage systems.\n\u2022 Build complex systems to maximise warehouse efficiency.\n\nSORT\n\u2022 Categorise and store parcels by cargo type and approval status.\n\u2022 Route parcel exports via the correct cargo type and ensure they ship on a suitable day.\n\u2022 Design complex storage and extraction systems with loaders and unloaders.\n\nEXPAND\n\u2022 Expand your warehouse to unlock new delivery bays and receive even more parcels.\n\u2022  Acquire licenses and upgrade your equipment to earn more money per parcel.\n\u2022 Customise your warehouse, inspection table, conveyor belts, storage racks, and much more!",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "2.22 GiB"
 }

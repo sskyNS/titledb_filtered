@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000089714/a0878a2c41ea22d812493d3ffa4e75f9d231d8216dee822e134bfcd548deda85.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000089714/2d7d3058b01d0c4cc1e6e10aeb81add407e0fe5486b2e8ec04e8889cb1566f18",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a0878a2c41ea22d812493d3ffa4e75f9d231d8216dee822e134bfcd548deda85.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ebfd2cb23f703f35c49c73149b9dc35ef79b4b30ecd4623a8c0f83ac61c03286.jpg",
 	"publisher": "Cavylabs",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cbf60416e457d1dbb686fbbd92d50de5a167d7948d684a892b1ced5da5ce3e9c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f21808af816b8b8718ada256a1dea351936b29ac464e195ff62f450b30587670.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3af9a2867fcae372c67b47e704576d496f66579ab8ac47dbd11e68d3aa8d84b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed316e753bdbb781eea7500d7dd869e7ebd6244e10fa274415bbdd5457606ddc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08dcd968869d696509c60d8ad788657433c9324f1b7cdced6ea775d848802871.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/133806b458dcb96b56c4fc25a4c477f3c9a34cb6bfb0e3c2dec49bc00c963dc8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000089714/cbf60416e457d1dbb686fbbd92d50de5a167d7948d684a892b1ced5da5ce3e9c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000089714/f21808af816b8b8718ada256a1dea351936b29ac464e195ff62f450b30587670.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000089714/3af9a2867fcae372c67b47e704576d496f66579ab8ac47dbd11e68d3aa8d84b4.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000089714/133806b458dcb96b56c4fc25a4c477f3c9a34cb6bfb0e3c2dec49bc00c963dc8.jpg"
 	],
 	"releaseDate": 20261108,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Action",
+		"Fighting"
+	],
+	"intro": "Find the correct fighting sequence to slice all your enemies. Finish them with powerful combosand don't get stuck in a dead end in this action puzzle game themed in japan feudal era.",
+	"description": "Paths of Fight: Samurai is an original hack'n'slash puzzle game that challenges you to find the correct path and kill all enemies in the fight.\nThink wisely, plan your moves, slash enemies, and finish them with powerful combos.\nPlay as a Samurai in a series of combats that require strategic and logical thinking to succeed.\n\nFeaturing:\n- Original mechanics. Move through the lines and find the correct path to kill all enemies.\n- 40+ hand-crafted levels with increasing complexity.\n- Beautiful environments of Japan in the feudal era.\n- Easy controls",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "186 MiB"
 }

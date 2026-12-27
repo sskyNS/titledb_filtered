@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130375/ea45faaa8082147133a1aa4d8f92d5f089b116e7c66ce8728ea84a2cdb2bb047.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130375/598ef72444fc54edb6a825434581a420b5019f0bce0f23cf69f9e63798d5cf62",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ea45faaa8082147133a1aa4d8f92d5f089b116e7c66ce8728ea84a2cdb2bb047.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1f0f13423d5fbd000a2bb6909ed7ad834e79a1dbaab3b8722c35fba1d5830af8.jpg",
 	"publisher": "eastasiasoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d79fe59751f46e80f5f90f2aa4072ff55458c49a4ce36fd5ea68fe4fc64fa6b8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f2e28971a65544bdbd4b21701784144529af9202725d43683ad219d525bb8b9a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6dd20261bdea0a0a9cbef838369ece7da4f809f6c94f7556618a35b73c90a25f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4c7d7142a60882ce189a091d2783f1493fd6bbd97a2ccb5436de45820ac0b1be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/80cda361817b991eff8cb19c10575350f2683d5719526ed732e326be85ceffb2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b720c99dda0c470199d3138d49099af1e6d4c890fd749c80dce13e5cda60504a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130375/d79fe59751f46e80f5f90f2aa4072ff55458c49a4ce36fd5ea68fe4fc64fa6b8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130375/f2e28971a65544bdbd4b21701784144529af9202725d43683ad219d525bb8b9a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130375/6dd20261bdea0a0a9cbef838369ece7da4f809f6c94f7556618a35b73c90a25f.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130375/b720c99dda0c470199d3138d49099af1e6d4c890fd749c80dce13e5cda60504a.jpg"
 	],
 	"releaseDate": 20261209,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Explore, survive and escape a wilderness filled with waking nightmares!",
+	"description": "On the third night of a camping trip, a girl named Nora is haunted by a terrifyingly real dream that beckons her into the darkness. After that, the peaceful outing takes a nightmarish turn. Pursued by a woman\u2019s voice and an inhuman creature lurking near her camp, Nora must find a way to escape the forest before the darkness claims her!\n\nYAMIGATARI: FOR3ST is a horror-themed side-scrolling adventure presented in a mix of old-school pixel art and hand-drawn character portraits, a tale of survival and mystery where you must use your wits and nerves to find a path forward. Guide Nora through the forest, investigate graves, shrines, a locked tunnel, a well and more unnerving fixtures of the darkened woods to find clues. Solve puzzles, locate the combinations to locks, read notes and pick up key items needed to progress.\n\nCan you help Nora escape, or will you lead her straight to a wicked demise in this lonely wilderness?\n\n\u2022 Survive a camping trip that turns into a horrifying nightmare!\n\u2022 Guide a girl named Nora through haunting environments in side-scrolling style.\n\u2022 Find notes and pick up key items to solve environmental puzzles!\n\u2022 Investigate the forest\u2019s many mysteries, from shrines and graveyards to dark tunnels and more.\n\u2022 Enjoy retro pixel art aesthetics and an atmospheric soundtrack!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "842 MiB"
 }

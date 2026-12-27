@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099920/dd500596c6abf2f3cd5a7b72fa6a13f15c0b8804d58bed642553038606ad1c10.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/33f5b0a623ea4a5e89ff824923f1be24_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dd500596c6abf2f3cd5a7b72fa6a13f15c0b8804d58bed642553038606ad1c10.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/35451e935340ea5054a23fc8e0b6a577b6395d590f6773e9730dead138574930.jpg",
 	"publisher": "GIANTS Software",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2cea8319c446b3a1c6dc732cc3e027e114487dfb6f2efaf1a6a81b0733da6595.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0fff7cae964d6493fb696cf6c63804eb11e20a5bb2c1901fbadbdbb14d689df9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5e0d99b3208a4f09e02dd4494fb06d9637b2ef29a5e71093558eaa7747358226.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c9d5d1e91871d1631a7f0b4128daa339eb346d026edd47e54b519d5291d16ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5f0dd7f1610efd4d3ef3be2df93b4a18039453859045f011cb2833992b471f78.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/89867f56c4e5f5b744a2b45f59b93912d1b84ccf6fe0873f77bc93579fd1d435.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099920/2cea8319c446b3a1c6dc732cc3e027e114487dfb6f2efaf1a6a81b0733da6595.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099920/0fff7cae964d6493fb696cf6c63804eb11e20a5bb2c1901fbadbdbb14d689df9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099920/5e0d99b3208a4f09e02dd4494fb06d9637b2ef29a5e71093558eaa7747358226.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099920/89867f56c4e5f5b744a2b45f59b93912d1b84ccf6fe0873f77bc93579fd1d435.jpg"
 	],
 	"releaseDate": 20251209,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Switch your daily routine for a relaxing farming adventure!",
+	"description": "In a picturesque North American setting with wide open land and clear rivers, a Central European location with green fields between ponds, or a lush East Asian landscape filled with water-flooded rice paddies. Grow your farm, produce goods, and cultivate the agricultural empire of your dreams!\n\n- Grow with Agriculture! 25 Crops to cultivate on your fields\n\n- Branch out into Forestry! Or constructions & farm shops!\n\n- Tend to Livestock! Adorable animals need your care\n\n- Operate 400+ Machines! From 150 real brands\n\n- Mods: Download user-generated & developer-tested content",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "22.70 GiB"
 }

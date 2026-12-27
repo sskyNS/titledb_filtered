@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104256/1ed2a4c0069d2e9ce86595791836194814b3d2eba46b3edb9142576ba1b709e9.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/53943be484524e21a7b9b0eb398a0815_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1ed2a4c0069d2e9ce86595791836194814b3d2eba46b3edb9142576ba1b709e9.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d800aed82d4baa7a495a9bae09c3f207e0edc1a01d2667dda840d8c73752873a.jpg",
 	"publisher": "KONAMI",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/823d8f9082afd23cb77b0a3bf4e555bfb2defde2d29f8608e5a6eaca244af1fe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5b4652111850ef504d76289d65e5220d914a384cb9f11cbb54244e048607b7e5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6da042fea6da906c5150fd71bafb9fe2599e09435df27d5fd1027630ea5f980f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/95752570decdf7baa1e6ef797b4cfb7fa38ad5e74060bfd7686b4e9b211b5439.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/91b6807c7d3b0c825ef60295ad3aac19f273c6b80fd738d9a1dd4549c996a4a9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/34c16b6e7f2ec0987876d5675e61ca35c7cbc0d1fa47b851ea92549ea6f3b3c1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104256/823d8f9082afd23cb77b0a3bf4e555bfb2defde2d29f8608e5a6eaca244af1fe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104256/5b4652111850ef504d76289d65e5220d914a384cb9f11cbb54244e048607b7e5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104256/6da042fea6da906c5150fd71bafb9fe2599e09435df27d5fd1027630ea5f980f.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104256/34c16b6e7f2ec0987876d5675e61ca35c7cbc0d1fa47b851ea92549ea6f3b3c1.jpg"
 	],
 	"releaseDate": 20260402,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Action",
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": null,
+	"description": "Embark on a grand adventure worthy of a true animated movie with Darwin, an octopus as charming as he is clever, ripped from the ocean and trapped in a massive and mysterious industrial complex. With his extraordinary intelligence and incredible abilities \u2013 swimming, camouflage, and many other fascinating skills \u2013 help him overcome the most formidable traps and dangers in this captivating platformer, adventure, and puzzle game.\n\nIn the peaceful vastness of the ocean, Darwin, a young octopus, explores the deep sea\u2026 until a strange beam of light pierces the abyss and pulls him toward the surface. Thrust out of his aquatic world, he wakes up disoriented in the middle of a gigantic junkyard, backed by a foreboding factory.\n\nBut something is wrong. Between the threatening machines, strange holding tanks, and the mysterious and dangerous creatures and characters that inhabit the place, Darwin realizes he is in danger. To return to the ocean, Darwin will have to outsmart, evolve, and reveal to the players through his journey the mysteries of a conspiracy that goes beyond anything one could have imagined\u2026 and which could very well seal the fate of humanity!\n\nMain Gameplay Features:\n\nA grand adventure worthy of an animated movie:\nWith rich artistic direction and a vibrant world, Darwin\u2019s Paradox immerses you in a visual and emotional epic where every detail reveals more of its incredible story.\n\nOriginal gameplay:\nThe game offers a perfect balance between platforming sequences and moments of puzzle-solving: Swim, hide, infiltrate, jump, and use the extraordinary abilities of an octopus to advance in your adventure, escape perilous situations, or solve the many puzzles in the game.\n\nA living and interactive world:\nDiscover sprawling levels with a unique and polished artistic direction, filled with puzzles, dangers, and surprising creatures and characters.\n\nAn immersive and poignant narrative:\nBetween humor, emotion, and suspense, Darwin takes you on a memorable odyssey.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Animated Blood",
+		"Crude Humor",
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "6.18 GiB"
 }

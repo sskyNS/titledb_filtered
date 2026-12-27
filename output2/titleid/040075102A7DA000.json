@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000139036/04a4d22a8c299d84957fa401e46b919fe1c6295fa40332c64d81ba6f8ca113f7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/acd691aa13e244f8a95fcdc9dec32191_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/04a4d22a8c299d84957fa401e46b919fe1c6295fa40332c64d81ba6f8ca113f7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fed2cd601b4bf2317a0007ffa635653c015b909db93b47bf0ca06e02a3a31a86.jpg",
 	"publisher": "Regista",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/404ffbcc1effc0b03213e5ddb06efca6f423de5e3ba05fe592d637b90706f36d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a9d608e731eaca0bc62eafd515829dbfa7bce127752669f8568d7f4cecc3e4f3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce7a6eefd1d0cc9d93d499483eb369f30e89fc4601ee3985604c57d64221c6dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6ea2b4ed17724c8cfb2d63859012f9482bfed4d73c3fb0060484d95609ce2461.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c4384d172649998feff5a6c799cbf510e9433115949c90f2c58347442785480c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01c99b2839fa4dc33e532e2737d5d456e15a7a712a15b8593184d4ed1c3b502b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000139036/404ffbcc1effc0b03213e5ddb06efca6f423de5e3ba05fe592d637b90706f36d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000139036/a9d608e731eaca0bc62eafd515829dbfa7bce127752669f8568d7f4cecc3e4f3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000139036/ce7a6eefd1d0cc9d93d499483eb369f30e89fc4601ee3985604c57d64221c6dc.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000139036/01c99b2839fa4dc33e532e2737d5d456e15a7a712a15b8593184d4ed1c3b502b.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Not Everyone Watching Your Stream Is a Fan?!",
+	"description": "A Japanese horror game about a live streamer!!\n\nFrom Chilla\u2019s Art, the acclaimed horror game development team behind numerous hit horror games!\n\n\u25cfAdditional Features\n\u30fbCollect \u201cChillamaru\u201d mascots scattered throughout the map.\n\u30fbA brand-new ending has been added that was not present in the original game.\n\n\u25cfStory\nThe protagonist continues her usual livestreams as the VTuber \u201cSenra Nina.\u201d\n\nOne day, a game sent by a viewer leads to her identity being exposed.\n\nFrom that moment on, she begins to notice unsettling changes in her everyday life?and receives terrifying messages from \u201csomeone.\u201d\n\nWas it all just a coincidence, or is someone deliberately pulling the strings\u2026?\n\nThe \u201csomeone\u201d on the other side of the screen is much closer than you think.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "4.88 GiB"
 }

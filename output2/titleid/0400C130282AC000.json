@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125081/c83c63dba7bf11dae8237c3f5a44fea7935d54e4b1c6ec70ce7d303916b3c936.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9773716f6023490fb813f3251833882f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c83c63dba7bf11dae8237c3f5a44fea7935d54e4b1c6ec70ce7d303916b3c936.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/450d437bd1a681a21aff8baec816f78c667b1abbcd42b331d1e8d4afb4bdf11d.jpg",
 	"publisher": "FURYU Corporation",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/55ea4ea9e0391f2a482958c7a2a8b303445a6af4791484af81a95af1e7c60268.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/279815fcaeba6623a13ebd16ed9d87ff21c2862a1bb7aed813553bfe611b7ff1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7088597feb3e05b1ef7d8c89229ac35340bab52328a862ae05ed05cf5f43bba0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8b1981632024fcfb84878e1e0596948046925093cb9e91e315965d1a3265640f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9961bb3487f0fcfef1e59c96ae937c1eebf4a98408ea99a0e8022cb548d8a43.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/24e0ebc799d796d48305be9fafc4301861b52bafc0204d7e7d9498a7b618af9e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125081/55ea4ea9e0391f2a482958c7a2a8b303445a6af4791484af81a95af1e7c60268.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125081/279815fcaeba6623a13ebd16ed9d87ff21c2862a1bb7aed813553bfe611b7ff1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125081/7088597feb3e05b1ef7d8c89229ac35340bab52328a862ae05ed05cf5f43bba0.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125081/24e0ebc799d796d48305be9fafc4301861b52bafc0204d7e7d9498a7b618af9e.jpg"
 	],
 	"releaseDate": 20261104,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG",
+		"Other"
+	],
+	"intro": "A roguelike action game where you face your sins. The greater your penance, the stronger you become.",
+	"description": "\"I'll make these sins mean something.\"\nPure maidens shoulder sin for the sake of love; the more they repent, the stronger they grow.\nAt the brink of resolve and madness lies a tale that will grip your heart.\n\n[Story]\n\"You are all sinners.\"\nThis is Wonderland, a prison for the souls of the dead.\nA girl bereft of her memories is granted the name \"Alice\" by her guide, the White Rabbit.\nShe is led to the site of a tea party.\n\nThere, Alice learns of a rule:\nIn this game, only those who can defeat the Queen are granted freedom.\nAnd so, Alice joins forces with a mysterious girl called Mary and resolves to participate in the game to return to her world.\n\nWhenever she comes into contact with the sins of her companions, she is able to see the painful pasts they experienced.\n...Why did the Queen create this world?\nAnd what awaits the victor? Salvation... or retribution?\n\n[Game System]\nA roguelike action game in which you venture out into Wonderland, ruled by the Queen, while battling to the death against her forces.\nAn innocent girl who wields sin to fight in the land of the dead.\n\nWonder Dimension\nThe moment an enemy is slain, an indigo \"Wonder Dimension\" will spread across the field.\nAs the dimension expands, your abilities will grow stronger and the action will speed up.\nYour acquired skills determine how quickly the dimension expands and the way in which your abilities are enhanced, changing the way you approach battles.\n\nPoker System\nCollect 5 skill cards to form poker-style hands.\nStronger combinations result in stronger effects, changing the course of the battle with different attacks and tactics.\nWhat cards do you hold onto? What hands will you aim for? Your choices will determine victory or defeat.\n\nRepentance System\nConfess the sins you have shouldered in your death battles and transform them into power.\nAlice will take on the sins of the wayward souls she defeats along the way.\nThe tears of penitence will become power-up items for you to use.\n\nPowering Up\nUse the materials you obtain through repentance to make your weapons and accessories more powerful.\nEven if you are thrown back in time and lose your cards, you can keep some progress through this.\nNext time, aim to go deeper; go farther.\n\nTea Parties\nA place where all participants gather, mingle, and prepare themselves for the next battle.\nThe girls may touch on various things such as their pasts and may even divulge surprising details about slain foes.\n\n[Creators]\nStory written by Naoki Hisaya. Music by Sakuzyo. Character design by YOGISYA.\n\n[Cast]\nAlice: Sayaka Senbongi\nMary: Hitomi Sekine\nCheshire: Yukina Shuto\nMad: Nao Ojika\nMarch: Yurina Amami\nWhite Rabbit: Yu Sasahara",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "6.37 GiB"
 }

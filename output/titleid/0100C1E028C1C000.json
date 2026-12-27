@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128889/82ac2b6a53c6a0b423c7ca899883bce50dadc2c3c47c3665e94473a65c6e7b67.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128889/6dcc1d9e034f081f6905081a016c6968ebb7cd4d48033190ca3417c7d0cefcdc",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/82ac2b6a53c6a0b423c7ca899883bce50dadc2c3c47c3665e94473a65c6e7b67.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e6ad1e66841332b41e3b70d7047fbc467b6c4a6a733c7aa27605cd4b5a76605a.jpg",
 	"publisher": "No More Robots",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8203e5309cb7e784a3a1361894a6bced7bfef77c8abbca1a96a22f7fbdd3ac85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b19bc425dacb082c06da7f59b8c421fcdbf4c69789a350e58b04bbecb78981da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ec6a68241071073b0db5b71db2183da656d33aea5cdc18683eea8fc749791fb2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0e6b945238428a06b32f3272fe0c694fd8046a21d55845dd563e3733c0e95436.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fb6d96ddc903626241812f79b93ee99e170a1aaf196432c57fd2a9d6c8e54662.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/98f91b5482a1b2e3f54570dec6fe147a3b82eeeefbad03480cbd9126e25f6c5e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128889/8203e5309cb7e784a3a1361894a6bced7bfef77c8abbca1a96a22f7fbdd3ac85.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128889/b19bc425dacb082c06da7f59b8c421fcdbf4c69789a350e58b04bbecb78981da.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128889/ec6a68241071073b0db5b71db2183da656d33aea5cdc18683eea8fc749791fb2.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128889/98f91b5482a1b2e3f54570dec6fe147a3b82eeeefbad03480cbd9126e25f6c5e.jpg"
 	],
 	"releaseDate": 20261125,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Platformer",
+		"Strategy"
+	],
+	"intro": null,
+	"description": "Piece by Piece is a literal puzzle platformer where each level is fragmented into puzzle pieces. Clear each puzzle by connecting and unconnecting each piece to make your way through each of our 100 handcrafted levels. Discover new themes and mechanics along the way!\n\nWith 100 handcrafted levels across 12 puzzle box, Piece by Piece will test even the most hardcore of puzzle solvers with new types of puzzle pieces that combine in puzzles the deeper you get. A cozy art style and an ethereal soundtrack keep you in flow as you solve your way through each puzzle box.\n\n12 Puzzle Boxes. 100 Puzzles:\nExplore 12 puzzle boxes that introduce a new theme and mechanic that changes the way you solve each puzzle.\n\nAdvanced Puzzle Boxes:\nHybrid puzzle boxes combine themes and mechanics into a single level, testing your mastery of each new mechanic. Can you make your way through all 100 levels? Make sure to collect the gold puzzle piece in each level!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "237 MiB"
 }

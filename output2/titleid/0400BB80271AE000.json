@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118031/f23e83bd47a84d0d02afeb2b1a578dc45254de18b2f5b631478d9dbf82aab814.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118031/6800d14992005a8a4e1861877cc514a6ff0932d41e150c35e3ec6c423ec85aef",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f23e83bd47a84d0d02afeb2b1a578dc45254de18b2f5b631478d9dbf82aab814.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/973e13a0ae2f886e8ee8ff3d61652994bd7fb10e745492580c3c265caaa116d9.jpg",
 	"publisher": "CAPCOM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e755db74c780858a67bdf46aafbb53856d47b9ca867aa68f1360189f36f9fb6a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9bb2548fbcaf96bc136a7c4b1ec930e60dc0a397bdc94474faee8541fed73f46.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a7cc956f253c449239a1f52c168be93807dd7fb4b82b3aaf6fdf10a466f6a532.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/22ec21a4e0dc41f038d0710fbda0d6f231bd9c6ceb2c72f47c8299665c15933e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/25360ce715b953ce1562155d1479158d1e2519a98c2ea99213bd7f08927a9b2f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fa9232955f8346cd69a884a1fc1f813fe78d84e5ddfc124435539f9270f7e471.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118031/e755db74c780858a67bdf46aafbb53856d47b9ca867aa68f1360189f36f9fb6a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118031/9bb2548fbcaf96bc136a7c4b1ec930e60dc0a397bdc94474faee8541fed73f46.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118031/a7cc956f253c449239a1f52c168be93807dd7fb4b82b3aaf6fdf10a466f6a532.jpg",
@@ -11,13 +17,37 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118031/fa9232955f8346cd69a884a1fc1f813fe78d84e5ddfc124435539f9270f7e471.jpg"
 	],
 	"releaseDate": 20261009,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action",
+		"Adventure"
+	],
+	"intro": "Your unwritten epic begins.",
+	"description": "Dragon's Dogma 2 presented players with a deep, explorable fantasy world, challenging them to choose their own experience \u2013 from the appearance of their Arisen, their vocation, their party, how to approach different situations and more.\n\nWith Dragon's Dogma 2: Dark Arisen, that experience has been further enhanced through the addition of unforgettable new tales and thrilling encounters.\n\nExperience enhanced gameplay.\nEmbark on uncharted adventures.\nEnticing value for myriad additions.\n\nTogether with your loyal Pawns, set off on an unparalleled adventure!\n\nDragon's Dogma 2: Dark Arisen - New Content\n1. New Stories Await in a Brand-New Area\nForsaken Dominion: Another Tale of Ruin Unfolds in the Snowy North\n\nAdventure forth to the long-abandoned region of Norgan and join forces with the enigmatic\u00a0Eir, who seeks to unravel the secrets of the undying\u00a0Fallen Dragon. Unearth and appraise forgotten relics to unlock powerful new weapons and skills that will aid you on your journey.\n\n2. New Challenges in the Main Area\nLost Rites: Prove Yourself with 12 Dungeon Challenges\n\nRare equipment once held by past Arisens lays dormant in the depths of freshly uncovered unique dungeons. Whether you want to sharpen your skills or lay claim to legendary treasures\u2014test your mettle against the Pathfinder's trials.\n\n3. More Variation in the Character Creator\nNew Hairstyles and Tattoos: Bring Your Characters to Life\n\nCraft your Arisen and Pawns with precision using the new options added to the robust Character Creator. Find the style right for you and embark on a fresh new adventure.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Language",
+		"Sexual Themes",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "49.58 GiB"
 }

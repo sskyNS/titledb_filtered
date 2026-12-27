@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138274/0f826101818faed51dbcc3de94ffd4f73afcd76c878886d10224f5a900d28b08.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138274/9a68bfaeee1f7828afdb47606e76a84cc27f5835448132f8a9d3ae312b42e5e5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0f826101818faed51dbcc3de94ffd4f73afcd76c878886d10224f5a900d28b08.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bfd3e088c32f654e9e5bbe02a8d1a99ca4905e0de842fd6f75b0ebf8420cf584.jpg",
 	"publisher": "Great Escape Games Publishing",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6b2c2f5c92c6e831cc809642c83b118c0bfd03fc97f0a9af7da3cd99fb257c75.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d78fcbcd26326cea2689c94a3f045d3072f4c26dd42521007a9f7a83f1df990e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3f11076ba6fa6b12633e393fcd0049e77c60985f77f8b3f684fce7ea25699c02.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9bbcfb9d799911daaec584cac736a5188fe34b79405ddc536fe4a29be343f545.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aab39a7456f67b83d5afd4231fd24f4066d4fa92c64cedc39b926a3a73faec5b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a30d33eceb4f58090cc26dfa806c77010c33313e93ee878df4e45ae7c87e2393.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138274/6b2c2f5c92c6e831cc809642c83b118c0bfd03fc97f0a9af7da3cd99fb257c75.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138274/d78fcbcd26326cea2689c94a3f045d3072f4c26dd42521007a9f7a83f1df990e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138274/3f11076ba6fa6b12633e393fcd0049e77c60985f77f8b3f684fce7ea25699c02.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138274/a30d33eceb4f58090cc26dfa806c77010c33313e93ee878df4e45ae7c87e2393.jpg"
 	],
 	"releaseDate": 20261016,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Strategy",
+		"Puzzle"
+	],
+	"intro": "Can you build the perfect mutant and survive every dangerous stage?",
+	"description": "Enter a dangerous pixel-art world where survival depends on how far you are willing to transform. Take control of a strange creature and fight through relentless waves of enemies in a fast-paced 2D roguelite where every run brings new dangers, new choices, and new opportunities to evolve.\n\nCollect experience, discover powerful mutations, and reshape your creature with every decision you make. Combine passive effects, active abilities, and physical mutations to create unique builds that can completely change the way you fight and survive. Experiment with different combinations, adapt to unexpected challenges, and find the mutations that turn your creature into an unstoppable force.\n\nKey Features:\n\t\u2022\tPowerful Mutations: Combine 60+ passive, 30+ active, and 30+ physical mutations to create unique builds.\n\t\u2022\tTransform Your Creature: Physical mutations change your character's appearance and shape the way you play.\n\t\u2022\tFast-Paced Roguelite Action: Fight through intense enemy waves in challenging 2D survival runs.\n\t\u2022\t4 Unique Maps: Explore dangerous pixel-art environments filled with different enemies and challenging encounters.\n\t\u2022\tEvery Run Is Different: Adapt to random mutation choices and experiment with new builds every run.\n\n\nEvolve with every battle, discover powerful combinations, and push your mutant beyond its limits. Adapt to the chaos, embrace the mutations, and survive long enough to become the ultimate creature.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "593 MiB"
 }

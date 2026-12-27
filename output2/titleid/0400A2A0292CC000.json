@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131643/601c0dc55b62a86954da64d70ce2467d2be55aa5ab2defbf539bec0ff24232e6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/32cc0e298c294e8dafda35813521eb30_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2e2786871e39d0aaeec27288ef774359e4eceffffce3d9bbd9425fd037b0fc7b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1881892529fca4fa5d2e86129ae12b5860726dcf8f9efd3d14952e438d24fa40.jpg",
 	"publisher": "D3PUBLISHER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/601c0dc55b62a86954da64d70ce2467d2be55aa5ab2defbf539bec0ff24232e6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1be20e0aa531576dc9e526916acfbb3bb0d387f3b63dc8bf63079bd53792c671.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2086524f9795d3ba52310bf400975066f798113b6409b14ab391f041cb071b8b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/85793b342ca94bcedbc01e477c2096f3468a25a66e8c312f0b2231a64ccefd75.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9fde2135e6c5466fe047e79f4f9abaf71c9b355f23db4139e18f6b807705ea7e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2e2786871e39d0aaeec27288ef774359e4eceffffce3d9bbd9425fd037b0fc7b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131643/1be20e0aa531576dc9e526916acfbb3bb0d387f3b63dc8bf63079bd53792c671.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131643/2086524f9795d3ba52310bf400975066f798113b6409b14ab391f041cb071b8b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131643/85793b342ca94bcedbc01e477c2096f3468a25a66e8c312f0b2231a64ccefd75.jpg",
@@ -10,13 +16,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131643/2e2786871e39d0aaeec27288ef774359e4eceffffce3d9bbd9425fd037b0fc7b.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Action",
+		"Other"
+	],
+	"intro": "Play upgraded, more difficult versions of familiar minigames to your heart's content! Are you up to the challenge? Are you ready...for THOSE GAMES EXTREME?!",
+	"description": "THOSE GAMES are now more challenging and more fun than ever!\nPlay upgraded, harder versions of minigames from THOSE GAMES 1 and 2!\nTake on the minigames you know and love, now with a whole new layer of hardcore challenge and replayability!\n\nTHOSE GAMES EXTREME is a new, more challenging THOSE GAMES experience. Enjoy flashier attacks, animations, and stage gimmicks for more excitement and drama than ever!\n\nFeaturing new versions of THOSE GAMES staples, all with updated visuals, including Pin Pull, Number Tower, Color Lab, Knock-Back Shooter, Draw & Guard, and Spellbinding Scroll (now upgraded to Survival Scroll!).\n\nAre you ready for the hardest instalment in the THOSE GAMES series yet? Are you ready...for THOSE GAMES EXTREME?!\n\nKey Features\n\u30fbA new instalment in the THOSE GAMES series, with a focus on higher difficulty.\n\u30fbFeatures familiar minigames with updated visuals for a fresh new look.\n\u30fbEnjoy bite-sized gaming challenges to your hearts' content, with 155 stages across six different minigames!\n\u30fbCompete against other players from around the world in Rank-Up Challenges.\n\u30fbUse the coins you earn in-game to get plates and titles from the Gotcha! machine.\n\u30fbCombine plates and titles to create and customize your own Title Plate.\n\u30fbView global leaderboards updated every month in Latest Rankings.\n\u30fbComplete a variety of different missions to earn rewards.\n\nThis product is the Nintendo Switch\u2122 2 version of \"LISTEN UP! WE TRIED TO MAKE \u201cTHOSE GAMES\u201d EVEN MORE EXTREME! SOME THINGS HAVE TO BE LEARNED THE HARD WAY!\", currently available for Nintendo Switch\u2122.\n\n*Please note that there are no content changes or additional features compared to the existing Nintendo Switch\u2122 version.\n*If you already own the Nintendo Switch\u2122 version, please be careful to avoid duplicate purchases.\n\nSave data can be transferred from the Nintendo Switch\u2122 version to the Nintendo Switch\u2122 2 version, but save data cannot be transferred from the Nintendo Switch\u2122 2 version back to the Nintendo Switch\u2122 version.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "74 MiB"
 }

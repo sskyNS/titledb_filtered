@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140596/78d64b3b9d3f6d06e51ce6fe6a553f56cceec6902a3b8a116b18cf25c229c664.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140596/4eab6901d6de029e3e8a2be7abc617cfaa26eee7513e1a06103c79422f99fd61",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/78d64b3b9d3f6d06e51ce6fe6a553f56cceec6902a3b8a116b18cf25c229c664.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/86ef37f91297cb97bed50440aa697e17b65fa4fa4b5f4a3ee607f107b92018b1.jpg",
 	"publisher": "Super Villain Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/84a9bcd56763e3eda9ad206e256467b3f741858da10fad3d13f8d94dd0db069f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/95dbd26e3d576a5c9510ebb784b2b85d278e5dbd2373b3b4be78e0b927055088.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97cfb320f01dc9eca9c1bf0e3857e53d300df32d1f2d036093212e3ab025687f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/341176b2248d8f5d60a948ac0a630f16be6b010dab68e60961a97fcd7327505b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/445a199c7a2a7914737dee70619ee9c4cd32b00f1f364089aac7a46c5ec8056e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ef5a2cbaf05d20f41d926e31cfc7f0359d8f2f339b2049402bb91a628eaf07f6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140596/84a9bcd56763e3eda9ad206e256467b3f741858da10fad3d13f8d94dd0db069f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140596/95dbd26e3d576a5c9510ebb784b2b85d278e5dbd2373b3b4be78e0b927055088.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140596/97cfb320f01dc9eca9c1bf0e3857e53d300df32d1f2d036093212e3ab025687f.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140596/ef5a2cbaf05d20f41d926e31cfc7f0359d8f2f339b2049402bb91a628eaf07f6.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Arcade",
+		"Action"
+	],
+	"intro": "Capture enemy fire. Send the storm back.",
+	"description": "The storm is coming. Send it back!\n\nTake the controls as Rei in Tidebreak, a single-player arcade shoot 'em up where daring dashes turn enemy fire into a powerful counterattack. Fly seven stages, from Glasswater Reef to the Heart of the Undertow. Capture pink shots with your dash to charge Return Volley, then send that energy back at the enemy. Read the patterns and dodge gold heavy shots.\n\nBuild your attack around five distinct weapons: Twin Shot, Prism Spread, Coral Lance, Reef Seeker, and Tide Breaker. Collect repair pickups, overcome varied formations, and challenge multi-phase bosses, including a four-phase finale.\n\nVoiced radio conversations draw Rei into a buried evacuation order and a mysterious rescue-band signal. Choose Rookie, Arcade, or Ace difficulty, take on Boss Rush, and chase local scores, ranks, and campaign-clear unlocks. Local campaign checkpoints make it easy to return for the next flight.\n\nFEATURES\n- Seven-stage single-player campaign.\n- Dash-capture combat and the charged Return Volley counterattack.\n- Five weapons and multi-phase boss encounters.\n- Three difficulty settings and Boss Rush.\n- Voiced radio story, localized subtitles, and replayable story scenes.\n- Local campaign checkpoints, scores, ranks, and unlocks.\n\nText and subtitles: English, Spanish, French, German, Italian, Brazilian Portuguese, and Japanese. Voice recordings: English.\n\nPublished by Super Villain Games.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "239 MiB"
 }

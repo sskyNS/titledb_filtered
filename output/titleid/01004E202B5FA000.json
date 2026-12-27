@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000144614/6bebf7db9e54ade3007fd6e736c20364f42f9e20b938015465e86a0fa4333102.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000144614/497e22cdf60f58d0500063d2d94ffb124efb2170c68fb662a83986ec8e470840",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6bebf7db9e54ade3007fd6e736c20364f42f9e20b938015465e86a0fa4333102.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/af46ad791fd6097344043630495343bb6cb529a29caaa7b4dc777376d3e63830.jpg",
 	"publisher": "Pigeon-G",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3a61b7fc818eafbc67de5d101e259c438f3833c795bde3920ef0253bbaf6c333.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a1f05c33af78f4e5ca01f412ae59dbea47c4d95a1272916d6980fccc035ee026.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e9ed7448c989212cd559410d23c62966aa4822dd51d82276fcee8026e127be9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/56fe1204a5ac2986192389040f926f660b94285ce925ecb57de05b1111fc8a93.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/401eb8d36287afdbb461e9d43a74c725d222423ae9e20d01b0c911d196fac05e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/51c0add77f37fe14c0d79e240a2f8faa3e3067a18ead1c1baf119c7f398d002c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144614/3a61b7fc818eafbc67de5d101e259c438f3833c795bde3920ef0253bbaf6c333.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144614/a1f05c33af78f4e5ca01f412ae59dbea47c4d95a1272916d6980fccc035ee026.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144614/7e9ed7448c989212cd559410d23c62966aa4822dd51d82276fcee8026e127be9.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144614/51c0add77f37fe14c0d79e240a2f8faa3e3067a18ead1c1baf119c7f398d002c.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Puzzle"
+	],
+	"intro": "Reject the faulty duck. Approve the perfect grenade.",
+	"description": "The Republic of Grisalia is a small, grey, very tidy country. At State Toy Factory No. 4, \"Bright Tomorrow\", they make rubber ducks, spinning tops and toy soldiers, and you decide which ones ship.\n\nEvery morning a sheet arrives with the day's rules. You lift the piece off the belt, check it under the magnifier, compare it to the spec sheet and bring the stamp down. Get it wrong and it comes out of your pay. Get it right often enough and you're promoted.\n\nMeanwhile the country is changing. A Ministry of Childhood and Defense is formed \"for efficiency\". The duck mold turns out to be good for something else, because the Plan does not approve new molds. Nobody at the factory says the word weapon. They say unit, filling, order.\n\nAt home Ofelia and little Trini leave notes on the fridge, and Lino writes from the front. The paycheck doesn't always stretch.\n\n- Inspect products that change with your promotions and with the news.\n- Find the flaw: seams, colors, serial numbers, parts that shouldn't be there.\n- Choose a section each time you're promoted. In the end, the Biological Department or the Scientific one.\n- Seven endings. None of them tells you whether you did well.\n- Everything happens on your desk: the newspaper, the radio, the filing cabinet, the payslip.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "172 MiB"
 }

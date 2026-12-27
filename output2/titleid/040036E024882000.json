@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102005/0ffd828bc2e8909d2e87d0c2aeb6af766ef840b3ad74dabd6485dd6c12d95c31.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e14627f286f9409aa37b4a0374ef4b5a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0ffd828bc2e8909d2e87d0c2aeb6af766ef840b3ad74dabd6485dd6c12d95c31.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/982ffb9711b3b94cc8bd55b70ec44361c2378271bc780ced91eb973f5d619911.jpg",
 	"publisher": "SEGA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e320ca5a3306258fa68e8276f9a250a9060c94e95c63d37ea57ac585d1374dc2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18de48013710b501185642573c4e6e1aff436254c79cc5a759941c857485f6f9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/10193a63f34b2bafc1c200817eb317b44581cc8935e445cf56488da262311462.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9e164bc63beec3a44abad076be49110db76b3567abb70989ec67f36208892e99.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/48045a3e06d392d7b0d5cdfda6e0a60a3a46436c81d0b611ceba3a5722e8fee9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/707372f726de5da0f7b095d0f5f45312b0cb9d463ded83a0711ce91e470c92f7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102005/e320ca5a3306258fa68e8276f9a250a9060c94e95c63d37ea57ac585d1374dc2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102005/18de48013710b501185642573c4e6e1aff436254c79cc5a759941c857485f6f9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102005/10193a63f34b2bafc1c200817eb317b44581cc8935e445cf56488da262311462.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102005/707372f726de5da0f7b095d0f5f45312b0cb9d463ded83a0711ce91e470c92f7.jpg"
 	],
 	"releaseDate": 20260212,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "A legend is reborn and a new legacy begins.",
+	"description": "A legend is reborn and a new legacy begins.\n\nYAKUZA KIWAMI 3\nContinue the story of Kazuma Kiryu as he fights to protect those he cares about most in an extreme remake of Yakuza 3 that evolves every aspect of the beloved game.\n\nThe bustling streets of Okinawa and Tokyo come to life in stunning detail with reimagined combat taking brutal brawling action to the next level. Added scenes deliver more depth and emotion to the beloved story with new and enhanced side experiences that immerse you in the world like never before, and more.\n\nDARK TIES\nExperience the brand-new tale of Yoshitaka Mine from Yakuza 3 in an included separate game. Having once led a successful startup company, he plunged himself into the dark world of the yakuza by choice after losing everything. Left with an empty heart, the pursuit to find true bonds drives him forward once again in a dramatic journey colored by exhilarating boxing-based combat, and a variety of engaging side experiences.\n\nTwo men will walk different paths that converge to shake the very foundations of fate.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Intense Violence",
+		"Sexual Themes",
+		"Strong Language",
+		"Use of Alcohol",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "38.62 GiB"
 }

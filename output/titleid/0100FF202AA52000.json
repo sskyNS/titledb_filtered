@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140068/e8ed00c45ab4f9551d001c787a3c51a913987b9706f491fa406bbbc906884d4a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5fcd2bc5241d49c993637045e9fe6538_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e8ed00c45ab4f9551d001c787a3c51a913987b9706f491fa406bbbc906884d4a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3ecb6844ce22ae686b4dc5ae533d3b751588405e1477dcd345632e0658334ac9.jpg",
 	"publisher": "Downmeadowstreet",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/87508cc65bf9de313df2644a44d00f2c620b52de0f7fd2c21940c66c08294b3c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/35b793df3da854dd0a12a3efa30b589069ac7f5758bb1f7c02173ecd5796c349.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a7b5a5ea38ecb79e627f25d6a8a4d38b459f3c88e048769d4216595b7ad7b901.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15b3ca8747c250f7332b395f46fe51200327e1893d65008e8517a388f90d5656.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/def747b455e5ab0085356e1e547d31d466001dc6c8c6581baed8f8862982e61f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/49c88588e466abbf6b7fac9c8e186ecd6dcff48df4c093fbc96bd773ed1dd3ce.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140068/87508cc65bf9de313df2644a44d00f2c620b52de0f7fd2c21940c66c08294b3c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140068/35b793df3da854dd0a12a3efa30b589069ac7f5758bb1f7c02173ecd5796c349.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140068/a7b5a5ea38ecb79e627f25d6a8a4d38b459f3c88e048769d4216595b7ad7b901.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140068/49c88588e466abbf6b7fac9c8e186ecd6dcff48df4c093fbc96bd773ed1dd3ce.jpg"
 	],
 	"releaseDate": 20261205,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Adventure",
+		"Platformer",
+		"Other"
+	],
+	"intro": "A cheerful island adventure filled with sunshine!",
+	"description": "Set off on a sunny adventure across the colorful world of Clovalia: Sunlit Isle!\n\nExplore a huge tropical island packed with winding paths, grassy hills, rocky cliffs, sandy beaches, and hidden corners waiting to be discovered. Wander wherever catches your eye, take in the scenery, and search high and low for coins scattered throughout the island.\nThere\u2019s no need to rush. Follow the roads, climb to new places, explore off the beaten path, and see how many coins you can uncover along the way.\n\nFeatures:\n- Explore a large, colorful tropical island\n- Search the world for hidden and hard-to-reach coins\n- Discover beaches, cliffs, forests, paths, and scenic locations\n- Bright and cheerful stylized visuals\n- A relaxed adventure focused on exploration and discovery\n\nThe sun is shining, the island is waiting, and there are plenty of coins left to find. Welcome to Clovalia!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "251 MiB"
 }

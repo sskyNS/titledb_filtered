@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131070/10a83a8c22a1e78a5b866e3ed7820a7952da5d2e5fa690c763aa1ee946ac02ae.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a9b0b637c9344d108e9e86cd9d90027a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/10a83a8c22a1e78a5b866e3ed7820a7952da5d2e5fa690c763aa1ee946ac02ae.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cbdd9ef62630101edf18e3dc24f069a6f42adb9f5a4ca928b80bf0ddf693ef4e.jpg",
 	"publisher": "Rokaplay",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/af61933142ccc1ece89450d493b672317bf1a4a36933b708b409f3b2d30c7414.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c44bc927bcfef678af47d73cc9387e0258b6424ef900867edd11efbd2364891.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b4848a21f21ffbcd68c8d9e4fba74aea533d06d66c3c50b71c1a523a7d0310ca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce7bdf9096780ec2334749e4eb881b2c7d3f53fa94b4439bff3ef63689a33001.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1bd0621d07cb22d480dd9aa36c51f24604e909b0d0a38eb984fd9eccd39b3e97.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5d6eefbf3a58884e6ab93068623af5071c4fc5a64cd5c7ddfb518e368487db60.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131070/af61933142ccc1ece89450d493b672317bf1a4a36933b708b409f3b2d30c7414.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131070/9c44bc927bcfef678af47d73cc9387e0258b6424ef900867edd11efbd2364891.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131070/b4848a21f21ffbcd68c8d9e4fba74aea533d06d66c3c50b71c1a523a7d0310ca.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131070/5d6eefbf3a58884e6ab93068623af5071c4fc5a64cd5c7ddfb518e368487db60.jpg"
 	],
 	"releaseDate": 20261204,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Multiplayer",
+		"Adventure",
+		"Action"
+	],
+	"intro": "A minimalist game about digging a hole at the beach, now with friends.",
+	"description": "Dig deep into the sand, sell what you find, upgrade your equipment and keep digging further and further together. Somewhere beneath the beach, a promised treasure is waiting for you.\n\n\nWith A Game About Digging a Hole Together, we wanted to keep the minimalist formula of the first game and focus on what many of you asked for: more time to dig and the ability to dig together.\n\nIt is still about digging, finding resources, upgrading your equipment and seeing what is waiting below. But this time, you don't have to dig by yourself. Though of course, you still can if, like us, you don't have any friends.\n\nCosts less than a matcha latte, lasts longer and is way more fun with friends.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "812 MiB"
 }

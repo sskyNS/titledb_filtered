@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142478/84589d40c108b9ee30e1893d72e19f3222856e8866cef9cc60236049600a237b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142478/c07c52aabdf9ac1436e19b74c9ba12e01596124a7c3b7b9f3476fef7a5a3b400",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/84589d40c108b9ee30e1893d72e19f3222856e8866cef9cc60236049600a237b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3b67c5d29156da085a093b66ee913ddf2d0a86667cd33c5f973b3398f71c322b.jpg",
 	"publisher": "DEV 666",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e17f51f0ea270d58fe26a5869a9326e249b167895d7497ce704999d1d5981b8f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/23e503b40bcc820629f3dc6aeb7c383514954bf8b74efc64e0bdce7a51327981.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dfffb3894582b0e03ab2d41bf29dd0f080b7ed6ced0252f09358c2dfbdf8f5ab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eae6ec566a3a34082f606e23b119caa48d64e16831af57d56794a4342e2c1054.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/17e6276f430fc628f1724ab34c92aba23d0de9e4cdc507059ac510323997be43.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abf0e55be1be4126f03330132da042ef996500b95c383dde6146a2a53db3499b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142478/e17f51f0ea270d58fe26a5869a9326e249b167895d7497ce704999d1d5981b8f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142478/23e503b40bcc820629f3dc6aeb7c383514954bf8b74efc64e0bdce7a51327981.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142478/dfffb3894582b0e03ab2d41bf29dd0f080b7ed6ced0252f09358c2dfbdf8f5ab.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142478/abf0e55be1be4126f03330132da042ef996500b95c383dde6146a2a53db3499b.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter"
+	],
+	"intro": "See the danger before it sees you.\nDeploy your drone. Rescue the hostage.",
+	"description": "Every second counts. Every move matters. One mission: find the hostage and bring them home alive.\n\nBODYCAMERA: Drone Edition is an immersive first-person tactical shooter that combines intense combat with drone reconnaissance and hostage rescue operations.\n\nStep into a dangerous environment where enemies could be waiting around every corner. Your most valuable weapon isn't just your firearm \u2014 it's your drone.\n\nDeploy your tactical drone to scout hostile areas, identify enemy positions, and locate the hostage before entering dangerous territory. Gather vital information, plan your movements, and use your surroundings to gain the upper hand.\n\nExperience the action through a realistic bodycam-style perspective that brings you closer to the intensity of every encounter.\n\nKEY FEATURES:\n\n- Tactical Drone Reconnaissance: Deploy your drone to explore the environment, discover enemy locations, and search for the hostage.\n- Immersive First-Person Combat: Experience intense firefights through a bodycam-inspired camera perspective.\n- Hostage Rescue Mission: Track down the hostage, eliminate threats, and complete your rescue objective.\n- Strategic Gameplay: Use reconnaissance and careful positioning to approach dangerous situations.\n- High-Stakes Action:** Stay alert, react quickly, and make every decision count.\n\nYour mission is clear. Your enemies are waiting.\n\nScout. Locate. Engage. Rescue.\n\nThe operation begins now.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "0.98 GiB"
+	"size": "1008 MiB"
 }

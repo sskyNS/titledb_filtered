@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099023/94997cc48bf90f51d6e8c1585c20026b373b9af069111fbaa2a66033b30dc888.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/031fe747fda04aefa0ec8a9834b0953a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/94997cc48bf90f51d6e8c1585c20026b373b9af069111fbaa2a66033b30dc888.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a2b2c1be6823004b926e59d0ad9c54edc7c62d17ff4ffe91e4912a74460226a9.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e2e3ffbb3c2e824b64b5d0944bb78638ae3e084bab84ca7d98d13f7ff62c4369.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b8dda046c3d289a8e815bdd1c1a483a0efd4ca0907afdf6906af252fe00d304c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0b7fff931938f0ad06a9b45f2c76abdcdcd945c3bca49073795397b607bddfa0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d4457da14d89e0f4c82fbff92457d3e93a7c178bf5ac7d08389af387abd44f3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2c5aa9faaf6cacaf3e45aaea2dbabad5967807e1af99f6f661e489c17690fbc8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d5529f55356244a7c8d5e2266f92f22a5f6a3214ff5d5cc2b4ad0d3741f369ea.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099023/e2e3ffbb3c2e824b64b5d0944bb78638ae3e084bab84ca7d98d13f7ff62c4369.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099023/b8dda046c3d289a8e815bdd1c1a483a0efd4ca0907afdf6906af252fe00d304c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099023/0b7fff931938f0ad06a9b45f2c76abdcdcd945c3bca49073795397b607bddfa0.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099023/d5529f55356244a7c8d5e2266f92f22a5f6a3214ff5d5cc2b4ad0d3741f369ea.jpg"
 	],
 	"releaseDate": 20250814,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Racing",
+		"Sports",
+		"Arcade"
+	],
+	"intro": "Aqua jet racing: Feel the rhythm of the waves!",
+	"description": "\"AQUA JET\" is a marine sports game released by NAMCO (Bandai Namco Entertainment) in 1996.\nThis game stood out at arcades at the time thanks to its large jet ski-style cabinet.\nSavor the thrill of racing across shimmering waves under the blazing sun in a stunning, resort-like setting brought to life by the \"System Super 22\" hardware!\n\n\u3000\"Arcade Archives 2\" series includes \"ORIGINAL MODE,\" \"HIGH SCORE MODE,\" \"CARAVAN MODE,\" and \"TIME ATTACK MODE.\"\nIt also features multiple save slots, a rewind function that lets you restart your gameplay, and a quick start function for those who want to get started right away.\nEnjoy the classic arcade games that defined an era with the more fun and user-friendly \"Arcade Archives 2.\"\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "339 MiB"
 }

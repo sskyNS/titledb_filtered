@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135399/7aca50bee038012a9c02d844686ce6cb90d5d397087241dec778db69c737703e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135399/e18e3471c371a579c6bde0231e8d3a0214202bd81d4c8b447c41cdb6bf214085",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7aca50bee038012a9c02d844686ce6cb90d5d397087241dec778db69c737703e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6e5adeab55d9fce0a7eb95555aef89b545d0a2eb7acade796c5f46d1b10e765c.jpg",
 	"publisher": "Spellgarden Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/babf1d4b86a524d26d4aa7be81eac226d7bf940d1bf646cf8aaf1e126d7b98e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30c250c79c5550b2f5efced79e42e687a658304d4211ec0973ea9c1e4378b3f7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7401e545df93c56248b439da9360dee6ee1d4ca38fc3e17c72b6e68f942ebe9f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d1e5d03a517f98cbcb4b85e548292e1656598b8c083895ab7ebe7c979d8f5cd6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/819d2391fd07ecd22fb9384a414f13c45f79fcbe03d9b2aedc7396bcd3cf010a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/145f3bdb441c6e78dce47a195f715662362377db8ad4c69d62d09a978aa35ab8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135399/babf1d4b86a524d26d4aa7be81eac226d7bf940d1bf646cf8aaf1e126d7b98e3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135399/30c250c79c5550b2f5efced79e42e687a658304d4211ec0973ea9c1e4378b3f7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135399/7401e545df93c56248b439da9360dee6ee1d4ca38fc3e17c72b6e68f942ebe9f.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135399/145f3bdb441c6e78dce47a195f715662362377db8ad4c69d62d09a978aa35ab8.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Decorate and organize your vintage thrift shop in this cozy management sim!",
+	"description": "There\u2019s a brand new thrift store in town, and guess what? You\u2019re in charge!\n\nIn Thrifty Business, you\u2019ll set up and manage your very own 90\u2019s-inspired vintage thrift shop. Search through boxes filled with pre-loved gems and use them to create gorgeous displays. Unlock furniture, decorations, wallpaper & floors to create a beautiful community space that brings everybody together!\n\nAdjust your layout and organize your shelves and racks to the finest detail. Group your wares by colour, theme, purpose, or whatever you like. The more organized your store is, the more community points you\u2019ll get to unlock new goodies!\n\nCustomize the furniture, wallpaper, flooring and decor to make your store as welcoming and cozy as possible. As business grows, you might even need to expand into the adjacent rooms!\n\nThis is so much more than just a store. Listen to customer\u2019s stories and try to fulfill their requests. You can also unlock and host hobbyist events, turning your business into a treasured third space for locals!\n\nWhat Thrifty Business has in store for you:\n- laid-back management sim\n- colorful 90s-inspired graphics\n- 500+ different items to add to your shelves\n- precision placing so you can organize exactly how you want\n- customization options: furniture, decorations, wallpaper & flooring\n- a quirky and unique cast of customers\n\nWhat you won\u2019t find on our shelves:\n- stressful min-maxing to get the best possible profit\n- setting item prices or haggling\n- impatient customers that leave your store in anger",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "225 MiB"
 }

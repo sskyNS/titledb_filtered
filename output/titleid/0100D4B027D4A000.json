@@ -1,20 +1,35 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123033/8195e81c06a6b391194975bd75551d5b23089244ee84a5decc4fc04a083dafd8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/42df4b5f17b546099ff1d685bc4434a6_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8195e81c06a6b391194975bd75551d5b23089244ee84a5decc4fc04a083dafd8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c1d3b32ad7a9abd07749d129eb13f19da08f8a88d93b4312fce5b74a98896c11.jpg",
 	"publisher": "17Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/206cc775a6d9f6681b4b6aba72fb294e2344d7aff4fafc08cdbbd96568f02dec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4a4c0cf436bbffd9bbc0d5a22b0ae7958aef8e0b2639771860b86c30f87bec36.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4292831494ef1dc07b19f9ffde84eeee202a08858f11d8409f41136726bf5be3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123033/206cc775a6d9f6681b4b6aba72fb294e2344d7aff4fafc08cdbbd96568f02dec.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123033/4a4c0cf436bbffd9bbc0d5a22b0ae7958aef8e0b2639771860b86c30f87bec36.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123033/4292831494ef1dc07b19f9ffde84eeee202a08858f11d8409f41136726bf5be3.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Strategy",
+		"Party"
+	],
+	"intro": "Relaxing puzzles with cute anime girls.",
+	"description": "Solve captivating puzzles featuring images of beautiful anime-style girls. With each image you complete, you'll unlock new ones, and the gradually increasing difficulty makes solving the puzzle a fascinating challenge. Intuitive touch controls create the feeling that you're actually touching every detail.\n\nSoft and relaxing music will help you immerse yourself in the atmosphere, and after solving the puzzle, you can examine the image closely and admire every detail.\n\nFeatures:\n\n\u2022 Convenient one-handed play.\n\u2022 Stylish anime images.\n\u2022 Full immersion thanks to touch controls.\n\u2022 Gradually increasing difficulty.\n\u2022 Relaxing music.",
+	"languages": [
+		"ja",
+		"en",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Partial Nudity",
+		"Sexual Themes"
+	],
 	"dlcs": [],
 	"size": "246 MiB"
 }

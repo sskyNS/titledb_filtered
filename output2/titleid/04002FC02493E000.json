@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104048/5233a1447b582761d793e69ec651ead9489123590922bbc1857580af5d806205.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8aa5d2e3d7d14c2ea39967ed2f882181_1024",
-	"publisher": "Silver Lining",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5233a1447b582761d793e69ec651ead9489123590922bbc1857580af5d806205.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/970584691dc4e6b108c432108ae5afc21f4fd02cc7e84d01b7d79002ee73ec73.jpg",
+	"publisher": "Silver Lining Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f30d0fd188716702385b4d8e6759c80675942bcba5cbfa5c5d282b57f530f1dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/364f52bc9497a65b28938ef83bbb551476185da6ad8e3358ab6a95702159c702.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e5c36e0279e2010024b323d18ddf81bd7d681b6c9665b7b6d1e419a6bbc339cb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad368f83cf467833f6c5cabc9c79455111478d923d06e9ad91dd28ed64c05256.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/183f9d40d54db32b3a66d83eb4d35f47c0ef09df6440018da871057c396ef681.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5741f405427b07f3c1354a3e593a948ac30ef2ba994c8116e7979dbcb1926068.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104048/f30d0fd188716702385b4d8e6759c80675942bcba5cbfa5c5d282b57f530f1dc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104048/364f52bc9497a65b28938ef83bbb551476185da6ad8e3358ab6a95702159c702.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104048/e5c36e0279e2010024b323d18ddf81bd7d681b6c9665b7b6d1e419a6bbc339cb.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104048/5741f405427b07f3c1354a3e593a948ac30ef2ba994c8116e7979dbcb1926068.jpg"
 	],
 	"releaseDate": 20260514,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Multiplayer",
+		"Lifestyle",
+		"Simulation",
+		"Other"
+	],
+	"intro": null,
+	"description": "Explore a colorful world and build your own cozy home on wheels. Craft workstations, and source energy from the sun, wind, or water. Upgrade and customize your vehicle, grow crops, and live sustainably off-grid with up to 4 players.\n\nOutbound is a cozy open-world exploration game set in a utopian near future. Start with an empty camper van and turn it into the home of your dreams - alone or together with your friends. Build and explore at your own pace. Collect materials, craft, and build in and on top of your vehicle with modular parts. Advance in technology and efficiently use energy to power your home.\n\nExplore\nExplore a colorful world in your electric camper van, powered by the sun, wind, or water. Discover iconic landmarks across diverse biomes.\n\nBuild & Craft\nBuild your moving base with a modular building system. Customize your vehicle with paint, decorations, and furniture to create your own perfect cozy place.\n\nGrow\nCreate gardens to grow a variety of plants and mushrooms. Enjoy them fresh or cook delicious meals to stay healthy on the road.\n\nBest friends forever\nAdopt a new friend at the Paws & Whiskers Lodge who you can feed, pet, and train to help you.\n\nPlay together\nGo on a road trip across diverse biomes and build your home on wheels solo or in co-op with up to 4 players online.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
-	"size": "3.10 GiB"
+	"size": "7.81 GiB"
 }

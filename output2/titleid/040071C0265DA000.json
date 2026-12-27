@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118559/b31250be9c1c12cd9d2d7a1800ba11635858346f085ffe0ee90ffe3cb9905a9b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118559/1a0c6fb35b20c8fee3106661ffe06deb293e64c94c0cd9917ea51985cbe3b5e6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b31250be9c1c12cd9d2d7a1800ba11635858346f085ffe0ee90ffe3cb9905a9b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/65eb5b5e0e93d6be05d5a5dd691e5db3b02c214bf0c74a062c8f73443847acfe.jpg",
 	"publisher": "Evil Landfall?",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/559fddef4b49271e68f750c886ab81f63750d605a305b77add3db12918f7968d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/adc7eff452077b1bfef5c1207299b60b4696fd567049c6aefb4cea0eb20542c0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/326e630b45d3db6e62e3ffb2b335976f1d7e55fb2b1fbb263d38845ed53213fc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eb916058374b89b57f072a89607d44d18c7df94d9ad1347732dc33210e5d4c76.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9153f9dd768a276b7cff857d19b0552beaea178f3ba4526c248724878ab831ec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/73d779e38256df1fae4c46427141aaf0a37c41e85fc14cf01a739def803efdac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118559/559fddef4b49271e68f750c886ab81f63750d605a305b77add3db12918f7968d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118559/adc7eff452077b1bfef5c1207299b60b4696fd567049c6aefb4cea0eb20542c0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118559/326e630b45d3db6e62e3ffb2b335976f1d7e55fb2b1fbb263d38845ed53213fc.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118559/73d779e38256df1fae4c46427141aaf0a37c41e85fc14cf01a739def803efdac.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Multiplayer",
+		"Communication",
+		"Adventure",
+		"Platformer"
+	],
+	"intro": "The co-op climbing game that makes or breaks friendships! Leave no scout behind!",
+	"description": "PEAK is a co-op climbing game where the slightest mistake can spell your doom. Either solo or as a group of lost nature scouts, your only hope of rescue from a mysterious island is to scale the mountain at its center. Do you have what it takes to reach the PEAK?\n\nWORK TOGETHER\n\nNeed a Hand? You\u2019ll need to rely on your friends to have any hope of scaling the mountain, which changes each day you play. Help each other up ledges, or place ropes and climbing spikes to make the way easier for those who come after.\n\nCLIMB\n\nThe Mountain Takes no Prisoners! Climb through 4 biomes on your way to the PEAK, each with their own life-threatening obstacles. You\u2019ll need to scavenge for questionable food to survive, and manage your injuries carefully - every setback limits your stamina, making it harder to climb.\n\nSURVIVE\n\nPrepare For the Worst: Discover a variety of helpful survival items, from energy drinks to climbing spikes to the mysterious Anti-Rope. You\u2019ve got no hope of making it to the PEAK unless you press every advantage given to you.\n\nA NEW ISLAND EACH DAY\n\nThe game's map rotates out every 24 hours! Try out the new layout each day, or give the same island multiple attempts in a day until you conquer it.\n\nEARN BADGES\n\nA Well-Seasoned Scout: Show off your survival prowess with dozens of badges to earn and cosmetics to unlock.\n\nCLIMBING IS BETTER WITH FRIENDS\n\nMultiplayer in PEAK is friends-only - invite up to three other scouts online to climb together, or face the mountain alone if you're really brave!\n\nFEATURES\nOnline, cross-platform co-op and offline single player\nClimb with a total of 4 friends\nCommunicate through proximity chat\u00a0\nA variety of biomes to ascend through\nA bunch of questionable foods\nLots of different climbing items\nCampfires and marshmallows\nCharacter customization\nGhosts",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "14.89 GiB"
 }

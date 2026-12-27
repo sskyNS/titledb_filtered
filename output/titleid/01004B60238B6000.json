@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000098077/219c1770532cc23b657a2476a2ff9f3d6f132c71cc02e69d3660291b988891a1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/70c3d285c34149df95d616855defa1b8_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/219c1770532cc23b657a2476a2ff9f3d6f132c71cc02e69d3660291b988891a1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1418c8341411172b65a8c7dd5eecff7204f70d3dcf310dd76e7de9bfe5385863.jpg",
 	"publisher": "Gloomsoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c09b68b2b7ef1be8a18c7b7b570a05d8cc375f229a0c973592e7015360d1273b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b090898ea22d0118bd3fd72c539b309703e64a94bbb37d1bd8d36fd58e105755.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c8b3c3de281495cc38d2c4e4388df9059915a93807bc530456e30af63697486b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/06e961330f4e9f88ae0eb859634b9f7475a346f9249bce8efb6928734f7c3222.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e581f88a3428494f418bca3e610abf231fbdb38df924b952ebee63881e7277c6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f47476cd7a9d56adaf2483b7f819edf05f8ffaf34ed4d9daff20959f36db10a1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000098077/c09b68b2b7ef1be8a18c7b7b570a05d8cc375f229a0c973592e7015360d1273b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000098077/b090898ea22d0118bd3fd72c539b309703e64a94bbb37d1bd8d36fd58e105755.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000098077/c8b3c3de281495cc38d2c4e4388df9059915a93807bc530456e30af63697486b.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000098077/f47476cd7a9d56adaf2483b7f819edf05f8ffaf34ed4d9daff20959f36db10a1.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Platformer",
+		"Shooter"
+	],
+	"intro": "Endure... Evolve... or die.",
+	"description": "Embrace the unknown and traverse a vast alien world riddled with bizarre creatures, deadly hazards, and grim mysteries. Seek redemption, and confront the terrifying sin buried in the depths of the forgotten planet Protea VI.\n\n-Explore An Otherworldly Wasteland\nWhether you are trying to endure the desolate surface, ascend the deadly, freezing summits, or scout the research facility infested with malicious alien species, Protea VI has many lost secrets to uncover after your ancestor's extinction 20,000 years ago. Dangers await around every corner.\n\n-Tools Of Survival\nUse Moadra\u2019s agility to your advantage to roll, dodge, leap, wall jump, and sprint at never-before-seen speeds to evade deadly organisms and hazardous elements. Use your swift reflexes, an arsenal of weapons, and special abilities to survive everything from low-level threats to gargantuan monsters that force you to use every tool at your disposal.\n\n-Use The Environment To Evolve\nActivate your scanner bot and use X-ray vision to examine creatures and your surroundings more closely. Reveal hidden paths and secret areas invisible to the naked eye, and map out the places you explored.\n\nBlow up unfriendly creatures and organisms to absorb their Protoplasm, lumps of energy-packed biomass. Consume it inside organic chambers to apply metamorphosis, and evolve your abilities and weapons to new levels.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "3.48 GiB"
 }

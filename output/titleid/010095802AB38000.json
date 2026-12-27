@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140447/fe15e5871279a03cdcb879c65776dc03c38277acabb18b31ad99062e3e436073.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140447/0bb361f862d2f056bf70f805c3bb790d473cd73e44c07953815327c864540424",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fe15e5871279a03cdcb879c65776dc03c38277acabb18b31ad99062e3e436073.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2fc29eeadabdad4903f2f958012fd31d4ff13338f30e86abf678aefaaef8bf29.jpg",
 	"publisher": "Neko Machine",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9237ffffdfe931996c8ba8c7ebbfd76027908fb63496d9af5b7f85c066155217.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0693c844390d28ee1d8aa99a403544d986b878145e7267450b60b5374bca86b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e34d7d1ae6e77e74b5a2c96bc2a6b6ac08332ea969d4ecb887dafb0b80db7847.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e0c2a2c2aabdc13b0a1ca03fd679ff53b3a7419f9fa1c78961b67423deb01c0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f7fa5a416b87a47a5b10f2b1b4c73260bcea01fa8e8282ad641b79974c20474c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/03a7bc7175c6c602757dc465a6eaf5b20e33720f3e0335680582979905646650.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140447/9237ffffdfe931996c8ba8c7ebbfd76027908fb63496d9af5b7f85c066155217.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140447/0693c844390d28ee1d8aa99a403544d986b878145e7267450b60b5374bca86b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140447/e34d7d1ae6e77e74b5a2c96bc2a6b6ac08332ea969d4ecb887dafb0b80db7847.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140447/03a7bc7175c6c602757dc465a6eaf5b20e33720f3e0335680582979905646650.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Puzzle",
+		"Other"
+	],
+	"intro": "You\u2019re not alone. Welcome to Spectator 3 - the next evolution in psychological horror. Scan the feeds, spot the impossible, and hold reality together.",
+	"description": "Spectator has returned!\n\nWelcome to Spectator 3 - the next chapter in the anomaly-spotting psychological horror series. It's a brand-new descent into paranoia. Spectator 3 amplifies everything - the fear, the mystery, the horror.\n\nWhat You See Can Hurt You\n\nYou are the Spectator. Behind a wall of flickering screens, you must detect the undetectable - things that shouldn\u2019t be. A painting changed. A figure moved. A whisper that leaves no echo.\nMiss one\u2026 and it spreads.\n\nNew Features Include:\n\nA NEW LEVEL OF DREAD\n\nSecurity feeds from even more twisted environments. The anomalies are smarter, bolder and now, some of them know you're watching. Your perception is your last line of defense. Use it wisely.\n\nDYNAMIC ANOMALY SYSTEM\nNo two playthroughs are alike. Every session is procedurally haunted with layers of randomized, reactive phenomena.\n\nSpectator 3\u00a0isn't just about spotting what's wrong.\nIt's about questioning what\u2019s right.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Mild Violence"
+	],
 	"dlcs": [],
-	"size": "1.48 GiB"
+	"size": "1.68 GiB"
 }

@@ -1,19 +1,37 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000132135/389d41d74812806af5c4d8d2c7751e3024100956fa38a918932e8752a8d99c04.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000132135/079bfe9de195e144c5f0af2547c1dba3c10bbdc75cf6aac2b62d389ac33f6e5f",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/389d41d74812806af5c4d8d2c7751e3024100956fa38a918932e8752a8d99c04.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/57e7eed8d2ac6a8f7ea876bd9f79321088894f23365a606ec2658c45a59adcb5.jpg",
 	"publisher": "Shochiku",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/09faf218bc74713eb534a5cec261ccc1a90a77d23f6bcb039fb05a420656c752.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/334d0882330dad322f1e8ee6f3bba9c8cab2f5644c4aa00a832aa63505824448.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132135/09faf218bc74713eb534a5cec261ccc1a90a77d23f6bcb039fb05a420656c752.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132135/334d0882330dad322f1e8ee6f3bba9c8cab2f5644c4aa00a832aa63505824448.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Join Moomintroll on a heartwarming adventure, as you search for your lost friends and find your way back to Moominvalley!",
+	"description": "Moomin: Midsummer Madness is a playful point-and-click adventure for children and adults alike.\nMoominvalley has been struck by a sudden flood and Moomintroll and Little My must go on an exciting adventure to find their way home.\nThere will be many surprises and reunions with old friends along the way!\n\n\u25c6 An adventure game based on the original Moomin novel by Tove Jansson!\nFollow the story of Moominsummer Madness, featuring recreations of many iconic scenes, as well as a brand-new adventure created exclusively for this title.\n\n\u25c6Explore the beautiful, hand-drawn Moominvalley\nWarm, hand-drawn art inspired by the original novel brings the beautiful world of Moominvalley to life.\n\n\u25c6Enjoy exciting conversations, exploration, and mini-games\nTalk with all your favourite Moomin characters and play unique mini-games as you search for hidden clues to help you progress.\n\n\u25c6A helpful hint feature\nDon\u2019t worry if you get stuck, as the helpful hint feature is always there to guide you on your way, letting you enjoy the adventure at your own pace.\n\n\u25c6Make the most of each characters\u2019 personality and special abilities\nUse Moomintroll and Little My\u2019s unique abilities to\novercome obstacles, solve puzzles, and find your way home.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors"
+	],
 	"dlcs": [],
 	"size": "799 MiB"
 }

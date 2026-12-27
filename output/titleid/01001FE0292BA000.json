@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131325/87f6772d670a4bec4d1e7a0164a9ceb29b0995d16f60d8f337c4128f8ebd7321.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131325/1d4b8da4df458c5a6fd26fb4d7b9bf27fbcc25c4337d401c5bf2e849ec6d57be",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/87f6772d670a4bec4d1e7a0164a9ceb29b0995d16f60d8f337c4128f8ebd7321.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/44ace67f7e85282513eafa66d28acbfa5c23b0bc2b9dd4346b31ebd2ba2e7dfd.jpg",
 	"publisher": "Oro Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2ba194cbe24a90026974e5a25087f7a672bbad5c200f779359da0fdc2fccae22.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30df3f5da174196b3aae3017e9b81447d398a16cd4dfa4d74ed05c65182a924a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6389978808cbb75208e19effb1e83f1abc6000f6223613bedc0c611a1e48f6b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e1d6a8eb5b7f8e3dac6165c77fbe4a318a91c64c1df8c2d44d4e798365c2924a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f51741ba4b1094692b5f34f248aa144e7cb3e1ae54abc631efde138f2b8799a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f4918a154f6ae2a2308e61a4df8c20bfd04104b3238854a465aa4551b95fa96e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131325/2ba194cbe24a90026974e5a25087f7a672bbad5c200f779359da0fdc2fccae22.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131325/30df3f5da174196b3aae3017e9b81447d398a16cd4dfa4d74ed05c65182a924a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131325/6389978808cbb75208e19effb1e83f1abc6000f6223613bedc0c611a1e48f6b4.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131325/f4918a154f6ae2a2308e61a4df8c20bfd04104b3238854a465aa4551b95fa96e.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Party",
+		"Multiplayer"
+	],
+	"intro": "A collection of uniquely violent party games",
+	"description": "Welcome to Machine Party. In this series of dangerous, and some would say highly illegal, party games you will have to use every trick in the book to survive. Play through classic party game formats and new twists on the genre for sessions of fun, screaming, and horror.\u00a0\n\nFeatures\u00a0\n- A collection of uniquely violent party games\u00a0\n- Support for 2 - 4 players\u00a0\n- An industrial soundtrack by Alex Peipman\n- Customize your test subject\n- Multiple devious ways of screwing your friends over",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Use of Tobacco",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "610 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000116815/aad09cfe166c9be3aacbaf000f33657c658f5f0a9d43770e002466a0971982db.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a0959f53f84c4861a86ecdbadc98c024_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/939ac1fa365037130d2798705ee86604a3f1fb6673bcc53efb667ba5be01fa32.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/315f7cabf0f9a09623e73ec8dd0ea43c17371464a879ea29b56d18288cb1bc53.jpg",
 	"publisher": "JanduSoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e9e5d4207e35864eea9978be4be224aa0a81ae24c04b09f6654eaf471ee389bd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/35503072a25e4e911cb3bc6c227bf1b887cbc6065ec6af85f4d1545d8732f8b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b42fc626d96d8f661686c2182dedb312a9b4500e058d13d4d9ff39edbb4c6044.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0785b1bc4f70e0fa8e3f9d0fef13b39810ecf30eb8534a2f595012857ae9299e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/19b5ddc761773a4ad3d4e65eab3548d4535728a9460ac025bb17d9a435c50448.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/52766a80862c61023b48cc2d160aa43829721530fcaf68ebd77fb6004513cd22.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116815/af6009e57b736405887308e785edeba09c91bfdbb0fa437614c0bbf47e8941c6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116815/0121b644d2dd85ae44824c3884a784fd55dbcf4f09083b62bc53b49447f9545f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116815/b42fc626d96d8f661686c2182dedb312a9b4500e058d13d4d9ff39edbb4c6044.jpg",
@@ -10,14 +16,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116815/bb3cad5df08854dd45934a990ce46eb594d0bbc6d837a98c3c235818279c42d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116815/f4c916311131b5c16d06b1e107fd83e5dd76e1c374d9b49f526eaf0f40c6c113.jpg"
 	],
-	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261029,
+	"category": [
+		"Adventure",
+		"Action",
+		"Platformer",
+		"Puzzle"
+	],
+	"intro": "Unleash chaos, control magic, and save the village... with a flute.",
+	"description": "The Manairons are back\u2026 and this time, they\u2019re not staying quiet!\n\nManairons is a 3D action platformer game set in the Pyrenees, where ancient legends mix with smoking factories, mischievous magic, and quirky little creatures. You are Nai, a manair\u00f3 who has just awakened from centuries locked in the \"\"canut\"\", a magical artifact as old as it is suspicious. A witch frees you (very timely, indeed) and gives you a mission: recover the \"\"canut\"\" and stop the chaos it\u2019s causing.\nThe culprit? Lloren\u00e7, a landowner with zero charisma and a lot of machines. He\u2019s used the power of the manairons to industrialize the peaceful village of Vilamont. Shops are closed, people are hiding at home, and your fellow manairons are working as if there\u2019s no tomorrow\u2026 This is not what the legends said!\n\nBut Nai isn\u2019t going to sit back. With the help of ancient magical melodies (and a few poorly played notes), you\u2019ll control your fellow manairons, solve puzzles that\u2019ll make you scratch your head, and face your own kind who are working for Lloren\u00e7\u2014all with the flute!\nAdventure, action, stressed-out little creatures, and more than a few hidden secrets await you in the mountains. And remember: when a manair\u00f3 gets mad\u2026 it\u2019s best to step aside.\n\nKey Features:\n\n- Businesses: Explore the most important businesses of Vilamont, each with its own style and unique challenges.\n- Magical Melodies: Learn and play different melodies to solve puzzles that will test your creativity and problem-solving skills.\n- Flute Combat:Face off against other Manairons with your flute. Knock them out or send them to sleep!\n- Unique Bosses: Defeat the bosses of each zone to progress in the story and free the Manairons.\n- Tons of Secrets: Each business hides secrets waiting to be uncovered. Are you brave enough to find them all?\n\nA production by 3Cat in collaboration with JanduSoft.",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "5.54 GiB"
+	"size": "5.63 GiB"
 }

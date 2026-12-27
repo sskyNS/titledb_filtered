@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121883/681da98f4dc11e0be65d114e6e0cbcc39ea907803b7b8f6e74eb12fb5ff4ae1c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/455b7b397f2e48d38dd7bbe205bf32e1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/681da98f4dc11e0be65d114e6e0cbcc39ea907803b7b8f6e74eb12fb5ff4ae1c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/376a52e999d0f1e65ce28ce7c003fe56da784107113175f0ce44d3aea6912290.jpg",
 	"publisher": "Super Rare Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/264e8e80b6a91c001c69f453e9c122095311f6171124488a2236851f51b07f51.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9942518de12c8f75089b6df75eda28aca85e48024258e8307b03e8269c556dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/576ff14d94b7c2464fbc00771e27ec43494d6e02abb912bbdf6267f20000326f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01fd755eb3347d6d36cffa96c0aac4514b7111d4ff5edb5778ace00c98f49d05.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c22014ee6e30f59f8b358048dd1f10646be93fd50dc2ffe77387b51ff31bc91b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d3ebbfa61e9e339acb89b4cdad4cae4258870d3aedd287d851a464922f7e08f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121883/264e8e80b6a91c001c69f453e9c122095311f6171124488a2236851f51b07f51.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121883/e9942518de12c8f75089b6df75eda28aca85e48024258e8307b03e8269c556dd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121883/576ff14d94b7c2464fbc00771e27ec43494d6e02abb912bbdf6267f20000326f.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121883/1d3ebbfa61e9e339acb89b4cdad4cae4258870d3aedd287d851a464922f7e08f.jpg"
 	],
 	"releaseDate": 20261001,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"First-Person Shooter",
+		"Multiplayer"
+	],
+	"intro": null,
+	"description": "You wake up aboard The Orpheus, a derelict warship lost in deep space and crawling with horrors. No memory. Only the instinct to fight and a voice urging you forward. The ship shifts around you, the enemies never stop, and survival means battling through blood-soaked corridors to uncover what lies ahead.\n\nSet in a haunting, low-poly world with crunchy pixel textures, Moros Protocol blends fast-paced combat of classic '90s and early 2000s FPS games, the unpredictability of genre-defining roguelites, and the challenge of Souls-like boss fights. Battle relentless enemies and towering nightmares in a brutal test of skill and willpower. With procedurally generated levels, evolving threats, and intense action, survival is never guaranteed.\n\nThe ship is a war zone. The enemy is endless. The odds are against you.\nYou may be outnumbered, but you are not outmatched.\n\nTACTICAL FPS COMBAT\nMoros Protocol combines relentless action with adaptability and customization. Shape your loadout and let the augments and weapons you find dictate your fighting style. And yes, you can kick your enemies.\n\nROGUELIKE PROGRESSION\nDeath is only the beginning. Learn, upgrade, and push further into the unknown. Each run is shaped by a combination of handcrafted environments and procedural generation. New layouts. New challenges to face. No two runs will feel the same.\n\nUNIQUE CUSTOM RENDERER\nA gritty, immersive world that blends retro aesthetics with modern rendering, creating a decayed sci-fi atmosphere.  Dynamic lighting and eerie sound design heighten the tension as you explore the abandoned warship.\n\nDROP-IN CO-OP\nTeam up with a friend for backup. Adapt and survive together as you battle through the nightmare. Experience the full game side by side, sharing the fight against the enemy.",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "2.05 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000120763/ce908f47103e044c0fb9df20fe85e27fc4f4ee01b88683306ec5370ea3f3c005.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/092b00f3b866468194c98eafbd621629_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ce908f47103e044c0fb9df20fe85e27fc4f4ee01b88683306ec5370ea3f3c005.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/03459178f998ee5f6280bdda985aff848ac1c947d3ba3c1abb3b9199ed7619a4.jpg",
 	"publisher": "Evil Landfall?",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1e1369e34b5bfdbb7c0d137c5e81f615d0cca4f1eab88abc5180a4e93e867ac8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b410f623c30bcc216e0b71d22fb3b1116bfc8a658fce0238def5ab663135ae61.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e18341e3310401248ff6e1da8cda9e4806a52393a69d59a5448d8ca81fd041cb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/68a1d490886ef8d0494b2c8f81e3e5cfccb151c02659f77426b2fd4012cc999c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/234d969ccad96630e0426bea1a9919a6cb72ad1a97f8ca200c1ac58b0d46c732.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1197269b6460aab254dd6fc005c9fa33ec68a0bfc2df101d6aa7df90150c81b1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120763/1e1369e34b5bfdbb7c0d137c5e81f615d0cca4f1eab88abc5180a4e93e867ac8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120763/b410f623c30bcc216e0b71d22fb3b1116bfc8a658fce0238def5ab663135ae61.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120763/e18341e3310401248ff6e1da8cda9e4806a52393a69d59a5448d8ca81fd041cb.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120763/1197269b6460aab254dd6fc005c9fa33ec68a0bfc2df101d6aa7df90150c81b1.jpg"
 	],
 	"releaseDate": 20260401,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer"
+	],
+	"intro": "Run fast, soar through the air, and master your landings as you speed through procedural worlds to outrun the end of the universe!",
+	"description": "HASTE is a high-speed third-person running game, set in a collapsing universe. Race through a variety of worlds, master your movement and use items and abilities to progress through each level before it falls apart around you. You\u2019ll encounter challenges and characters on your journey, seeking answers about what lies behind the destruction, and how to escape it!\n\nMASTER YOUR MOVEMENT\nMind-blowing speed is key and every landing counts. Hit the ground running (literally) and you\u2019ll build up speed, but if you fumble it will cost you. You\u2019ll need to think fast and keep track of your ever-changing surroundings to escape before the world crumbles beneath your feet.\u00a0\n\nPROCEDURAL WORLDS\nSpeed through procedurally generated levels as you make your way through the shard, completing every level before you run out of lives to beat it. Gather items and experiment with builds to help you on your way. Your journey through the broken worlds will be unique to you as you try to outrun the apocalypse.\n\nTHE CREW\nAs Zoe, you\u2019ll meet different characters to aid you on your journey, whether through wisdom, encouragement or items to assist you.\n\nFEATURES\n-Third-person high-speed running gameplay\n-10 Shards, each featuring a collection of procedurally generated levels that must be completed without fail to advance to the next Shard\n-Items and Challenge levels that let you customize your build for each attempt to clear a Shard\n-Spectacular biomes and 4 different bosses to discover\n-4 abilities to master\n-An unlockable endless mode\n-A story to explore and a lovable cast of characters to befriend",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "2.60 GiB"
 }

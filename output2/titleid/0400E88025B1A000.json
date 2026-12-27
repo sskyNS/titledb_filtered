@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123167/53252d090153a002caa2cd44e8d16cd5d8e138a71fdee7c2b11533cc4eea0780.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123167/7307f5e1cb8c3e44216438037fa0071836849dfa890a9426b7e66f1176007a11",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/53252d090153a002caa2cd44e8d16cd5d8e138a71fdee7c2b11533cc4eea0780.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c75d018e2a1c2fd924b520f5231e96ccfe682a00ce6d5af4a5c7f9ff472fd53f.jpg",
 	"publisher": "Nintendo",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/acdd6b0d6e37582de62b66d9cefa1d48957e632a6d16fa971eeebaaaaa21f4f8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6320f30f53fc45fb3e33f7ecb8ec33b4a952225d1836423d25569723a2133e5d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b4f4267062945f9c21fea1bafd675850c85b2c01b27840a938f077092566cc0c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e1846da9c874aaba9974666ee0017360d5bd49e86d116b1add540e58485c30f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bb91b661beb6e39801eeece4d4f0a6c35d133f9807a3be53afcb3ab4ddd5dd78.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/12e013a858e03612c17d2bfbb11a5901b557efc0dcfdb8e9819399aae3f4df4a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123167/acdd6b0d6e37582de62b66d9cefa1d48957e632a6d16fa971eeebaaaaa21f4f8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123167/6320f30f53fc45fb3e33f7ecb8ec33b4a952225d1836423d25569723a2133e5d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123167/b4f4267062945f9c21fea1bafd675850c85b2c01b27840a938f077092566cc0c.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123167/12e013a858e03612c17d2bfbb11a5901b557efc0dcfdb8e9819399aae3f4df4a.jpg"
 	],
 	"releaseDate": 20260625,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Shooter"
+	],
+	"intro": "Blast off on a high-octane adventure to save a star system from invasion",
+	"description": "Step into the cockpit and fly across the stars and skies with Fox McCloud and team! The Lylat system is under attack, and it\u2019s up to the Star Fox\u2122 squad to blast their way through this enemy invasion in a fast-paced adventure that will have you tearing through space, soaring across planets, and shooting loads of foes out of the sky at every step of the way.\n\nThis cinematic take on the Star Fox 64 story features fully voiced dialogue and cutscenes, an epic orchestral soundtrack, mouse control support, and a complete visual overhaul that takes advantage of the enhanced performance of the Nintendo Switch\u2122 2 system.\n\nTry the campaign on Easy to play with a sturdier ship and more powerful weapons, or unlock Expert difficulty for an additional challenge. You can also invite a friend to join you as a gunner in two-player co-op*\u2014experience the entire story campaign together locally or online** through GameShare*** via GameChat****!\n\nSharpen your skills to complete objectives, unlock additional routes through the story, and aim for a high score\n\nPay careful attention to your squadmates during missions\u2014follow their cues and you can unlock different routes through each area. Not only that, but completing certain objectives can also dramatically change what your next mission briefing looks like and what missions become available.\n\nReplay individual missions in Challenge Mode to clear specific objectives that will unlock in-game rewards like Holoviewer logs to learn about people and places.\n\nVie for dominance over the stars in online battles with up to eight total players\n\nHop online** to take part in four-on-four team-based battles with a variety of objectives, whether with friends or with players from near and far. Use a Character Avatar to become a Star Fox character over GameChat****, and your friends will see the character animate according to your movements. You can also use AR filters to make it look like you\u2019ve got Fox-like ears, sunglasses, and more!\n\nAnd if you\u2019re playing with friends, only one of you needs to have the game\u2014up to four players can play Battle Mode together with GameShare*** via GameChat. You can also use GameShare via local wireless to play with friends who have Nintendo Switch 2 or Nintendo Switch systems!\n\nDownload a free update to play Battle Mode locally with four players in three more stages\n\nJoin the fray with a total of four players in local split-screen Battle Mode*****. Three stages have also been added. Control the platform to activate a devastating laser on Katina, destroy asteroids while evading destructive waves of energy in Sector X, and scan the data module and then evacuate while evading the defense system on Venom.\n\nYou and your friends playing in local split-screen can also join online** battles as a group.\n\nTap any existing amiibo****** figures of Star Fox characters for in-game extras\n\nGet in-game extras, like additional backgrounds and emblems for your multiplayer Battle Banner, by tapping the Fox, Falco, or Wolf amiibo\u2122 figures.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "15.62 GiB"
 }

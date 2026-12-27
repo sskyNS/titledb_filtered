@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123002/605c705c1f063610f467fdf388e1ebac6f22f8392f5b513d76e5f6e9fb407873.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/72a21f0038cf40eeaaf86b821dc7f78d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/605c705c1f063610f467fdf388e1ebac6f22f8392f5b513d76e5f6e9fb407873.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e82387b88fa35f117515a4ab9903eba6882b4f9362bdbb53ae7c1b2e3252639e.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5e1954eafea4fb9286af131446755c861643a2713850c0aefa8c48463c4d8143.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1fae4708f322d18456f67f700a7a701fe81a3d87709c4197a43590fa11ac1fce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c5a6bbe67bba54dbca84cefd4cf79a40dc57876d90c45ba8553790796f9bd767.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dd8578fd3e7ec691c8b5be45b73372a51e89de35a7c2e94c8aaac72571a5c3e2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/771fab582245f84842b567e7c36a2e26e0d8a2dca339fae5e15189c5e4c44ed5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b76836f700513e457090d112adc8d23b81d6d4724e941dc3022b8085aae29fdd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123002/5e1954eafea4fb9286af131446755c861643a2713850c0aefa8c48463c4d8143.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123002/1fae4708f322d18456f67f700a7a701fe81a3d87709c4197a43590fa11ac1fce.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123002/c5a6bbe67bba54dbca84cefd4cf79a40dc57876d90c45ba8553790796f9bd767.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123002/b76836f700513e457090d112adc8d23b81d6d4724e941dc3022b8085aae29fdd.jpg"
 	],
 	"releaseDate": 20261225,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Racing",
+		"Sports",
+		"Simulation",
+		"Arcade"
+	],
+	"intro": "Push Beyond Limits \u2013 Rule Every Second, Master Every Track!",
+	"description": "Get ready for the ultimate motorsport evolution in Formula Racing Pro 2027!\nTake your seat in the cockpit, push 6 cutting-edge open-wheel machines to their absolute limits, and prove your driving dominance across 12 high-speed circuits built to test your pure skill.\n\nExperience racing under dynamic, evolving conditions.\n\nBattle through blistering daytime heat, carve corners against a dramatic sunset, or master the asphalt under floodlights in intense night races.\n\nWith dynamic weather shifting from bone-dry sunshine and overcast skies to treacherous, rain-soaked turns, every lap demands ruthless precision and split-second decisions.\n\nFind your perfect angle with multiple immersive camera perspectives\u2014from low-profile bumper cams to intense helmet-level views.\n\nJump straight into the action with Quick Race, or build your motorsport legacy from the ground up in the comprehensive Career Mode, unlocking 27 challenging achievements along the way.\n\nExpand your garage identity with 4 dedicated DLC packs, each delivering 2 brand-new custom liveries for every car in the lineup.\n\nWhether you're chasing the apex or fighting for survival in torrential rain: tune your car, master the grid, and write racing history.\n\nThe green light is on. Dominate the season in Formula Racing Pro 2027!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "2.62 GiB"
 }

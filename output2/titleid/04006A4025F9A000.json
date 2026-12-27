@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111167/e43f94d70499abe451f3bc452e47d3ca85c4ba7d0d55f89a976135620c2c3e90.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111167/438aec37db2246282f2bf803ea833ceca9cfd73ffa56cf0c2ce599ab8a1d7cbe",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e43f94d70499abe451f3bc452e47d3ca85c4ba7d0d55f89a976135620c2c3e90.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1fd285c83681996b9145652094e8d7a073021b0c610e3c802936cdceff69a752.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/57e5065a208ef1e7047677108b326be25f475685cbef11d68b4899f5336b0fd3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/461d4c03e8d522cf7be3916ddd8a337431592851801e55dbdec2b5c799ac2267.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c9cff5ac8032a2d61dd79acc235fa05db1d41597fb54d534508ac6fcf4d12f8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3ec6d5cf8617ae78eaf2b121b5fb1e1779f7209c2593a2f510deac73095af045.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c863f1bba15e26772afcd41ca0f76fb8bde6fc05a9cc43c614f132a8f005864.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/07899ac0562cea4adff3f40cb6e8f81fea751ab832b49da10342e7bc6decf5d8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111167/57e5065a208ef1e7047677108b326be25f475685cbef11d68b4899f5336b0fd3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111167/461d4c03e8d522cf7be3916ddd8a337431592851801e55dbdec2b5c799ac2267.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111167/1c9cff5ac8032a2d61dd79acc235fa05db1d41597fb54d534508ac6fcf4d12f8.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111167/07899ac0562cea4adff3f40cb6e8f81fea751ab832b49da10342e7bc6decf5d8.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "Make The Whole World Bloom",
+	"description": "*This game is only compatible with Nintendo Switch\u2122 2. Please be aware that it cannot be played on Nintendo Switch\u2122.\n\nIn this RPG, you befriend monsters from the DRAGON QUEST series, raise them up, synthesize new creatures, and pit them against other monsters in battle.\n\nJoin fledgling monster wranglers Bianca and Nera as they set off on the adventure of a lifetime.\n\n[About the Game]\nBefriend a Medley of Monsters\n- There's a whole host of monsters to befriend, including many familiar favorites from across the DRAGON QUEST series.\n- While each monster has its own traits and attributes, they can also learn a variety of talents, allowing you to fine tune your party to match your playstyle.\n- Combine two monsters via synthesis to create an even stronger creature, maybe even one you've never seen before.\n- Create a party of your favorite monsters that fights exactly the way you want. The possibilities are mind-boggling!\n\nA World Full of Wonder\n- With the game's unique visual style, you never quite know what lies beyond the curve of the horizon.\n- Each step forward reveals more about your surroundings, where new discoveries and fresh surprises await.\n\nMonsters by Your Side\n- Your monsters will follow you as you explore the world so you can enjoy every adventure together.\n- You can take any monster along with you, regardless of its type or size.\n\nStay Competitive with Extra Content\n- Online features allow you to battle with monster wranglers the world over.\n- With a variety of modes to enjoy, from serious tournaments to friendly matches, there's plenty to try.\n- Send your strongest party into battle and be in with a shot at earning fantastic prizes!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Mild Language",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "9.56 GiB"
 }

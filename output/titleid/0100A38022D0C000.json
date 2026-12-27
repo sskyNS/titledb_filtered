@@ -1,20 +1,46 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000095055/e26252a99a4cc44fe13dd1953fe8f561f71b2f96ad36a7860a907d8387fd4766.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f5f1ffe2013b414689257d5f3032fa7d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e26252a99a4cc44fe13dd1953fe8f561f71b2f96ad36a7860a907d8387fd4766.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9b6e257e86cff6370c5b51bc6e08198d210693fe49f737104248e76870d1628e.jpg",
 	"publisher": "Plug In Digital",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/72b1cb970827fc6459307fd283112391820f80547c734fa27b736552a28298dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c905ddf6465da5d70707cdd3a21e8993ff990b313043c80cf13d90aff9fc64c1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/98fd345a936c1fa1ecfd263adaf1193f73e6d7074e32fd58eac5f99b7f7af688.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1adab5f49ca74697f0017fe6cce476920dd1e867868b5406a70f04453e81c85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/27aab5c4a1c182e151cb0c83835fbc372241a974586677a563a4e7cf95f11503.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d25e0d958dc5444db9b2d6dd11fd5ed886f44fdb4a56684ae7799a977982224.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000095055/8b910026a3e2a4bc4c66673e46fab079493fed3f9305f13834650c3ff6ccad20.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000095055/1b158f9ec54087c7adf51711d4c45a0c5524022450d321490eb584a92906ec2b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000095055/2af860b1a35e6512278965504e2efac39419d2e86530e99371307a500e0ef333.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"RPG",
+		"Action",
+		"Adventure"
+	],
+	"intro": "Fight hordes of enemies in an absurd yet epic Action RPG!",
+	"description": "The Slormancer is an epic 2D Action-RPG Dungeon Crawling game following a band of outcasts on their fight against hordes of enemies led by The Slormancer! Play as a Mighty Knight, a Fierce Huntress or a Mischievous Mage, master hundreds of abilities and ancestral powers, gear up, fight for the reputation of your kind and prove your value to the realm.\nExperience fast-paced gameplay, loads of shiny loot, tons of collectibles, countless hours of content, and carefully crafted pixel art.\nYou were born with absolutely no skill whatsoever, and yet you find a way to be the last hope of the realm as the enigmatic Slormancer and his incompetent underling try to conquer the world once again. How great. But like your grandfather once told you: \"\"You might not have the talent but you have the will.\"\"\n\nKEY FEATURES\n- Unlock and master more than 200 unique Abilities, Upgrades and Passives for every class. Each active Ability has its own skill tree, allowing you to create unique combinations.\n- Choose your Legacy and inherit ancient powers among more than 150 Element-related Skills and Passives in the Ancestral Skill Tree.\n- Master Fire and summon powerful elementals, use Ice to freeze your foes, convoke Thunder and create massive storms, embrace the power of Light or make one with Shadow, it's up to you!\n- 120 unique and game-changing weapons available for every class. Each Slorm Reaper is a unique and priceless weapon that you can loot during your adventure. Once found, wield it to benefit from its powerful effect, level it up, and eventually evolve it to a greater form.\n- Find and collect Normal, Magic, Rare and Epic items with completely random properties but also shiny Legendary items with more than 200 unique affixes.\n- Then enhance them with an infinite upgrade system!\n- Unlock Skills, Upgrades, Ancestral Abilities, Ultimatums and Runes, find Epic Items, and collect Slorm Reapers to create deadly combinations that suit your own play style!\n- The Slormancer is all about Collection and Progression so you can switch at any point between any skills you\u2019ve previously unlocked, Slorm Reapers and items you\u2019ve previously found, even between the 3 classes of the game! This unique Flexibility allows you to swap between different combinations and play styles in the blink of an eye, whenever you feel like it.\n- Defeat lots of unique monsters, elites and bosses with more than 40 different affixes through procedurally generated adventures, venture into The Slorm Temple, face The Great Forge and hunt down The Warlords in The Netherworld through 7 different environments. There are always things to do and monsters to kill! And it's always different!\n\nWAIT! THERE'S MORE\n- A soundtrack so breathtaking that you will never want to hear something else again.\n- A story so deep and meaningful that you will tell it to your grandchildren.\n- A spooky but lovely village full of absurd villagers.\n- Loadouts, Loot Filters, it\u2019s all in there!\n- Tons of options, screenshakes, damage numbers, we got you covered!\n- Bindable controls.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood",
+		"Mild Language",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
-	"size": "265 MiB"
+	"size": "323 MiB"
 }

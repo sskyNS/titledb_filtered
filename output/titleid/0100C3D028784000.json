@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126620/1699f27d9ed789c822aaf67e7874e9cf5bc2cd19da5a73d2e09d8f063c9efacf.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126620/16d03a0e8509e10381d7a3a4dd7dfe7a175ce66eeaa250cde56890edc336dc9d",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cccc489f9056ee975f1850dedf06aca2dd2269ef40c603be204cba7cf0b42a3c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0e47e4fa744e01f99d9d0a5488fad7529b2313a54a9a720670374437ac33a1a2.jpg",
 	"publisher": "ARTE Experience",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b87aaec2e569e5f95c5a442d7160287ca41d61c9a9af663073d4a3e251705bfe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/269730e6decec29960e1600bebdf009e3b6ab23750bb6b1b6b9bb7f92d1d4bfc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2ae5c4e1d961b2c51e00bda8a98c1de83b3ced5d268715e993aeb0113333cf52.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4c8a5df0f00aab66c52bd921d83605a72a186a69853aec433fbaa29dfb296ac2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5be0e3cae71f588ae812b3fdddb0a828efd0aee83dcea93f21f7d4f8be094f3f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6af18839d1b822bb71b171275988fc6074b3cbf071d797442b1a8c07e301464b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126620/b87aaec2e569e5f95c5a442d7160287ca41d61c9a9af663073d4a3e251705bfe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126620/269730e6decec29960e1600bebdf009e3b6ab23750bb6b1b6b9bb7f92d1d4bfc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126620/2ae5c4e1d961b2c51e00bda8a98c1de83b3ced5d268715e993aeb0113333cf52.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126620/6af18839d1b822bb71b171275988fc6074b3cbf071d797442b1a8c07e301464b.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Join Tom, the village\u2019s new postgirl, and get to know the locals, perhaps a little too well. Her method, although controversial, is highly effective: intense, obsessive stalking.",
+	"description": "A journey into local madness\n\nCalling all fans of creepy-cute narrative games!\nThis absurd adventure follows the mischievous Tom on her delivery rounds, which always seem to go awry. No surprise there, since Tom spends most of her time peeking inside people\u2019s homes whenever she gets the chance.\n\nJoin Tom in a charming village where every resident has something to hide. You deliver their packages, but what do they do with them once out of sight? Every window, every door, every crack in the wall is an opportunity to learn more about the inhabitants and their nasty secrets: an orphanage that looks more like a kennel, two party-loving priests, a couple of chainsaw-wielding hippies\u2026 Human nature in all its dreadful diversity awaits you!\n\nPoint and Click? Walk and Stalk!\n\nDive into unique hand-drawn scenes and discover countless hiding spots where you can spy on the residents. Take a closer look and witness situations that may be disturbing, or even unholy. Will that stop you from peeking? Quite the opposite.\n\nFrame-by-frame animation gives this world a retro feel and immerses you in a strange village where even the most mundane events turn suspicious.\n\nA guilty pleasure\n\nEmbrace the guilty pleasure of stepping into Tom\u2019s shoes as you adopt her voyeuristic behavior and break every established rule.\n\nYour adventure is marked by events as outrageous as they are zany, leading you deeper into the village\u2019s mysteries. From drug-dealing pigeons hiding in the cemetery to a wandering cowboy worm or a grumpy squirrel, it\u2019s not just the humans who deserve your attention. So watch your step\u2026 or don\u2019t.\n\nNow it\u2019s up to you to decide whether to focus on your work or disrupt public order. Will you resist the temptation to cut down perfectly trimmed hedges, trample flowers in gardens, or steal decorations?\n\nFeatures\nUnrestrained voyeurism: don\u2019t be afraid to peek, every seemingly mundane detail can reveal the villagers\u2019 madness.\n\nTransgressive gameplay: stalk the villagers, open their packages, or destroy their gardens. With Tom, almost anything goes.\n\nSomewhere between Adult Swim and a children\u2019s book: the apparent calm of the hand-drawn black-and-white visuals contrasts with the unsettling lack of restraint displayed by the villagers Tom spies on.\n\nThe joy of rediscovery: with each playthrough, uncover new details you may have missed and experiment with more or less cautious approaches to reveal all the villagers\u2019 secrets.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Violence",
+		"Partial Nudity",
+		"Sexual Themes",
+		"Use of Drugs and Alcohol"
+	],
 	"dlcs": [],
-	"size": "639 MiB"
+	"size": "730 MiB"
 }

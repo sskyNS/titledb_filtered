@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125145/60f801a1d48a78691408a9ed7f51d87cb0279dc7419a616950b18b9016d9dbd0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125145/15eecec6bb8d870e68bdb5b0d87e4473886c945b2454a7d179de6a89ddddb23b",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/775dec52f2d7ce4ddb33e2d72febfb1570a72ebaf1da2c80bc742e3c03ad322e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c7c765b115764bdd649b6b3a924d1f90321d0b01c4d896eb0d40921b35791c8f.jpg",
 	"publisher": "Nintendo",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7ecd230cdcfb4b058c89270bdd84ee6ece79a18b07063bbc470ab2433def082a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f4808a077d8fb54d01c340b1da50f110cfed32c3532ab697fc8bc65ad39344eb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6cec9f1c1ed2a941e87df3fed64b9447e5beaac202174ca7bb15f3df228f40c0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d2540874f76a43e36c3d622a9a50e93991ce0518f6c5c96516a3507f60743ca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/37dd3b5f4900b75529746b2bc02499344642bb095f30bab2b33f47552c065354.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/69469bdc23f91366de3fb457f0e28810d507e3b331b52520f31d5bd7c29feb7e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125145/7ecd230cdcfb4b058c89270bdd84ee6ece79a18b07063bbc470ab2433def082a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125145/f4808a077d8fb54d01c340b1da50f110cfed32c3532ab697fc8bc65ad39344eb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125145/6cec9f1c1ed2a941e87df3fed64b9447e5beaac202174ca7bb15f3df228f40c0.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125145/69469bdc23f91366de3fb457f0e28810d507e3b331b52520f31d5bd7c29feb7e.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Multiplayer",
+		"Party"
+	],
+	"intro": "Get up and move with friends and family in 12 motion-control sports!",
+	"description": "Gently swing your racket, pull back and aim like an archer, and much more in 12 sports with intuitive motion controls*. Move together in sports like Bowling and Basketball, duke it out in Boxing, battle with one thumb to hand your opponent a defeat in Thumb Wrestling\u2014there are lots of ways to compete and have fun together, online** or offline***!\n\nYou can test your skills against players from around the world in Pro League, play without the pressure of rankings in Casual Online Play, or get up to eight friends together to play a variety of sports with an online Friend Lobby.\n\nCreate and customize your Sportsmate or Mii\u2122 characters, and use the Spocco Points you earn as you play to unlock cosmetic options for them in the Item Center!\n\nExplore the Wuhu Island resort getaway in Sightseeing Tour\n\nSteer across the waves in Power Cruising, tilt the controller to fly around freely in Prop Plane, or ride around the island with Joy-Con\u2122 2 mouse controls in Skateboarding. Explore at your choice of three different times of day in all three modes to collect Spocco Photos and complete missions. Have fun exploring the resort!\n\nClimb the ranks to challenge the champion in Island Crown\n\nChallenge increasingly tough opponents as you try to climb from 20th place to 1st in the rankings. Rumor has it that if you become a truly elite competitor, you\u2019ll get a chance to face off against the island Legend. You can also get additional cosmetic options by achieving certain ranks in this mode!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "10.26 GiB"
 }

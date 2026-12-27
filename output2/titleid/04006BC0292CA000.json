@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131637/a680a361fb29c140cab648259e86a4574c5d946796beeffb809275b7e93c8054.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bce69a0f7b4e427285364918a4add861_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a680a361fb29c140cab648259e86a4574c5d946796beeffb809275b7e93c8054.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/733ab9c9fa6c8d952ccb9a1f5ea7ad74b9ab23d62da64858a002a94fd5a4243f.jpg",
 	"publisher": "D3PUBLISHER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/96de2eeefe2d9e74c687a49b90a897b77c0d78862e2edac75b69104db56a2dfb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/071b4da3ef8c6cb7eaa30c8905aa5bb25d6df8a6dcdc2e40f17c1629d4b3d477.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a2e200470a420124b6d80c1a96dfddbf98a94720b8a481909a02cf29b018dab5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8b132b159bf8b1c4642eed5e7ecabce884da38df4178ff5e45878ca4b652c717.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/33b47aec693f7d25903760935b90d860ead0f5700bb0577ef13194fe8866206e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b3a2a02b054f42bac1fd3c30ad02c16c3706afed06994e1a635da1830bf81871.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131637/96de2eeefe2d9e74c687a49b90a897b77c0d78862e2edac75b69104db56a2dfb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131637/071b4da3ef8c6cb7eaa30c8905aa5bb25d6df8a6dcdc2e40f17c1629d4b3d477.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131637/a2e200470a420124b6d80c1a96dfddbf98a94720b8a481909a02cf29b018dab5.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131637/b3a2a02b054f42bac1fd3c30ad02c16c3706afed06994e1a635da1830bf81871.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Action",
+		"Other"
+	],
+	"intro": "\"Those Games\" are back! Play through familiar minigames to your heart's content! Take on five different minigames with a total of 250 stages!",
+	"description": "YEAH! YOU WANT \"THOSE GAMES,\" RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM! 2Also known as \"Those Games 2\", this is the second in our series of minigame collections.\nWe've all seen games out there that we've wanted to play to our heart's content, but couldn't.\nSo, we developed this game with cute and comical stickman characters for you to fully, thoroughly, and enjoyably play as many times as you want!\n\nPlay through different minigame stages and complete missions in Minigame mode!\nClearing all minigame stages will unlock a Rank-Up Challenge, where you can compare your score and clear time to other players in monthly rankings.\n\nUse the coins you earn in game to win prizes at the Gotcha! machine. Get new titles and plates to customize your player nameplate.\nThere are a total of 30,375,000 combinations to choose from! Make something cool, or funny, or cute, and really express yourself!\n\nKey Features\n\u30fbSecond in the series of Stickman minigame collections\n\u30fbCute and comical 3D animations and visuals\n\u30fbPlay familiar-looking minigames to your heart's content\n\u30fbCompete against other players from around the world in Rank-Up Challenges\n\u30fbUse coins to get new plates and titles from the Gotcha!\n\u30fbCombine plates and titles to create and customize your own Title Plate\n\u30fbView global leaderboards updated every month in Latest Rankings\n\u30fbComplete a variety of different missions to earn rewards\n\nThis product is the Nintendo Switch\u2122 2  version of \"YEAH! YOU WANT \"THOSE GAMES,\" RIGHT? SO HERE YOU GO! NOW, LET'S SEE YOU CLEAR THEM! 2\", which is currently available on Nintendo Switch\u2122.\n\nPlease note that the game content and features are identical to the existing Nintendo Switch\u2122 version.\n\nIf you already own the Nintendo Switch\u2122 version, please be careful to avoid making a duplicate purchase.\n\nSave data can be transferred from the Nintendo Switch\u2122 version to the Nintendo Switch 2 version, but save data cannot be transferred from the Nintendo Switch 2 version back to the Nintendo Switch\u2122 version.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "74 MiB"
 }

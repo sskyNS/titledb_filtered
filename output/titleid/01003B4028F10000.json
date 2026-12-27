@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130058/8d21ac8772ff3f765d8468a2a35bdf594b98ce7f21307f5d9733845720fd6467.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130058/9d04860a579578e213086bd8d2a042121fab2e03c35caaa2815d2167b972fde3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8d21ac8772ff3f765d8468a2a35bdf594b98ce7f21307f5d9733845720fd6467.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/17f664df2e0d456fcdfb7fb75941685b9ce16c8b393b2a0548fbd4a3eae5cf38.jpg",
 	"publisher": "Testagamercreations",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3139fd2d447e10139d7c1bcda088a2cc067b5ce2738d814394527c9d2c6fb76b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2a34da571d304df5e6ca9c7bdced5bc7b7eb0229177bf4a315b4a76deb606a1a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3516fa15ee15c95629e562a5672a06dd0c871f208b0e0678f75701e236055a0e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7fd8deeec7c45c88e027d6751f61cd9360a88aa5505a701c590da9eaaac8af8a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2c8d9ce107482e3cf59254f6d51c9b66df381cdf98799307596bb1e55b32b8de.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/95e94231cb7ff48896515295f3728ba56f254ce367b046b7891f4079c6e33f3d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130058/3139fd2d447e10139d7c1bcda088a2cc067b5ce2738d814394527c9d2c6fb76b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130058/2a34da571d304df5e6ca9c7bdced5bc7b7eb0229177bf4a315b4a76deb606a1a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130058/3516fa15ee15c95629e562a5672a06dd0c871f208b0e0678f75701e236055a0e.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130058/95e94231cb7ff48896515295f3728ba56f254ce367b046b7891f4079c6e33f3d.jpg"
 	],
 	"releaseDate": 20261106,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Racing",
+		"Simulation"
+	],
+	"intro": "Can you master the chaos and conquer every track?",
+	"description": "Chained Cars is an adrenaline-pumping video game where players control a series of cars linked together by a chain. The goal of the game is to navigate through various obstacles and traps, keeping in mind that all vehicles move simultaneously and must be carefully managed.\n\nAs you progress, the difficulty increases, and the tracks become more complex, with new challenges such as moving obstacles, tight corners, and dangerous jumps. The game emphasizes quick reflexes, strategy, and movement coordination to avoid collisions, overcome difficult sections, and go as far as possible.\n\nFeatures:\n-Innovative controls: The cars are linked together, and movements must be carefully coordinated to avoid crashes.\n-Challenging tracks: Increasingly difficult levels with dynamic obstacles that require quick thinking and reactions.\n-Vibrant graphics: The colorful and detailed design adds extra excitement to the gameplay.\n-Progression: Difficulty increases as you advance in the game, with new features and tougher challenges.\n-Balance and strategy challenges: Precise control of the cars is essential for success, requiring both skill and careful planning.\n\nIn the end, Chained Cars combines speed, strategy, and thrilling challenges, offering an engaging experience for players who enjoy games that push their limits and test their abilities in exciting ways.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "5.57 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106970/e6d0ed2d93e9cf649b0aa1771a859ff5ac2755486c4fb6934c8775ce95faafb5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106970/4d93a90cc58a0992617439035cbacde8c0d6500601693a69bfd73ad045e7de04",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e6d0ed2d93e9cf649b0aa1771a859ff5ac2755486c4fb6934c8775ce95faafb5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4feb963a32ce14e4994880c940cfc68ca2802b64bfe2055028dd6876d168ad05.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/58cd165c878dca37c123c185f5e2915c9cd4c50ee451ffb35ec057a71b5aeec5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/85d76300d1dba9401ef47ae2b8d9c9d3f9ae7e7a958c679184dbd6b4f8d7e061.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d64c60aa5d8337c9428633b0169f1330421cfb4a3299138f17330c9aa73c1ec0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d32f2cd2be656757ce052f38425ad85dee24883e26803315c9f314a9163c187.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18f0fe43788781096f44f588fdd12158c9dbc5be2e37cb1a6dc8c9a8ce96b755.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5b33bcb44581c9d8f9bda6c05aea7370fe0aa1d5b749b95b38674dfaac122e45.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106970/58cd165c878dca37c123c185f5e2915c9cd4c50ee451ffb35ec057a71b5aeec5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106970/85d76300d1dba9401ef47ae2b8d9c9d3f9ae7e7a958c679184dbd6b4f8d7e061.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106970/d64c60aa5d8337c9428633b0169f1330421cfb4a3299138f17330c9aa73c1ec0.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106970/5b33bcb44581c9d8f9bda6c05aea7370fe0aa1d5b749b95b38674dfaac122e45.jpg"
 	],
 	"releaseDate": 20260909,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "CRISIS CORE \u2013FINAL FANTASY VII\u2013 REUNION has broken the limits of an HD remaster. Witness the evolution of the beloved FFVII prequel.",
+	"description": "Experience your favorite classics on your Nintendo Switch\u2122 2!\n\nCRISIS CORE \u2013FINAL FANTASY VII\u2013 REUNION is the HD remaster version of the smash hit prequel to FINAL FANTASY VII.\n\nIn addition to all graphics being remastered in HD, fully voiced dialogue and new soundtrack arrangements make for a dynamic new retelling of a beloved classic.\n\nCRISIS CORE \u2013FINAL FANTASY VII\u2013 REUNION follows the story of Zack Fair, a young warrior admired by the boy destined to save the world, trusted by men renowned as heroes of legend, and loved by the girl who holds the fate of the planet in her hands. The tale of Zack's dreams and honor\u2014the legacy that connects him to Cloud\u2014is revealed in full in this grand saga that has broken the limits of an HD remaster.\n\n<New Features>\n- All graphics fully remastered in HD, bringing the game to the latest console generation\n- Renewed 3D models, including characters and backgrounds, enriching the visual experience\n- Improved battle system providing a vastly smoother gameplay experience\n- Fully voiced dialogue in both English and Japanese\n- A newly arranged soundtrack from the original composer, Takeharu Ishimoto\n\n<CRISIS CORE \u2013FINAL FANTASY VII\u2013 REUNION>\nIn the mako-powered metropolis of Midgar stands the headquarters of Shinra, a powerful company with a formidable private army. Zack Fair is a promising young operative in the Shinra military's elite unit, SOLDIER. Together with his mentor, SOLDIER 1st Class Angeal, and the SOLDIER hero Sephiroth, Zack begins an investigation into the recent mass disappearance of SOLDIER operatives.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "14.90 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119053/409b3e64b1897319969476fd2c7640820c8f65b70ea301b6f40f336b8e03233b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/47b3fdcd43f54efe9c98faf8a739de69_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/409b3e64b1897319969476fd2c7640820c8f65b70ea301b6f40f336b8e03233b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ae9e1f2e78ed8cf5fa4b8fd897086d51dd34636a0d082420e10c35970d6a5557.jpg",
 	"publisher": "Headup Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/176b373770b703d4b014d7da9862260135caeb1e31e91094253f07a0a8b21902.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/926285bed72f133ca2205d753b17a754cb3e59e02ac5e5abc2415e25eb80aef2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/95dd4e2e20db030052a996365d8e33a7219da56b1052e95399db4417f96cf684.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a29bb062712cb63d1db3423a9bbc03ddd32e10c13e6a4148d84b87b2d74d7cd7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/41f6ce43566d919d2313b0a9ab38dd2613417ffcb2eb88a314815bf7b1bec957.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6ef870feb3332a03a8602fc0e100f1823d587a00a39880b1c676567363ca505f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119053/176b373770b703d4b014d7da9862260135caeb1e31e91094253f07a0a8b21902.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119053/926285bed72f133ca2205d753b17a754cb3e59e02ac5e5abc2415e25eb80aef2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119053/95dd4e2e20db030052a996365d8e33a7219da56b1052e95399db4417f96cf684.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119053/6ef870feb3332a03a8602fc0e100f1823d587a00a39880b1c676567363ca505f.jpg"
 	],
 	"releaseDate": 20260316,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Multiplayer"
+	],
+	"intro": "Fast-paced roguelite action. Survive the chaos.",
+	"description": "Royal Revolt Survivors delivers fast-paced top-down roguelite action fused with addictive survivor-style combat and massive replayability. Defend your kingdom against relentless waves of enemies and fight to survive run after run.\n\nChoose from iconic Warriors, each with unique abilities and playstyles. Battle across dynamic arenas filled with escalating threats, surprises, and ever-changing conditions that demand quick thinking and smart builds.\n\nFace the chaos alone or team up in intense co-op action for up to four players to push further together and reclaim your kingdom.\n\nKey Features\n- Fast-paced top-down roguelite action\n- Addictive survivor-style combat\n- Solo play or co-op for up to 4 players\n- Unique Warriors with distinct abilities\n- Deep progression and powerful upgrades",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "1.68 GiB"
 }

@@ -1,20 +1,39 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135940/01c83e14e8997adf2f5786730aafbe52128a5c86cad81501be0f43ae0b5946d0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135940/e58f478def70706ef839f27dc2a562812b44611ca7caddfc3e9648968d85a282",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/01c83e14e8997adf2f5786730aafbe52128a5c86cad81501be0f43ae0b5946d0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6d39eaee5b0078d771dce5360d0465be151ff59f25ee2aa83326e5434af043aa.jpg",
 	"publisher": "Rhine Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a4b68857f71b8abea3a2df782a04ede6f3c8dbb12717976f056ec43a0ca88189.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/55d1bf33d061a64f34cc51d4eca3a73e40418f5eadf914df64fdf258396afcdc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5978bc8c3892a0896059c859c3e8d1aa0e73f0d981d603281b1af9f01ace2c44.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135940/a4b68857f71b8abea3a2df782a04ede6f3c8dbb12717976f056ec43a0ca88189.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135940/55d1bf33d061a64f34cc51d4eca3a73e40418f5eadf914df64fdf258396afcdc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135940/5978bc8c3892a0896059c859c3e8d1aa0e73f0d981d603281b1af9f01ace2c44.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Play as the final boss in a story about persistence, perspective, and change.",
+	"description": "You are the Dark Queen of Mortholme, the most powerful being in your universe and the final obstacle standing in the Hero's way.\n\nWhen an aspiring Hero invades your domain, defeating them is effortless. But death doesn't stop them. They return again and again, growing stronger with every encounter.\n\nExperience a short-form narrative game that turns the classic hero's journey on its head. Wield the Dark Queen's devastating attacks, face a relentlessly evolving opponent, and shape an unconventional relationship through your choices.\n\nHow will you face the inevitability of change?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "186 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000132713/b9f6c30a3a7367490426d4692aca31b739420d791b8a187a0372518b24006b72.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000132713/957b4b1170c682e31a86f82bf0b83deeaa8fb39be16de88562f76d92404431a0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b9f6c30a3a7367490426d4692aca31b739420d791b8a187a0372518b24006b72.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d5b7a547f9d4f714b6aca327ff8d9e81f88c77cf960f0eb181b8f307f0d00262.jpg",
 	"publisher": "Mografi",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/88e1dcc180d463363f0794a8ab043a3fbe69da8ea27f81aa93b207e9256d1fd9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c5132243ac55da496453aaddb67e1b72ffe8ba6a6a96824a779f9eae9ab4f02d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/634aad40d8377216468f38a0575f97aba3d577ff750ac4b255c22d5a520d1ae9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b65d0f68e0b274a8ae50d59d2b09a50412246813f1de3cedfcc04fb89826eadb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f97ee5351b8ebfe53356770bc1ef1f00c9242292393fc907642029a939a83abe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/65b7f43fb403964caf1e723ac04da9ebff5768265c15f2df6051885c755917f3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132713/88e1dcc180d463363f0794a8ab043a3fbe69da8ea27f81aa93b207e9256d1fd9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132713/c5132243ac55da496453aaddb67e1b72ffe8ba6a6a96824a779f9eae9ab4f02d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132713/634aad40d8377216468f38a0575f97aba3d577ff750ac4b255c22d5a520d1ae9.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132713/65b7f43fb403964caf1e723ac04da9ebff5768265c15f2df6051885c755917f3.jpg"
 	],
 	"releaseDate": 20260907,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Platformer",
+		"Other"
+	],
+	"intro": "An adventure game focused on exploration and a twisty story full of unique characters. Tiny detective, big mystery! Now on Nintendo Switch\u2122 2!",
+	"description": "Unravel The Spoken Secrets Edition!\n\n\u2022Runs in 1080p handheld and 4k 60fps docked!\n\u2022A 8+ Hour Adventure filled with mystery, suspense, and bad jokes!\n\u2022 Now Featuring voice acting for the entire game!!!\n\u2022 Play Jenny LeClue like an animated movie with new auto-play dialogue options!\n\nYou play as Jenny LeClue, an aspiring young detective and obsessive pursuer of the truth. But nothing exciting ever happens in her small town, and she longs for a real adventure. Jenny gets more than she bargains for when her mother is accused of murder! She embarks on a journey to uncover the truth, and soon discovers nothing in Arthurton is what it seems. Jenny must use her skills of deduction and face her demons to find the real killer and unravel Arthurton\u2019s darker mysteries.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Violence",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "2.22 GiB"
 }

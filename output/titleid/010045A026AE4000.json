@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000115518/1e235e0ae885f8810370f605ef93e0a2355c3b43bf591bf1fd5e8d2c55f9efbc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/64e2425174d34b92a1109585b02dd7d5_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1e235e0ae885f8810370f605ef93e0a2355c3b43bf591bf1fd5e8d2c55f9efbc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4df9b8e1975ed13d1f3a1c52a8edb128e5d012eee915952704cf4f483eadacc5.jpg",
 	"publisher": "Spelkollektivet",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fb6ae29bdcb7dec85d3552056676ae8d3e3bc017d1d62704878adbb394a2f5c5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/61b36b43bc0b353cd8c236899e2c01cf2fc3dacda2a240bf6544d0ad316fedc7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8abb69ececd4c8dd04d6c202f563183487321247e7a7f4608ee06381db6436a7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f4a479af16f4aa9b130fcffede6562ecf03eb47f4da7eadb86533845493ec146.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a07682f809445effa6d1ad0c48da56aacf0dc61551b071aa66460ebcab0a3a95.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bb5721b80360b180178e51b075d1ad9a98d5961f38d5602a634135b88c8d0120.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115518/fb6ae29bdcb7dec85d3552056676ae8d3e3bc017d1d62704878adbb394a2f5c5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115518/61b36b43bc0b353cd8c236899e2c01cf2fc3dacda2a240bf6544d0ad316fedc7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115518/8abb69ececd4c8dd04d6c202f563183487321247e7a7f4608ee06381db6436a7.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115518/bb5721b80360b180178e51b075d1ad9a98d5961f38d5602a634135b88c8d0120.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Adventure",
+		"Party"
+	],
+	"intro": "Combine unconventional items into weapons to save the world!",
+	"description": "Skeletons are invading, and your only defense is a toaster and a chicken! Embark on a whimsical adventure through a land plagued by pesky skeletons! Uncover weird and wacky weapon synergies to fight back against the bony baddies. Along the way, you'll gather a rag-tag group of heroes who will aid you on your mission- will you have the guts to stop the necromancer's plans and save the world?\n\nDiscover an arsenal of ONE MILLION different weapon combinations, from explosive toast to homing robot chickens, and customize your loadout to suit your playstyle as you wreak havoc on your enemies.\n\nRecruit up to four friends to join your quest to defeat the necromancer, or measure yourself by playing alone.\n\nTransform your train into a formidable base of operations for the friends you meet along the way, buy upgrades, decorate your train, and prepare your next mission!\n\nDive into procedurally generated levels filled with challenges! Test your skills and adaptability as you strive to overcome the ever-growing threats that await you.",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "486 MiB"
 }

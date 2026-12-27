@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135273/4a3dfacb33df5b685ed3d0482e5086a422f28730a3589f04d78ce7142c5388ba.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f84c80203bef4764b82668c9562f4a46_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4a3dfacb33df5b685ed3d0482e5086a422f28730a3589f04d78ce7142c5388ba.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/07fb1f6dc0efc6c286e0c0b61c0892fb505170ba66ee601bc3f6d42108596955.jpg",
 	"publisher": "TB Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9dbbf8c63a2425364457a41abe7f7ffad49ebb255cca2b24b18ce553b71b9997.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8f6627d30109d1743f650047a035cecc98b604d2b85edccccb0d6f99165d6b4c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d48b913869d38d9557a65e352d61e750233ca8df7c90ee0731ffe028ae7cbc19.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8626fd8b1125ba523215b87f23f16ba0af90d0196eb5bdd72058fc72a02c0302.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2f82f5364130d1e45168779737d6672347670a1f26f4993a0bc1d244e9e0fc9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0490f073e42637482c8af9ed92dd65e7b6ce836432da884acff978c516cf7435.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135273/9dbbf8c63a2425364457a41abe7f7ffad49ebb255cca2b24b18ce553b71b9997.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135273/8f6627d30109d1743f650047a035cecc98b604d2b85edccccb0d6f99165d6b4c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135273/d48b913869d38d9557a65e352d61e750233ca8df7c90ee0731ffe028ae7cbc19.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135273/0490f073e42637482c8af9ed92dd65e7b6ce836432da884acff978c516cf7435.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Board Game",
+		"Arcade"
+	],
+	"intro": "A classical Solitaire game with a spine-chilling twist.\nPlay classic Solitaire in an eerie, haunted world.",
+	"description": "This game combines timeless Solitaire gameplay with a dark, atmospheric presentation filled with moody colors, haunting scenes, and creatures that lurk in the shadows.\n\nPlay classic Klondike Solitaire in 1-card or 3-card draw mode, focusing on clean moves, smart decisions, and a satisfying flow. Each completed game rewards you with score and experience, based on how efficiently you play.\n\nAs you gain experience, you level up and unlock cosmetic rewards. These include chilling horror-themed card skins, atmospheric backgrounds inspired by abandoned mansions, foggy graveyards, and candlelit crypts, and stylish card backs. Every single card has multiple skins and can be customized individually.\n\nBefore each match, you can freely adjust your deck and table to match your mood. Whether you prefer eerie dark tones, detailed gothic illustrations, or a more minimal look, every game feels personal and relaxing.\n\nWith no time pressure and a steady sense of progression, the game offers hours of soothing gameplay and a constantly growing collection of beautiful cards.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "453 MiB"
 }

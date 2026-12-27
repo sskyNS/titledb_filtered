@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103930/a474c79bdf5cd6fe6adda3c56fe4835729b4653387ed2ed53439c5fbb48f3ed5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103930/4ea457d4f541ef585ef78f663dd192f4f0274c3271b79f50922bbe99b2813610",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/15334a4a270573ca329d9c522d284c023c15125875fb6ae3dcf6c9aa8a9244e1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4909a71b912ff00057d48a1999f88a307d1eabc51443a9a56e16dc9b976d4526.jpg",
 	"publisher": "Blizzard Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/337e21429393264f83cd9e3fc7d263c82fd89df8abf1901a2923a4c767f548e5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fa5708fe15a6e47882ba47c03055adc228a8f9d94eea5505e7a5579d610b05e4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d4f7c1a80cf31ba444a49d23a3db0c33ca239b52304c16ba3534e4aaf3fc3887.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bfac70b7fab7689a0dec54c25e958c0879ec044d45d3e3e67552efe02cf973c1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e42c4007d4e00ffcc1512271ecb13441daa8cf635329fd75fe6b09480158680c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/04d0056a99160d368b0961f0f3a9ec22b44f15c48953fde74454103de29c32b1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103930/337e21429393264f83cd9e3fc7d263c82fd89df8abf1901a2923a4c767f548e5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103930/fa5708fe15a6e47882ba47c03055adc228a8f9d94eea5505e7a5579d610b05e4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103930/d4f7c1a80cf31ba444a49d23a3db0c33ca239b52304c16ba3534e4aaf3fc3887.jpg",
@@ -11,13 +17,38 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103930/04d0056a99160d368b0961f0f3a9ec22b44f15c48953fde74454103de29c32b1.jpg"
 	],
 	"releaseDate": 20260414,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"First-Person Shooter",
+		"Multiplayer"
+	],
+	"intro": "OVERWATCH\u00ae, A FUTURE WORTH FIGHTING FOR!\nOverwatch\u00ae is an always-on and ever-evolving free-to-play, team-based action game set in an optimistic future.",
+	"description": "Overwatch\u00ae is an always-on and ever-evolving free-to-play, team-based hero shooter game set in an optimistic future, where every match is the ultimate 5v5 or 6v6 battlefield brawl featuring new heroes and maps, different ways to play, and unique cosmetics! Lead the charge, ambush your enemies, or aid your allies as one of Overwatch\u2019s 40+ distinct heroes. Team up with friends, take them into battle across 25+ futuristic maps inspired by real-world locations, and master multiple unique game modes.\n\nSeason 6: Chasing Shadows\n\nCase Not Closed\n\nHit the snowy streets with Hudson, crack open a season of mysteries, battle through 6v6 role queue Ranked mini-season, explore a reworked Blizzard World, celebrate Winter Wonderland, and uncover new rewards.\n\nA mystery is unraveling in Overwatch Season 6. Look closer together with Hudson, a new high-mobility Damage Hero and Omnic detective built to close the distance and stay on the move. Follow the trail into a four-week 6v6 role queue Ranked mini-season, explore the newly reworked Blizzard World, and uncover surprises and clues hidden throughout the season. Winter Wonderland returns with Prop Hunt and a Hudson-centered meta event. Finally new Mythic Hero Ashe, Mythic Weapon Zarya, seasonal cosmetics, and more will give you plenty of reasons to keep investigating. Pay attention, every discovery could be a clue to what comes next.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Mild Language",
+		"Use of Tobacco",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases (Includes Random Items)"
+	],
 	"dlcs": [],
 	"size": "39.11 GiB"
 }

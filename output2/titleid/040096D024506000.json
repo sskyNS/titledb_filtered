@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101000/11a18dbf9a04ebc720aebd3f490346cbed44fcb755ec602f8ef59d220533a523.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7e5c7e9ad6754fd9b5ec2914a53fd8db_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/11a18dbf9a04ebc720aebd3f490346cbed44fcb755ec602f8ef59d220533a523.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4e597e5975f4928eb3e0ae240b89cd12688a4fa7bbc5c354e3c0a330329f80f0.jpg",
 	"publisher": "Binary Haze Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8ccc8abc2bd2ca9818af8f20060d6801f238134617dd0bacdbb9ec3b6b1e7801.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce3ed53bdb188a0334c3a7993f6134687d9967e0e692e0343448ec818ffd120e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/152e3af22b6ebeddc46dd66a082238c4ab08b9bd27d2a17eacb65eddf54af111.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eb0e23cd067b6e07edcc452d99f94b913d99d10e6edaaafd9b81a69528ab349a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8de54714a4fd2cedfc827af0564167f8dacee4d12690e7bc5d5f32329d94f368.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3cce78e2d4f5c8eadf8b259d5284c4f500635ebcd98a5646513a618df1d73260.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101000/8ccc8abc2bd2ca9818af8f20060d6801f238134617dd0bacdbb9ec3b6b1e7801.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101000/ce3ed53bdb188a0334c3a7993f6134687d9967e0e692e0343448ec818ffd120e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101000/152e3af22b6ebeddc46dd66a082238c4ab08b9bd27d2a17eacb65eddf54af111.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101000/3cce78e2d4f5c8eadf8b259d5284c4f500635ebcd98a5646513a618df1d73260.jpg"
 	],
 	"releaseDate": 20260211,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "In this survival puzzle action set deep below Tokyo, clear thinking and split-second decisions could mean the difference between life and death.",
+	"description": "Story\nOne day, high schooler Anne is on her way to meet up with friends, when her subway car abruptly plunges through a fissure in the earth. When the 18-year-old comes to, she finds herself in a strange and unfamiliar land.\n\nUnbeknownst to Tokyo\u2019s residents, an underground world lies beneath their city's surface. Terrifying creatures that evolved from dinosaurs roam this unknown place, creatures that Anne nicknames  \"Zino.\"\n\nTrapped amongst them, any sound she makes might as well be a dinner bell...but Anne isn't about to become Zino food!\n\nShe\u2019ll need her wits, her trusty smartwatch, and the support of her friends to make it out\u2014or she\u2019ll be the one to end up extinct!\n\nExperience\nTOKYO SCRAMBLE is a survival puzzle action game set deep underground.\n\nWhen Anne awakens after an accident, she finds herself in a network of subterranean caverns overrun by Zino\u2014mysterious creatures that resemble dinosaurs. Left stranded in this hostile environment where only the strong survive, Anne's only hope is to find a way back to the surface.\n\nAs her journey continues, Anne comes face-to-face with a diverse and deadly array of Zino. With her sights set on the light filtering in from above, Anne must rely on her wits to flee, distract, and fight back however she can. But does she have what it takes to escape this prehistoric world alive?\n\nFeatures\nMulti-Genre Action Gameplay\n \u2022 Stealth: Avoid enemies by moving quietly and staying out of sight.\n \u2022 Strategy: Use apps to distract and outwit foes.\n \u2022 Combat: Anticipate enemy attacks and strike back using apps.\n\nA Sensory-Rich Experience\n \u2022 Timing, quick thinking, and unwavering determination form the border between life and death.\n \u2022 Though the controls are simple, players must contend with enemies' senses of sight and hearing, manage Anne's heart rate, and carefully time their use of apps well in order to survive.\n\nRich Supporting Elements\n \u2022 An engaging teen drama about four friends and their dreams for the future, told across a series of text messages.\n \u2022 Elaborate and diverse environments to traverse that differ between episodes.\n \u2022 Unique musical themes for each new enemy.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "15.22 GiB"
 }

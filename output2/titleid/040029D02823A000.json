@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000124890/7b407de749c8edd2d45e3c4cf09df28ad0ffac019b7ca075dd8aa808d16415a2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/de631ebb987a4094bf65d3d3d2ec5f78_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7b407de749c8edd2d45e3c4cf09df28ad0ffac019b7ca075dd8aa808d16415a2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/146a7ba9d3eedb27035507f7a8a14b7c7a6f72948dc8ad3bb0fb47ca949188cf.jpg",
 	"publisher": "NIPPON COLUMBIA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/55bf75e062793b391dd6d6a8c3dc6afb90a3596a39e700f75edc10fb93419867.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e90b38fe82d1753e4fe26ce5ca62d660fd3e488829a4a686157840fb5be1b67.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3fc530782ef5b780b00213a67f84d38ef6adb7082b30739b196f172d88e8a1d2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/44e948d49fa433f39cbff098ac11dc1f5b73731e8c101dda980aade53bca6275.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/44e359667aa57306ae5224879c3b7157e1d2349619f700adfd68af1cd7c9d48d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0ad18f02faa93989998b37f35dc1cc01c2494f5470cab814cccbc2f74036531e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124890/55bf75e062793b391dd6d6a8c3dc6afb90a3596a39e700f75edc10fb93419867.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124890/7e90b38fe82d1753e4fe26ce5ca62d660fd3e488829a4a686157840fb5be1b67.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124890/3fc530782ef5b780b00213a67f84d38ef6adb7082b30739b196f172d88e8a1d2.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124890/0ad18f02faa93989998b37f35dc1cc01c2494f5470cab814cccbc2f74036531e.jpg"
 	],
 	"releaseDate": 20260806,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Shooter",
+		"Party",
+		"Arcade"
+	],
+	"intro": "Aim, shoot, and get excited!\nTurn your living room into a lively shooting gallery anytime!",
+	"description": "The medal game combining the thrill of knocking down big prizes and defeating ghosts arrives powered up Nintendo Switch\u2122 2 !\n\n\u25a0Enjoy together with GameShare!\nSupports GameShare, allowing up to 3 players with a single copy!\nPlay together via GameChat online or Local Communication nearby.\n\n\u25a0That \u201cone more shot\u201d feeling never ends! Real shooting-gallery action\nRealistic physics determine how prizes fall, just like a real shooting gallery!\nMaster the technique and enjoy the satisfaction of dropping a big prize exactly as planned!\n\n\u25a0Ghost-busting battle mode!\nWhen ghosts hidden among the prizes appear, Aim and shooting game turns into an action-packed battle mode!\nDefeat waves of ghosts and powerful bosses\u2014the contrast between tension and exhilaration is the heart of Spooky Spirit Shooting Gallery!\n\n\u25a0Fun for family and friends! The perfect party game\nEnjoy collecting medals solo or play with up to 3 players.\nCooperate to defeat ghosts or compete in mini-games. Easy controls make it fun for all ages.\n\n\u25a0Content for completionists!\nOver 100 collectible prizes and missions to master your skills!\n\n\nCarefully aim for prizes! Rapid-fire when ghosts appear! Play together with GameShare!\nEnjoy the evolved Spooky Spirit Shooting Gallery for Nintendo Switch 2 with family and friends.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 3,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "984 MiB"
 }

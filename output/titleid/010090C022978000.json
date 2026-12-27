@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000094264/31bceb61cb4b842e8f8841b2779b1ffd0452b1895c14c6ff0ca19947deac5b45.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000094264/a3c0f79686e4499dca6c197721cb1b5d31fdb27e81c859820a64dd13a2df26e7",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/31bceb61cb4b842e8f8841b2779b1ffd0452b1895c14c6ff0ca19947deac5b45.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e23fe95d0d95bae21382c3b57ce80383d8afd83cf44ae3cfb1ecae2b9c8cb2be.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/eb457971028aefda32c4d09f19f1e475fd4abd2823af8f296a50a5c5c2099238.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5d55b1be6618b57ce4b7ce8b02baa485bfc0057d4ab3d5eb84384a4b77946020.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a6cb25433cd5b8faf28c81d478d6c1b62df31b5e8241d1f090e05feb0c8ab8cd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1b5a23a96278272603a4e2948e2c9be4533ce9eef76c516e0de75235ee47084a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/098c44b499c6f05c6cbdf8b69cf0db4911bc23c81d88a02e081497aae4317414.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d120df4d6f7aff19c780436d3f105c21ae5e4ffee5feb4f8922539c21567309a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000094264/eb457971028aefda32c4d09f19f1e475fd4abd2823af8f296a50a5c5c2099238.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000094264/5d55b1be6618b57ce4b7ce8b02baa485bfc0057d4ab3d5eb84384a4b77946020.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000094264/a6cb25433cd5b8faf28c81d478d6c1b62df31b5e8241d1f090e05feb0c8ab8cd.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000094264/d120df4d6f7aff19c780436d3f105c21ae5e4ffee5feb4f8922539c21567309a.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action"
+	],
+	"intro": "Explore six KINGDOM HEARTS titles starting with the very first adventure.",
+	"description": "*Please note that a Nintendo Switch\u2122 2 version of KINGDOM HEARTS -HD 1.5+2.5 ReMIX is also available. To avoid duplicate purchases, please check your platform before buying.\n*There are currently no plans to offer an upgrade from this Nintendo Switch\u2122 version to the Nintendo Switch\u2122 2 version.\n*Save data from this Nintendo Switch\u2122 version CAN be transferred to the Nintendo Switch\u2122 2 version; HOWEVER, save data from the Nintendo Switch\u2122 2 version CANNOT be transferred to this Nintendo Switch\u2122 version.\n*Players who own this KINGDOM HEARTS -HD 1.5+2.5 ReMIX- cloud version are eligible for a 50% discount for the Nintendo Switch\u2122 2 version.\n\nKINGDOM HEARTS -HD 1.5+2.5 ReMIX- is an essential collection of the first six stories in the KINGDOM HEARTS series, a collaboration between Disney and SQUARE ENIX. Wield the legendary Keyblade and unlock the true power of friendship as you explore Disney worlds and defend them from darkness.\n\n<Featured Titles>\n\u30fbKINGDOM HEARTS FINAL MIX\n\u30fbKINGDOM HEARTS Re:Chain of Memories\n\u30fbKINGDOM HEARTS II FINAL MIX\n\u30fbKINGDOM HEARTS 358/2 Days (HD cutscene compilation)\n\u30fbKINGDOM HEARTS Birth by Sleep FINAL MIX\n\u30fbKINGDOM HEARTS Re:coded (HD cutscene compilation)",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "53.78 GiB"
 }

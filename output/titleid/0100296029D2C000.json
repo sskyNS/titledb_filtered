@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135229/b2eb7c4083671fc799504848b3ae9594bc45990a0eddefd2f6b8a76faaeef6bd.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d45d8699518e44188d2685ef97ec21e4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b2eb7c4083671fc799504848b3ae9594bc45990a0eddefd2f6b8a76faaeef6bd.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c1af3ee5eb9cbda4658a4560c70aae4fc446e3118628ef68c42fcb7833659769.jpg",
 	"publisher": "TB Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f6be8546a433ebc5799890dc59adfcb36f84119d266013f9f83f3fcf066a1372.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d99728238d72f78dbef9a5cb4c4399ccc9dff1b8a98bc5783032da921272d51e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b84bb9b7022a43c7598b597e61c5f5b83f1eb6436ecb46bf140e3b4ed205747b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/48f9279165a8ace94b3af93bc6dd257eca1d64df23f74ff5d23d2d1c817cef61.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d848da240b8301655db983207558a739e4867ea85d0e6ddfb8013f39cc06dd5d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6f542d06017959f7b6f3724882471d5b5994446a1b2eb7304c4b05ace5d0a59a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135229/f6be8546a433ebc5799890dc59adfcb36f84119d266013f9f83f3fcf066a1372.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135229/d99728238d72f78dbef9a5cb4c4399ccc9dff1b8a98bc5783032da921272d51e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135229/b84bb9b7022a43c7598b597e61c5f5b83f1eb6436ecb46bf140e3b4ed205747b.jpg",
@@ -11,13 +17,19 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135229/6f542d06017959f7b6f3724882471d5b5994446a1b2eb7304c4b05ace5d0a59a.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Board Game",
+		"Puzzle",
+		"Arcade"
+	],
+	"intro": "A classical Solitaire game with a purr-fect twist.\nPlay classic Solitaire in a cozy, dog filled world.",
+	"description": "This game combines timeless Solitaire gameplay with a warm, charming presentation filled with soft colors, cozy scenes, and adorable dogs.\n\nPlay classic Klondike Solitaire in 1-card or 3-card draw mode, focusing on clean moves, smart decisions, and a satisfying flow. Each completed game rewards you with score and experience, based on how efficiently you play.\n\nAs you gain experience, you level up and unlock cosmetic rewards. These include beautiful cat-themed card skins, serene backgrounds inspired by sunny windowsills, cozy living rooms, and blooming gardens, and stylish card backs. Every single card has multiple skins and can be customized individually.\n\nBefore each match, you can freely adjust your deck and table to match your mood. Whether you prefer soft pastel tones, playful feline illustrations, or a more minimal look, every game feels personal and relaxing.\n\nWith no time pressure and a steady sense of progression, the game offers hours of soothing gameplay and a constantly growing collection of beautiful cards.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "736 MiB"
 }

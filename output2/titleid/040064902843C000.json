@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126895/a9b1956ea1f01e5f69df6bd3ba2387e943f65d63cab4bc3feb0c6f03b937a3a8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126895/2a5616b0eeb4df2c7520ca1f7d3428dc5d9d702b0d93157945504d326ee6247a",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a9b1956ea1f01e5f69df6bd3ba2387e943f65d63cab4bc3feb0c6f03b937a3a8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/571c47a7526adb5bdb09da5b945ddda8e76a4b5705ff9a18c266504d22abddf3.jpg",
 	"publisher": "Strange Scaffold",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0f7ed4145ae0ee724435a3aa8f40e2279a418eaa70d681644c48d911c39b4d28.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e021a9da93e1d097c2f63ceaf4c9b2469f33db9f0d2ba9a2a9f230d90191b25.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/950ca15a9b441d6d7d367bb85dccbe8354ffaf1d260cb2c085e0c9b8ce05db7c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08af6ab84e1f2ef190fab15e2ec8b3b44ee81576cc94b233f2c080631fb4a827.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/31ef8a33e7ef897015eab45733436dfe963387d89ff9e83ffa9b72d774950018.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f862e1d90de9f9df73ed3966362c8ac098e95344bcb8a4bde0e3d57317a14a3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126895/0f7ed4145ae0ee724435a3aa8f40e2279a418eaa70d681644c48d911c39b4d28.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126895/1e021a9da93e1d097c2f63ceaf4c9b2469f33db9f0d2ba9a2a9f230d90191b25.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126895/950ca15a9b441d6d7d367bb85dccbe8354ffaf1d260cb2c085e0c9b8ce05db7c.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126895/0f862e1d90de9f9df73ed3966362c8ac098e95344bcb8a4bde0e3d57317a14a3.jpg"
 	],
 	"releaseDate": 20260709,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Arcade",
+		"Other"
+	],
+	"intro": "Buy low, sell high, and short an entire universe of babies in this arcade stock market sim set in the world of Space Warlord Organ Trading Simulator.",
+	"description": "In Space Warlord Baby Trading Simulator, you of course do not actually trade BABIES. We aren't monsters.\n\nYou buy stocks BASED on the simulated lives of babies, profiting from their misery and cashing out the moment they win the Galactic Lottery!\n\nStep into the shoes of baby traders across the universe in a fast-paced series of mini-campaigns. Unlock unique character endings, bet on the lifespans of digitally simulated alien children, and snatch up as many credits as you can, as fast as you can. Purchase the services of strange consultants, gathering data on your trading targets and building your fortune one Trading Rush at a time.\n\nThis is the baby-themed arcade stock market sim you didn't know you needed.\n\nFeatures:\n- Seven distinct planets to trade procedurally generated alien baby stocks on, each showcasing unique ideas of what it means to be profitable and productive to society.\n- Consultants you can hire before the trading day to gain information on your trading targets.\n- An anthology of mini-campaigns following the lives and complications of baby traders across the universe.\n- A loan shark that won't let you pay him back, because he's then legally allowed to shoot you.\n- An arcade satire on stock markets and ruthless exploitation from the creators of I Am Your Beast and Space Warlord Organ Trading Simulator and.\n- Pulsing electro-industrial soundtrack by Kris Kirk.\n- The ability to short a baby, because you believe its life will suck.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Drug and Alcohol Reference",
+		"Fantasy Violence",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "343 MiB"
 }

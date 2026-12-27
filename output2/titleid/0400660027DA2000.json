@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123180/4a24c6ac20ad0f71e59a50baa6460d221c4c9c0860fe9792580c5812574c01fc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123180/f6229526aacf3b4904f6a8022191c1c70e1f4c84c3159ee64e04c67d66614539",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4a24c6ac20ad0f71e59a50baa6460d221c4c9c0860fe9792580c5812574c01fc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d69244a70c3e5ec62f7a5cec7de302835b667accc2bde4852f1c015cd57525dd.jpg",
 	"publisher": "KRAFTON",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/381544ed86ac99e7ffb4578236d340d97c2ff83a6b1e264b170a322049ac9106.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e2e23c4e489219bf6009b973dff2b16b6152544c44f93bde4130f0baae7461a2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd6580aad8540729187d929edba6f73bcaad2e55a12480795dfd56a674d536f2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c72630dd7c7f3d3ca93dc73dc2743ec4161292e02d2828321e99081bb9ec036b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2d094e3af538eeadd0ac1266bcf8247b0c7ac02292a0510a8560e9a416ca6da7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e60bd83beb21afb20d1b9ab3e6d4e5ee175705d225e2a034032e46d76522ec6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123180/381544ed86ac99e7ffb4578236d340d97c2ff83a6b1e264b170a322049ac9106.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123180/e2e23c4e489219bf6009b973dff2b16b6152544c44f93bde4130f0baae7461a2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123180/bd6580aad8540729187d929edba6f73bcaad2e55a12480795dfd56a674d536f2.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123180/7e60bd83beb21afb20d1b9ab3e6d4e5ee175705d225e2a034032e46d76522ec6.jpg"
 	],
 	"releaseDate": 20261202,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Shooter",
+		"RPG"
+	],
+	"intro": "Survive a corporate collapse in a vibrant cyberpunk action RPG",
+	"description": "The Ascent is a solo and co-op Action-shooter RPG set in a cyberpunk world. You play as a worker enslaved by The Ascent Group, a corporate-run metropolis stretching high into the sky and filled with creatures from all over the galaxy. You must take up arms and embark on a new mission to find out what started it all.\n\n- Solo or co-op action: Play through the full campaign on your own, or team up with up to three friends.\n- Explosive isometric shooter combat: Aim high or low, switch weapons on the fly, throw out gadgets, dive for cover, and use the destructible environment to your advantage.\n- RPG progression and customization: Level up, spend your skill points, slot in cyberware, and stack augmentations to build the playstyle that fits you.\n- A vibrant cyberpunk world: Explore Veles from its deepest slums to its luxury corporate spheres, and find the allies, enemies, and loot waiting in every layer.\n- Built for Nintendo Switch\u2122: Jump into intense cyberpunk action at home or on the go, with co-op making every mission more dynamic.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"pl",
+		"ko",
+		"zh-Hans"
+	],
+	"numberOfPlayers": 4,
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Drug Reference",
+		"Sexual Themes",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "8.03 GiB"
 }

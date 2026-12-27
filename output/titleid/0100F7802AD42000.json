@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141308/37e8c85c601cad7ef99324908866f5736adf5366d35717e44e87e011d46833f0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141308/95d573fd194e6a827089e1c0b6165a26f9055a77f5c82822eb040b63f17501dd",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1855214b80783e6837e3fba52a89f17239a5bb1aabc583c085445300dc235e48.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7613bd94dccc5b430e3df70703f5929948a0ed65092cb9674e2a286125aef6a8.jpg",
 	"publisher": "SuperPowerUpGames",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/44362f57de8ee8a6b9ea9dba58c4d0d785d7a42839ac4736206c59ac0da89384.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/409cf32de4a889ca3a554dfd58811bbc71b38bff5d68d3938a09f4c3b9b0a8a6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b2a13bb2369b3ab92ed2fc05f69937b7fac431b4a5a9fa72098e6686f8b14826.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f7a4f947abe66ef388644082f8136d69c8d00baa4ae5322279c8b3e2e1d1ede.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0c21c49064b2c23b13b18862f2971cce65d6e1ede106c200563bec4ae5eee5a7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0e05c5c58d6d14526a64b8b0f2f21b19060674fed7be33598cbdcfb9801c2bd1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141308/44362f57de8ee8a6b9ea9dba58c4d0d785d7a42839ac4736206c59ac0da89384.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141308/409cf32de4a889ca3a554dfd58811bbc71b38bff5d68d3938a09f4c3b9b0a8a6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141308/b2a13bb2369b3ab92ed2fc05f69937b7fac431b4a5a9fa72098e6686f8b14826.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141308/0e05c5c58d6d14526a64b8b0f2f21b19060674fed7be33598cbdcfb9801c2bd1.jpg"
 	],
 	"releaseDate": 20261225,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Racing",
+		"Shooter",
+		"Action",
+		"Arcade"
+	],
+	"intro": "Experience the craziest and most explosive races!",
+	"description": "Participate in the most explosive races in Battle Toy Cars and make use of the cannon in your vehicle or additional actions such as a Shield, Turbo, or Dynamite. All this in a miniature ambience that you can share with 3 friends! The fun is guaranteed!\n\nRace, shoot, survive. Fast arcade racing on tiny toy-sized tracks, where every lap is also a battle. Grab POW balls on the track and unleash cannon shots, rockets, bombs and dynamite on your rivals.\n\nAim your shots. Aim your cannon with a trajectory line, lob explosives over obstacles and take out rivals before they take you out.\n\nPlay together. Local multiplayer for friends and family: free-for-all battles, championships, and team races with Red vs Blue.\n\nTrophies and rankings. Collect trophies and chase your best scores as you master every track.",
+	"languages": [
+		"ja",
+		"en",
+		"es"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "271 MiB"
 }

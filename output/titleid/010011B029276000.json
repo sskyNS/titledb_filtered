@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131225/57d7099942a638c50cbc9647fe17b96645dadecfd62571a5caa45b01066be98a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/483be6b5cbed42968b616845cbc1c504_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/57d7099942a638c50cbc9647fe17b96645dadecfd62571a5caa45b01066be98a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/90ab550eb943d3cba17d3d52a717ddb6e110159dca2737aa01a14e904320e538.jpg",
 	"publisher": "Atari",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/05eb582939bc08e9d3b33cbc512c5c6904365fb38478a6a8996227335d784a43.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/574c1234c1c60ec11a2c74d12f919eb869f0948b0f3ab1581afe3ab5dcb9406e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1f3cc3f2898c41b9521a02f75738becc30566e7779d431510e43b47b522edba2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/24e31216520c7ded142efca3c6f3874ef57d239fdf23f4b8b728f115618894f8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3140b5a02215187c967b8a1d1735a3bb2b09a849766162512146c79fa63b9884.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/12783dd86afcf22a798d2ec10b36c7ad7b0a111a8e6387cd414bd1c1ba709569.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131225/05eb582939bc08e9d3b33cbc512c5c6904365fb38478a6a8996227335d784a43.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131225/574c1234c1c60ec11a2c74d12f919eb869f0948b0f3ab1581afe3ab5dcb9406e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131225/1f3cc3f2898c41b9521a02f75738becc30566e7779d431510e43b47b522edba2.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131225/12783dd86afcf22a798d2ec10b36c7ad7b0a111a8e6387cd414bd1c1ba709569.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "The Original First-Person Stealth Adventure",
+	"description": "In Thief: The Dark Project Remastered, Nightdive Studios brings back the pioneering 3D stealth game from Looking Glass Studios. Described by its developers as a \u201cfirst-person sneaker,\u201d the 1998 title challenged norms with its non-confrontational gameplay at a time when most first-person games prioritized combat. Thief was the first stealth game to use light and sound as game mechanics to help you hide from and sneak up on characters, rather than simply attacking them.\n\nRemastered with Nightdive\u2019s KEX Engine, the release includes Thief: The Dark Project and the additional missions, content and updates from the 1999 Thief Gold re-release. Explore unscripted, maze-like levels with advanced NPCs, who can hear, speak, and sound alarms if you make a wrong move. Each mission includes 3 difficulty settings with different objectives for maximum replayability.\n\nPlay as Garrett, an orphan rescued from the streets by the Keepers\u2014a secretive, ancient order dedicated to maintaining balance in the world\u2014and trained to become a Master Thief. Using minimal weapons and maximum stealth, you must keep to the shadows and move quietly to complete missions and collect treasure without too many casualties. Use your blackjack to knock enemies unconscious, your sword when you need to battle, and an assortment of unique arrows that aid in your covert quest. Uncover the hidden agendas of your allies and enemies as you play through an unravelling story of deception and revenge.\n\nThief: The Dark Project Remastered includes enhancements to graphic textures, models, animations, and more. Also includes quality of life improvements, weapons and items wheel, mission selector, and built-in support for custom campaigns.\n\nThis remaster also includes the story expansion: \u201cThe Tarnished Mirror\u201d. Experience a brand-new original 4-mission campaign that is set after the events of \u201cThief: The Dark Project\u201d.\n\nIn the aftermath of the Trickster\u2019s defeat, Garrett finds himself shortchanged and back to small-time jobs as The City undergoes political and ideological upheaval. A seemingly straightforward theft of a Precursor hand-mirror draws him into an unthinkable conspiracy.\n\nKey Features:\nThe pioneering 3D stealth game, remastered using Nightdive\u2019s proprietary KEX Engine.\nThief: The Dark Project Remastered includes all content from Thief: The Dark Project (12 huge missions with multiple environments) and the Thief: Gold update (3 new missions, which deepen the plot and add five new types of enemies).\nUp to 60FPS visuals.\nPro Controller support adds a new weapon wheel, rumble, and motion/gyro controls.\nA Vault filled with a treasure trove of behind-the-scenes gold nuggets.\nGraphic enhancements to textures, models, animations and more. Small fixes to the original level design.\nQuality of life improvements include a weapon and item wheel to quickly select tools and gadgets.\nReplay any mission you have previously completed with a mission selector.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Drug Reference",
+		"Partial Nudity",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "9.55 GiB"
+	"size": "11.72 GiB"
 }

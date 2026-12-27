@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118952/b01cd4d0b0c49b7b1235e33c83a3c9c009170ac38b706cc88674dbb8ba5bf464.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/77c94e3ccecc40069e19d10fbd979550_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b01cd4d0b0c49b7b1235e33c83a3c9c009170ac38b706cc88674dbb8ba5bf464.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1469db15a4e4ffb0cb7cf35b7fa871baec0cc34e7a2cecddc7d4e0b937aab6a9.jpg",
 	"publisher": "Chorus Worldwide Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0d037b4a21abded27784cc46d76647b566c8a1e8ba312ab721efaad0bfc2ce19.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f89bd3e32d75de6f3c7bd3225b1ffaf95c618031e7dc95f026d017e15d3b9317.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f3559ae22bd90144e1d03df668dcd36d818e3aa5f82f0feee880e69d5c1f1fff.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1ce8360b72d8dc90563de863b2ae879b75f902ee850e2549ca4a2f12e4b91014.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d12c5a34e7838491ff5a3cad6e0acbf677957b4bfe67a7c168bf1208161422be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/47efb00c88613c75cfad11c1712d78b0392e3dec4a52a9d613b3584a958e5b49.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118952/0d037b4a21abded27784cc46d76647b566c8a1e8ba312ab721efaad0bfc2ce19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118952/f89bd3e32d75de6f3c7bd3225b1ffaf95c618031e7dc95f026d017e15d3b9317.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118952/f3559ae22bd90144e1d03df668dcd36d818e3aa5f82f0feee880e69d5c1f1fff.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118952/47efb00c88613c75cfad11c1712d78b0392e3dec4a52a9d613b3584a958e5b49.jpg"
 	],
 	"releaseDate": 20260521,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": null,
+	"description": "Coffee Talk Tokyo is the newest instalment of the beloved coffee brewing and heart-to-heart talking simulator. It brings the warmth, heart, and delicious drinks from the previous games to an all-new caf\u00e9 in Tokyo where humans and yokai alike share their stories.\n\nIn a city of paper and steel, as large as a country, a small caf\u00e9 gives humans and fantasy people a cosy place to be. Brew the right order for your customers as they seek refuge from the sweltering Tokyo summer heat and share heartfelt stories to chill lo-fi beats.\n\nSet in Tokyo, a city where old and new coexist, this newest game in the Coffee Talk franchise brings back familiar elements with new twists.\n\nNew Cafe, New Customers\nCoffee Talk Tokyo once again places you behind the counter of a chill coffee shop. But while the feeling is familiar, the customers and their stories are new. They include:\n\n Kenji, the traditional kappa salaryman, striving to find meaning and a way forward after retirement.\n Vin, the Barista's assistant coping with a fractured past and the daily consequences of a previous disaster.\n Ayame, a happy-go-lucky but recently deceased It girl, struggling to make sense of her new (after)life.\n\nLo-fi Beats Soundtrack by Andrew \"AJ\" Jeremy\nThe composer for Coffee Talk and Coffee Talk Episode 2, AJ, returns once again with new tracks to set the lo-fi soundscape and chill atmosphere.\n\nSay it with Stencils\nElevate your latte art with sprinkle stencils. Easily create beautiful latte art by sprinkling a powdery design on a customer's drink, then make it your own by adding milk and etching.\n\nMaster of Tomodachill\nEngage with your customers on the social network Tomodachill. Learn more about their stories and help them discover the truth they're seeking or make life-changing connections.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Alcohol and Tobacco Reference",
+		"Language"
+	],
 	"dlcs": [],
 	"size": "895 MiB"
 }

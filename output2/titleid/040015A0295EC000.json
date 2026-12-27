@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133203/2673fe71f89609ac1f00e3d7d951d6683709fccdb164ca7bd862d8dad4cf9899.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133203/0d0013aa7ff82261d0489917a4be201eaf94bc67157827ce72b09b0ac0f41fda",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2673fe71f89609ac1f00e3d7d951d6683709fccdb164ca7bd862d8dad4cf9899.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/09cd7dc03f7ec0c4b28c0978409b52836a6915c1cbb3367058e992d5ac2b9084.jpg",
 	"publisher": "Ogre Pixel",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4ce5e28220201a342a0d646821b27255831063b0d2031504081dae5e80f285bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/acb3a07c8ba90fd31fe1648070844e02d9dbbed6bb8244d56f14b3926cd6a9ed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/03305ad1ce1fbd9b96977f1c49487f8ce6e6f07ab53f8ee9c97e7c34dbcbccfd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/198f8add8d076b4e1f8a42355dba66c9b3153d888067d604ab3c83da1ef376e1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6851e43d14359f579f50c85b148fd56522b96208f874445fe83babf9e888dfa1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a3a4f692cdf45b56a1dc57c945e453972f91543238c71b30f93be2b27e2344f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133203/4ce5e28220201a342a0d646821b27255831063b0d2031504081dae5e80f285bc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133203/acb3a07c8ba90fd31fe1648070844e02d9dbbed6bb8244d56f14b3926cd6a9ed.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133203/03305ad1ce1fbd9b96977f1c49487f8ce6e6f07ab53f8ee9c97e7c34dbcbccfd.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133203/8a3a4f692cdf45b56a1dc57c945e453972f91543238c71b30f93be2b27e2344f.jpg"
 	],
 	"releaseDate": 20261111,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Platformer",
+		"Action",
+		"Multiplayer",
+		"Arcade"
+	],
+	"intro": "Fight hordes of evil monsters and defend your castle in this 1-4 player action platformer with Roguelike elements!",
+	"description": "Castlebound is a thrilling roguelike action game where you and your allies must defend a walking castle while battling relentless waves of monstrous foes.\n\nJoin Lenora, a skilled archer, and her wise grandfather Vargus as they awaken an ancient structure that transforms into a living fortress.\n\nGuided by the enigmatic Coronya, they must gather powerful warriors to fight the malevolent forces threatening the realm.\n\nGame Features\n\n- Fast-Paced Combat: Jump, dodge, and unleash devastating attacks to fend off relentless enemy hordes!\n- Defend the Walking Castle: Protect your fortress as it moves through dangerous lands!\n- Solo or Co-Op Action: Take on the challenge alone or team up with a friend for an epic multiplayer adventure!\n- Multiple Playable Heroes: Fight alongside different warriors, each with unique abilities and playstyles that offer a fresh and dynamic experience!\n- Roguelike Progression: Each run is unique, unlock new skills, heroes, and upgrades to enhance your chances of survival!\n- A Unique Take on the Genre: Experience an innovative blend of castle defense and roguelike combat like never before!\n\nThe battle for the kingdom begins now, will you rise to the challenge?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "2.88 GiB"
+	"size": "2.54 GiB"
 }

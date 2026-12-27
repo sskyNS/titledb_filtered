@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000071322/19a86b4a32c24bb45bf161b19a9f434464cb8371444fcdbcc2fc3e9dd5b33e54.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000071322/adf97ca2c4361d66859a1f824dfad0e8d61930d91d03a19f358cb31fa1dcaa9c",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/19a86b4a32c24bb45bf161b19a9f434464cb8371444fcdbcc2fc3e9dd5b33e54.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b6bd5c6a6396cf2710fce0ae8aaa502e0092a66dc8c5460eb9882b0256007b58.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a94b984e9ff98df038a485e37b8a387be0c59e451b61152ccd938da264669e70.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5fbeafed4876a2fe7b0d40878e28a21374c0ded24ee7743ee5de636782f16fa3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/23bc63d9f12bab4c150f0132d1b5b9e3087e474f33d31447fdf77cccb5639e53.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bcf9ef2c650512d61c877eb54c90fb6ce227286fc7c82bb808ba63d3ee51c8de.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01f046689c01f81a6764ac8e22fb1873a46c5058aaaca207cb8e47211d59a73a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a0257160e8897e3c3be894fb4e65c5f12722323bf0b7018b735856213f6a930b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000071322/a94b984e9ff98df038a485e37b8a387be0c59e451b61152ccd938da264669e70.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000071322/5fbeafed4876a2fe7b0d40878e28a21374c0ded24ee7743ee5de636782f16fa3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000071322/23bc63d9f12bab4c150f0132d1b5b9e3087e474f33d31447fdf77cccb5639e53.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000071322/a0257160e8897e3c3be894fb4e65c5f12722323bf0b7018b735856213f6a930b.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "Attack at Dawn is a WWII strategy game that mixes the ease of real-time action with the depth of operational gameplay, all on beautifully crafted North Africa maps.",
+	"description": "Plan your strategy like Rommel or Montgomery and better the real history.\n\nAttack at Dawn: North Africa is a strategy game set in WW2 North African theatre.\nPlan your strategy like Rommel or Montgomery and better the real history.\nYou will take command of battalions, brigades, divisions, and air wings.\n\nGerman forces start off probing into the Libyan region of Cyrenaica, and the game concludes either with the complete defeat of the German-Italian Panzer Armee, or the British loss of Egypt and the British retreat across the Suez Canal.\n\nThese modes mimic the chaos and speed of mobile fighting in the desert. Add the fog of war to this scenario, and your experience of being in a Panzer Corps command vehicle is complete.\nThe game will immerse you in one of the most intensive and nerve-wracking experiences of the Second World War.\n\nThe game features campaigns and scenarios - both historical and hypothetical. They have been designed after in-depth research of the historical orders of battle and battle histories.\nSpecial attention was given to the composition of the armies, combat values of individual units, and overall authenticity of each scenario.\n\nWe have designed all game maps and units to be easy to understand, uncluttered and informative. You can choose what your units will look like: top-view models or unit counters.\nWith the ability to zoom out and see the entire battlefield in a glance, you will have the best possible situational awareness.\n\nStarting at the bay of Sirte in Libya and spreading to Suez Canal in Egypt, the terrain varies between sea, desert, mountains, wadis, ports...\nThere is one long asphalt road, \"Via Balbia\", spanning the whole length of the map, and a handful of well-known desert tracks leading towards the deep Sahara.\n\nFeatures:\n- Historically accurate WWII North Africa battles and scenarios.\n- Very detailed in-game manual with overview of the game rules.\n- Features a large map, covering a distance of almost 2000 kilometers.\n- You can play the game in either Real-Time or Turn-Based mode.\n- Cusotomized interface for console gameplay experience.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "1.02 GiB"
 }

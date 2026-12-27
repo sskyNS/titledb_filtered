@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115642/86f9aa452d58267a8ece56ebd5bb1f6ba5e4f1be056901325607cdc0cef32bd6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115642/1b3802fb9cbb0126748794f9d3535b7d50a0b186e4a729781427c049d247ed4d",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/86f9aa452d58267a8ece56ebd5bb1f6ba5e4f1be056901325607cdc0cef32bd6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9ef8734a1a0ef1e4828cab1e3d0db7a5fd974a6f48b66ef8ff5d8266a87eb8e2.jpg",
 	"publisher": "Annapurna Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f4c39f2262e3295870db8f02374584c61f12303a86a90547b3ce2c93d7906cf4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1b9aab3c4f4fa7ad0579b3bb36d86c77c9f6482c26908b43f5699b7b800b9115.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fad99f74641542bbbd4674c220f403ed87b5b50c0a32941de51c817c5aeba2ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/653e615e6e86210785e609b21b19197a3d47c060c6d3956693b1758ebaf8a455.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0984be5e32183b05f4f3a8d132a8ce7c6e5bd565834027575f03dca75aeb76be.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115642/f4c39f2262e3295870db8f02374584c61f12303a86a90547b3ce2c93d7906cf4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115642/1b9aab3c4f4fa7ad0579b3bb36d86c77c9f6482c26908b43f5699b7b800b9115.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115642/fad99f74641542bbbd4674c220f403ed87b5b50c0a32941de51c817c5aeba2ac.jpg",
@@ -10,13 +15,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115642/0984be5e32183b05f4f3a8d132a8ce7c6e5bd565834027575f03dca75aeb76be.jpg"
 	],
 	"releaseDate": 20260611,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Believe in Yourself",
+	"description": "to a T is a narrative adventure game that portrays the extraordinary life of a 13-year-old teenager, whose body happens to be in the shape of the letter \"T.\" They live in a modest seaside town that they explore by foot, train, or even their favorite unicycle, and interact with a the charming cast of characters who live there.\n\nFrom teenager\u2019s loyal fluffy canine companion and their caring mother, to a gang of despicable bullies and a giraffe that makes the most scrumptious sandwiches. After a chance encounter, the teenager discovers a newfound ability, and a story begins to unravel around a mysterious object enveloped in light that falls from the sky.\n\nFeatures:\n- Episodic Story: Take part in a story that unfolds over multiple days while Teen finds a way to fit in, and discovers a new found sense of self.\n- Minigames: Control Teen in a variety of different scenarios that they encounter throughout their day. Maneuver Teen\u2019s arm to reach for and interact with objects. Open Teen\u2019s mouth to take a bite of food or a drink of water. From petting a dog, to eating breakfast, Teen can do a lot even if they have to do it in their own way.\n- Explore town: Outside of the main story, collect coins, find a beautiful vista point, visit all the shops around town, or hunt for interesting characters around town to talk to in free mode.\n- Character customization: Style Teen to your own liking. Purchase clothing from stores around town to expand your wardrobe and experiment with fun clothing combinations.\n- A very cute dog.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Crude Humor"
+	],
 	"dlcs": [],
 	"size": "10.36 GiB"
 }

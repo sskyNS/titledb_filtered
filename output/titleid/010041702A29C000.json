@@ -1,22 +1,38 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw410dcd6c/products/D70010000137263/heroBanner/57f04839d4322a32f0e3e0d993a21db65590c4ae919a4bd5f32393c5902aae4b.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwb7815e2c/products/D70010000137263/squareHeroBanner/c05924cac37b40e1054c9e36c95e96b8384a19088d330fd0cda8fd8558f57708.jpg",
-	"publisher": "\u30ab\u30a4\u30ed\u30bd\u30d5\u30c8",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f25bf03a8df54478fab1860c271fd2eb5e3b7b1003a63c6f23a32ef761d03721.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b735b731522798e03f7c5f3e76d73e3cfdbb58bc5837d0b7bad1a6309e716cd2.jpg",
+	"publisher": "Kairosoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/335e2c51ffae620f87ceab30ccd0067e6e22ef89ec1680dda6e0467e7df4cc24.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/50118aaaf7ce137f232334412a94cbb632673dde7a185073a464eb21065c017e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f8074ec56bde4c8f2e0b4e88f7a0516e6bb767c9f0fc2edebe5e18f54c5748cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9fa014804e758d0cf1b4ef910657d27e00a60d048d12debad798ba29f788b42d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abc6859310906970f41b424fcb8dab395b6ed1dc2600d7ef0e63b1d52c5c3844.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw55813b74/products/D70010000137263/screenShot/8a7ae706681b845265e721c5247011ab29398eb57943f67514875822fb6cf38c.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw1c856518/products/D70010000137263/screenShot/e121daea672c0494a01fc101783ca7c7358979fd2168817da7aa839a25e63b06.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw39e3ef97/products/D70010000137263/screenShot/cacc573a171c4717224fb64c6e3cc22b9b89927b58fba6d2efeab4c862a19b45.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwebd5d6d5/products/D70010000137263/screenShot/fd9806505240670ba27c3e05123407ed1e113d4cd2e93729a0e4800e27b5560c.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw83a8a383/products/D70010000137263/screenShot/e064dee2e9d3ac56ae2294e95b1ed960af60c2a95c4792a9062e03c66beaca05.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261224,
+	"category": [
+		"Simulation",
+		"Adventure",
+		"Strategy",
+		"Other"
+	],
+	"intro": "A stylish fashion mall management simulator.",
+	"description": "Make clothes, attract tenants, and build a trend-setting hub!\n\nChoose from different shapes and accent features to create all-new garments, then display your creations in your stores and watch customers flock in!\n\nBesides clothing retailers, you can also build various other stores, such as nail bars and perfume stores. Build a hub for all things fashion in your very own dream mall!\n\nFor customers struggling with their outfit choices, offer suggestions using your sense of style. Help customers find their dream looks with your finest outfits, and they might even agree to model for your stores! Create stunning outfits and make them shine on the runway.\n\nWhen your mall's success becomes a hot topic on social media... A charismatic store assistant may challenge you to a fashion battle! If you win, you might even be able to pioneer a whole new genre of clothing.\n\nShape the town's fashion with your own style! Create the ultimate fashion mall that will wow even the biggest fashion aficionados!",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "178 MiB"
 }

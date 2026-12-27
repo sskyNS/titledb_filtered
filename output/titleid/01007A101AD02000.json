@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000065050/343e5eb66d946b4d260d639f7eded08664dfb08790aff99cc561c348a4eb9218.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/37328eb08c7e4db49b0c3e1cf8dfbf68_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/343e5eb66d946b4d260d639f7eded08664dfb08790aff99cc561c348a4eb9218.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8fced78bfe31fb09e69a6bd1f012df0e8d5eb33e7e3acdc0e31cbdd8952d07bf.jpg",
 	"publisher": "Perfect Random",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2dc3d154c9f89c9411d0594080c996e3fd95469131b471e2b03a6cf8ca3c76b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2fe8bc144ae4ee695b9bf015b35de1f7368e44b6dabb687ae485e8876a60acb4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/78ed1e0589d97790438ab11b5330b02477eb9d2cf96cea6409187d8118f51f39.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/20d3179e082f89bbe1b0fca16c48296fcb1a733c917674c0de34fdd3945f2359.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eed9881b29121e7c1d0e2b05c4b0c395e9ee48c1e22f37c484d90a5a4804950b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cb597186a30883fa202be352224931a60ca91b5c91793ce73ae2409c27d91b47.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000065050/2dc3d154c9f89c9411d0594080c996e3fd95469131b471e2b03a6cf8ca3c76b6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000065050/2fe8bc144ae4ee695b9bf015b35de1f7368e44b6dabb687ae485e8876a60acb4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000065050/78ed1e0589d97790438ab11b5330b02477eb9d2cf96cea6409187d8118f51f39.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000065050/cb597186a30883fa202be352224931a60ca91b5c91793ce73ae2409c27d91b47.jpg"
 	],
 	"releaseDate": 20261028,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Arcade",
+		"RPG",
+		"Adventure"
+	],
+	"intro": "SULFUR is a modern old-school action-adventure: Outsmart enemies, find treasure, improve weapons, harness powers. Delve deeper, find answers, make it end.",
+	"description": "SULFUR is a modern old-school action-adventure: Outsmart enemies, find treasure, improve weapons, harness powers. Delve deeper, find answers, make it end.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Drug Reference",
+		"Language",
+		"Use of Alcohol and Tobacco",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "940 MiB"
+	"size": "1.91 GiB"
 }

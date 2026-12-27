@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000138683/2bde2577420deb7a9d46dee9f6f6414acad1e70e39f80c63ad907e2943b1797f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c3916cd2e6ce4b308b4d51df38213ecd_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2bde2577420deb7a9d46dee9f6f6414acad1e70e39f80c63ad907e2943b1797f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f5eb7e666d4b91d106141d0c2efd0c51ef158433d7ab4da252e5c6a64897c67c.jpg",
 	"publisher": "Top Hat Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cdf8fe8e0d68f45c8074cc22779e9f2687aaecef7fcdb4226d5a47318730a637.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e845d9343bb8289287633a68ef27850cc5297fc663d2b0ca4c8fc598896c8a7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ccceb32e5b83a43a8d57adecc752713ea307220afa656d2f0633e72876057d3e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/34514f9e3fc7029db6f41795ef1e9cf0243644d65a124d842a7f687000beea97.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0de8a53b7a3793ee84b03a4cc4c6a115f6664410f0358bc2eb204f394d7e8a72.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/816fb2a551507f83d7e1818bfa025078eda8e0fea976c606330feef68af819c2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138683/cdf8fe8e0d68f45c8074cc22779e9f2687aaecef7fcdb4226d5a47318730a637.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138683/7e845d9343bb8289287633a68ef27850cc5297fc663d2b0ca4c8fc598896c8a7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138683/ccceb32e5b83a43a8d57adecc752713ea307220afa656d2f0633e72876057d3e.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138683/816fb2a551507f83d7e1818bfa025078eda8e0fea976c606330feef68af819c2.jpg"
 	],
 	"releaseDate": 20261110,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Adventure",
+		"Simulation"
+	],
+	"intro": "Start a new life in Clover Town! With adorable blob creatures by your side, you\u2019ll farm, make new friends, and explore uncharted lands. Will you find love, or become the greatest blob trainer?",
+	"description": "Start a new life on an overgrown farm in the rural and peaceful Clover Town. You\u2019re not alone this time\u2014raise adorable blob companions that help you farm, explore, and make new friends.\n\nOva Magica blends farm-life simulation with creature-collecting JRPG gameplay for a cozy yet adventurous experience.\n\nBLOBS\nIn Clover Town, blobs are part of everyday life\u2014but most of all, they are friends.\nYou\u2019ll raise them and grow together as you train for the Clover Cup, explore for treasure, breed your very own unique blobs, or simply enjoy life on the farm. They\u2019ll help you with daily tasks like watering crops or producing goods such as milk.\n\nRELATIONSHIPS\nAlong your journey, you\u2019ll meet many different characters, each with their own deep stories and struggles. These aren\u2019t just brief encounters\u2014through your help, you\u2019ll become part of their lives as they grow and change. And maybe, you\u2019ll even find love along the way\u2026\n\nTOWN LIFE\nIn Clover Town, the changing seasons shape everyday life. As nature transforms, so does the town itself\u2014filled with traditions, celebrations, and a strong sense of community. Throughout the year, seasonal festivals bring everyone together, offering special activities, heartfelt moments, and unique rewards to enjoy.\n\nEXPEDITIONS\nIf a peaceful farm life isn\u2019t enough, the Adventurers' Club is waiting for you. Explore uncharted worlds filled with wild blobs, hidden treasure, and valuable rewards. With your blob companions and friends by your side, you\u2019ll set out on thrilling expeditions.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Crude Humor",
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "2.88 GiB"
 }

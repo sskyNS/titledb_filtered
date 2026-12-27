@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098659/b90891e0bf329777953ecf850cd5f7bd70608d67c387b2d4e2056b373ac64283.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/40872d71226a466ca862b0b5d544f33d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b90891e0bf329777953ecf850cd5f7bd70608d67c387b2d4e2056b373ac64283.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9a09e84551a79ba7621c3251ea4d8d1818d939f36920c2289c87bb5594d807da.jpg",
 	"publisher": "PM Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c283e4010bd349f7e7978eaa35700871060357f7f821714ad326baa6ace3e018.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/78345bb0dbaa29cdd673dde6bd33ea203730ae2aaa7b18c437645f21c8779fc3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d34b107e88fbb74f8ee6fdee4ae2733bcb280111dc6431c16a8b9c96c150fa59.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d4f053281fd002e7c754087d37170da1f5f80ef2769daf2b8929a9bccdeb1d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/554463fc1e5a47f27a47cdf16a026832ed159e70a5444c087d339363d433aa87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4a0fbb89513f4b6704c19d4099eafe8df573d78afa95df767c77af58c60aecb5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098659/c283e4010bd349f7e7978eaa35700871060357f7f821714ad326baa6ace3e018.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098659/78345bb0dbaa29cdd673dde6bd33ea203730ae2aaa7b18c437645f21c8779fc3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098659/d34b107e88fbb74f8ee6fdee4ae2733bcb280111dc6431c16a8b9c96c150fa59.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098659/4a0fbb89513f4b6704c19d4099eafe8df573d78afa95df767c77af58c60aecb5.jpg"
 	],
 	"releaseDate": 20251009,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Embark on an epic open-world 3D platforming collectathon adventure!",
+	"description": "Yooka-Replaylee is the definitive remastered and enhanced version of the 3D indie platforming collectathon darling, Yooka-Laylee (2017). New remixed challenges and old favourites await as you embark to explore the huge, beautiful open worlds as the lovable buddy-duo Yooka (the green one) and Laylee (the purple one) once more, all while backed by a beautiful orchestral soundtrack. Did we mention there is a map now? A shiny new currency? And tons of customisation options? The favourite buddy duo has never moved, looked, or sounded better!\u00a0\n\nCorporate creep Capital B is on a quest to steal all the books in the world and turn them into cold hard cash. BUT the most powerful book in the universe is right under his crooked nose in the neighbouring Shipwreck Creek, home to our adventurous buddy-duo, Yooka and Laylee! Seeing their prized book stolen pulls them into a wacky adventure across many fantastical & imaginative worlds, full of colourful characters and vault-loads of shiny collectibles.\u00a0\n\nCan you find all of the magical Pagies from their book and save the day?\n\nFEATURES:\nMORE BEAUTIFUL THAN EVER \u2013 With an art and animations overhaul and enhanced performance and resolution, the favourite buddy duo has never looked or moved better.\u00a0\n\nNEW AND IMPROVED CHALLENGES \u2013 Improvements to existing in-game challenges and many entirely new challenges to discover and undertake!\u00a0\n\nNEW COLLECTIBLE CURRENCY \u2013 Capital B's inept minions have dropped their hard-earned coins all over the place. Collect the official currency of Hivory Towers to spend at the video games industry's most beloved sentient vending machine Vendi!\u00a0\n\nNAVIGATING THE WORLD \u2013 Now you can get lost in the game, not in the world! A brand-new world map and challenges tracker helps you know where you are and what needs to be done. Hooray!\u00a0\n\nVENDI HAS PLENTY TO OFFER \u2013 Tonics are back with all new flavours! With the option to equip multiple game-changing enhancements, you can truly customise your playstyle. And as if that wasn't enough, Vendi has new lines of merchandise for the modern fashionable adventurer.\u00a0\n\nREVISED CONTROLS & CAMERA \u2013 A new tweaked move set allows you to combine moves more fluidly while the new camera controls make framing the action a breeze.\u00a0\n\nA DREAMY ORCHESTRAL SOUNDTRACK \u2013 The original score from famed video game composers Grant Kirkhope and David Wise returns but as a beautifully arranged orchestral score. Now seriously, clean out those ears.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "12.66 GiB"
 }

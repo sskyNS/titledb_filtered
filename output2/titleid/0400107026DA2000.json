@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116414/608c9e1d7f8fe983c163c7be996d276bfec545b914eb713961cf99b510413305.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116414/dbc2c6b289d500c7fe69feb7815db8bacbc3ac82d0d24c96ac64c2e0fc225800",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/608c9e1d7f8fe983c163c7be996d276bfec545b914eb713961cf99b510413305.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/673a545f9ac9a174ee9a5bac7a4ac5e25d391436b70b14738a945574e03227b0.jpg",
 	"publisher": "Playstack",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e73cc1d7dff7f6e161fe38bca7f630749ed2876f865df1f15bcefdc8580d6471.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d3c62a49b476e8c85cab19071e7e94184751d13d573a7b60c39e1549f25720b9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b0fbac99c2fcbcf142ae0181258ba0b0a8118285d2cf7dee037074f15f6fd1f0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/96b93cec65c37ef1c1c4dacf7389ce6a027e8049aa2383d37b00f3f8968640f4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd95a4647d707672cb96b862efab9f13b4ae8f119c1f4537f2598cb855c678f6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116414/e73cc1d7dff7f6e161fe38bca7f630749ed2876f865df1f15bcefdc8580d6471.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116414/d3c62a49b476e8c85cab19071e7e94184751d13d573a7b60c39e1549f25720b9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116414/b0fbac99c2fcbcf142ae0181258ba0b0a8118285d2cf7dee037074f15f6fd1f0.jpg",
@@ -10,13 +15,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116414/bd95a4647d707672cb96b862efab9f13b4ae8f119c1f4537f2598cb855c678f6.jpg"
 	],
 	"releaseDate": 20261110,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Arcade",
+		"Simulation"
+	],
+	"intro": "RACCOIN is a roguelike deckbuilder where you combine special coins with powerful items to trigger wildly satisfying combos.",
+	"description": "RACCOIN: Chaos Max Edition blends the chaotic fun of classic arcade coin pushers with the element of roguelike deckbuilding. Combine special coins with powerful items to trigger satisfying synergies. It\u2019s a nonstop dopamine rush packed into one unpredictable, coin dropping ride.\n\nSYNERGIZING COINS & CHAOS\nDiscover all kinds of special coins during your runs! Combine Seed Coins with Water Coins to grow a money tree right inside your machine. Drop a Cat Coin to hunt down every last Rat Coin and rack up extra tickets. Need more points? Use a Multiply Coin to boost your score across the board. Too slow? Launch a Nuclear Coin to trigger a massive explosion and blast every coin forward at once!\n\nCRAFT POWERFUL STRATEGIES WITH ITEMS\nStack multipliers, spawn coins with extra points, or simply shake the machine when you're running dry. Apply special plating to your favorite coins to enhance their effects and unlock even wilder combos.\n\nDIFFERENT CHARACTERS, DISTINCT PLAYSTYLES\nPlay as one of several unique characters, each with their own set of themed coins and playstyle. Take on the role of a greedy raccoon manager who excels at math-based combos, or a quirky biologist who specializes in animal-based coins. Every character offers a fresh and wildly different way to play.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Gambling Themes"
+	],
 	"dlcs": [],
 	"size": "847 MiB"
 }

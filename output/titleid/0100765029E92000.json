@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135711/1f4bb485032080b581446eda9730d2ea8c8b1671d2d00d0cecbde2722a1619d3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135711/7d008d7af9e69ddfc8d322503e8dc893c3562da87ecebf15e0cd5402c5f5d236",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1f4bb485032080b581446eda9730d2ea8c8b1671d2d00d0cecbde2722a1619d3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ed0958b6ad42c4264ab72d4da4a910431372824915e149117841fa22c4f2b8f9.jpg",
 	"publisher": "PRIME",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a59e7b1173431a433953e05ac54cb56bbce30605c6959789f4f7287cb2567abb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1aeb4ef2fc7f00b815ac8adc06a7ac5c8689188f0eac622bcb5b280838fc4dd4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/34605613cbcfd6da12d2395b6c82422341f852b2fb8ffe207d8acef24d067ade.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b38f664512ea466ad52cba6f145a98974ff7c171b1923a8d40fdc714a9e7f3c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d00194b34e23ba7bcaa0bfe7b05d56b0cf79a38a8c2bf7f80877f16f57ae3784.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0c066db1308493e09a3412dc2828b687e7776146f1bcc83d96d440b453b88370.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135711/a59e7b1173431a433953e05ac54cb56bbce30605c6959789f4f7287cb2567abb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135711/1aeb4ef2fc7f00b815ac8adc06a7ac5c8689188f0eac622bcb5b280838fc4dd4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135711/34605613cbcfd6da12d2395b6c82422341f852b2fb8ffe207d8acef24d067ade.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135711/0c066db1308493e09a3412dc2828b687e7776146f1bcc83d96d440b453b88370.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Arcade",
+		"Action"
+	],
+	"intro": "Leap across colorful obstacles, tackle bicycle courses, and make a daring prison escape!",
+	"description": "The next platform is waiting. Can you stick the landing?\n\nJump into a colorful obstacle adventure where quick reactions, careful timing, and steady movement keep you going. Sprint across moving platforms, dodge swinging hazards, climb ledges, and leap between floating structures. Read the route ahead and turn a tricky stretch into a satisfying sequence of jumps.\n\nDiscover three different ways to put your skills to the test. Follow vibrant paths in Rainbow Mode, trade running for two wheels in Bicycle Mode, or search for freedom in Prison Escape Mode. Each brings a different rhythm and a new reason to watch your step.\n\nKeep your balance on narrow bicycle routes and time your landings across gaps. Inside the prison, navigate dangerous corridors, unstable floors, guards, and traps. Choose when to move, stay alert, and keep the exit in sight.\n\nGive your hero a personal touch with unlockable looks and outfits. Find a style you like, then take on increasingly challenging routes with responsive controls.\n\nKEY FEATURES\n\n\u2022 Three modes: Rainbow, Bicycle, and Prison Escape\n\u2022 Running, jumping, climbing, and bicycle challenges\n\u2022 Moving platforms, narrow paths, and unexpected traps\n\u2022 Colorful environments and floating obstacle courses\n\u2022 Unlockable looks and character customization\n\u2022 Progressively challenging routes\n\nTake a breath, judge the distance, and go for the jump!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "266 MiB"
 }

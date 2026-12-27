@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000107170/9d9db32fa91a4c39b89e4d633146c8c469cd9eebd5fad96900052937165c77fd.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000107170/6e737cedb9118b510f8bb3d1c6c172dc694fe2313ccef30752da2179c2cab89f",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9d9db32fa91a4c39b89e4d633146c8c469cd9eebd5fad96900052937165c77fd.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fa01cb181f21f9be4706439558c8ace685f49466bc086d4498fdfe791be6347e.jpg",
 	"publisher": "oneoreight",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/685d255dace7c0b931c36ca1ca9ab7b882f46faf71490984214f285f62402e49.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/66348c2a6c4aa30750f7a22a56b465cc73f56a3f2fbb9862c8a32ef90b1105d2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ee3d17377436d052e09f6c05b1798d39a7ac5005fcc933a897573caba4b9dd0f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8c4aca12a6d95329d8f5442ea304535faf007df127b6209ca86736c0294fbdbb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/47bfd27d6381bbe7e96535b5633f1a1f06984d21e8c979041209f4557338fbf3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74e7e16d48378ec594530b16ba9990cd74e03bd4833c00a8ca60f4f2393df56d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107170/685d255dace7c0b931c36ca1ca9ab7b882f46faf71490984214f285f62402e49.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107170/66348c2a6c4aa30750f7a22a56b465cc73f56a3f2fbb9862c8a32ef90b1105d2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107170/ee3d17377436d052e09f6c05b1798d39a7ac5005fcc933a897573caba4b9dd0f.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107170/74e7e16d48378ec594530b16ba9990cd74e03bd4833c00a8ca60f4f2393df56d.jpg"
 	],
 	"releaseDate": 20261130,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "Intercept the surging waves of pixels with a variety of units!",
+	"description": "Experience the ultimate fixed-route tower defense game! Summon a wide variety of units to defend and conquer the battlefield. Where and when you deploy, upgrade or replace your units is up to you. Discover synergies and hone your strategy.\n\n\u25c6 Master your units!\nUnlock over 60 different types of units as you progress through the game. Use specialized units to inflict status ailments, stall multiple enemies, and heal and buff your team. Assess the battlefield and deploy the right units in the right place.\n\n\u25c6 Surging enemies, mighty bosses\nTake down hordes of enemy units surging forth over the battlefield. Brace yourself and prepare your army to encounter giant bosses with overwhelming power.\n\n\u25c6 Carefully crafted pixel art that colors the world\nStep into a pixel world, and unleash your pixel army! Nostalgic and endearing, the beautiful backgrounds, fiercely battling units and user interface will be sure to charm you.\n\n\u25c6 \"\"EX Skills\"\" where timing determines your fate\nUnleash the power of EX Skills at crucial moments to turn the tide. Crush waves of enemies with meteorites, use barriers to keep them at bay, and more. Getting the timing right is your key to victory.\n\n\u25c6 Reliable \"\"Items\"\" to save you in a pinch\nWhen you're about to fall short of clearing a stage, you can use a single use \"\"Item\"\" to sway the battle. Unleash a powerful attack on all enemies or heal your team. Even tower defense beginners can experience the satisfaction of strategic gameplay without frustration.\n\n\u25c6 Diverse Locations \u00d7 Difficulty Selection\nBattle enemies in city streets, lush grasslands, harsh deserts and more. Stage difficulty is available in three levels: \"\"Normal\"\", \"\"Hard\"\", and \"\"Challenge\"\". Face special restrictions in \"\"Challenge\"\" mode, where even experienced players will be put to the test.\n\n\u25c6 Reclaim invaded territory with specialized units!\nWhether you're a beginner or a veteran, immerse yourself in the pixel world, and feel the rush of defeating enemies.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "358 MiB"
+	"size": "460 MiB"
 }

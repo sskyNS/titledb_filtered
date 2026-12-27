@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140203/d7838ee6f9aa9825606abc33a96fc41d54a25ca2cafc8a382fea7a83e0583206.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/32d99141daaf4835898e68bef79855bd_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d7838ee6f9aa9825606abc33a96fc41d54a25ca2cafc8a382fea7a83e0583206.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/24648ee6746129a13214067ea3befca1ed5045e5e424213be64af34cb3e8b9c7.jpg",
 	"publisher": "Brainium Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a1ec320601df6d992e749e5cba30760f1a89209750fb7e32b4ebdbfd814255ea.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5581b13fb7463c9be59be0f357450b3913d4cab2bd43f70e41ddd3794f17019a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/df313e814af21c2a561adc3c797dd8fe44f9631971d06f68e6b261c0cc7bf021.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/36a9286b2f2bbc6cddad8c05738f16708b1a8ad789c864d71f1e2d6624460ca6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/185fbd02819b0c7c136c09789068077b0730d42ad070b1617a4a186780d3a4ed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0775ad2f2a695459b67c2dedc940b7c637620514b4b5a21563fb55a247c5b16d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140203/a1ec320601df6d992e749e5cba30760f1a89209750fb7e32b4ebdbfd814255ea.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140203/5581b13fb7463c9be59be0f357450b3913d4cab2bd43f70e41ddd3794f17019a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140203/df313e814af21c2a561adc3c797dd8fe44f9631971d06f68e6b261c0cc7bf021.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140203/0775ad2f2a695459b67c2dedc940b7c637620514b4b5a21563fb55a247c5b16d.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "upgrade player\nsurvive level\nthink fast",
+	"description": "The world is over. The roads are crawling with monsters, and your only way forward is to keep moving.\n\nChoose from four unique vehicles and fight your way through dangerous post-apocalyptic stages, each filled with enemies that behave and attack in different ways. To survive, you\u2019ll need more than just firepower, you\u2019ll need the right strategy.\n\nDeploy a variety of combat drones, each with its own strengths and role. Some are fast and relentless, firing rapidly to keep enemies at bay, while others pack a heavier punch with powerful area attacks. Build your defenses, combine different drones, and find the setup that works best for your playstyle.\n\nAs you progress, collect resources from defeated enemies and use them to strengthen your vehicle and drones. Between stages, choose temporary upgrades to give yourself an edge for the rest of your run.\n\nBut the journey doesn\u2019t end when you fall. Permanent upgrades let you unlock new drone types, improve your vehicle, and permanently increase your power, giving you new options every time you play.\n\nChoose your vehicle. Deploy your drones. Upgrade your gear. Survive the apocalypse.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "239 MiB"
 }

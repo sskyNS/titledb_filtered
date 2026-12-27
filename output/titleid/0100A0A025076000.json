@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000104580/29a4c814c06b3b15a182f9342238b49bc6f9eb06511a44b76ebb1525705c619e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4271f0f54db04beeb5d0c310b85d178a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/29a4c814c06b3b15a182f9342238b49bc6f9eb06511a44b76ebb1525705c619e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/19302b2005f0b58a30c666c8125ca6636186139bead3c5ffc15f652f5b4328d9.jpg",
 	"publisher": "Inbility",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7e8393dd1a9b76e2a9df4cd15c3902685f64ad68c10567a9fe17a7ffb0477c5a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/370ff2ec89e04c1a4513923c582d6f4730a5429acf43e12d6c2040ae7db45bff.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0cb18cb7e33686b32940e89ca994477aa44f45baf62f2db5c91ffd3d82728ca4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4d9631a9e8609f41ebeb208659998ac20e4756b074a50a590f21aadd5a0b745.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18dc8ef42b1f33a57cda17b53a5d106eada23ef5396e8d19311cf90f0875447c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/32c5fae125edda41b796ac8a5ef47b496bed97905c01670ee17afa51954ed095.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000104580/7e8393dd1a9b76e2a9df4cd15c3902685f64ad68c10567a9fe17a7ffb0477c5a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000104580/370ff2ec89e04c1a4513923c582d6f4730a5429acf43e12d6c2040ae7db45bff.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000104580/0cb18cb7e33686b32940e89ca994477aa44f45baf62f2db5c91ffd3d82728ca4.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000104580/32c5fae125edda41b796ac8a5ef47b496bed97905c01670ee17afa51954ed095.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Puzzle",
+		"Party",
+		"Multiplayer"
+	],
+	"intro": "Drop \u00d7 Rotate the Board = A New Merge Puzzles!\nPlay Solo or Battle It Out!\nShake the Board, Build Big Chains!",
+	"description": "Merge matching pieces to create bigger ones.\nSimple rules, with a twist: you can move the board itself.\n\n\u25c6 Spin and Charge Shot Your Way to Total Chaos!\nUse gyro controls or buttons to rotate the board\nand completely rearrange your carefully stacked pieces.\n\nThen charge up a piece and slam it down with extra force.\nThe impact can send nearby pieces shifting, turning the board into something completely unexpected.\nAnd from that chaos, new matches and chain reactions can emerge.\n\n\u25bc Single-Player Modes\nMove the board as you take on high-score challenges and Time Attack.\nYour scores are added to the leaderboard, where you can compete with players from around the world.\n\n\u25bc Versus Modes\nBoth online and local battles are available.\nMerge pieces to send \u201cObstacle Pieces\u201d onto your opponent\u2019s board.\nIt\u2019s not just about keeping your own board under control\u2014you can also mess with your opponent\u2019s setup and turn the match in your favor.\n\nKeep things neat, or deliberately shake them up.\nEvery time you move the board, your next move changes.",
+	"languages": [
+		"ja",
+		"en"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "1.34 GiB"
 }

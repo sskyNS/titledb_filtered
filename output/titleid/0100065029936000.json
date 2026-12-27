@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133629/f213188426f3ad569e746674d946949e51f6e5c56ffd3fd87d4fbefea6ec16b5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/643ef7700bc54eddb99388c570671b44_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f213188426f3ad569e746674d946949e51f6e5c56ffd3fd87d4fbefea6ec16b5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fd37c3797f14c1ed6f008f526e147aad94d90422051501b8cd84055254645721.jpg",
 	"publisher": "KEMCO",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e4bfdb390d38314609a692e4bfedaaa3ab6587094ac582c6bfc962e67a504115.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a44f9f52c49a458f4b0c2a0c39976dd97e37e9519d7dcac7a6b39b222f41ee5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/073ebf3b63f3bef3b69f2b85a3e79f39510423a7e465510d8c11e6f4086dee59.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/860b397fd654bfe1d07a204420a82b2454953bc57e7b810777f8001d07283f9f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b6c481e84c9b0975803aafcf4aa02d5ee6f0b74d5559517488dd58d240f3a236.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2cea55fe87193bc08253c0e63bcbd2deb1cada5004da12401a636a5a3088e626.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133629/e4bfdb390d38314609a692e4bfedaaa3ab6587094ac582c6bfc962e67a504115.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133629/5a44f9f52c49a458f4b0c2a0c39976dd97e37e9519d7dcac7a6b39b222f41ee5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133629/073ebf3b63f3bef3b69f2b85a3e79f39510423a7e465510d8c11e6f4086dee59.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133629/2cea55fe87193bc08253c0e63bcbd2deb1cada5004da12401a636a5a3088e626.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Adventure",
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "Awaken the power of energi in a classic fantasy RPG adventure!",
+	"description": "Embark on an epic fantasy JRPG adventure in the world of Valhalard, a planet created by the Divine Creator, Nal Tauzent and divided among four great nations. When six mysterious crystals suddenly fall from the sky in the year 6350 of the New Ceressia Era, peace collapses and chaos spreads across the land. Leifer, a captain in the 7th Knight Division of the Alexand Kingdom, and his childhood friend, the mage Torte, are tasked with investigating the crystals and the strange events surrounding their hometown. Joined by memorable allies from across the world, they set out on a journey that will uncover divine secrets and decide the fate of Valhalard in this classic turn-based fantasy RPG.\n\nExperience strategic turn-based battles powered by the signature energi system of the Alphadia series. Build up the Break Gauge to unleash devastating Break Skills, and awaken hidden power through Energi Drive to gain massive stat boosts and unlock exclusive abilities. Gather ingredients during your travels and create powerful meals through both creative cooking and recipe-based systems. Featuring a large cast of heroes, vibrant fantasy settings, character progression, and fast-paced command battles, this remake of Alphadia IV delivers a nostalgic yet refined JRPG experience for fans of retro role-playing games and anime-inspired adventures.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Suggestive Themes",
+		"Use of Alcohol",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "514 MiB"
 }

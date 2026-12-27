@@ -1,21 +1,34 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137482/9fc61fe6b7b7192ce77365271d60d62ed5c4ca7f4281ba516bc60ec767591484.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f6064ceda1304315a72491510a0019ed_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9fc61fe6b7b7192ce77365271d60d62ed5c4ca7f4281ba516bc60ec767591484.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/624755601e423394992d332dc18a0f0d4ba27d5974e3e934d8944087c0e7c434.jpg",
 	"publisher": "TT",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/95289082693742f664baa537fe193b6a1b4001270c15ef523856887eaa0af52b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3509e27323857912854b0febe14dc93f7a5c1ec828898ed57fceec470d3053be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a53c0c0923d31daafcd41563dcefd1665c3c67394a55d26889d87e29e049ed05.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7411c6a38dd836c7554627c1be1efbef9a1e3dd2d191ffc73d4aa635c06b8882.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137482/95289082693742f664baa537fe193b6a1b4001270c15ef523856887eaa0af52b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137482/3509e27323857912854b0febe14dc93f7a5c1ec828898ed57fceec470d3053be.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137482/a53c0c0923d31daafcd41563dcefd1665c3c67394a55d26889d87e29e049ed05.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137482/7411c6a38dd836c7554627c1be1efbef9a1e3dd2d191ffc73d4aa635c06b8882.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Study",
+		"Training",
+		"Puzzle"
+	],
+	"intro": "What\u2019s this called in English?",
+	"description": "Just starting to learn English?\n\nThis easygoing learning game helps beginners practice familiar English words in a fun, game-like way.\n\nLook at each question and discover how to say everyday things and commonly used words in English.\n\nPlaying is simple!\n\u2022 Read the question carefully\n\u2022 Think of the right English word\n\u2022 Choose an answer and take on the question\n\nStart with basic vocabulary instead of difficult material. It\u2019s a friendly first step for anyone who wants to begin learning English.\n\nEver seen a word and thought, \u201cI know that\u2014but how do you say it in English?\u201d Check words one at a time and get comfortable with English while you play.\n\nEasy to pick up in short sessions, it\u2019s great for a little daily practice, as well as previewing and reviewing English vocabulary.\n\nRecommended for people who want to:\n\u2022 Start learning English\n\u2022 Build a foundation with basic words\n\u2022 Find a game that\u2019s an easy introduction to English study\n\u2022 Practice English in a relaxed, game-like way\n\u2022 Learn a little at a time\n\nMake your first English words easy and fun. Give it a try!",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "191 MiB"
 }

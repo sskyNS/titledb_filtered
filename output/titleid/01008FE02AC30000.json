@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140823/df279798cc49a21831b570b814025db9735d22cf7dd2ba2faf83f40cbc21c790.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140823/5b19eaf34ae1dc98237e406f602d1332acecea072ee8b5c3a37a67df43933abc",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/df279798cc49a21831b570b814025db9735d22cf7dd2ba2faf83f40cbc21c790.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5d5089ea8d2a710cd2530ece715829db640325050e70f03c062664e61f5e5809.jpg",
 	"publisher": "Super Villain Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/021f8b69ad4d810d42afa66694a4fd242f773fc021d6fdec95e2c90b3fd56e2c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/431384e1bfe683107fbd7944cc500ef3fd2c7a99cc2e519de32fc59b5e65854e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d828fc299ce61a606bc52a8235a9657201a82f4a17068e8550740b896fe9e95a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/99d8eca9550a03d5e669e753f7f8318afabbe86fcf3dae143acfd8bb8cd32d93.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8f80217d44ff70f19a44b231989403d05826930197d72f3fc6354392e2dabdac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc9971251f2b98fe452206b71302dfeb7371ce41cbbe5bfdcc82286fc4068fb2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140823/021f8b69ad4d810d42afa66694a4fd242f773fc021d6fdec95e2c90b3fd56e2c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140823/431384e1bfe683107fbd7944cc500ef3fd2c7a99cc2e519de32fc59b5e65854e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140823/d828fc299ce61a606bc52a8235a9657201a82f4a17068e8550740b896fe9e95a.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140823/bc9971251f2b98fe452206b71302dfeb7371ce41cbbe5bfdcc82286fc4068fb2.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Puzzle",
+		"Board Game",
+		"Strategy"
+	],
+	"intro": "Every question brings you closer.",
+	"description": "Eighteen faces. A handful of questions. One mystery suspect.\n\nStudy the lineup, choose a yes-or-no clue, and watch the possibilities narrow. Hair, glasses, hats and clothing details can all help you find the hidden person. Every question matters: use your clues carefully before you lock in your final guess.\n\nMeet a cast of 50 illustrated characters brought to life with animated portraits, recorded dialogue and character banter. Each new case draws a fresh lineup, giving you different details to notice and new combinations to untangle.\n\nKeep a campaign run alive across increasingly demanding cases. Earn points, build your streak, choose rewards and use bonus powers when the odds get tough. Three lives make every decision count, while saved progress lets you return to your case later.\n\nFor a different challenge, play local versus on a shared board. Take turns asking questions and race another player to solve the mystery, or test your reasoning against a computer opponent.\n\nSettle in, get to know the suspects, and enjoy a cozy little mystery at your own pace. Subtitles, larger text and reduced-motion options help you get comfortable, and you can play offline whenever you're in the mood to crack a case.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "189 MiB"
 }

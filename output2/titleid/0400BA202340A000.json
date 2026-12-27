@@ -1,6 +1,6 @@
 {
 	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/061a22a0c39586738403f3aa5b05bad65e69e4ac1b4420b68083589356c51340.jpg",
-	"iconUrl": "",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/af819302ea19114f8015a5538bc7abe39701f69d8753dfe465123402da465536.jpg",
 	"publisher": "Marvelous Europe",
 	"screenshots": [
 		"https://img-eshop.cdn.nintendo.net/i/215a26619bee5346aa71c76aae6c85307bfb752d3077a78f1fc1e370c6b80ebc.jpg",
@@ -11,13 +11,27 @@
 		"https://img-eshop.cdn.nintendo.net/i/6b62aea51f4f2fa6c57e1f4e4c77dbd297770b0b738fa6fa6d52e0ba38efe351.jpg"
 	],
 	"releaseDate": 20250905,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Re-design your self, liberate your future.",
+	"description": "Become the ultimate high-tech warrior in an action-packed new entry in the Daemon X Machina series. Fly into battle in your customized Arsenal, unleashing a variety of attacks tailored to your playstyle. Feel the exhilaration of fast-paced combat as you freely explore a deadly and dangerous open world on land or in the air. After taking down your foes, collect their weapons and equipment, and upgrade your skills to expand your options on the battlefield. Suit up for a dark sci-fi story where you can face the titanic boss battles alone or with up to two other players online. New and veteran Daemon X Machina players alike will find a worthy adventure in the latest from Marvelous First Studio.\n\n\u25c6A Titanic Evolution\nDaemon X Machina\u2019s high-octane armored action debuts on a new generation of platforms, bringing with it an epic sci-fi adventure, gameplay that\u2019s accessible to newcomers, and an expanded scope sure to satisfy returning fans.\n\n\u25c6Together You Can Make a Difference\nCooperative multiplayer means you never truly fight alone. Team up with friends online to tackle the epic story and boss battles together.\n\n\u25c6Build a Better You\nNow a nimble suit of armor, your Arsenal can be fully customized both in design and in loadout, with the ability to craft or salvage new elements.\n\n\u25c6Beautiful and Deadly\nExplore an alien planet in your Arsenal as you battle against mechanical and organic enemies. Trek through the vast open world on foot, fly through the skies, or when all else fails, gallop on horseback across plains, swamps, mountains, and more.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 16,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "25.83 GiB"
 }

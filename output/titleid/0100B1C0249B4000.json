@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000102446/27d091769fb7f0e960783aa39f2e007abe9705c319a7897bdf02dff867181a13.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000102446/4c899853f645ad83ebc7d14498b02dcf94d3befd5bc77401ca41b0a095f9897f",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/27d091769fb7f0e960783aa39f2e007abe9705c319a7897bdf02dff867181a13.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e25e874839aab6072d26b7f016c321d3cf85e0d9bfec7470ac6bfbddd921e3c8.jpg",
 	"publisher": "11 bit studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b564d531ce7ee6dbd56e3dbd8255ce40b26ff7a3f5882561e76b7e92286de049.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/720d390307f458c542e33f4510207d16a07d6e17e4a690ba8e9cdd7945a1de33.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8d6071cc868852b48a1c2ede046d0ecddb4cdbbf06fc51f70dd47d83ad514d0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/46c9bdbbc25d710a6317d95b548b90d44e37e1a40e01160b78789a2791dbe46e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c73c22f59a1f87802226d44eba3b42ce65021de888b90eea9003dde44887f14c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/66ddf2e1d9a2301a38cc2fd80b242b1493a46703f8ff729fd845a6f3208cd581.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000102446/b564d531ce7ee6dbd56e3dbd8255ce40b26ff7a3f5882561e76b7e92286de049.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000102446/720d390307f458c542e33f4510207d16a07d6e17e4a690ba8e9cdd7945a1de33.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000102446/e8d6071cc868852b48a1c2ede046d0ecddb4cdbbf06fc51f70dd47d83ad514d0.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000102446/66ddf2e1d9a2301a38cc2fd80b242b1493a46703f8ff729fd845a6f3208cd581.jpg"
 	],
 	"releaseDate": 20261019,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Simulation",
+		"Adventure",
+		"Other"
+	],
+	"intro": "THE CITY MUST SURVIVE",
+	"description": "Frostpunk is a society survival game where heat means life and every decision comes at a price. In an entirely frozen world, people develop steam-powered technology to oppose the overwhelming cold. You face the task of building the last city on Earth and securing the means necessary for your community to survive.\n\nOptimization and resource management often clash with empathy and thoughtful decision-making. While city and society management will consume most of the ruler\u2019s time, at some point exploration of the outside world is necessary to understand its history and present state.\n\nWhat decisions will you make to ensure the survival of your society? What will you do when pushed to the limit? And who will you become in the process?\n\nMAKE THE LAW\nEstablish laws that regulate the existence of your growing society. Decide on their working routine, healthcare, food provision and other crucial aspects of everyday life. Maintain their hope and contentment \u2013 the moral condition of your society is as important as securing the basic means to keep them fed and safe.\n\nSHAPE YOUR SOCIETY\nIf you reach a turning point, do not hesitate to determine the path of your people. Should you rule them with an iron fist... or show them a way of compassion and faith? Reach for extremes or try to find a fair balance. Whichever you choose, remember: there\u2019s no turning back.\n\nWEIGH UP YOUR CHOICES\nSome of your decisions will seem small \u2013 like deciding the fate of a troubled citizen or meeting the demands of a newborn faction \u2013 but be aware that the sum of your doings can lead to unexpected results. Your people put their faith in you, but their devotion is not limitless. Leadership can be a burden.\n\nDEVELOP NEW TECHNOLOGIES\nSurvival demands progress. React to current events, but don\u2019t forget about the long term and investing in development and technological progress. Providing a highly advanced infrastructure with self-powered automatons, airships, and other technical wonders is difficult, but achievable. It all depends on your management and leadership skills.\n\nEXPLORE THE FROSTLAND\nWhile New London is your main focus, there is much more to the world than what lies within the limits of your city. Expeditions, while risky, can bring you valuable intel, precious supplies and grow your society\u2019s population. There may be people out there, and their fate lies solely in your hands.",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Mild Sexual Themes",
+		"Mild Violence",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "3.61 GiB"
 }

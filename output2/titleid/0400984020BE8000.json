@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113743/7b52ae530ba88ab2e7ba96caaddddea52664546c3b9e0d3a1e4b7c42a1052d82.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113743/b889fcdaac5613a3ea21ac1f97edb138b370cdf689849ff483c49dd15c516fcf",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7b52ae530ba88ab2e7ba96caaddddea52664546c3b9e0d3a1e4b7c42a1052d82.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9eb91a39970ea43efe89e0fdb3226e1ec508aba6c0952bd30bf77c4cbc3be630.jpg",
 	"publisher": "KONAMI",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f4567ae1dbe6fa07d1333dc456519b430555c636998ba6067eef72ef8a99ae8a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0dbe41a04fec6cb9ee9e8e4e3f36d7ac1caa29d3befe6cebe08ea6a13ad58116.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f698369659b24d5d462df10e88d92bac3d446de6d8956ea7917ddfe289ca4e11.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/901526535e822ecc6137d73afad9628d49daa648b8403319d84dc4d175cb08cc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/770918f06a76c9b2912483074d0445a8d22360216bb1d9f0a2a2d99ff2bf50e2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7caa00864f63b22bcbb082b83ded6f1b14a7b31f5910da722fdbbd04eef8e960.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113743/f4567ae1dbe6fa07d1333dc456519b430555c636998ba6067eef72ef8a99ae8a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113743/0dbe41a04fec6cb9ee9e8e4e3f36d7ac1caa29d3befe6cebe08ea6a13ad58116.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113743/f698369659b24d5d462df10e88d92bac3d446de6d8956ea7917ddfe289ca4e11.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113743/7caa00864f63b22bcbb082b83ded6f1b14a7b31f5910da722fdbbd04eef8e960.jpg"
 	],
 	"releaseDate": 20260603,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports"
+	],
+	"intro": "Experience the excitement of every goal \u2013 solo or with everyone! Begin your football journey with eFootball\u2122 Kick-Off!",
+	"description": "Originally known as PES, the ultimate football action game is coming to Nintendo Switch\u2122 2!\n\n\u25c6 Solo Thrills in World Tour\nBuild an original team and enter tournaments around the world!\nTake your one-of-a-kind dream team to the very top!\n\n\u25c6 Multiplayer Fun with Quick Match\nJump right into an action-packed match with friends or family using real national teams and clubs!\n\n\u25c6 Enjoy the thrill of competing as a club team in Leagues mode!\nPlay a full season with the club you support and fight for honours!\nEnjoy the thrill of competing in one of 25 leagues worldwide and try to finish the season as champions!\n\n\u25c6 Great Excitement Every Four Years: The International Cup\nTake on the world's greatest football tournament!\nPlay as your favourite national team and claim the world crown!\n\n\u25c6 The Joy of Scoring Goals, for Beginners too!\nDive into fast-paced 6-a-side matches that offer more action and more goals. Get advice while you play with the On-Pitch Dialogue feature, and use Easy Controls that help you score by slowing things down when it's time to shoot.\nThanks to the Rank-based System, you'll intuitively learn the skills needed to win matches. Even football game newcomers can enjoy the thrill of scoring goals!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "26.64 GiB"
 }

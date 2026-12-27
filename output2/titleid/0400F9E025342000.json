@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105506/a3cbfcab31a8e9960b959c52a2192eb02cf9210f1a8dcb7a942b214897fbc82c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105506/61fef799b5ae7ed0ba64a062f467bbe6b677740110ea2873e0a72984d5d41902",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a3cbfcab31a8e9960b959c52a2192eb02cf9210f1a8dcb7a942b214897fbc82c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/37afd07aae1ee0616f652504938f42134186f3426f3d5942fb87e8442a6faadf.jpg",
 	"publisher": "Atari",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cab7855e1ab533073713ce2e01b85254d194aed737c1c13f1ed660186d8ea9c9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9ddafa99d030a72f5315bad68eb2599e82999012afd7e4c5a9f813d25bd4403e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7bdc8c5253cee72c9b2503059f963d35279e5fecb78a6feacf79e0c3614ae5b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3032a9d833b90f8bb46ead740afdcd322d77360812c767345f6c35f4889feccd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/384d051e7e1ac67a0dd63389f321de14578a6312404762595fec96b704821dff.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ae3635b8b047ce856508d7e586e8284c2c1f13c3d7e43e1a47e64eb13c5c66f0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105506/cab7855e1ab533073713ce2e01b85254d194aed737c1c13f1ed660186d8ea9c9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105506/9ddafa99d030a72f5315bad68eb2599e82999012afd7e4c5a9f813d25bd4403e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105506/7bdc8c5253cee72c9b2503059f963d35279e5fecb78a6feacf79e0c3614ae5b5.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105506/ae3635b8b047ce856508d7e586e8284c2c1f13c3d7e43e1a47e64eb13c5c66f0.jpg"
 	],
 	"releaseDate": 20260522,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Action",
+		"Adventure"
+	],
+	"intro": "Bubsy is back in a new 3D platforming adventure! What could possibly go wrong?",
+	"description": "Join Bubsy on a new, intergalactic, platforming adventure! Yeah, we couldn\u2019t believe it either. The world\u2019s most infamous, wise-cracking bobcat has returned to 3D with new challenges, new moves, and even more purrsonality \u2013 in space! Run, jump, glide, and roll across alien planets, battle robotic sheep, and collect tons and tons of yarn. What could possibly go wrong?\n\nBubsy\u2019s longstanding enemies, the fleece-obsessed Woolies, have stolen all of the Earth\u2019s sheep. Oh well, that ain\u2019t Bubsy\u2019s problem. Until the sheep overthrow their captors and return as deadly BaaBots, empowered by Woolie technology, determined to steal Bubsy\u2019s most prized possession, The Golden Fleece.\n\nWith the help of his motley crew of acquaintances, Bubsy must journey through space to defeat the BaaBots and take back the Golden Fleece. Luckily, he\u2019s acquired some new skills to navigate the expansive, craft-themed levels. Bubsy can leap, glide, claw his way up walls, and pounce off enemies. He can also puff up into a new hairball form to roll at blistering speeds.\n\nThe team at Fabraz crafted this expressive new moveset to cater to beginners and speedrun enthusiasts alike. Once you\u2019ve mastered Bubsy\u2019s clawsome new moves, show off your skills by uploading your best level times to the online leaderboards for other players to race against!\n\nFeatures\n- Explore intergalactic, craft-themed worlds, each ending in a BaaBot boss battle\n- New hairball form allows you to roll, bounce, and launch your way around\n- An expressive platforming moveset supports both beginner and advanced levels of play\n- Spend yarn to purrchase stylish new outfits, or collect a hidden blueprint in each level to unlock new moves and upgrades\n- Tackle each level\u2019s time trial, upload your best run, and race against other players\u2019 ghost data\n- Chat with a cast of furmiliar friends including Terri, Terry, Virgil, and Oblivia\n- Pawsitively funky soundtrack by Fat Bard, incorporating elements of jazz, big band, electro-swing and more",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Comic Mischief",
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "2.81 GiB"
+	"size": "2.85 GiB"
 }

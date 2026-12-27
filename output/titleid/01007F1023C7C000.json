@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126149/b14af8cc391e85a2f68a5110cf2281cc7e180fac46c0ba8e18b8ac47abc05495.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126149/064f38a5ebdca55323f7bb31144f17a1d717904dea5cf1af0f7f76b2b9dffd8a",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b14af8cc391e85a2f68a5110cf2281cc7e180fac46c0ba8e18b8ac47abc05495.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/24fe53f9b686ffcfa893abecc819811368e582e9fb66a2fa12c20cb93c88067b.jpg",
 	"publisher": "Humble Reeds",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d045a316c94e37677e30797f7568b7bd85a1c420a5c8aa88f1ce2b19407a6b49.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a6c4981dc2fefc43d71cd0722e66471e9aaef6b642531543f1533bda5470e549.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2bad0af3d320814b5732eadf005cfe143c1af067e03d286d8d03fe55bcaa114.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b4b32275af2532590e7b98accd8727e6a615ab72763b627fff347272317c147c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1678ab4b2fbedeff89411f4fd10d435dc3eb9bea8f17922e07d3120b581af31f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126149/d045a316c94e37677e30797f7568b7bd85a1c420a5c8aa88f1ce2b19407a6b49.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126149/a6c4981dc2fefc43d71cd0722e66471e9aaef6b642531543f1533bda5470e549.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126149/c2bad0af3d320814b5732eadf005cfe143c1af067e03d286d8d03fe55bcaa114.jpg",
@@ -10,13 +15,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126149/1678ab4b2fbedeff89411f4fd10d435dc3eb9bea8f17922e07d3120b581af31f.jpg"
 	],
 	"releaseDate": 20270121,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"RPG",
+		"Simulation"
+	],
+	"intro": "A cozy narrative game where you care for goats, craft mountain goods, and help villagers rebuild their lives. Experience a peaceful pastoral life, inspired by the Heidi novels.",
+	"description": "Play as Heidi, a young woman who escapes the city life by returning to the mountains of her youth. Taken in by your grumpy but kind grandfather, you are entrusted with caring for his goats and gradually become part of a small alpine village.\n\nThrough branching dialogue and personal choices, you'll support villagers in rebuilding not just their homes but their lives. Will you embrace slow living or push for bolder change?\n\nAs Heidi settles into mountain life, bonds deepen and hearts open. Your relationships may grow into friendship or something more romantic: who Heidi chooses to love is yours to decide.\n\nInspired by the spirit of the Heidi novels, the narrative explores themes of healing through nature, the importance of helping one another, and the different ways to rebuild a community.\n\nGuide your goats through blooming meadows, help them find the best flowers to graze, and keep them happy with toys and attention. In return, they'll provide milk and wool, which are precious resources for the village's revival.\n\nUse what nature provides to create artisanal products like cheese, wool clothing, herbal remedies, and wooden crafts. Trade or share these with villagers to help improve their homes and livelihoods. Every choice helps shape your relationship with the community.\n\nWander across lush valleys, quiet forests, and high-altitude lakes. Herd goats, forage for herbs and mushrooms, and fish in peaceful alpine waters. As you aid the village, you'll unlock new abilities that make it easier to climb, leap, and uncover parts of your newfound world.",
+	"languages": [
+		"ja",
+		"en",
+		"fr",
+		"de",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "388 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102997/8d73e0dc2a1cecc62914b19484f1fa7ffd8d4d2adec5409cd6fcdd501715f4df.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102997/e69c81c8c33b2361de2f00555678c2405840cf35f1db938341ee64d84fd5e1a9",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8d73e0dc2a1cecc62914b19484f1fa7ffd8d4d2adec5409cd6fcdd501715f4df.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2fca09535af91b21167cbfaa29e34d4106852f6c47a635a3e96c26728b188845.jpg",
 	"publisher": "New Tales",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d561b9d0394336ee4d27bd58dd60949d4e858bc5ba3f1e30c7c77964eebc68bf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9d8560b8894e84baa331808058d1483bbd6d58858948b8486afa068db6b5fa17.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1890c8437d514bb1489a98acb45b4185ca6a4cbd09583ac175ca0e0d850050ed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dc190b6ec6380a34151d8bd068318ab1bc91d0d003a6338d7467109ea02f4a34.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d324b64d32580075bb03831944876bee2216395d9cafac3c7df529407393ed0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/72533a1e14cd6bc0f35f879f732f5822ec072201afb6d48d086a2929a3952b6a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102997/d561b9d0394336ee4d27bd58dd60949d4e858bc5ba3f1e30c7c77964eebc68bf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102997/9d8560b8894e84baa331808058d1483bbd6d58858948b8486afa068db6b5fa17.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102997/1890c8437d514bb1489a98acb45b4185ca6a4cbd09583ac175ca0e0d850050ed.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102997/72533a1e14cd6bc0f35f879f732f5822ec072201afb6d48d086a2929a3952b6a.jpg"
 	],
 	"releaseDate": 20260917,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG",
+		"Platformer"
+	],
+	"intro": "Fading Echo is a fast-paced elemental action-adventure RPG where creativity fuels combat.",
+	"description": "MASTER WATER\nTransform into a living sphere of water.\nSurf through pipes. Slip through cracks. Crash from above.\nLaunch devastating water waves. Unleash charged water blasts.\nTurn mobility into momentum and momentum into destruction.\nWater isn\u2019t just movement, it\u2019s a weapon.\nMix water with lava, toxic waste, and Paradox corruption to trigger explosive chain reactions.\nDrench. Conduct. Solidify. Ruin their day.\nEvery element reacts.\nEvery encounter escalates.\nPush the systems far enough, and they push back.\nCreativity isn\u2019t optional. It\u2019s survival.\n\nDIFFERENT REALITIES. DIFFERENT RULES.\nYour world, Corel, exists across fractured realities.\nCross into alternate versions of the same space where resources shift, hazards evolve, and combat rules change.\nWhat worked before may fail.\nWhat was safe may turn volatile.\nAdapt fast.\nExploit instability.\nTurn shifting conditions into advantage.\nThe battlefield never stays the same, and neither can you.\n\nSTOP THE PARADOX\nThe Paradox Corruption is tearing Corel apart, warping reality and consuming everything in its path.\nYou are One, a young Legend with dangerous power and little time.\nFight through hostile floating isles and collapsing worlds to stop the Paradox before it devours what remains.\nMaddock, the ruthless leader of the Paradox on Corel, shows no mercy.\nThis isn\u2019t about playing fair.\nIt\u2019s about surviving long enough to change what\u2019s left.\n\nA SOLO GAME WITH A TEAM\nYou may fight alone, but you\u2019re not without allies.\nAcross Corel, a small crew of misfits stands with you. Some out of loyalty. Some out of guilt. Some because they have nowhere else to go.\nTheir presence shapes the world, the stakes, and the cost of failure.\nBecause saving a fractured world isn\u2019t just about power.\nIt\u2019s about who\u2019s still standing when the dust settles.\nFully voiced by a premium cast that brings every alliance and every conflict to life.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Language"
+	],
 	"dlcs": [],
 	"size": "7.80 GiB"
 }

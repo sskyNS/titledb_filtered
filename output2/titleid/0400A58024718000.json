@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101675/b7c59ded4fdfce429349bbc9eaf83beb37fb3363c178091cf44c7df2e7e6d985.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ad1ef198accf4d079b0a5dde3215f533_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7c59ded4fdfce429349bbc9eaf83beb37fb3363c178091cf44c7df2e7e6d985.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cbf0cdaf5212e558b5c33329d860d2d67644d18cd756c476b4cbc574c95c84e2.jpg",
 	"publisher": "CAPCOM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/661ca4c51a16274c881571dc37d3b845acf930d8d2d51464b16a5ecb9b1c0cf5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9b5ce9cc278827b3b6d0246428204a6070972c3ad8bb688794e282a490582bae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd077342f5185dd3505e0c98e884edd1d91b0d7c639c7bb66ad5cff8a0d0b663.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0e956b9f900826867765b330b6942dfd552677231ddf9ee5a8340ec2774ae216.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f89f649c056da32f8b8cff3fb3c388b4f037d5c7c1b8ca371e6fb452fec3a244.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/604b40718a4c1bd8009918c495bb56dec7006ecdaccc5f6b8ace86bcecfdab74.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101675/661ca4c51a16274c881571dc37d3b845acf930d8d2d51464b16a5ecb9b1c0cf5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101675/9b5ce9cc278827b3b6d0246428204a6070972c3ad8bb688794e282a490582bae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101675/bd077342f5185dd3505e0c98e884edd1d91b0d7c639c7bb66ad5cff8a0d0b663.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101675/604b40718a4c1bd8009918c495bb56dec7006ecdaccc5f6b8ace86bcecfdab74.jpg"
 	],
 	"releaseDate": 20260227,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Requiem for the dead. Nightmare for the living.",
+	"description": "A new era of survival horror arrives with Resident Evil Requiem, the latest and most immersive entry yet in the iconic Resident Evil series. Experience terrifying survival horror with FBI analyst Grace Ashcroft, and dive into pulse-pounding action with legendary agent Leon S. Kennedy. Both of their journeys and unique gameplay styles intertwine into a heart-stopping, emotional experience that will chill you to your core.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "28.73 GiB"
 }

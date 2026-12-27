@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129263/31bcae2075173fb9e6017103e0bf4f0a568551564e81c3a3f2d30b26f544637e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129263/8182590087c40d83901f528dd0b9c7f4e1a0889d8af50f1227704c5d952730fb",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/31bcae2075173fb9e6017103e0bf4f0a568551564e81c3a3f2d30b26f544637e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3efdafc34ce02acb26d95c0d6776efbfef184be4b20ea379a9ee3ea0f89c4333.jpg",
 	"publisher": "KOEI TECMO AMERICA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6a7899efe3531f7831932027596d26386b204fb9642893607dbb076a6ddbb1a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d774fad5b99970eb2b976e7ab310a8b2fafcf3c911c84cd74210d1765643746.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a08bd377b72c9edf18c83fd2e7ecb45c6d96027dc2ef12751c4bb079be43edb9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/919ed0a90beb69cad381da5c00bd0fd0c8facac1f713f22e244196f9e2f820a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/323f3196fb71f9b98debc98e379cba7acb985d3e820fc2f32fad29d5d468aae7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129263/6a7899efe3531f7831932027596d26386b204fb9642893607dbb076a6ddbb1a1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129263/4d774fad5b99970eb2b976e7ab310a8b2fafcf3c911c84cd74210d1765643746.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129263/a08bd377b72c9edf18c83fd2e7ecb45c6d96027dc2ef12751c4bb079be43edb9.jpg",
@@ -10,13 +15,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129263/323f3196fb71f9b98debc98e379cba7acb985d3e820fc2f32fad29d5d468aae7.jpg"
 	],
 	"releaseDate": 20260903,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "From the depths of darkness, a dragon soars.",
+	"description": "Worldwide praise for the dark Three Kingdoms action RPG Wo Long: Fallen Dynasty has resulted in the creation of a complete edition of the game, including all three DLCs with a wide variety of additional content, from new weapons, to new scenarios and characters, to new Divine Beasts.\n\nAbout the game:\n184 AD, Later Han Dynasty China. The land is overcome by chaos and destruction. The imperial dynasty that prospered for many years is on the verge of collapse.\nWo Long: Fallen Dynasty is the dramatic, action-packed story of a nameless militia soldier fighting for survival in a dark fantasy version of the Later Han Dynasty where demons plague the Three Kingdoms. Players fight off deadly demons and superhuman enemy warriors using swordplay based on Chinese martial arts, attempting to overcome the odds by awakening the true power within.\n\nThe Complete Edition includes:\n- The base game Wo Long: Fallen Dynasty\n- Battle of Zhongyuan\nAfter the collapse of the anti-Dong Zhuo coalition, Cao Cao's forces strive to expand their influence throughout the Zhongyuan region.\n- Conqueror of Jiangdong\nThe warriors of the Sun clan fight to overcome the struggles they face following the death of Sun Jian.\n- Upheaval in Jingxiang\nLiu Bei's forces fight back against the threat of Elixir that has gripped Jing Province since the death of Yu Ji.\n- The Complete Edition includes a purchase bonus of the Qinglong Armor Set, Zhuque Armor Set, and Baihu Armor Set, along with the accessory The Records of the Grand Historian, which indicates the locations of Marking Flags on the minimap.\n\nNotes:\n- You must have an internet connection in order to use some content.\n- In order to access the online multiplayer feature, you must be subscribed to the Nintendo Switch Online service (paid subscription).\n- Please see the official site for details.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "38.65 GiB"
 }

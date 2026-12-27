@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129701/bf01304aa2af91530c0be4682b4b2378cd8336807fdd8274d7a4463574c1c00a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129701/4efa7e486dd80fb7b12fe68b194af570cc2585149033fbf6944b561618d0e3b3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bf01304aa2af91530c0be4682b4b2378cd8336807fdd8274d7a4463574c1c00a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/391e1009cdb9ed71e6fa85b956afbd7759fe184521b676773b65133ee25fb41f.jpg",
 	"publisher": "Cygames",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d596efd5f471528fe3180473885085a048b5b8132b4f00efaad7b99b9f3ab4e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f64bc52bd0c97a14bf3ce124c194c3f0fcfb2349a8f848257950fde08679e899.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9f3fcf14efd267d188600120aa3f19f5efa9a590349a4fae51177cd31374557.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3c98980d081b7f529a08b5a09d31708b7e5b54f98250ba148bc4f677b0fb93aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a092c0335b8610085c1656b0ffcbb31cb77813a04857fc13b8237c7e8936f433.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7f4a749e160dc481b63a77a6ff630af06d57b473b876aee53f06a5bf229ea195.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129701/d596efd5f471528fe3180473885085a048b5b8132b4f00efaad7b99b9f3ab4e7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129701/f64bc52bd0c97a14bf3ce124c194c3f0fcfb2349a8f848257950fde08679e899.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129701/e9f3fcf14efd267d188600120aa3f19f5efa9a590349a4fae51177cd31374557.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129701/7f4a749e160dc481b63a77a6ff630af06d57b473b876aee53f06a5bf229ea195.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Platformer"
+	],
+	"intro": "Navigate ruins, read the wind, and take a leap of faith into a blighted world with this thrilling action adventure game.",
+	"description": "The earth has been afflicted with Blight, forcing humanity to build new homes upon the branches of the World Tree.\nIt is a place fraught with peril, and in their fear, humanity has branded \"Fell Children\" as omens of disaster. After encountering a Fell Child, however, one soldier goes against orders and resolves to escort them to the surface world.\n\nA Thrilling Descent\nNavigate crumbling platforms, brace against strong winds, and make sure you land on steady ground. On the precarious branches of the World Tree, one misstep could spell your doom.\n\nPlan Your Landings\nGrowing on the World Tree are unique flower buds you can pick up and carry. Throw them where you want to land to create flower blossoms that will absorb the impact of your otherwise deadly fall.\n\nDiscover Their Stories\nAs you explore the World Tree, uncover the truth behind the Fell Child to learn what\u2014and who\u2014your journey is truly about.\n\nDescend Again\nEnjoy a densely-packed narrative experience that can be finished in about 3 hours. After clearing the main story, continue challenging yourself with higher-difficulty maps and a time trial mode.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.82 GiB"
 }

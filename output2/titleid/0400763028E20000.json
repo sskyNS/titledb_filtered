@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129691/159c43f7702ea5c7bc29d000a624a96954846d6d5c68bcc9cf3e4777e1413692.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e605bd05795b4db7b898e7c0905546e4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/159c43f7702ea5c7bc29d000a624a96954846d6d5c68bcc9cf3e4777e1413692.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/839032643acc2bb9341c975ac0baaf4684c62ef8c351cac001534174989dca45.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/174e928c649ab5b3b2b41d55b3da7998bb57fad213fedccdf1ae1ebcf365ec28.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/498121ea043e6102c50f550cffdc2d6c61648ff72776e3978212ed57843b6a09.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ccfbb8e0ac5353d06f059ddde5a43f31cdb6c2b237adb86289b219786ceed130.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed1eeab4f2ae0b99587c776090b61da00b6e70425731efadb03c4bbef33d60e1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3f0f2dc8f5ea8acf03dc52d715e636954c3fe043ccfa115fc64a6b0187028052.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0249b4521c9c38d8d4428a084bf4fe781b5636a91f5945b34c3f3f53d20c73f5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129691/174e928c649ab5b3b2b41d55b3da7998bb57fad213fedccdf1ae1ebcf365ec28.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129691/498121ea043e6102c50f550cffdc2d6c61648ff72776e3978212ed57843b6a09.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129691/ccfbb8e0ac5353d06f059ddde5a43f31cdb6c2b237adb86289b219786ceed130.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129691/0249b4521c9c38d8d4428a084bf4fe781b5636a91f5945b34c3f3f53d20c73f5.jpg"
 	],
 	"releaseDate": 20260903,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Destroy the resurrected dimension-controlling fortress!",
+	"description": "\"ARKANOID REVENGE OF DOH\" is a brick breaker released by TAITO in 1987.\nThe sequel to ARKANOID is back and more powered up than ever! While retaining the core gameplay of bouncing the Energy Ball to shatter Space Walls, it introduces brand-new systems, including branching paths into L and R versions, and an increased variety of items.\nOnly you can stop the dimension-controlling force DOH, which has crossed dimensions to invade our universe!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "127 MiB"
 }

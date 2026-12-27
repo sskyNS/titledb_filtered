@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000114731/677a4026811fac44432ee9f0b7961a8815b3160c298eacfa61fe7f1092885dca.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/69fc704457294e8b90bf368ab14c076f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/677a4026811fac44432ee9f0b7961a8815b3160c298eacfa61fe7f1092885dca.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/939bbe9010e90e98336a10f0db3111ba13154528e606224d3b2718519855cd09.jpg",
 	"publisher": "G-MODE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d83068291e24f95caf3fe5b71f1bf9c912ceec15d7aa663bfdbd34ee5bae48da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f792a2981bd092f6b11e15f7f377cb50e5f426ad14c85c37e849ed61bac497c1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc5546928fd4278c5350f9dd489bdf8a33e9079ab9b424a77c5eed0e937e5922.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8cb751ba3f18ca87ae3a6cb5e39eef08a3a73f61dc6927cfd58f4f716e0a7b9c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e35dae66c7fdbdd2789775104f4ca8ce09610093e6a2fa7c6f34898ff7c59ae8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b1e44d4a9afedf7a85be9612594d153575bba2e5a98817e1204b6ca5a02a8b42.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114731/d83068291e24f95caf3fe5b71f1bf9c912ceec15d7aa663bfdbd34ee5bae48da.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114731/f792a2981bd092f6b11e15f7f377cb50e5f426ad14c85c37e849ed61bac497c1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114731/bc5546928fd4278c5350f9dd489bdf8a33e9079ab9b424a77c5eed0e937e5922.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114731/b1e44d4a9afedf7a85be9612594d153575bba2e5a98817e1204b6ca5a02a8b42.jpg"
 	],
 	"releaseDate": 20260226,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Aim for the legendary Otoro \u2014 the luxurious fatty tuna!\nMerge the sushi, evolve it into something tastier, and fill your customers' bellies in this sushi restaurant puzzle!",
+	"description": "The restaurant's physics can get a little... odd. As the sushi chef, your job is to drop sushi pieces into the box, merge pieces with the same topping, and evolve them into yet more delicious sushi.\n\nAll the sushi you create rides the conveyor belt to reach hungry customers. Trust your intuition to craft the ultimate Otoro!\n\n\u25a0 Features\nDelicious Sushi Drama! Pieces bounce when dropped and slide into tiny gaps. The satisfaction when everything falls into place is truly Otoro level!\n\nFrom Box to Belt! Merging alone can't sate hunger. Every freshly-merged piece of sushi flows automatically onto the conveyor belt, ready to serve to customers at the counter. Enjoy culinary success as you solve puzzles! Ideal for sushi lovers and puzzle fans.\n\nSatisfy Customers' Appetites! As customers eat your sushi, their satisfaction grows. When they're full, they'll make way for the next hungry guest. Serve only the highest-grade sushi to efficiently gain a high score!\nFill your customers' bellies!\n\n\u25a0 How to Play\nThe controls are super simple\u2014anyone can play right away. Just aim and drop!\n\n\u30fb Aim and drop! Move the stick to choose the drop location, then press the A button to drop the sushi.\n\u30fb Merge identical sushi! For example, when two kappa-maki collide, they pop and evolve into the next size up.\n\u30fb Don't let it overflow! If sushi piles up and spills over the box line, then it's closing time for you.\n\u30fb Aim for chains! Merging sushi makes a little \"pop!\", moving all the surrounding pieces. Arrange your pieces wisely to trigger chain reactions of evolution!\n\n\u25a0 Sushi Menu (Evolution Order)\nStarting from the humblest of kappa-maki, your sushi creations grow larger and more luxurious as they merge. As a sushi chef, can you reach the famous Otoro?\n\nKappa-maki (Cucumber roll - Start here!)\n\u2193\nTamago (Egg)\n\u2193\nTekka-maki (Tuna roll)\n\u2193\nAji (Horse mackerel)\n\u2193\nTako (Octopus)\n\u2193\nAnago (Conger eel)\n\u2193\nSalmon\n\u2193\nIkura (Salmon roe)\n\u2193\nEbi (Shrimp)\n\u2193\nTai (Sea bream)\n\u2193\nUni (Sea urchin)\n\u2193\nOtoro (Fatty tuna - the Ultimate Delicacy!)",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"fr",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "195 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101468/13be781dd6c9c805b90fa051aa0a9de77186aafefd6a149c4e494a786f225bf0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0bcaea4a1ef9438182e36f8b246a0f5c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/13be781dd6c9c805b90fa051aa0a9de77186aafefd6a149c4e494a786f225bf0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/061f437a614dc42a4965b394474eb01d2534142b2b96c6901610268709ff8f43.jpg",
 	"publisher": "D3PUBLISHER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/32d2e597eaf4cbc83b302534966d04475f909e62bab1254365297af839a9e495.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d02130cacc88e9d06d3f463d28cc8370a1af70e8aa16f4b4e668cee63b0f9938.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/170fa88b61a797b66869210cfe74694098217ebf32385d7fee3fd36b7ea487ec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/57761ad727d99182d4219e8bc86d1c7fb65f19291cf90df5cb45842df1018600.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2560689db14ac2589f16749ba1aecb1c75fc1bd33e1b5a895d71f843508f402d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/674d47891c40dcdcc41c8f68e6533ad65cff70ff50eba1f8001967fb6a16a333.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101468/32d2e597eaf4cbc83b302534966d04475f909e62bab1254365297af839a9e495.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101468/d02130cacc88e9d06d3f463d28cc8370a1af70e8aa16f4b4e668cee63b0f9938.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101468/170fa88b61a797b66869210cfe74694098217ebf32385d7fee3fd36b7ea487ec.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101468/674d47891c40dcdcc41c8f68e6533ad65cff70ff50eba1f8001967fb6a16a333.jpg"
 	],
 	"releaseDate": 20260122,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Board Game",
+		"Simulation",
+		"Training"
+	],
+	"intro": "Enjoy moody gameplay with motion controls using two Joy-Con\u2122 2 controllers.A full-fledged 3D billiards game where you can battle players worldwide online!",
+	"description": "Using two Joy-Con\u2122 2 controllers delivers the authentic feel of striking a cue ball in real billiards!\n\nEnjoy authentic 8-ball and 9-ball games in a stylish pool bar atmosphere.\n\nPlay online matches against players worldwide!\nQuick Match lets you play instantly, while Room Match lets you create rooms by choosing game, rules, and opponents, or join existing rooms for easy online play anytime, with anyone!\nPlus, you can play mini-games against the CPU during matchmaking wait times\u2014a nice touch for comfortable online play.\n\nSolo players get the robust \u201cVSCOM Mode\u201d and \u201cTournament Mode.\u201d In \u201cVS 2P Mode,\u201d use one Joy-Con\u2122 2 controller each for quick 1P vs. 2P matches!\n\nExperience authentic 3D online billiards, uniquely optimized for Nintendo Switch\u2122 2! Enjoy stylish, rich visuals, dynamic replay effects, C-button chat during matches, and intuitive mouse-like controls.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Users Interact"
+	],
 	"dlcs": [],
-	"size": "876 MiB"
+	"size": "900 MiB"
 }

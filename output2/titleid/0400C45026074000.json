@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111505/6bc5cc355825a2b9cec454d21dda36847fb730d5a5d8e22935103c5e25f8faa1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c72d20f8454844b38f10a0f2ade2d867_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6bc5cc355825a2b9cec454d21dda36847fb730d5a5d8e22935103c5e25f8faa1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d20d284689b3ede4da205514f1e6dbde68b38a555744c3d5b9805df5815662e4.jpg",
 	"publisher": "Limited Run Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e335ac9db5d7f238b8b6869da9eab9c1f3004eb12548793068b92c398de33ab8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/709ea7f75dcd8955d73f352d5b66895335b34b474e1f1e041c0623339ab04ebb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/78676cd196bc1d0cf30984812ed7b73eecb75469e889e9e1895082c7a2a7eb48.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4c00f2c5ef6a83e36e82bb271f32e52c7b51f76532587c30a0835e9e3be470d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7c92ed832479ad84a7b6077b75f14410ec1011bb2b3b7eb605065d3b45d34782.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6476def3f3c78b235ef73f86c7d4afc9c9c5f29c57f0a6a74417fb831cdda2c3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111505/e335ac9db5d7f238b8b6869da9eab9c1f3004eb12548793068b92c398de33ab8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111505/709ea7f75dcd8955d73f352d5b66895335b34b474e1f1e041c0623339ab04ebb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111505/78676cd196bc1d0cf30984812ed7b73eecb75469e889e9e1895082c7a2a7eb48.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111505/6476def3f3c78b235ef73f86c7d4afc9c9c5f29c57f0a6a74417fb831cdda2c3.jpg"
 	],
 	"releaseDate": 20251215,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Platformer"
+	],
+	"intro": "TOMBA RETURNS IN A NEW ASTOUNDING 3D ADVENTURE!",
+	"description": "TOMBA RETURNS IN A NEW ASTOUNDING 3D ADVENTURE!\n\nTomba and his friend Zippo are in search of Tomba's girlfriend, Tabby. Was she kidnapped by the Evil Pigs? Is she safe? Tomba must use all of his agility, guile and cunning disguises to save Tabby and defeat the Evil Pigs once and for all.\n\n\u2022 Gorgeous 3D graphics that instantly transport you to Tomba's world\n\u2022 All new weapons, items and costumes to collect and use against the Evil Pigs\n\u2022 A massive 137 different missions to complete\n\u2022 New exclusive features such as rewind and save anywhere\n\u2022 A museum filled with rare artwork and much more",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Crude Humor",
+		"Mild Fantasy Violence",
+		"Mild Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "5.18 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133323/a6d39692d7839c656bcec0115d4c79ce28ae5090794713a10c0ec6ead4e2ed09.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133323/3a3a32bd84b501b049e2b758c83b34380d6470deb7656ce0c9717f3eeff46936",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6a1eba6367cac7c345045c9445e9233ca48db44505704f7e537461f608d01761.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ad65a64a3e9bd23f014ade450132ad399c7e22997597a6aced4705511ff23983.jpg",
 	"publisher": "Nintendo",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9c1ef355c24e9963920c4a4e9a75190ea504f53ebd4ffd0b170934f2110729a2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/208b1228c8c766156958f1e6273792d0b62d2ab39e6fae4ca95bf08c3f7192e8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd8bdcb0010a6f217c38fe55a1ce7adbc7e53e89e795eac81f3d27ecbf1c2030.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c440532e37a6f676ff8023ea5d016cc409d93f8d0ebaa4d91666d4f878c30a2a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e991f10eefb9bf4b862de06931d91514f4d64de9dd9110c45bcd61e2e4d95041.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/79068e100c4fbd3b2a8e30ab734e6fe4e1e12a66d7c3a793518de496d0652deb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133323/9c1ef355c24e9963920c4a4e9a75190ea504f53ebd4ffd0b170934f2110729a2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133323/208b1228c8c766156958f1e6273792d0b62d2ab39e6fae4ca95bf08c3f7192e8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133323/fd8bdcb0010a6f217c38fe55a1ce7adbc7e53e89e795eac81f3d27ecbf1c2030.jpg",
@@ -10,14 +16,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133323/e991f10eefb9bf4b862de06931d91514f4d64de9dd9110c45bcd61e2e4d95041.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133323/79068e100c4fbd3b2a8e30ab734e6fe4e1e12a66d7c3a793518de496d0652deb.jpg"
 	],
-	"releaseDate": 20261005,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261006,
+	"category": [
+		"Action",
+		"Communication",
+		"Other"
+	],
+	"intro": "Peach is ready to play!",
+	"description": "\"Hello, Peach!\" is a free application where you can touch Peach's face to play.\n\n\u25a0 Play with Peach's face\nTry poking Peach's face, pulling on it or spinning it and watch him react! What kind of face will he make next?\nYou can also tap the ? Block in the top left of the screen and select icons to add items like Super Mushrooms and Super Stars, pipes or even enemies.\n\n\u25a0Peekaboo!\nTap the leftmost icon in the menu to play peekaboo with Peach. Sometimes, a Boo might make an appearance, too\u2026\n\n\u25a0Goodnight, Peach!\nAfter a little while of playing together, Peach will get tired and go to sleep.\nYou won't be able to play with her while she's asleep. This is a good opportunity to have children take a break too.\n(It is possible to disable this feature. To do so, tap the cog icon in the top right of the screen when starting the app.)\n\n\u25a0Play offline\nOnce you've downloaded the app, you don't need the internet to play!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 3,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "200 MiB"
 }

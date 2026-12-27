@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000109838/023cb60767e906502fe6f881978424dcd94a91ca1d7b354fb789930f4bfcb7cc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000109838/41d30e5ea27f3d1dff6fa28a0cd10098c84f472d3beba9a9a3fdcddd30357c72",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/023cb60767e906502fe6f881978424dcd94a91ca1d7b354fb789930f4bfcb7cc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/29531bf5380979f9a3faa17fd7cb4ab754193115b1aa320a30a4ceb21d81db33.jpg",
 	"publisher": "Arc Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1e6093087e73a6f4e660de418073304cdafd02ebffea2cc22bd27ca506195a07.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2271b8ed394916b6fdd2a181cadbebc08a79cfe12193915bd9d18d49498bae92.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/85a7779b1b3355ecc90df9f2e21a21bbcffe3a3d0f5c1514f70fb76b93269a39.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/81e531d6ce656eb37808c232e327de95a33560ab3a4c48c9e3c4edf526a9004e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d106e1e4dc65ad5629aa6a2d2c5bde9ca5dfacfbdc08c0567cd53800ef36ae7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d45b6072e80b66c28068275d28075ad921a2753ce1aa707fc8632d6fab47aa88.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109838/1e6093087e73a6f4e660de418073304cdafd02ebffea2cc22bd27ca506195a07.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109838/2271b8ed394916b6fdd2a181cadbebc08a79cfe12193915bd9d18d49498bae92.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109838/85a7779b1b3355ecc90df9f2e21a21bbcffe3a3d0f5c1514f70fb76b93269a39.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109838/d45b6072e80b66c28068275d28075ad921a2753ce1aa707fc8632d6fab47aa88.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "For every solution, a revelation.",
+	"description": "From legendary director Jonathan Blow (Braid, The Witness) comes Order of the Sinking Star, a massive adventure featuring more than one thousand hand-crafted puzzles designed to put your intellect to the test. You are transported to a realm of curious magic, dangerous contraptions, and vicious monsters. Explore four distinct worlds, each with its own mechanics, characters, and stories, and then watch as they all collide. As the worlds merge, and characters meet one another, puzzle systems intertwine, creating surprising new gameplay possibilities. Explore at your own pace, revisit worlds and return to challenges as you see fit. Discover unique playable characters, master evolving gameplay mechanics, and decipher the deep mysteries of a sprawling, interconnected game world. Blending exploration, storytelling, and ever-progressing mechanics, Order of the Sinking Star invites you into a mysterious, living puzzle unlike anything you've played.\n\nMaster a Thousand Interwoven Challenges\n\nEmbark on an innovative puzzle adventure with dozens of game mechanics and hundreds of hours of unique gameplay. Each puzzle builds on the last, introducing new game mechanics that reward curiosity and persistence\n\nChoose Your Path, Roam at Your Pace\n\nExplore four expansive, mysterious game worlds, each with its own characters, rules, dangers, and secrets waiting to be uncovered. Come and go as you like, you are free to take on the puzzles you discover at your own pace.\n\nTake the Helm of Some Unlikely Heroes\n\nA queen, a thief, a warrior, a wizard, and a talking boat are just some of the heroes of this tale. Each character wields complimentary abilities and has captivating stories to tell.\n\nDecipher an Epic Tale\n\nAs playable characters begin to meet and worlds collide, the mystery untangles. Through gameplay and notes you collect you learn more about this enigmatic realm. Piece by piece and clue by clue, you\u2019ll uncover the secrets of the Order of the Sinking Star.",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Drug Reference",
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "14.36 GiB"
 }

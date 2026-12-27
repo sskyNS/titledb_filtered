@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135420/1ab19c310bdff0ee6413544732bb2512d63d58bfbaa95cdaa263e35e3a25aaea.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0919ffffcf754c91a9a77a2d936b65f7_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1ab19c310bdff0ee6413544732bb2512d63d58bfbaa95cdaa263e35e3a25aaea.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d5eef56d159518dc83f53a0584d7b71a63ba3245d80ad82e9a78ff958b86cdbe.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e7d0abb25ce3cf73d53737ab8d713bebbf35188b487100ab72b1baf4d8e62228.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c385f5fa87df594dbe9829f2f9965cb1f1a1d6bc5671f72ad9ca36093138b8ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bb11b5bdf8e2730b98a7de46eafdd4a0efa1ded6c0e2b204f6b4f37b311488ae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c9398b8ebf76912d1fc6a1dd6941c80f3fc7b53dab1ddd81f1a8e3caabbba10b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/646122b2005266db4e85fd62bf149022727c427d7fa34b3998ad33b487442fac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e18a042df6f7d37c912431ed30f4abd0b3fc35e66c79972115d3ea3b33091689.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135420/e7d0abb25ce3cf73d53737ab8d713bebbf35188b487100ab72b1baf4d8e62228.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135420/c385f5fa87df594dbe9829f2f9965cb1f1a1d6bc5671f72ad9ca36093138b8ac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135420/bb11b5bdf8e2730b98a7de46eafdd4a0efa1ded6c0e2b204f6b4f37b311488ae.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135420/e18a042df6f7d37c912431ed30f4abd0b3fc35e66c79972115d3ea3b33091689.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Arcade",
+		"Shooter",
+		"Adventure"
+	],
+	"intro": "Dash through a holiday world - 400+ marble levels!",
+	"description": "Zumba World - Holiday Saga wraps classic marble-shooter action in a big, festive celebration of every holiday at once. Twinkling lights, snowmen, pumpkins, candy canes and more fill a colorful top-down world that's yours to explore - and with 400+ stages to pop through, the party never really ends.\n\nThe marble-shooting is the real heart of it. A chain of colored marbles winds along a twisting track toward the goal, and you fire marbles of your own to match three or more of a color, bursting the chain and driving it back before it arrives. Powerups keep every run lively - explosion marbles that clear whole clusters, a pinpoint dart, a rainbow marble that connects with any color, a time freeze, and a last-second time revert that rewinds the chain from the brink. Clear the track to win, then chase a higher score and a better star rating.\n\nWhat sets Zumba World apart is how you get around. Instead of a locked, level-by-level path, you drop into a big top-down hub world you can freely move and dash around, steering up to whichever stage you feel like playing. There's no story to sit through and nothing to unlock - all 400+ levels are open from the start, so you can bounce around the holidays however you like, for five minutes or an hour.\n\nFeatures:\n\u2022 More than 400 marble-shooter levels, all open from the start - no story gates, no grinding to unlock\n\u2022 A big top-down hub world you roam and dash around to pick your next stage, set in a festive holiday wonderland\n\u2022 Classic marble-shooter gameplay - match three or more of a color to burst the chain before it reaches the goal\n\u2022 Five powerups to master: explosion marbles, a pinpoint dart, a rainbow wildcard that connects with any color, a time freeze, and a last-second time revert\n\u2022 Combo scoring and star ratings on every level, so there's always a cleaner run to chase\n\u2022 Pure pick-up-and-play - jump in for a quick level or lose an afternoon\n\nEvery holiday, one marble world. Dash in and pop away!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Violent References"
+	],
 	"dlcs": [],
 	"size": "645 MiB"
 }

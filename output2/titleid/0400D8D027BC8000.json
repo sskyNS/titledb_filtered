@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122416/91d6bb8016b4fef823118c33d961b78d307cd80eabe8c5c1dec73c009b2b867f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bdb3a5f8765d4c6a96ecaca3d639bc61_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/91d6bb8016b4fef823118c33d961b78d307cd80eabe8c5c1dec73c009b2b867f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c5bb762a33424cc120dd2bc09ae6b34b0faea134f55974c04ab42b3c0edfef04.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b1f921a7e3acbcaaa60214147364660cfe0a8e528c51469d067d7d91b60bcea4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7b8205e76cdd15a24eb52ee814129e38f23a98bb99b1fe4c2d8a15d310f682bd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/14b8fef98ab9d41fc7747497f42a9bfd8f6195a02440e25866392c4afd2d1b9b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3620518b6dc42ec21ae3ebba10812d4e4699ca2bb650aad0b27b045dad68bf05.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/06ecf29d5af45eac7048ee277ba8f8edd69894e99c432e88bbb33eb88dea3fc7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ea2eff61e64310f07cf4d41f2300f42544e4ab602695b09f75eaf7e02f5d9e87.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122416/b1f921a7e3acbcaaa60214147364660cfe0a8e528c51469d067d7d91b60bcea4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122416/7b8205e76cdd15a24eb52ee814129e38f23a98bb99b1fe4c2d8a15d310f682bd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122416/14b8fef98ab9d41fc7747497f42a9bfd8f6195a02440e25866392c4afd2d1b9b.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122416/ea2eff61e64310f07cf4d41f2300f42544e4ab602695b09f75eaf7e02f5d9e87.jpg"
 	],
 	"releaseDate": 20260618,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Hurry to the princess!",
+	"description": "\"THE LEGEND OF KAGE\" was released by TAITO in 1986 for an 8-bit home console.\nThis is an action game where \"Kage\" an Iga ninja, fights in the demon realm to rescue \"Kirihime\" who has been kidnapped by villains.\nUse your sword, shuriken, and various other techniques to reach the castle of villains where \"Kirihime\" is being held captive.\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "83 MiB"
 }

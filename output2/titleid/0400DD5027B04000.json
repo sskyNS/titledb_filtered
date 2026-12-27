@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122050/1e2c4572b27385ef15d7f4221293eda293d7522e275f1be634f835556bbb647f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/437bf2ecc20f49da9d386a81e1111bdd_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1e2c4572b27385ef15d7f4221293eda293d7522e275f1be634f835556bbb647f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a0b2f556f6fc84c902fa317bec88bd08e7a1dce29baf6067366161cbbe883e24.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e90203e1cd69a34e840b3ac452c46450043ed9e23ea1b04f38275f40a7da6047.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5aa2c6b0bae6a6ee653d5a04631b3ed826a9c200825cf9c8ba415ee289b84e33.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/81ba2fdc680f634415ee064c8988067910ff814d5f73df88819932b715267d30.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ef612927d56afdd90a76259e7280a622f30127a9d564ed9af7a6f2a251cf80d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2d9cf47884e6f2a5dae34747730c8529c22b883ffebe1865fe4a2c77a5659d10.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/459a8e60df806a425d090fba3083aa2dfc412e8e8c52c4b14186e7cad8187f89.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122050/e90203e1cd69a34e840b3ac452c46450043ed9e23ea1b04f38275f40a7da6047.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122050/5aa2c6b0bae6a6ee653d5a04631b3ed826a9c200825cf9c8ba415ee289b84e33.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122050/81ba2fdc680f634415ee064c8988067910ff814d5f73df88819932b715267d30.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122050/459a8e60df806a425d090fba3083aa2dfc412e8e8c52c4b14186e7cad8187f89.jpg"
 	],
 	"releaseDate": 20260625,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Fighting"
+	],
+	"intro": "Tekken, Lord of the Rave War",
+	"description": "\"TEKKEN\" is a 3D fighting game released by NAMCO LIMITED (current Bandai Namco Entertainment Inc.) in 1994.\nIn \"The Tekken Tournament,\" pugilists with their own hidden agendas clash to determine who possesses the ultimate fist.\nThe game features a revolutionary control scheme where four buttons correspond to each limb, delivering an intuitive combat experience. Command a vast array of techniques as if you were controlling your own body!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\n\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "473 MiB"
 }

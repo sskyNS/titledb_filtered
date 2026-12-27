@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101067/319f3f75f023d52fcff40766c2468ac5164c5cf1a3f3f2f04cfafca9f7657901.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d4594a417b80428ab9e718191821b6f6_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/319f3f75f023d52fcff40766c2468ac5164c5cf1a3f3f2f04cfafca9f7657901.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1184dc18cdffba8d8ce2ae95c151f51184fab7f687ddbbb8b35da5497cfb8bea.jpg",
 	"publisher": "Bethesda",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/860d9c129fd0f72a58750ac617fd896d678d617eac143f469e90006b596c2274.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5292342f7f54215590089c4d9aea54a6cb9f1a6f05fdaa1f516cb35258833134.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ec17cbc1afc8a7d453fe4f1dc7a88ae277b04e13d230d88359fcb7bbb3409f11.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/af8c0eb31377456217a26585034f61b5e67486c5081a6cebbba663c36a3a1514.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e65f094fa8d0d0d4ca1cbf77952a2693aedf12813d059ef37ed9905ed57e162.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/811ffc9e0c6f52735694b8b8f23a575947ff832761282bf619181449d544aeb7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101067/860d9c129fd0f72a58750ac617fd896d678d617eac143f469e90006b596c2274.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101067/5292342f7f54215590089c4d9aea54a6cb9f1a6f05fdaa1f516cb35258833134.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101067/ec17cbc1afc8a7d453fe4f1dc7a88ae277b04e13d230d88359fcb7bbb3409f11.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101067/811ffc9e0c6f52735694b8b8f23a575947ff832761282bf619181449d544aeb7.jpg"
 	],
 	"releaseDate": 20260224,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action"
+	],
+	"intro": "The Fallout 4: Anniversary Edition brings the complete post-nuclear epic together.",
+	"description": "For ten years, Fallout 4 has stood as one of the most celebrated open-world RPGs of all time. Now, the Fallout 4: Anniversary Edition brings the complete post-nuclear epic together in one definitive package. Winner of over 200 \u201cBest Of\u201d awards including the DICE and BAFTA Game of the Year, this edition includes the acclaimed base game, the 6 official expansions, and more than 150 Creation Club items.\n\nIncludes the full base game and the 6 official expansions:\n\u2022\tAutomatron\n\u2022\tWasteland Workshop\n\u2022\tFar Harbor\n\u2022\tContraptions Workshop\n\u2022\tVault-Tec Workshop\n\u2022\tNuka-World\n\nPlus, over 150 Creation Club items, featuring unique weapons, power armor sets, building packs, paint jobs, one of a kind homes, and even have Dogmeat take on the appearance of another breed, to enrich your journey through the Commonwealth.\n\nCelebrate a decade of adventure, survival, and choice in a world forever changed. The wasteland is yours to explore again.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language",
+		"Use of Drugs",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "64.24 GiB"
 }

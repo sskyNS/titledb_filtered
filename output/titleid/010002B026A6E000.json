@@ -1,20 +1,28 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000115307/221998733dd3a24c0b22d9b8ff8dddcfb05bda73b133772d5bc2b75d45d17a81.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bd9ea8c4e9dd4555bc1f26514419c2b4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/221998733dd3a24c0b22d9b8ff8dddcfb05bda73b133772d5bc2b75d45d17a81.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/46f2064534ad48c535eb302f68d256c8663685a8351c7bedba834a41c5b2f26d.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e2c98a3db621a0c8cd3dc3f541bc8e177ed2c7aca0b283e9ada7d7be68f20d01.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4feb10090a556bd790477bd389a8de0ac72117b1de95210bb66601b9a62c609a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4a6a28d8bbe8dcb385c68c7eb05a6bca709c35559e81e6471a5880a3e9c8463.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115307/e2c98a3db621a0c8cd3dc3f541bc8e177ed2c7aca0b283e9ada7d7be68f20d01.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115307/4feb10090a556bd790477bd389a8de0ac72117b1de95210bb66601b9a62c609a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115307/a4a6a28d8bbe8dcb385c68c7eb05a6bca709c35559e81e6471a5880a3e9c8463.jpg"
 	],
 	"releaseDate": 20261215,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Action"
+	],
+	"intro": "Stealthtopia is a physics-based puzzle game. You search for the ring, avoid enemies, and solve challenges across 63 engaging levels.",
+	"description": "Key Features:\n\u2022 63 Unique Levels\n\u2022 Dynamic Enemies: Soldiers, ninjas, and other enemy types\n\u2022 Laser Obstacles\n\u2022 Puzzle Mechanics: Interact with doors, buttons, breakable glass, and other physics-based elements.\n\u2022 Gold Bar Rewards: Collect gold to earn additional bonuses throughout gameplay.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "58 MiB"
 }

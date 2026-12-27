@@ -1,21 +1,33 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129357/4da96520229fc347e836ae9ef664bc10c181c70d7901fceb7d2cdc1b4c297638.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3b01afc1b9684c32ae19f5da16ed69e6_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4da96520229fc347e836ae9ef664bc10c181c70d7901fceb7d2cdc1b4c297638.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d053df3cfbcdaf5acc4d6fc5728ab32e914ffe4e2021ca8586efc2f67f92cfcc.jpg",
 	"publisher": "ASI GAMES TECHNOLOGIES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d3c9ee5ce9219503be6da56fe6f311e01f3c2553c81a7ac4dc0db3a8916fbfb3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da5a7d0720d0423939e05ea544a4cd69a3dde086aed1346b8e07250001144b50.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/afb857f8144ce10c7734261437f6ca9ab8deea5d49178bfd5db580f7775fd7d3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/76d21469593ee9f1dc97727ba706cc546cd265dc18712069a6b026349d9112ee.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/d3c9ee5ce9219503be6da56fe6f311e01f3c2553c81a7ac4dc0db3a8916fbfb3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/da5a7d0720d0423939e05ea544a4cd69a3dde086aed1346b8e07250001144b50.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/afb857f8144ce10c7734261437f6ca9ab8deea5d49178bfd5db580f7775fd7d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129357/76d21469593ee9f1dc97727ba706cc546cd265dc18712069a6b026349d9112ee.jpg"
 	],
-	"releaseDate": 20261007,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261003,
+	"category": [
+		"Arcade",
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Dive into the world of fashion and style with the new game \u201cFashion Princess - Dress Up for Girls\u201d.",
+	"description": "This game is ideal for girls of all ages.\n\nFeel like a real princess and fashion designer!\n\nIn this game you will find:\n\nDress Up Race: Dress up your princess with gorgeous dresses and accessories.\nFashion Battles: Participate in fashion battles and prove that your model is a real beauty queen. Choose the right clothes and get the highest marks from the judges.\nVariety of Outfits: Enjoy a wide variety of clothes, including princess dresses, shoes, jewellery and more. Show your creativity and create the perfect look.\n\nShow off your fashion designer skills. Play now, unlock new items and become a top model!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 0,
+	"ratingContent": [
+		"General"
+	],
 	"dlcs": [],
 	"size": "339 MiB"
 }

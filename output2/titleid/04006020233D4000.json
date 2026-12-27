@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110541/05f9d45579a6333b3648c280c313552d96b639f02285fc369faa0528b2c3921e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/29f1d199a77340e09c9240ad92d90fab_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/05f9d45579a6333b3648c280c313552d96b639f02285fc369faa0528b2c3921e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2d8f509b557453409619dbde88b0346d6a6f2a1bb6a3cb62fd9cea8c8925ba1f.jpg",
 	"publisher": "Dotemu",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/af932979190c213f219e360c6baa8e612ea6b68f40d5a5769f84f194a7e436b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4893f7016598bc6de8451cf0736e94ceb9b4fbde195d97ccf117aaf59891a1a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/41c501b451c1af3d635d1831a0b6f5e07de808c3e035abe9b5835b40088856cc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/96c7cde1ac81528703f65a670b8c0755c9b36ef16b82ba4a3534721c9c4974cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d28e54202ec366894c6e992577e8b4fa0eba7b524ae355f610e19846ccce9f75.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4bf7aa1b79ab2517989dd275036d7abd0f3b6c95bfde992b21abb24596621399.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110541/af932979190c213f219e360c6baa8e612ea6b68f40d5a5769f84f194a7e436b4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110541/a4893f7016598bc6de8451cf0736e94ceb9b4fbde195d97ccf117aaf59891a1a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110541/41c501b451c1af3d635d1831a0b6f5e07de808c3e035abe9b5835b40088856cc.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110541/4bf7aa1b79ab2517989dd275036d7abd0f3b6c95bfde992b21abb24596621399.jpg"
 	],
 	"releaseDate": 20251201,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Fighting",
+		"Multiplayer"
+	],
+	"intro": "A cosmic battle awaits in this Marvel frenetic action beat \u2018em up!",
+	"description": "Tribute Games and Dotemu are teaming up again, in collaboration with Marvel Games, to craft an original, fresh beat 'em up. Featuring dynamic combat combos and dazzling pixel art, this planet-hopping adventure stands as a love letter to the Marvel Universe.\n\n\n\u201cTHE COSMOS MUST FALL SO THAT I MIGHT LIVE!!\u201d\n\nSo swears Annihilus, the living death that walks!\nAfter an unprecedented attack is launched across the galaxy, all life hangs in the balance.\nFrom New York City to the depths of the Negative Zone, the future of the Universe will be fought for across the stars in MARVEL Cosmic Invasion!\n\n\n15 PLAYABLE SUPER HEROES\n\nSpider-Man, Wolverine, She-Hulk, Captain America, Phoenix, Black Panther, Storm and Iron Man, some of the most powerful earth-born Marvel Super Heroes, are ready to face the threat.\nBut they won't be alone! Galactic Super Heroes Rocket Raccoon, Beta Ray Bill, Venom, Cosmic Ghost Rider, Nova, Phyla-Vell and the Silver Surfer enter the battle as well to complete the relentless line-up.\nAll will join forces in a star-spanning brawling adventure against the deadly Annihilation Wave.\n\nWhether you\u2019re an old-school expert or a first-time fan, you\u2019ll find familiar faces and discover new favorites in a captivating roster of characters from across the Marvel Universe!\n\n\nMASTER THE COSMIC SWAP TAG-TEAM SYSTEM\n\nWith the Cosmic Swap tag-team system, choose two Super Heroes for each level and switch between them instantly. Create unique combos and powerful special attacks. Each character\u2019s abilities encourage creative team-ups and a more tactical approach to the action.\n\n\nAMAZING RETRO ART DIRECTION\n\nMARVEL Cosmic Invasion is a tribute to one of Marvel\u2019s most iconic eras, with stunning full-color pixel art designs.\n\n\nINTUITIVE, FUN MULTIPLAYER FOR EVERYONE\n\nWhether you're teaming up with friends or family, MARVEL Cosmic Invasion has you covered with local/online play and a drop-in/drop-out adaptive system.\n\n\nA cosmic battle awaits!",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Animated Blood",
+		"Fantasy Violence",
+		"Mild Language",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "735 MiB"
 }

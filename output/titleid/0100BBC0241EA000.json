@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000100266/8e74830797858dea91c978bff15021303e3836df6c7dd04d1d757d3eeaaf164b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ad7384dab14f4fa1a2d2faf242f9667f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8e74830797858dea91c978bff15021303e3836df6c7dd04d1d757d3eeaaf164b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/894890849ad6f97d37c5705f30c4fbcc34519d208f441137b03e9a875f88482e.jpg",
 	"publisher": "Spike Chunsoft US",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/79bc970f21bec5be47a952bd1895263306df3064455c1a2eea5b352d8e12884d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/65d436bc168ac8233f91712bb0ae130d949d127fda9bed2fc1379fb568804871.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f21cd34aad04152eaa2b57bdec024e5eff77d2f8990221f213a066fd5ab44ae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/21a1a7de71490dea81371148e0fafbe16f373b6471eebca375fce731118e04c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/051778e8fb0962267990adc39674cd3b2644f34b10107eb34bea71e3dbf3ac4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a9a4e64d102db9b8fa24918289f8115596ad492881a2c57f4ba887f024dfbb06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000100266/79bc970f21bec5be47a952bd1895263306df3064455c1a2eea5b352d8e12884d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000100266/65d436bc168ac8233f91712bb0ae130d949d127fda9bed2fc1379fb568804871.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000100266/9f21cd34aad04152eaa2b57bdec024e5eff77d2f8990221f213a066fd5ab44ae.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000100266/a9a4e64d102db9b8fa24918289f8115596ad492881a2c57f4ba887f024dfbb06.jpg"
 	],
 	"releaseDate": 20270114,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Featuring an all-new storyline based on \"Danganronpa 2: Goodbye Despair\"!",
+	"description": "<Story>\nJabberwock Island\u2014once a popular tourist destination, this now uninhabited island remains oddly pristine. You and your classmates at Hope's Peak Academy have been brought to this island for a school trip. However, the fun time in the sun ends abruptly as Monokuma returns with his murderous scheme. Trapped on this island of mutual killing, your only hope of escape rests in solving the island\u2019s mysteries. But be warned\u2014sometimes the truth can be its own despair...\n\n<A brand-new scenario the fans were waiting for!>\nThis latest installment features an all-new storyline built on the foundation of \"Danganronpa 2: Goodbye Despair\". The original setting and cast of characters are back, but a single incident leads to an entirely new set of victims, culprits, and tricks. The new scenario offers the same volume of content as the original, delivering a complete and immersive experience.\n\n<The original scenario, now powered up!>\nAlso included is the original \"Danganronpa 2: Goodbye Despair\" scenario, adapted to modern platforms with updated visuals and refined presentation. Enjoy the thrilling story with beautiful new graphics and quality-of-life improvements!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Intense Violence",
+		"Sexual Themes",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "11.92 GiB"
 }

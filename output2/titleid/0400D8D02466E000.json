@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101300/c6714aafd7c272c5fe2998ca50623ab468300193d86b9e3b5502179acc9beaae.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d11ad1cd61aa456092e0892fd2042f69_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c6714aafd7c272c5fe2998ca50623ab468300193d86b9e3b5502179acc9beaae.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b3190c2743ad252a677d5bba9e37088eca2f7ec52729e0b9d1596624e88da4a8.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/357647cd60bf4a99b1e23c72970002f02ecf918f52c794ff518e34c3350247dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d65706a91597b9736998bf8d6fe8b4e1e8c0372ae0ab38ee127068156c717fda.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/411a61add24533c344ee0fd523526c35adaa93fac21200a574974031a31279aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a90bbc1cbc1f8937f059ae1d95870a5f5a5e73a5fa056127461751f436f3a30d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5b0c85c3c7187e3138e7413554a0c92f27eff2bdfa00393ebc7425221b5e04b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bbb17f6779704c5553cbd43e20030e88c208a724b35a1a88eab250d975df4c9b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101300/357647cd60bf4a99b1e23c72970002f02ecf918f52c794ff518e34c3350247dd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101300/d65706a91597b9736998bf8d6fe8b4e1e8c0372ae0ab38ee127068156c717fda.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101300/411a61add24533c344ee0fd523526c35adaa93fac21200a574974031a31279aa.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101300/bbb17f6779704c5553cbd43e20030e88c208a724b35a1a88eab250d975df4c9b.jpg"
 	],
 	"releaseDate": 20260326,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Shooter"
+	],
+	"intro": "Total control over your split-mode and firing directions! Features a custom Formation Design system!",
+	"description": "\"TERRA CRESTA\" was released by Nichibutsu in 1986 for an 8-bit home console.\nIt is a shooting game in which humanity, driven to the bottom of the sea by the evil Mandora, fights to reclaim the Earth.\nIn this shooting game, humanity has been driven into the depths of the ocean by the evil Mandora. Now, they rise up and fight to reclaim the Earth!\nThe protagonist ship, the Wing Galiber, features a unique system that allows it to dock with ally parts or split apart for powerful formation attacks. You can even customize your very own formation designs!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "73 MiB"
 }

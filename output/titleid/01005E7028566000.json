@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000125841/06eed53b35c1e8017a41f2a447fe38fb97a7fd81fd4c8950ea2e96873caccb74.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ae5cd303ed5c4059a7a8bca6fd184a50_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/06eed53b35c1e8017a41f2a447fe38fb97a7fd81fd4c8950ea2e96873caccb74.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/855ddcc33cb57105e86ac647b2d574845b45225793aaa201fe1e2fc9fa2a1758.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c292ebe17ce3209abe897e5db9295ecc081bfb3bbb6fc970062263c7f96e13c8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed09267aa11821025386647fb6ad204f23681e2bf3f78f9ca42814b16fbb6139.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d68e41343fcd578b1bece42d6add74782ea143b9d12ed2a4e4d3a34bdf41a3e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c5a9d2d81c5b5b616d586f6bc5025541ec67b0793a5032887bbb64243a29cf6d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18dad856c7522c974f6888fd50e57b080b572005b32cb217c24ecce0e0ec87b8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/701ca0ce6493b369e849f4ddb05b4dea78e6439447b457793b60e5c687ba1a2f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125841/c292ebe17ce3209abe897e5db9295ecc081bfb3bbb6fc970062263c7f96e13c8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125841/ed09267aa11821025386647fb6ad204f23681e2bf3f78f9ca42814b16fbb6139.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125841/4d68e41343fcd578b1bece42d6add74782ea143b9d12ed2a4e4d3a34bdf41a3e.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125841/701ca0ce6493b369e849f4ddb05b4dea78e6439447b457793b60e5c687ba1a2f.jpg"
 	],
 	"releaseDate": 20261127,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Racing",
+		"Sports",
+		"Arcade",
+		"Simulation"
+	],
+	"intro": "Push the Limits. Race like a PRO",
+	"description": "Put the pedal to the metal anytime, anywhere with GT Racing PRO! Take the wheel of high-performance GT beasts and battle for the podium across technical, high-speed asphalt tracks. Whether you're playing docked on the big screen or chasing lap records on the go in handheld mode, pure motorsport excitement is at your fingertips!\n\nFeatures:\n\n* 9 High-Performance GT Cars: Choose from a roster of distinct race machines, each with unique handling, top speed, and acceleration profiles.\n\n* 12 Challenging Tracks: Master tight hairpins, sweeping chicanes, and high-speed straights designed to test your racing lines.\n\n* Career & Quick Race Modes: Climb your way to the championship title in a full Career progression, or jump right into immediate track action with Quick Race.\n\n * Dynamic Time & Weather Conditions: Adapt to shifting track grips in blazing sunshine, golden sunset, pitch-black night, or slick, treacherous rain.\n\n* Multiple Camera Angles: Switch seamlessly between dynamic chase cameras and a hyper-immersive in-car cockpit view to feel every turn from behind the wheel.\n\n* 27 In-Game Achievements: Push your driving skills to the limit, beat track records, and unlock every racing milestone.\n\nStart your engine, find the apex, and take the checkered flag in GT Racing PRO!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "4.55 GiB"
 }

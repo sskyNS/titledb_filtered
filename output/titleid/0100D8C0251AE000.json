@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133320/fa7891783610c7bc5722a194baa07bd06433bc23fb1576b4de39d9281bbcd6cf.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133320/c185f3b8e953ee3606163146dec024dd214bcc8aaeca3cd3e8dfd4f32ed93227",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bdc3da28e46d1c6dc9c98522c0b4b88acc304f1307bf9cfe2b087e7c241158ee.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e0188a3df5c13051dd6b7a8765257b37bb97bf98b35e6860637b85b1bd400697.jpg",
 	"publisher": "Nintendo",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/eb3ea2af7317a8e58ee6390c957eadaeaea94d25ccc40a52bb8b87fa493966ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d4f5ec22d75f6daa247af27d035ec7f250cdebb58da64a7cd633f182db6858b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ef4089055370c3e81efd91818ecc5c7704d9fcf910caeeb4d46e807b206fa44d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cef7531d214bcc33815ec65f4ba5eb2cba24f669f0fbe44ef164c1b009aa60c8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/62827d58715987ec85225e8b34648828ce5065a342436d717d54061eeb3c3ee0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/93296d2b7f2574cf95e1406bc10a05af1b04e9ff43cfbaa5ebeed567cdbdfab7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/eb3ea2af7317a8e58ee6390c957eadaeaea94d25ccc40a52bb8b87fa493966ac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/1d4f5ec22d75f6daa247af27d035ec7f250cdebb58da64a7cd633f182db6858b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/ef4089055370c3e81efd91818ecc5c7704d9fcf910caeeb4d46e807b206fa44d.jpg",
@@ -10,14 +16,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/62827d58715987ec85225e8b34648828ce5065a342436d717d54061eeb3c3ee0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133320/93296d2b7f2574cf95e1406bc10a05af1b04e9ff43cfbaa5ebeed567cdbdfab7.jpg"
 	],
-	"releaseDate": 20261005,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261006,
+	"category": [
+		"Action",
+		"Communication",
+		"Other"
+	],
+	"intro": "Luigi is ready to play!",
+	"description": "\"Hello, Luigi!\" is a free application where you can touch Luigi's face to play.\n\n\u25a0 Play with Luigi's face\nTry poking Luigi's face, pulling on it or spinning it and watch him react! What kind of face will he make next?\nYou can also tap the ? Block in the top left of the screen and select icons to add items like Super Mushrooms and Super Stars, pipes or even enemies.\n\n\u25a0 Peekaboo!\nTap the leftmost icon in the menu to play peekaboo with Luigi. Sometimes, a Boo might make an appearance, too\u2026\n\n\u25a0 Goodnight, Luigi!\nAfter a little while of playing together, Luigi will get tired and go to sleep.\nYou won't be able to play with him while he's asleep. This is a good opportunity to have children take a break too.\n(It is possible to disable this feature. To do so, tap the cog icon in the top right of the screen when starting the app.)\n\n\u25a0 Play offline\nOnce you've downloaded the app, you don't need the internet to play!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 3,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "200 MiB"
 }

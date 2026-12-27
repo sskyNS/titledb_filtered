@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123299/2baabf9df52a7b951c8ede02aa412b67c4317e2809ad496e2c1afecb429ca2c0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b744365226b54062ae0ac424003ed0ed_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2baabf9df52a7b951c8ede02aa412b67c4317e2809ad496e2c1afecb429ca2c0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/68080b88be213575141128c3071f6be8c59c2c25bb3f1a81ae8323302ecf0263.jpg",
 	"publisher": "Abylight",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/db5aaf006c9a7088cdba1f95440e6f4305e8147240200e72354254ceab5cc54b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/841a50ba1108f9a606f42758a3bd73fbe7a4f55b654237056eec640a90b0fd7e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5b6ae9e19d2256e7a2de7a6a6a63be478f26f4cc8d786a3dbcc39efebd2d7cef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c08d203a16fec9e46144058e6c56274807bbf4c70379a71f24982ec6dfcd617e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ab3572adf0316edad3b5abf399c5dae790ecc012c3a4ef614dc1b3a649034afe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eda03fa843775e13faf0c93c2345a6ececa2532c146526cbcf68de174f759f2c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123299/db5aaf006c9a7088cdba1f95440e6f4305e8147240200e72354254ceab5cc54b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123299/841a50ba1108f9a606f42758a3bd73fbe7a4f55b654237056eec640a90b0fd7e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123299/5b6ae9e19d2256e7a2de7a6a6a63be478f26f4cc8d786a3dbcc39efebd2d7cef.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123299/eda03fa843775e13faf0c93c2345a6ececa2532c146526cbcf68de174f759f2c.jpg"
 	],
 	"releaseDate": 20260528,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "Build and manage your military camp, train elite forces and end the war.",
+	"description": "A CAMP LIKE NO OTHER\n\nAn evil maniac has conquered all territories in the region, except one. The world's last hope resides in an old military camp located in this peaceful land. Bring it back to its former glory, to recruit and train a brave group of fighters to push back the evil forces.\n\nBUILD\n\nFace the challenge of building a military camp, keeping an eye on the resources and logistics. Place the buildings efficiently, hire the staff that will keep everything running and set up the training courses. Build defenses, because the enemy will send spies and drones to try to sabotage your camp.\n\nMANAGE\n\nNot only will you have to manage your recruits' training and your economy, but also their schedules, because this military camp doesn't rest! Take care of the maintenance of the buildings and the well-being of your rookies - don't let them get injured! Adapt to different biomes and research hundreds of technologies and upgrades for your camp.\n\nTRAIN AND SPECIALIZE\n\nRecruit the best candidates to join your forces. Although they will start out as mere privates, assign them a specialty based on their skills and turn them into elite specialists in a variety of classes. Who knows? Maybe the best will be able to teach your future recruits\u2026\n\nMISSIONS\n\nPut all those hours of hard training to work! Complete different missions to recover territory, gain resources and win the favor of the nearby populations. Balance your squad to be able to complete all the missions, as each one will require different specialties.\n\nCAMPAIGN AND SANDBOX\n\nPlay a campaign full of absurd humor and references to war movies. During your progress, you will rescue heroes that will give you special boosts for your camp. In addition, you will also be able to play at your leisure in the Sandbox mode, customizing the game to your liking by choosing the biome, challenges and starting conditions. Your camp, your rules!\n\nCUSTOMIZE\n\nWant to make your camp unique? Customize the flags, signs, and the characters you recruit.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"zh-Hans",
+		"th"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Comic Mischief",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "2.66 GiB"
 }

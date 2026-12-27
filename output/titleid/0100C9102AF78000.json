@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142104/b470bdf734679ca15cfb874c266e99ad61a7e708f2d2ded3c452b4738d20afaa.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142104/e0da74910bb1fd07ec09363bb14cda9bb764f2dc0ec1a7dbd7b7f85978505149",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b470bdf734679ca15cfb874c266e99ad61a7e708f2d2ded3c452b4738d20afaa.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/224bd9f2829fecaa32cc15f73a95aa754de2c4220989a81121a76117df164925.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/031552d75f645f26ca898c94ccadd4e1bdcb48256b249c0999cd4db05be0e04c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/247ceed8822efc6f3f473da33f6097e3c7aeddd2b88b7288af46206c542e769b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/054f2d3fad3626720a9f9bea62d151f033b3ab480575ef185d4cd9ed653ba704.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ecb8789838ce42fb9675634d546845525967756406b207b4af763600972ccb8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cf966acb1b4389876d54d697de32e43525093f55fb385d3b95366909e21eb13d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3b684a426f192c38bc4f35c1708c90c003de4262908eaaefcd69cc829a435373.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142104/031552d75f645f26ca898c94ccadd4e1bdcb48256b249c0999cd4db05be0e04c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142104/247ceed8822efc6f3f473da33f6097e3c7aeddd2b88b7288af46206c542e769b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142104/054f2d3fad3626720a9f9bea62d151f033b3ab480575ef185d4cd9ed653ba704.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142104/3b684a426f192c38bc4f35c1708c90c003de4262908eaaefcd69cc829a435373.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Adventure"
+	],
+	"intro": "Pull screws, drop planks, and rebuild a run-down mansion room by room in this cozy puzzler!",
+	"description": "Charlotte and Miles bought the place sight unseen, and the listing lied.\nSolve 100 puzzles, gather screws and lumber, and restore 20 areas of the estate!\nEvery board is a tangle of colorful planks pinned in place: unfasten them in the right order and clear them before the timer runs out.\n\nFive handy power-ups help you out when things get tricky in this charming renovation puzzler!\n\nFeatures:\n- Solve 100 multi-stage screw puzzles\n- Unfasten colorful planks and clear every board\n- Use five handy power-ups, including Undo\n- Restore 20 areas of a grand mansion and its grounds\n- Watch seven interiors transform as you renovate\n- Follow a fully voiced family comedy\n- Switch to relaxed mode for timer-free play",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "404 MiB"
 }

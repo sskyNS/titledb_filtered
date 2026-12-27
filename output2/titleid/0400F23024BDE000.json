@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103271/51a3721d2b687ff73fb79405ec3269071384f71a489d2938de658ff20029700d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3504bf6a07294eed8bd17197569a1871_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/51a3721d2b687ff73fb79405ec3269071384f71a489d2938de658ff20029700d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fece79a7dd3e3f212469a0ba97c9b6f73cf446ac8adabf030b660c0b2d437085.jpg",
 	"publisher": "34BigThings",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d6c661a7356609898a33fa72464dd79552a5f2457b80eb608e2e82a851303054.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b94d95e1c0fe2fea18947e8c5e946f0f5f290ace1503e71b9b15987b5bad03fe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/44a2fde6c2d59c431c606d52ec27f4541ceb8e21b5ada0f5a51abd991c79bdb3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ba21a53b6c9e733ac5faf757370e6f2435902019b0b5f7712f341bc75f198a84.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/66c229a4200a872606532d5628e71b74bb906b0321e3a4a43a4167d6d913a26c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d5d0bd7638f153464166f223262427c48d2209f552af58d59a60f0aef215019e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103271/d6c661a7356609898a33fa72464dd79552a5f2457b80eb608e2e82a851303054.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103271/b94d95e1c0fe2fea18947e8c5e946f0f5f290ace1503e71b9b15987b5bad03fe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103271/44a2fde6c2d59c431c606d52ec27f4541ceb8e21b5ada0f5a51abd991c79bdb3.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103271/d5d0bd7638f153464166f223262427c48d2209f552af58d59a60f0aef215019e.jpg"
 	],
 	"releaseDate": 20260206,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Racing",
+		"Action"
+	],
+	"intro": "Carmageddon smashes back with a spin-off roguelite vehicular\u2011combat mayhem. Adapt, upgrade, and unleash destruction on post\u2011apocalyptic zombie hordes.",
+	"description": "BRUTAL CAR COMBAT REBORN\n\nThe legendary Carmageddon engine tears into 2050\u2019s post\u2011apocalyptic streets. By day the skyline smolders; by night zombie hordes \u2013 the Wasted \u2013 flood every avenue. Your only way out is to win the Carmageddon: a chain of lethal underground races whose champion earns a shot at the last spaceport beyond the mountains.\n\nFEATURES\n\n\u2022 Roguelite campaign \u2013 every run is a new branching map of events, shops and bosses.\n\u2022 15 upgradeable vehicles \u2013 FWD, RWD & AWD tanks, buggies and hot\u2011rods with dynamic visual damage.\n\u2022 13 weapon classes \u2013 shotguns, miniguns, missile racks, railguns, lasers and more.\n\u2022 80+ perks \u2013 stack synergies that turn your rust bucket into a rolling apocalypse.\n\u2022 Dynamic weather & day\u2011night cycle \u2013 rain slicks the tarmac, dawn burns away the fog.\n\u2022 Elite & Boss events \u2013 square off against corrupted Enforcer patrols and colossal war\u2011rigs.\n\u2022 Permanent progression \u2013 spend Beatcoins in the Black Market to unlock new cars, guns and perks between runs.\n\nGAMEPLAY LOOP\n\n1. **Race or wreck** \u2013 bash rivals, mow down Wasted, drift corners, hit ramps and rack up Credits.\n2. **Choose your path** \u2013 the campaign graph branches toward shops, challenges and hidden elites.\n3. **Refit on the fly** \u2013 repair, swap weapons or bolt on fresh perks before the next event.\n4. **Defeat the area boss** \u2013 only a wrecking\u2011ball victory opens the gate to the next district.\n5. **Escape\u2026 or die trying** \u2013 if you crash and burn the Carmageddon restarts with a new driver, but your long\u2011term unlocks stay.\n\nWHY IT HITS DIFFERENT\n\nCarmageddon: Rogue Shift blends the signature metal\u2011on\u2011metal carnage of the classic series with modern roguelite depth and silky arcade handling. Whether you live for stylish drifts, tactical loadouts or pure destruction racing, every run dishes out new combos and highlight\u2011reel moments.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "12.52 GiB"
+	"size": "13.67 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128004/ce5ca006195b3979edee9405a3cba47b6ac22724a27d3548935fbc6c9679b1a2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/324f4493c7084a689989ba1ab144b2c4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ce5ca006195b3979edee9405a3cba47b6ac22724a27d3548935fbc6c9679b1a2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3d0a3f6720522722c4902dc36bf8ddb8319e678a817e5c053dc316f149a98fdf.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d24ff02f64992c101a0e3c8235f52c1f144b2bfbb5b578a1b0cd51c34a971449.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9ee22c548bfb4826d52a854d873c20449ec1c2b316409e5919ca3493d7d1e2df.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3c3c9885df68e93e9b7afa740079c1d666a7e575b6eba2d82a0d151c0b1aaff5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3939b9581afebcad119dd7cec02fb43e4fa7a2123f5e022cb12318eddbd83868.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3633b16b8d2e2fe4f94328d3b615dcef0fc75077f6522e97297c5fb2303580ca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f2fc65350bbc2ea40cbfe26c58b4673f85da2110c9bbab82d8ee60d6e02b3c98.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128004/d24ff02f64992c101a0e3c8235f52c1f144b2bfbb5b578a1b0cd51c34a971449.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128004/9ee22c548bfb4826d52a854d873c20449ec1c2b316409e5919ca3493d7d1e2df.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128004/3c3c9885df68e93e9b7afa740079c1d666a7e575b6eba2d82a0d151c0b1aaff5.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128004/f2fc65350bbc2ea40cbfe26c58b4673f85da2110c9bbab82d8ee60d6e02b3c98.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Racing"
+	],
+	"intro": "Push your driving limits to the edge!",
+	"description": "\"RIDGE RACER 2\" is a racing game released by NAMCO LIMITED (current Bandai Namco Entertainment Inc.) in 1994.\nA sequel to \"RIDGE RACER\" featuring realistic handling, with enhanced car performance over the previous game! Aim for 1st place in even faster, high-speed races.\nThe course backgrounds have also been renewed, featuring new evening and night settings.\n\nThe \"Arcade Archives\" series has faithfully reproduced many classic Arcade masterpieces.\nPlayers can change various game settings such as game difficulty, and also reproduce the atmosphere of arcade display settings at that time. Players can also compete against each other from all over the world with their high scores.\nPlease enjoy the masterpieces that built a generation for video games.\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "223 MiB"
 }

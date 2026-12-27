@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100877/8c433a0596a419b90c94a489da815d308c6920d2cb6669cdbf9482e708068203.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bc71ad361d6b4cf8a2792c3b885a7757_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8c433a0596a419b90c94a489da815d308c6920d2cb6669cdbf9482e708068203.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6ac0c3b616d5daf043bb78dec881af1bc089d5796b6fc3e7131b4cfd3acafda2.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/218de66df57c6654f63525e1f474b8e4548bfef4b0671fe7008049cd056693d9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0eccecd6c7ddd35e82e3eaf1669ad8db3c8026eaa89dc279946f2e8bb3fdcb9f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3e435f704cd5ba50c3a03907fe431cfa3ab6439c5b39aec8edb186f64153b7eb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbcdabb5b6572a48bf1abc2beae889d1572aed77745e1290e9d065a360b6bc67.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ccf4cac20b93ed05695ffa0db4c96f713ac6b2c0e60bf3c04865a0c322bfa91b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bfb0f7b22504d07b35d011b93bc212fcde621c34c7b20d5d164a7ce87c75a432.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100877/218de66df57c6654f63525e1f474b8e4548bfef4b0671fe7008049cd056693d9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100877/0eccecd6c7ddd35e82e3eaf1669ad8db3c8026eaa89dc279946f2e8bb3fdcb9f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100877/3e435f704cd5ba50c3a03907fe431cfa3ab6439c5b39aec8edb186f64153b7eb.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100877/bfb0f7b22504d07b35d011b93bc212fcde621c34c7b20d5d164a7ce87c75a432.jpg"
 	],
 	"releaseDate": 20260305,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "An undying masterpiece\u2014the ultimate long-running legend!",
+	"description": "\"NOBUNAGA'S AMBITION\" was released by KOEI in 1988 for an 8-bit home console.\nIn this historical simulation game, you become a Sengoku daimyo with the ultimate goal of unifying all of Japan.\nAs the tides of war shift from moment to moment, you must determine how to enrich your domain, strengthen your military, and conquer rival nations. Use every ounce of your ingenuity to bring an end to the turbulent Sengoku period!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 8,
+	"rating": 10,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "169 MiB"
 }

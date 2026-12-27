@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133272/b7247045ce7690387107e803846b70cbadf84797d60220767516cedd14894e6f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133272/cfdfbc890b477fbe41ee830505b14dfaf5cb3b6821e0f54a3504606703b5c942",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7247045ce7690387107e803846b70cbadf84797d60220767516cedd14894e6f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/82e67a5a3b018141537202008b5e0c189db9b5ef24e00a2eddbedaf6884d5f53.jpg",
 	"publisher": "DIRGA Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/916484fa60f8864133fe7248c5b4786629b8ac6a5741ead67306840ee3cb560e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/48b6e2fed919f01315475acea0e48bc061c7d8c05e4bc38c7db612ad8d8d6c19.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/39e371557d4ceb71365eb823faf15533d10dd4b4b4649b0ad230487e7bcd91dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/76c5d61bd9418752acf18e153c8044284bc66bb7d7773eb4aff91c006dafb10d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7cbced4148a599fe90b520974f815c6d6e5d58e521c8e30179a0058e23a2270d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e7f7bb4ede147473edd8c2b2f7dade5bb3d5a0a1d48a05c54da4b653c9c3d924.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133272/916484fa60f8864133fe7248c5b4786629b8ac6a5741ead67306840ee3cb560e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133272/48b6e2fed919f01315475acea0e48bc061c7d8c05e4bc38c7db612ad8d8d6c19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133272/39e371557d4ceb71365eb823faf15533d10dd4b4b4649b0ad230487e7bcd91dc.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133272/e7f7bb4ede147473edd8c2b2f7dade5bb3d5a0a1d48a05c54da4b653c9c3d924.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Other"
+	],
+	"intro": "Command a party of bearers of the Brand, drawn into a vast Labyrinth. Recruit while exploring the Labyrinth in hope of finding a way out, its secrets will be revealed as you go deeper.",
+	"description": "THYSIASTERY is a turn-based, dungeon crawling roguelike role-playing game rendered in a retro-inspired art style.\n\nPlay as a group of bearers of the Brand that have been drawn into the vast and enigmatic Labyrinth. Save, ally with, rely on and learn from characters you encounter whilst exploring in hopes of finding a way out. Discover buried forests, underwater cities and other ancient secrets as you delve deeper into the Labyrinth.\n\n\"The Brand has called you in.\nThe Labyrinth hungers once more.\nOr is it all just a sign of madness?\"\n\n\u203bFEATURES:\n\u2022 Turn-based combat in which your choices allow you to capitalize on chance and weakness - or be similarly exploited.\n\u2022 Classic roguelike features such as permadeath, procedurally generated areas and randomly generated characters that provide a highly replayable game.\n\u2022 A great number of skills for characters to learn and discover, then teach further to other characters.\n\u2022 Explore different environments, investigate mysterious objects and artifacts, and meet some of the friendly natives of the Labyrinth.\n\u2022 A number of difficulty modifiers to amp up or down the difficulty.\n\u2022 Beautiful retro-inspired art style drawn in limited color palettes.",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "604 MiB"
 }

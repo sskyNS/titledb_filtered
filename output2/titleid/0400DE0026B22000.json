@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115616/ff2a57103b049c496217ed1cadf987addaacd4d260feab006be29603bad59ddc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ea5972be13954c08bf1da430b59c5c4e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ff2a57103b049c496217ed1cadf987addaacd4d260feab006be29603bad59ddc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0098009dbd4448094af5a8c988262a3e04f428f38168034e1c5669f4e0ae651e.jpg",
 	"publisher": "Nacon",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/64794c8fae67d62ee3c960d7065407d41c6a2733a76e769a02c59c001a83b1c5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2438bf2e9d9b38067dcef30405340b3f5a3b21321708fef6b88e4c28385ba5e1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a501a6dbea332f09ff954f62240e90e596a2c88f3cc6de5e3976184c01073015.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97ce0c983672765efd33a85d3e023616d11568a3e930dc1443a63edf7a88da74.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0ac19ea01d7bdc04ea9ceea7897897db30c742154d205530ec54f20d00fce8af.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f811d41f2b81d5682b52992eea88acfd40aca6128c5f8cba0d1acbca01ae82a6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115616/64794c8fae67d62ee3c960d7065407d41c6a2733a76e769a02c59c001a83b1c5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115616/2438bf2e9d9b38067dcef30405340b3f5a3b21321708fef6b88e4c28385ba5e1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115616/a501a6dbea332f09ff954f62240e90e596a2c88f3cc6de5e3976184c01073015.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115616/f811d41f2b81d5682b52992eea88acfd40aca6128c5f8cba0d1acbca01ae82a6.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Fighting",
+		"Other"
+	],
+	"intro": "No map. No quest markers. No magical compass. Follow your instincts.",
+	"description": "Hell is Us is a 3rd-person action-adventure game that combines intense melee combat with the thrill of exploration. Explore a semi-open world to find answers to your questions and face mysterious creatures all along your journey.\n\nA HOSTILE WORLD\nAs well as the civil war dividing the country, the region is suffering from a mysterious calamity, which has given rise to supernatural creatures that no modern weapon can defeat. Your drone and sword from a different age are your faithful allies as you cut a path through lands infested with terrifying chimeras and try to unravel the mystery of their appearance.\n\nA UNIQUE EXPLORATION SYSTEM\nNo map, no compass, no quest markers: following your instincts is part of the adventure. Enjoy a unique experience that uses innovative writing and level design to let you make your own decisions and follow your instincts as you explore. Your discoveries are yours alone.\n\nCOMBAT AGAINST ORIGINAL CREATURES\nSwords, spears and axes: a wide range of weapons forged specially for fighting these supernatural creatures is available. You will need to learn how to fight these monsters and use your drone wisely to stay alive.\n\n''The central theme of Hell is Us is that human violence is a perpetual cycle fueled by human emotions and passions.'' \u2013 Jonathan Jacques-Bellet\u00eate, Creative Director",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Drug Reference",
+		"Strong Language",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "23.70 GiB"
 }

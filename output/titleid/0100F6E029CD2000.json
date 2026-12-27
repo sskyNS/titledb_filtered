@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135310/92a0a32b0614a04e6e659d40e43c4a4a854f25fceb53eb2a929afe2ce3f51162.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135310/2aada9bdfede2dea250ea042dd8e8e6fe533bcca06f1556f016e63539d36da8e",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/92a0a32b0614a04e6e659d40e43c4a4a854f25fceb53eb2a929afe2ce3f51162.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ad25ae0e72e9d812dfaeaec65eec3d3b0d72f09e565b52de021c185d5d068130.jpg",
 	"publisher": "Upside Down Bird",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/28c7f89114bd5f4b06cd8119c9cbae433cdd4f108a76757dca2fe9ffc423d345.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3e0ab25f3ba25b35e6fd259e60bb474ca2a3dbda130f4853718783cc3adc0a7b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4f67e0aa4e506cc54b854d08a301b82e47b390134d0aa4eaaf1ba6411b7d8b92.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4295447c2871a59af48bc87473e73ef77c7ecb2bf12833e92937ca44e4dc3f13.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6121ead80bb97ad664e2413ceacfb62aaf85946714a40eecf1a875dce440460.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/879a61dfb8c2ddcd918d8f8e2f67606a010d6c120ecb9e4cdd23fb1b00c13ee4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135310/28c7f89114bd5f4b06cd8119c9cbae433cdd4f108a76757dca2fe9ffc423d345.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135310/3e0ab25f3ba25b35e6fd259e60bb474ca2a3dbda130f4853718783cc3adc0a7b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135310/4f67e0aa4e506cc54b854d08a301b82e47b390134d0aa4eaaf1ba6411b7d8b92.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135310/879a61dfb8c2ddcd918d8f8e2f67606a010d6c120ecb9e4cdd23fb1b00c13ee4.jpg"
 	],
 	"releaseDate": 20261204,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Strategy",
+		"Action",
+		"Simulation"
+	],
+	"intro": "Axis Football 2027 is back with fluid gameplay, endless customization, and the best franchise mode in the industry!",
+	"description": "New Axis Football 2027 Features:\n\u2022 New graphics engine featuring our best-looking game ever.\n\u2022 New momentum based tackling system, featuring dozens of new tackle animations - including sideline and goal line tackles.\n\u2022 Gameplay Sliders to turn every aspect of gameplay to your liking.\n\u2022 AI-Powered franchise mode article system that writes context-based articles about the events, matchups, league activity, and more!\n\u2022 New mock-drafts to better predict and analyze the draft in real-time.\n\u2022 Access to college stats for incoming draftees.\n\u2022 New watch list feature to track players during scouting and drafting.\n\u2022 New on-field player audio including new QB and defender chatter.\n\u2022 New weather system showing rain and snow on the field and players.\n\u2022 New field editor with massive control over the look and feel of the field.\n\u2022 Tons of fixes, improvements and other small features.\nFull Franchise Mode Features:\n\u2022 Multiple league setup options (NFL-style, Tier style)\n\u2022 All-time record tracking\n\u2022 Player Contracts\n\u2022 Trades\n\u2022 Injuries\n\u2022 Practice Squads\n\u2022 Free Agency\n\u2022 Retiring Players\n\u2022 Weekly and Yearly Awards\n\u2022 Dynamic, tiered league structure with playoffs, promotions, and relegations\n\u2022 Unlimited seasons\n\u2022 Player progressions based on performance, age, potential, and playtime\n\u2022 End of season drafts\n\u2022 Season-long team stats\n\u2022 Individual league leader stats\n\u2022 Franchise stats\n\u2022 Depth chart control\n\u2022 Play, coach, spectate, or simulate matches\n\u2022 League and team schedule viewer\n\u2022 Spectate other matches\nCustomization:\n\u2022 Complete team creator / editor suite.\n\u2022 Customize team name, colors, uniforms, field, play selection, logo, and more!\n\u2022 Playbook editor\n\u2022 Play editor\nGame Modes:\n\u2022 Player Vs AI\n\u2022 Coach Mode (1p & 2p)\n\u2022 Spectator Mode\n\u2022 Local Player Vs Player\n\u2022 Franchise Mode",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "1.68 GiB"
+	"size": "1.75 GiB"
 }

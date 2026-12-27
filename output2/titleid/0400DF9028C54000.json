@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133910/27b8da7f3272a746386b12520146d275ce0b3559a08d195666ebc3bb218d02cc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133910/26bda542de79085d46960ea39193d1f768342f62db6867eb58c12629ade46a4b",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/27b8da7f3272a746386b12520146d275ce0b3559a08d195666ebc3bb218d02cc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/78a522d297d246c9d330741802af75b2fa6d9fe2f5e4da0476ed63c461e16e65.jpg",
 	"publisher": "DANGEN Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7a6d2f1909d5f09fb9f2841fd28d863bfe6f578474ae4087f5c6215da4c4c929.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7631e8180dbe42043da49d42c51b79dbfa7412b07f057da86b8bdf2db12646e5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/33ad3a69f380af0b09f6e6bbaa7cd9060540dff2ba8c4e16d84ec717e7946c03.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/35d244520fd1ebd94c3d60ee20e046db4a891648c37575b89414b1734fc5d27e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e7be2b5993da2aaced07c72edbd1ad0008a06b4053decebef34be958721cc741.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce773d97d1010b2580887a32b4d5808d545e0ec12e7ea18fc1c7be767eb1d09e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133910/7a6d2f1909d5f09fb9f2841fd28d863bfe6f578474ae4087f5c6215da4c4c929.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133910/7631e8180dbe42043da49d42c51b79dbfa7412b07f057da86b8bdf2db12646e5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133910/33ad3a69f380af0b09f6e6bbaa7cd9060540dff2ba8c4e16d84ec717e7946c03.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133910/ce773d97d1010b2580887a32b4d5808d545e0ec12e7ea18fc1c7be767eb1d09e.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Strategy"
+	],
+	"intro": "Be the Villain.",
+	"description": "Deck of Haunts invites you to step into the eerie role of a malevolent Haunted House, where the walls whisper secrets and terror lurks around every corner. As the master of this cursed domain, your goal is to ensnare daring humans, play on their fears, and drain their very essence to expand your dark influence.\n\nBy day, meticulously design the labyrinthine layout of your mansion, transforming it into a death trap that no human can escape. As night falls, lure unwitting explorers into your home, where you'll use a deck of terrifying cards to summon spirits, shift hallways, and unleash spine-chilling horrors. Build tension and drive your guests toward madness, all while protecting your Heart room\u2014the core of your malevolent power.\n\nOnce their sanity crumbles, harvest their essence to strengthen your mansion, increasing your infamy and attracting even more daring foes, from law enforcement to priests. But beware, the Stone Masons are coming, ready to challenge your reign of terror\u2026\n\nCraft Your Deck of Haunts\nUnlock and collect new cards as you progress. Expand your deck to include tools of terror like bone-chilling screams, phantoms, creaking floors, and shifting walls. Use your cards to scare \u2013 or kill \u2013 your victims, then extract their essence.\n\nBuild Your Mansion\nStrategically design your haunted house by placing rooms that serve to protect your Heart room, where your power is concentrated. Construct a maze filled with traps, scares, and unique twists, all tailored to frighten and confuse your visitors. Utilize special rooms with unique powers to aid in your hauntings.\n\nSow Tension and Fear\nAs humans navigate your mansion, increase the tension by playing haunt cards directly on them and within different rooms. Slowly drive them to insanity. Once their fear reaches critical levels, use the right haunts to push them to the brink of madness. Will you let them escape?\n\nHarvest Essence\nOnce you've driven the explorers mad with fear, extract their essence to grow your mansion. Use it to unlock new rooms, expand your haunting powers, and attract more dangerous\u2014and rewarding\u2014targets. Grow your haunted domain into a nightmare that consumes all who enter.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "2.13 GiB"
+	"size": "987 MiB"
 }

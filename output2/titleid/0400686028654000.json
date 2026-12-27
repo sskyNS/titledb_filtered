@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126215/7a8f0ac7bdd01d7f49b9e971e1b72c2408a494b2a8ab552d7bf9ad51cccbb642.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/89b2991710094a20a306929b0cadb0c4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7a8f0ac7bdd01d7f49b9e971e1b72c2408a494b2a8ab552d7bf9ad51cccbb642.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8c82577325ab344fcbef8e3ccb1871ce71852dbd225d9aeb2dfd27eb6fbd34cc.jpg",
 	"publisher": "STP WORKS",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/016882900e422f6e4b8f06fd1fc39fee14e859380cffce9822a9b398b9d08414.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9bf62ff5567b5607cdc99ae9e8c07a9ce17ab5ba1f8a33b910417da65f2a8bed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0063aae329caa19f6e211c34e7ad7ea4e86a841444ab62b2198c823e9580b7ef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0c83e318e000b3daef03d156755c986f02f67cfff65c945b60fa3c1b006e5acd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0fff3488bfb16534eee10b7f75ba65ddc17a4862869e33cb5ac8aac3e920614a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c712934370e7dbdb0522db2ea3b2c90efcfd552b65029026820539a10a859650.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126215/016882900e422f6e4b8f06fd1fc39fee14e859380cffce9822a9b398b9d08414.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126215/9bf62ff5567b5607cdc99ae9e8c07a9ce17ab5ba1f8a33b910417da65f2a8bed.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126215/0063aae329caa19f6e211c34e7ad7ea4e86a841444ab62b2198c823e9580b7ef.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126215/c712934370e7dbdb0522db2ea3b2c90efcfd552b65029026820539a10a859650.jpg"
 	],
 	"releaseDate": 20260813,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Multiplayer",
+		"Simulation",
+		"RPG"
+	],
+	"intro": "Old Coin Pusher Friends new evolution: coin-pusher RPG. Train samurai, prepare Action Spheres, explore enemy-filled caves. Shoot coins for rewards.",
+	"description": "[Game Overview]\nWhile inheriting the core system of the Old Coin Pusher Friends series, this title offers a fresh and unique gameplay experience.\n\nStrengthen your samurai in the village, prepare your set of Action Spheres, and head into the cave.\n\nDuring exploration, you\u2019ll encounter enemies, discover treasure chests, and experience various events.\n\nYour goal is to delve deeper into the cave.\n\nThis game is primarily single\u2011player. Only Raid Battles support online multiplayer.\n\n[Core System]\nShoot Coins to push other Coins forward.\n\nYou only obtain Coins that fall into the collection box\u2014anything that doesn\u2019t enter the box is not acquired.\n\n[Action System]\nCollect Action Spheres to activate their effects.\n\nThese include attacking enemies, restoring HP, recovering Hunger, and many other abilities.\n\n[Multiplayer]\nA Raid Battle mode where up to four players fight The formidable together.\n\nSupports Quick Match and Friend Match.\n\nSolo play is also available.\n\n[Relics (Rewards)]\nDefeating The formidable may cause Relics with special effects to appear.\n\nRelics are also obtained by shooting Coins, pushing them out, and collecting them in the box.\n\n[Growth Elements]\nDefeat enemies to gain experience and level up, increasing your samurai\u2019s stats.\n\nYou can also enhance equipment using Coins.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "1.05 GiB"
 }

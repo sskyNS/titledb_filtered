@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137092/850b1e238569293dad239d204aef05eb1d71084fda61fd28963e2722686ddf0f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4786ea3841d544c29a9f47f12fbdfa65_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/850b1e238569293dad239d204aef05eb1d71084fda61fd28963e2722686ddf0f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/571ab547e76f688dc88a746a61c5adbd12d6872f17d5d13d9d7777ab93163943.jpg",
 	"publisher": "Upscale Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/eb9dc526b6b57f78a503bc3a4d68220e862440305f8b6d0e3827171acad960a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eaf2d70f87135b98ceb008154ad61bb861ee4a27ce8bbf209196144ab8500f49.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cba698a4b49cb6f4fd7acfaa45564a9aacc1ddd5ad4cfe6b1e859e814c0a5888.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c1599396dc5c7d3e4ab11005d8e2fdb4f05d15af869363a8b363fb7f709a7ae4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2341414e00e954be5f9bf2fd5d13c528b6ae912a7ea4c8f88ba4e9622938ab46.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f86fb130e1b5ebc9f6194da1b6fc0da9578a8435280326c9dc84cd78acbdde5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137092/eb9dc526b6b57f78a503bc3a4d68220e862440305f8b6d0e3827171acad960a1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137092/eaf2d70f87135b98ceb008154ad61bb861ee4a27ce8bbf209196144ab8500f49.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137092/cba698a4b49cb6f4fd7acfaa45564a9aacc1ddd5ad4cfe6b1e859e814c0a5888.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137092/9f86fb130e1b5ebc9f6194da1b6fc0da9578a8435280326c9dc84cd78acbdde5.jpg"
 	],
 	"releaseDate": 20261113,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation"
+	],
+	"intro": "Can you escape the infinite time loop?",
+	"description": "Enter a haunting first-person 3D psychological horror anomaly game where observation and memory are your only ways out.\n\nIn a quiet, endless hallway, your task is clear: move the clock from midnight to XI. Carefully inspect every detail of the corridor. If you spot an environmental, audio, or visual anomaly, pull the designated lever to move the clock forward one hour.\n\nBut beware: there is zero room for error. Pull the lever in a normal room, or miss a hidden anomaly, and the clock snaps back to midnight. This resets all your progress. Can you master the loop and survive until the final hour?\n\nKey Features:\n\u2022 First-Person Anomaly Spotting: Examine every corner of the hallway in detailed 3D. Search for eerie visual shifts, subtle sound changes, and physical abnormalities.\n\u2022 The Race to Eleven: Pull the lever only when something is wrong. Each correct observation moves the clock one hour closer to 11:00 and your escape.\n\u2022 Zero Margin for Error: One single mistake resets the clock back to midnight. Keep your calm as the anomalies become harder to detect with every passing hour.\n\u2022 Liminal Psychological Horror: Feel spine-chilling tension from immersive audio and deep visuals.\n\u2022 Randomized & Replayable: Encounter dozens of unique, randomized anomalies on every attempt. No two escape runs will ever be the same.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "339 MiB"
 }

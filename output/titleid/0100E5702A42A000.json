@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137622/303aeb8e3946fb32834888cd637e1f4d2e0e6db343b3694e1c2f745084e321d4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137622/13d319c4e6eef9948276e5bf7badf8e7b9c79c0bb6410fe1de217366e3ac4987",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/303aeb8e3946fb32834888cd637e1f4d2e0e6db343b3694e1c2f745084e321d4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/071ae0245241ef1c084a5a068adecd4c74edfff73ebe0b1cbfbfa7533d650ec3.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/687a7abdf2348cfcf59f9d94c55bb5d78681bc4d81b8246eebc20d2dc178b0dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15a4b8fcb95ed8ed2cf091190790ae5d30bb6e86711dec5575bfd88a45d9f729.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1f898dab472144599805e28f1c354704b4f5d4aa8f85510d456fc5038ad2133.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c7a3146d4a05885ee462ba12411a8f1a563ca2f72b6625256c4cb569d9639cc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b1ad6659ac0d0cb9b57815bb68f53e744f009fc48832f24968e713aa653c58af.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/37f3c13a0a170812b11152a602285a2ab034c3b17dcfbaff30cb14125d97bc53.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137622/687a7abdf2348cfcf59f9d94c55bb5d78681bc4d81b8246eebc20d2dc178b0dc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137622/15a4b8fcb95ed8ed2cf091190790ae5d30bb6e86711dec5575bfd88a45d9f729.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137622/f1f898dab472144599805e28f1c354704b4f5d4aa8f85510d456fc5038ad2133.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137622/37f3c13a0a170812b11152a602285a2ab034c3b17dcfbaff30cb14125d97bc53.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Simulation",
+		"Communication",
+		"Practical"
+	],
+	"intro": "The circus only stays for 30 days. Its girls never let a guest leave.\nMake one fall for you and unlock exclusive images!",
+	"description": "The circus rolled into town with no posters and no tickets, and nobody remembers booking it. Every night the tent fills up. Every morning, someone from the audience is missing.\n\nYou got a front-row seat. And the girls of the troupe have noticed you.\n\nClowns, acrobats, a fortune teller, a knife thrower. Each one is a performer pushed to the extreme, and each one would rather keep you as a souvenir than let you go. Getting close to them is easy. Getting them to actually care is the hard part.\n\nEvery line you say changes the act. Make her laugh and she lets you backstage. Bore her and you become part of the show.\n\nThe clown who giggles at everything, screams included. The acrobat who never looks down and never forgives. The fortune teller who already knows how this ends for you. The knife thrower who swears she\u2019s never missed. Yet.\n\nMirrored tents, dusty cages, a carousel that starts turning on its own after midnight. Everything here is part of the performance.\n\nIn 30 days the curtain falls on the final show. Make sure you\u2019re still in your seat when it does.\n\n\nFEATURES:\n\n\u25cf A TROUPE OF DANGEROUS GIRLS: Clowns, acrobats, fortune tellers and more. Sweet on stage, terrifying the moment the lights go down.\n\n\u25cf CHOOSE YOUR WORDS CAREFULLY: Your answers decide whether she lets you in or writes you into her act. One wrong line can close her route for good.\n\n\u25cf PRIVATE CHATS AFTER THE SHOW: Message her between performances. What she sends you at night is nothing like her stage smile.\n\n\u25cf EARN EVERY MOMENT: Build affinity to unlock dates and intimate scenes. The scarier she is, the better it feels when she drops the act.\n\n\u25cf EXCLUSIVE GALLERY IMAGES: Unlock illustrations of the girl behind the makeup.\n\n\u25cf MULTIPLE ENDINGS: Some girls fall for you. Some only want you for the finale. Your choices decide which.\n\n\u25cf 30 DAYS UNTIL THE FINAL SHOW: Every night you waste, another route goes dark.\n\n\nEvery girl in this circus is beautiful, and every one of them is dangerous.\nWill you win her heart, or end up in her act?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "676 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000103087/04d02f4657fe80d9f6e195e7408f8d85893a5f852423e2ce1299d60eea9de826.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e4f79164987c4830865fa206a103d72f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/04d02f4657fe80d9f6e195e7408f8d85893a5f852423e2ce1299d60eea9de826.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/51501de5a007569746bcc2e3ab5ec00eadf8836513fc24eaa8cab1594faf91ea.jpg",
 	"publisher": "JETMAN",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6077c124b788afcc37e843c94802833e5433906ac77823621a5a947d8b7de063.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/117b833cd68841e01eff53f406434765478e4812bbacc5124fcb15a3860e8b02.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/470210b3849303057f95e0226ae653a2e8978b4e101e165ae72f8c26e49b2bfa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/727b63e2cbbfd2c3febc92db52a181edef25ccab71f993e9ff4936ccebf00ce2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dec799110f112cc679d962399abe85992ff036036d11f46f96c96b4dfc0d5d49.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/78419d8f04fc2ad776c1e54810cd91a91556fe81b8b57287e4dd84deaba13844.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000103087/6077c124b788afcc37e843c94802833e5433906ac77823621a5a947d8b7de063.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000103087/117b833cd68841e01eff53f406434765478e4812bbacc5124fcb15a3860e8b02.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000103087/470210b3849303057f95e0226ae653a2e8978b4e101e165ae72f8c26e49b2bfa.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000103087/78419d8f04fc2ad776c1e54810cd91a91556fe81b8b57287e4dd84deaba13844.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"RPG"
+	],
+	"intro": "The legendary, surreal Asian-gothic game set in a Kowloon-inspired world is reborn on Nintendo Switch\u2122.",
+	"description": "Kowloon\u2019s Gate Suzaku is the ultimate walking simulator, reimagining the world of the 1997 classic, Kowloon\u2019s Gate.\n\nSet as a prequel, the game invites you to wander the maze-like alleys of the Walled City and soak in the atmosphere of a town steeped in memory\u2014offering perspectives and locations never seen in the original.\n\nYour goal is simple: use photos from a found album as clues to locate specific spots, and bring those memories back to life through psychography.\n\nRerendered in higher detail, these familiar places and nostalgia-inducing characters are waiting for you.\n\nWhat memories will be brought back? Step in, and see for yourself.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "1.40 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129760/588a9827126881810bd34dfc469a2e8d1a1e85d32234d078669d41d881f75446.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129760/2ecd999ad696de6f662e65e149b2ceeed2a879cce255786b9a14202f74fd7b4a",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/588a9827126881810bd34dfc469a2e8d1a1e85d32234d078669d41d881f75446.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cc3086771269f091a6fa36af6bb95c0b7899ec474917c841c901a1dc57564d46.jpg",
 	"publisher": "Matrix",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1d542174cdde01dbe37d8723f547f6fe3720785463a775a27d5fdabfa2f09a69.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e35eff4c5c11c39f4aa0a754262b4fd3236a2fa6ad06b6f3ccaa203e358e833f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/61d00c38cc1f63308be65e2d4bcec34ece125f9d548d309243966c7a18ee477c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/27893af0032d1168e7ac57af11468b0c48dc6e3c5edb3ca1957cdf0bc19281c6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8c178b3ee327f2fc238f263a973f04b222d9581d763a08c1b20eeab5330b2e33.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/be0314b02caddd27a798e1a382e985d18f7094299647e2795ea262363c9bfda6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129760/1d542174cdde01dbe37d8723f547f6fe3720785463a775a27d5fdabfa2f09a69.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129760/e35eff4c5c11c39f4aa0a754262b4fd3236a2fa6ad06b6f3ccaa203e358e833f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129760/61d00c38cc1f63308be65e2d4bcec34ece125f9d548d309243966c7a18ee477c.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129760/be0314b02caddd27a798e1a382e985d18f7094299647e2795ea262363c9bfda6.jpg"
 	],
 	"releaseDate": 20261202,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Fighting",
+		"Sports"
+	],
+	"intro": "Swing big. Land a devastating blow!\nYou play as a martial artist. Use the momentum of your swing to punch and kick!",
+	"description": "Hanging upside down from a flying helicopter! Swing yourself, and slam your fists home!\n\n\u25c6 Swing big. Land a devastating blow!\nYou play as a martial artist. Use the momentum of your swing to punch and kick!\nAn arcade combat-action game conceived in the 1980s, here at last.\n\n\u25c6 The Story of a Lost Game\nA game actually conceived in the late '80s, brought to life by the developers of that era, true to the original concept.\nA 100-yen coin in hand, standing at the cabinet: that thrill.\n80'S ALIVE.\n\n\u25c6 Game Features\n\u30fbTo the sea! To the city! Into the jungle! Down into the caves! Blaze across the world in 15 stages!\n\u30fbUnleash your stored-up Sen-Qi! Turn the tide with four special moves!\n\u30fbNinjas! Tanks! Everyone's hanging upside down! Take on a variety of bosses along the way!\n\u30fbSet out to find your missing fianc\u00e9e. Encounters, farewells, and hot-blooded bonds of friendship!\n\nThe perfect pick for '80s arcade fans. Go for the high score and get fired up, just like back then.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "157 MiB"
 }

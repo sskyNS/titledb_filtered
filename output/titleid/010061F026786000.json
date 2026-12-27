@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000114548/2e15d2877e4d6cf13abc2498227e7c87f4d90400d0a936c73a1c3490fa2fba2b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000114548/b28b857729cd5981c3f012f7ba19bdcfcfa25ec92deb5972414b8c5ddccc5af5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2e15d2877e4d6cf13abc2498227e7c87f4d90400d0a936c73a1c3490fa2fba2b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a6f580a357d9caeafa0b480ef93995bae01f0163644b4ed6822543124341443d.jpg",
 	"publisher": "TREVA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e700103ebec60029e7a281fedb291c5b86c73f845aeec98ecbcb4a4fd6aecded.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d27289451a44580e5af62245285fc0c5ea001cc2dbff50ab9943f45443802a2a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a3fdbd1985a83fe542aa4301eaeaacd36848e9650178bdd69e58da02dc85a519.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/72c68d4a699b6d289817e2c0004532706f002af9742140ef17b116bf3ba1cdba.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1a266bfe0d5ea6a5a6fcaec3918182c3955462c20ad366f8786a81ae2cf3d043.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d16550170fab434d99bd58ffa1e66c564a7661499178c28934ce8e3e50f915f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000114548/e700103ebec60029e7a281fedb291c5b86c73f845aeec98ecbcb4a4fd6aecded.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000114548/d27289451a44580e5af62245285fc0c5ea001cc2dbff50ab9943f45443802a2a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000114548/a3fdbd1985a83fe542aa4301eaeaacd36848e9650178bdd69e58da02dc85a519.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000114548/6d16550170fab434d99bd58ffa1e66c564a7661499178c28934ce8e3e50f915f.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Simulation",
+		"Sports",
+		"Adventure",
+		"Multiplayer"
+	],
+	"intro": "Magical hooves, sparkling manes and a world of unicorn magic!",
+	"description": "Wild manes, big dreams!\n\nSunshine sparkles over the paddocks, magical hooves shuffle in the straw and your unicorns can't wait to start the day with you! Care for your enchanting friends, spoil them with plenty of cuddles and turn your ranch into a true unicorn paradise!\n\nAdventure awaits beyond the stable, too! Hop into the saddle and gallop across lush meadows, through enchanted forests and along sun-kissed beaches. Train with your unicorns, jump over obstacles and show what an unbeatable team you make in exciting tournaments! Ready for more action? Challenge your friends to fun contests and race each other to the finish!\n\nSaddle up! Your magical unicorn adventure is waiting!\n\n\u2022 Six enchanting unicorn breeds: Meet these magical beauties and find your favourite!\n\u2022 Your unicorn paradise: Discover cosy stables, spacious paddocks and fantastic riding arenas. Make your ranch your own!\n\u2022 Care with love: Groom, feed and pamper your magical friends in varied minigames.\n\u2022 Magical rides: Explore a huge open world filled with dreamy landscapes!\n\u2022 Tournament thrills: Leap over obstacles, weave through slalom courses and go full gallop in speedy races!\n\u2022 Fun, games and clattering hooves: Show your skills in playful riding games and varied challenges!\n\u2022 Your style, your adventure: Create your character and discover loads of enchanting outfits for your own special look!\n\u2022 More fun together: Challenge your friends in multiplayer mode and find out who's the star of the saddle!",
+	"languages": [
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "1.46 GiB"
 }

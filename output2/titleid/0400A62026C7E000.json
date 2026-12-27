@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116205/db84946176590d4615b209a6890bb23749a3239428451425600c7b88a9374341.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b493d5ea2d9d4073926f5746486ee689_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/db84946176590d4615b209a6890bb23749a3239428451425600c7b88a9374341.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b7f8ba400f63976d6f85c7c70d726f3f187d8046df80cf4a1e8f1dc6a1e8586d.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b6f9c3ff54b0b3acef603d93be92daeebd8eb228d2a7b07915b896ed01db50da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1b63a0a8916187e8c9cd509317080b683d19175be8c0796048c2c1392f257b50.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0a6c578d10e4c96ad0cdfcebd88b8abf29aa23d4fc226addc7a74965a0939058.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c18db1beba9db2e8f53dde4abc5064bb41f11d4830e9178b343c49e30fd6288f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08ca8e6b798f9122ca479bb8eb0808d17161b1f4b392aad5117b95b940cf4568.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9b1da430b1bf894610623eb7c4164bce84bc227f1411dedf1f0c994a00e45d19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116205/b6f9c3ff54b0b3acef603d93be92daeebd8eb228d2a7b07915b896ed01db50da.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116205/1b63a0a8916187e8c9cd509317080b683d19175be8c0796048c2c1392f257b50.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116205/0a6c578d10e4c96ad0cdfcebd88b8abf29aa23d4fc226addc7a74965a0939058.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116205/9b1da430b1bf894610623eb7c4164bce84bc227f1411dedf1f0c994a00e45d19.jpg"
 	],
 	"releaseDate": 20260326,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Racing"
+	],
+	"intro": "Bet everything on the final lap!",
+	"description": "\"FINAL LAP\" is a racing game released by NAMCO LIMITED (current Bandai Namco Entertainment Inc.) in 1987.\n1987 marked the dawn of the F1 boom in Japan. Set against the backdrop of that era, this title portrays the raw power of racing machines and the stoic world of professional competition.\nExperience nail-biting, high-speed battles set on the legendary circuit as it was back then. Push yourself to the absolute limit where every tenth of a second counts\u2014and give it everything you've got!\n\nNote: This title is for single-player only. References to \"\u901a\u4fe1\u6a5f\u80fd\u642d\u8f09(Multi-Player Linkage)\" shown during the game are included as a visual element to faithfully recreate the atmosphere of the original arcade version.\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "137 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122485/59dde5b554f0cf65f6f99c36fbcc8cc1aae40a8a6b2ee6141dda9b10e2d6e36b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122485/c4f0789e36dc8978f212dfdce44608ac886f8ba53c9bb5ee00c068c142875e66",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/59dde5b554f0cf65f6f99c36fbcc8cc1aae40a8a6b2ee6141dda9b10e2d6e36b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/574ff0993e9d1ce5a11e6617985ba8c5346e3c6dbd5bc74b0b47add5948fd0d5.jpg",
 	"publisher": "CAPCOM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cccc511399d1c2ebd09ab9312e8aebd78704945c256b344fbeac86193b911a59.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42acd67e946a534ad2fd936ff5a3151c8ebb6e26c559284ff831bf5571321ff8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4a4ab449354ee4908f947e033417cd4c6708378826254760a90ebc81bdc3c7bb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/956b435325c750b3cdaed13013302d494106a2f206a4b1e634d581832f49d383.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f295be20bc4186298d624bf93c2124351e9b7b459f020bf36fb32cfa4edf3c4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/426300a6d02f6c0d0e192e1278ccaa2f937a49223884d49efa028c7ad2e353ad.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122485/cccc511399d1c2ebd09ab9312e8aebd78704945c256b344fbeac86193b911a59.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122485/42acd67e946a534ad2fd936ff5a3151c8ebb6e26c559284ff831bf5571321ff8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122485/4a4ab449354ee4908f947e033417cd4c6708378826254760a90ebc81bdc3c7bb.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122485/426300a6d02f6c0d0e192e1278ccaa2f937a49223884d49efa028c7ad2e353ad.jpg"
 	],
 	"releaseDate": 20261016,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter"
+	],
+	"intro": "Challenge the limits of survival.",
+	"description": "Raccoon City lies in ruins following an unprecedented biological disaster. Told from the perspective of Jill Valentine, a survivor of the special forces unit S.T.A.R.S., this is the story of the beginning and end of the Raccoon City Incident.\n\nAs the viral infection spreads through the city with every passing moment, \u201cNemesis,\u201d the most fearsome assassin, stands in the way of Jill, who knows the dark secrets of Umbrella Corporation.\n\nCan she escape this desperate threat? An extreme survival horror experience is reborn here from an over-the-shoulder perspective with cutting-edge technology and a deeper story.\n\nThis version includes:\n- Resident Evil 3 Main Game\n- Jill Costume: Classic\n- Carlos Costume: Classic Hair",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "11.85 GiB"
 }

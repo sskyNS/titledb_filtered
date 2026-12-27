@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000121486/fdc34b1e852a9d8cbdbb76eb6555d113696d1c8a299a35636d324c9850a263d8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/36f090f200654e2e8f203b3fc5df1eeb_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fdc34b1e852a9d8cbdbb76eb6555d113696d1c8a299a35636d324c9850a263d8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b25f9222f3cad32e8205c7bf5a46940a21f7df38e6ab8b814fe0cf0d6e274e7d.jpg",
 	"publisher": "Sometimes You",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/47d1530b2c09418b4f342fcb4e1ec3ed03d7551801436a439347bc1909f516fe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dc79dd70da09881d82c42d066ca7a250805c8c769943028822e40de51284b6c3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ba3552916980e3e90d9d3b8b49e747a4f9adc42233ae0643084da64275ceb7ba.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1a30bbfbfb107d588a8e291927539ad0f6c11a64a74af7e6db6ed8b8c83a5f4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8bf97ed064b1803ea3416c5574d2e25f2fcb900780049f314c8342b1c5168bde.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/33588db75d81944468a14877c3daadcb0ce3e7631951c4c3b6a6dbbba16d0116.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121486/47d1530b2c09418b4f342fcb4e1ec3ed03d7551801436a439347bc1909f516fe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121486/dc79dd70da09881d82c42d066ca7a250805c8c769943028822e40de51284b6c3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121486/ba3552916980e3e90d9d3b8b49e747a4f9adc42233ae0643084da64275ceb7ba.jpg",
@@ -10,14 +16,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121486/8bf97ed064b1803ea3416c5574d2e25f2fcb900780049f314c8342b1c5168bde.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121486/33588db75d81944468a14877c3daadcb0ce3e7631951c4c3b6a6dbbba16d0116.jpg"
 	],
-	"releaseDate": 20261007,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261008,
+	"category": [
+		"Adventure",
+		"Lifestyle",
+		"Other"
+	],
+	"intro": "A yuri VN about two girls on a roadtrip through the southwest United States.",
+	"description": "This is the Gold Rush edition of the game, which includes both the base game and Next Exit DLC in one release!\n\nHighway Blossoms is a yuri kinetic novel set in the American Southwest. After an old gold rush miner's journal is discovered, supposedly detailing where he hid parts of his stash, a nationwide craze begins as would-be prospectors try to solve its clues and strike it rich.\n\nAmber couldn't care less. Wandering the desert in a recently-inherited motorhome, she mourns the loss of her grandfather - indifferent and unaware of the hunt happening around her. It's not until she meets Marina, a young hitchhiker lost in New Mexico that the girls get swept up in the rush.\n\nHighway Blossoms: Next Exit\n\nReturn to Las Vegas with Amber and Marina in this new Highway Blossoms story! A couple months after the events of the first game, the two girls return to the desert city for an alien-themed convention and to see Tess for her birthday. They also end up reuniting with Cassi, the candy shop girl, who's determined to start following her own dreams.\n\nGame features:\n- Original story spanning approximately 90,000 words for the base game and about 40,000 words for the expansion!\n- Full English voice acting, starring Jill Harris and Kat Dagnen\n- Original, hand-drawn artwork featuring grand vistas of actual landmarks in the western United States, like the Grand Canyon and Arches National Park\n- A huge soundtrack featuring the works of Smoke Thief, Jake Abernathie, Able Kirby, and other friends of the team. Sounds right at home on your in-dash cassette tape player.\n- Bonus features from the 2020 upgrade, such as an expanded item gallery and renovated UI",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Coarse Language"
+	],
 	"dlcs": [],
 	"size": "2.31 GiB"
 }

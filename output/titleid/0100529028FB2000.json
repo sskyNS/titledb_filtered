@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000144113/e2d3e27f1c7abc196d8c4479b9280678a35c9b1b9cb7e93bc5ee3f5498535886.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/52f7cf47089f4b52a4a54d786eda2de0_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e2d3e27f1c7abc196d8c4479b9280678a35c9b1b9cb7e93bc5ee3f5498535886.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/aa28ca5e6d0f4ff21a109677eacd72b2a538b140c901ff969d985eb6d15efc93.jpg",
 	"publisher": "NiuGamer",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6e9fc18e6a850dd98ea567735db1972688fcfad07fa726df200940f0941a7e12.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0d4fd506ac47c6c2c65c5bce955b5eb08b42ad988e8a51acd7372438aae08b28.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/38ce4ce1154d46179f92f47a67d68112f9bfcd9f665b4072e787ffe90306b12c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f0c6c0978a8f4c8c547811cb7957957ec91967531670ba958b6d5185a51c6e2d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9384ac69dabf5b6189086d25785768b0046332dcfe7213bcb7a35e364e0b388.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a359b5fc34dda672ab58e5443b7c34e3f2922d1f267b6b1febe72a0f13372d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144113/6e9fc18e6a850dd98ea567735db1972688fcfad07fa726df200940f0941a7e12.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144113/0d4fd506ac47c6c2c65c5bce955b5eb08b42ad988e8a51acd7372438aae08b28.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144113/38ce4ce1154d46179f92f47a67d68112f9bfcd9f665b4072e787ffe90306b12c.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144113/8a359b5fc34dda672ab58e5443b7c34e3f2922d1f267b6b1febe72a0f13372d3.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "In the face of power and desire, your choices will rewrite your fate...",
+	"description": "About This Game\n\nDONGDA Gangster is closely adapted from Northeast Past, a widely known Chinese IP. The story begins on the turbulent streets of Northeast China in the 1980s and 1990s, as the old order begins to change. You play as Zhao Hongbing, caught between brotherhood and struggles for territory. Gao Huan, gentle and innocent, and Mao Qin, bold and fiery, also enter your life. As romance and underworld schemes intertwine, your choices will change your fate and the fates of those around you, leading you down a path of your own.\n\nThe Original Creative Team Returns\n\nDirected by Kong Ergou, author of the original novel, and guided by interactive film game producer Di Huangjin, the game brings back cast members from the original screen adaptation. While staying true to the spirit of the original, it makes appropriate changes for a cinematic live-action interactive experience, capturing the distinctive atmosphere of the underworld and its passionate bonds of brotherhood.\n\nA Famous IP, Experience the Story Yourself\n\nThe original novel has sold 40 million copies, and its screen adaptation has an 8.8 rating on Douban. This time, you are no longer watching the legend unfold: you will take part in shaping your own story across twenty turbulent years. Enter the underworld of Northeast China in the 1980s and 1990s, and make crucial decisions that could lead to triumph or ruin.\n\nYour Choices Shape the Story\n\nPlay as Zhao Hongbing and make choices through the twists and turns of his life. Will you risk everything for your brothers, or endure humiliation to survive? Each decision can lead to a different branch of the story. Will you become a powerful figure in the underworld, or see your life cut tragically short? Discover multiple endings shaped by your choices.\n\nA Faithful Recreation of the Era\n\nThe game recreates the atmosphere of Northeast China in the 1980s and 1990s through carefully crafted settings. From rusted old factory districts to neon-lit nightclubs, every scene reflects the rough, intense spirit of the time.\n\nDynamic Relationships, Memorable Characters\n\nEvery meeting with familiar characters from the screen adaptation brings new connections and turns of fate. The in-game Archive System reveals more about each character, while hidden storylines let you uncover tales of loyalty, betrayal, and friendship.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "14.81 GiB"
+	"size": "14.90 GiB"
 }

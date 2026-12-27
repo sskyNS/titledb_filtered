@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000134834/a6e0607d09b6a1cc97288a9f9914fcb81b4ea17c25f74835f551a674855737e7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000134834/5f332e006114017ea17aed41bf6436fa56b2a1a7af90b73cd46293560a6d39a3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a6e0607d09b6a1cc97288a9f9914fcb81b4ea17c25f74835f551a674855737e7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/083dd3fa1ec176cbccaee291d270973551ea531b33efc2595bd7cad248f1af59.jpg",
 	"publisher": "Flynns Arcade",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e99f61915dea9a1a2a0e8ee57de62e76f8c55bea446341f188e580d021ca06f4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c08f5e7a217ca9afda94e24426f3a86a9f9bfec51a8e59cc941d083ba64f9f51.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9bf249bf9a565cd524dbc28b116bafd90c521d5a82c08d70c03b5aee29b07874.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0281ce54e012631b0b071aec0dbfb75673cd8cb9defb20d40ce600eafc3cb397.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/56c7e1d5a7778902c17d47a5cca84ab0fa719f5dbb2ad770bcf043fdc1eadead.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a95dde274bc139974dbcc3153920e69f129a03125ccd9f02fbab3a832dd5115.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134834/e99f61915dea9a1a2a0e8ee57de62e76f8c55bea446341f188e580d021ca06f4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134834/c08f5e7a217ca9afda94e24426f3a86a9f9bfec51a8e59cc941d083ba64f9f51.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134834/9bf249bf9a565cd524dbc28b116bafd90c521d5a82c08d70c03b5aee29b07874.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134834/5a95dde274bc139974dbcc3153920e69f129a03125ccd9f02fbab3a832dd5115.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"RPG",
+		"Strategy",
+		"Puzzle"
+	],
+	"intro": "Scavenge the remains of a dying space station to build a cozy home for the last cat in the universe. A short narrative incremental game about finding peace amidst the darkness.",
+	"description": "You are an AI on a decaying space station. Humanity is gone. All that remains is dust, silence, and a small, frightened creature.\n\nYour only instruction: Take care of her.\n\n*The Last Cat in the Universe* is a short, narrative-driven incremental game. Your directive is clear: salvage what remains of a dying ship to build a warm home for the final survivor.\n\nKey Features:\n- Find Your Rhythm: Experience mining mechanics designed for relaxation. Hover over debris fields in a rhythmic, satisfying flow. No frantic clicking.\n\n- Meaningful Progression: Every upgrade matters. Unlock tangible power boosts that let you instantly cut through deeper layers of the ship. As the station deteriorates, you must constantly balance your desire for stronger tools against the rising cost of maintaining breathable air and a warm nest.\n\n- Recover the Lost Lullaby: Uncover the story of the station and its crew while gathering fragments of a very important song.\n\n- A Moving Soundtrack: Music is the emotional heart of this experience. The original soundtrack, composed in collaboration with Venezuelan singer-songwriter Diora Salazar, evolves from meditative rhythms to deep emotion, intimately tied to the narrative's climax.\n\n- A Focused Experience\nThis game is designed to be played in one or two sessions (approx. 2\u20133 hours). It features no endless prestige loops or idle grinding. It is a complete story about the quiet joy of caring for a life in extreme circumstances.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "380 MiB"
 }

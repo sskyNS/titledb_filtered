@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwdea08b4f/products/D70010000133506/heroBanner/5ea169c6b3a58621fc964b4bc41cfb1a6011ea1dcb751e9b4f9d3821c30948b3.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw2664b637/products/D70010000133506/squareHeroBanner/4cb71d5eb027225705be9293409ccde2896742704299b127f26e78f95e5e75e0.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5ea169c6b3a58621fc964b4bc41cfb1a6011ea1dcb751e9b4f9d3821c30948b3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4cb71d5eb027225705be9293409ccde2896742704299b127f26e78f95e5e75e0.jpg",
 	"publisher": "Upscale Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d6b5592ff4bc6e36104f13b6d10ae9425d9bbfff066797d62b6a6242b27a2691.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e279de151484cf960940265b332c3663e86c2c904135681cd0fdf9009419bb84.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/76d3dbd7c37e0f77b8b3f6d81b611ef20728b43c0a3e05cf3d5b3bb4a8e6d2cb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b6b2190ed0c78d07284af1de25c224bcc09bdbea9d37e810d8702d5741624828.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a5537daf89aade8a231ab6f11bee864ec2092ffcdd7080a83021142fd1fb820f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/78cf41dd1dab14d915071c5a31351d105920955f8d9a3df4271c32e9e7367d76.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw3688f4a9/products/D70010000133506/screenShot/d6b5592ff4bc6e36104f13b6d10ae9425d9bbfff066797d62b6a6242b27a2691.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwad2e294b/products/D70010000133506/screenShot/e279de151484cf960940265b332c3663e86c2c904135681cd0fdf9009419bb84.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw637d0a82/products/D70010000133506/screenShot/76d3dbd7c37e0f77b8b3f6d81b611ef20728b43c0a3e05cf3d5b3bb4a8e6d2cb.jpg",
@@ -10,14 +16,33 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwc63b78e5/products/D70010000133506/screenShot/a5537daf89aade8a231ab6f11bee864ec2092ffcdd7080a83021142fd1fb820f.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dweebc715b/products/D70010000133506/screenShot/78cf41dd1dab14d915071c5a31351d105920955f8d9a3df4271c32e9e7367d76.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"releaseDate": 20261226,
+	"category": [
+		"Simulation",
+		"Sports",
+		"Racing",
+		"Action"
+	],
+	"intro": "Start as a Rookie. Finish on the Podium.",
+	"description": "Start your career as a newcomer with everything to prove. Race Condition is a modern, low-poly racing experience that blends a retro, '90s arcade style with fully simulated, physics-driven car handling. There are no hand-holding assists or simplified driving models here. Both you and your opponents navigate the corners using the same physical rules. To secure a spot on the podium, you must master oversteer, learn when to lift and coast to conserve fuel, and survive fierce rivalries with the league's dominant veteran drivers.\n\nThe world tour features twenty-one unique track layouts spanning eleven global destinations, each with unpredictable weather conditions. Prepare to fight for traction in the pouring rain, navigate blind corners through thick fog, and avoid slipping on icy snow at night. As your driver level rises, the stakes increase with longer races that introduce fuel strategy and drive-thru pit stops. One hard impact can compromise your car\u2019s handling, turning every high-speed overtake into a calculated risk. Grab a controller, turn up the retro synth soundtrack, and show the league that the rookie is here to stay.\n\nKey Features:\n\u2022 True physics-driven racing: Experience rewarding, unassisted car handling where your vehicle\u2019s weight and tire traction dictate your speed on every turn.\n\u2022 Intelligent Fair-Play: Compete against opponents who are bound by the same physical constraints as you, ensuring fair and honest duels on the track.\n\u2022 Dynamic race conditions: Adapt your driving strategy to changing environments, including heavy rain, thick fog, snow, and day-to-night transitions.\n\u2022 Tactical Pit Stops: Manage longer races by balancing tire wear, damage, and fuel consumption with strategic fly-by pit lane refueling.\n\u2022 Classic split-screen multiplayer: Pass the controllers and challenge up to four players in intense, old-school local multiplayer races on a single screen.\n\u2022 Global Time Trials: Shave milliseconds off your lap times, master the racing line, and see where you rank against the fastest drivers on the global online leaderboards.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "612 MiB"
 }

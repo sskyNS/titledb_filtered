@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136018/f898421db115f317204762ece479ad6469fb78e906c4e503e260b955bee73b42.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/63a2cea2515a446aa9333c255aa1c4b3_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f898421db115f317204762ece479ad6469fb78e906c4e503e260b955bee73b42.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d7d40f8988bce231949d11a412c876e204202370751eb754a3fa31cee0f581f0.jpg",
 	"publisher": "Source Macchiato",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/10ecfdf588b304a05fe013f97bbf305ee212f87a862731b19a8c0ff979064e10.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5fab034561e98fefc34f1a461faacc2b7d48a39c75f22822ef965a415cd187a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0468d8acb23ab93799a629811ae499937e515f423fcc32c098f00aa40e181980.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/938dd83f1ad8e9d669d478f4078ac8dbc2f59432374214ccc508dd2084ad3cb9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c579253cfbe90097a55dfc2cb8264b9120ae72e92c9198fbce753727aa50714.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/35530c6716e1e0d78adefdcc259133e87ebab334e33bbe9dc732a7c1d5ae1591.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136018/10ecfdf588b304a05fe013f97bbf305ee212f87a862731b19a8c0ff979064e10.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136018/5fab034561e98fefc34f1a461faacc2b7d48a39c75f22822ef965a415cd187a1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136018/0468d8acb23ab93799a629811ae499937e515f423fcc32c098f00aa40e181980.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136018/35530c6716e1e0d78adefdcc259133e87ebab334e33bbe9dc732a7c1d5ae1591.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Platformer",
+		"Puzzle",
+		"Action"
+	],
+	"intro": "Escape from a mysterious underground megastructure in this short atmospheric 3d-platformer.",
+	"description": "Hypogea is a short, atmospheric 3D platformer where you play the role of a staff-wielding automaton trying to escape from an abandoned underground megastructure.\n\nTravel through the mysterious structure using your hooked staff to pole-vault, swing, climb, catch yourself and more.\n\nRestore the puzzling mechanisms of the facility and help its automaton inhabitants.\n\nExplore the cavernous halls and dark corridors of a mysterious subterranean complex through visuals inspired by games from the early 2000s.\n\nPiece together the eclectic narrative via the game's environmental clues and wordless storytelling.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "624 MiB"
+	"size": "633 MiB"
 }

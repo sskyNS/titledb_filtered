@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw933c7e8a/products/D70010000124198/heroBanner/29af26f32d2f1fe6a19dc98d0f1d4b73f9b231119ede7ef7b6afbe4edd77615d.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw5d45dd87/products/D70010000124198/squareHeroBanner/372a7795b64cd01a25e362dbc0f82ec6b7681b6eedcd8a4830e1c1cfe719a070.jpg",
-	"publisher": "\u30cf\u30e0\u30b9\u30bf\u30fc",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2c65360461146c2e4019d8cf9247968fffe538b081354de97b7088ebc851eaf9.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d3c49c5568e3c20d16e0862bee8bad302b3e4a552e80fd147ed4aceac847d11e.jpg",
+	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0e7d182fe638159c116ed46c4c75ee69c6d8efa9bac802b35b1e33106466ac92.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3cd53fbebc8d5bb5d1a267302b946bea30987f881d29492f6ecb4b5549399bcb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f62a5d1fa8bf43ad8ca285e9e4394e744a14d92482a2fdb1453960d56015181.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f77bb1e3340daad233a4aa1adc10d016152aa89018dc4b518ac1b0399d378159.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/20b9f0651028f2e03bc90c763dd69bf68e2de9b6e554debe717eb3927c04ccf1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f9c2827f2c544fe1289da5ea3e53bfe9cdc7fcc23440cb39171f48c59bfca0a4.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw18d6194d/products/D70010000124198/screenShot/88abc77324750717bf1ae4f90434f4f16726542b78f3dfc64c43c9b7f835a02b.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwe7533988/products/D70010000124198/screenShot/731e835211741e411068b6fd14ee2c8fde56412f80a3b04c561f48ba9d78f5f7.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwaef87fc9/products/D70010000124198/screenShot/0f62a5d1fa8bf43ad8ca285e9e4394e744a14d92482a2fdb1453960d56015181.jpg",
@@ -10,14 +16,25 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw6e483b3a/products/D70010000124198/screenShot/33aacabb21a28b243d7279d00357981f1678094c2cf43aa670c523f9248a6047.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw76321fdd/products/D70010000124198/screenShot/f9c2827f2c544fe1289da5ea3e53bfe9cdc7fcc23440cb39171f48c59bfca0a4.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"releaseDate": 20261203,
+	"category": [
+		"Shooter"
+	],
+	"intro": "THE ULTIMATE WEAPON THAT WILL BLOW YOU AWAY!",
+	"description": "*The game includes both the Japanese and English versions, but all in-game text is in English, as the game was originally designed with English in-game text.\n\n\"HEAVY BARREL\" was released by DATA EAST in 1990 for an 8-bit home console.\nFight through as a special combat operative to uncover the secret of the ultimate supreme weapon \"HEAVY BARREL\", which an evil secret society plotting world domination is said to have completed.\n\nWeapons and items picked up along the way by the Player will give you an advantage in battles against oncoming Enemy soldiers and waiting Bosses.\n\nHowever, above all is the \"HEAVY BARREL\".\nBe sure to see for yourself the shocking destructive power of the ultimate weapon \"HEAVY BARREL\", completed by collecting 6 parts!\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "Unknown"
 }

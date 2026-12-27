@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000121331/509ae36f8187d7bae46244b42c1c05184034f73d723f08f2f45a4ad0b178e76d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000121331/1bfda2f376f71982f8463ef83648f4da90a9668f6a9a6d99b4efee3c2bf0b6c2",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/509ae36f8187d7bae46244b42c1c05184034f73d723f08f2f45a4ad0b178e76d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/78101f2de7e92ae98aeb548e9bd0906f67d95f1bc024b5972de53f6daeae0e98.jpg",
 	"publisher": "Clockwork Origins",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/35fee3ae3625f40cfce78d4d05a3ba90ec5e1f75bde4d5c7f6f5af5057f533d9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4152a2356d2a58e86e5a8fc1dd0efadbd3cae20dbbaf8a6bca51276713684dfd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/55b1f5336f9382f894ce1eb36f55fea0773d8dd42038c214079a468a5d220889.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3aebc07bd3eedb566d5550e986b40be11fac26e6a8bf04daf6c8501f4749ece4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eff4fcfc4944a6859243829be47c3bd7b7a53dc4044c837526fecfdd6924715f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121331/35fee3ae3625f40cfce78d4d05a3ba90ec5e1f75bde4d5c7f6f5af5057f533d9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121331/4152a2356d2a58e86e5a8fc1dd0efadbd3cae20dbbaf8a6bca51276713684dfd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121331/55b1f5336f9382f894ce1eb36f55fea0773d8dd42038c214079a468a5d220889.jpg",
@@ -10,13 +15,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000121331/eff4fcfc4944a6859243829be47c3bd7b7a53dc4044c837526fecfdd6924715f.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Racing",
+		"Arcade",
+		"Action",
+		"Sports"
+	],
+	"intro": "Endless racing fun with power-ups, traps, and neon speed.",
+	"description": "Welcome back to the digital endless loop!\n\nIn Tri6: Infinite 2, you race futuristic vehicles across procedurally generated cyber tracks \u2013 faster and faster, more and more dangerous, more and more merciless. Obstacles, mines, and deadly power-ups are just waiting to knock you out of the race. But with the right timing, skillful evasive maneuvers, and clever use of your own power-ups, you can outsmart them.\n\nEvery run is different, every track is new, and every second could be your last. Your goal? Survive as long as possible \u2013 and prove in the global leaderboards that no one is faster or more skilled than you.\n\nFeatures:\n- Futuristic arcade racing with high speed and direct controls\n- Procedurally generated tracks: no two races are the same\n- 10 different power-ups \u2013 from mines to shockwaves to rockets\n- Vehicles in your favorite color \u2013 choose your style\n- Global leaderboards: compete against players worldwide\n- Weekly challenges with changing rules and fresh track variations\n- Infinite replayability thanks to dynamic difficulty increases\n\nTri6: Infinite 2 brings back the arcade spirit \u2013 fast gameplay, instant gratification, maximum excitement. Jump into the cockpit and find out how long you can survive in the digital endless loop.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "402 MiB"
 }

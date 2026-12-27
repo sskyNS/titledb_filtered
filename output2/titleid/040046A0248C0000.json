@@ -1,21 +1,45 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102085/de59198e1a9fb365103095e0b6e59dff2c4119d2140492a558764340f7bc9780.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8bf2ac960b7f4ef994344cad6c2e1860_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/de59198e1a9fb365103095e0b6e59dff2c4119d2140492a558764340f7bc9780.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b8971bf1d26a38cf091440b51136318ff49d4fcece3be9af9323a1eb194516f9.jpg",
 	"publisher": "KODANSHA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/60f2904d9468e83dad49e312c3e864f7b91b81858942e2468af62ba19d8cb739.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7985f1dbe1628c7e9bce18b9e81768aa93262b9d4a070578dd5aab968b81d4e0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fe434cc6fbe31646ef7cb02fbc47e1240dd31ceb0151594ca3e38b1a9d40b3e8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b7417698b661839198f2f7265bd14bf1488496d2e97f8876509bb476976ce7e6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102085/60f2904d9468e83dad49e312c3e864f7b91b81858942e2468af62ba19d8cb739.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102085/7985f1dbe1628c7e9bce18b9e81768aa93262b9d4a070578dd5aab968b81d4e0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102085/fe434cc6fbe31646ef7cb02fbc47e1240dd31ceb0151594ca3e38b1a9d40b3e8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102085/b7417698b661839198f2f7265bd14bf1488496d2e97f8876509bb476976ce7e6.jpg"
 	],
 	"releaseDate": 20250807,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Action"
+	],
+	"intro": "\"There's something I can't tell you...\"\nExplore new frontiers of co-op gaming in BOKURA: planet.",
+	"description": "Note:\nPlayers must communicate with each other to play this game. If you are not playing in the same location, you will need another communication method, such as voice chat. Before buying the game, please keep in mind that the game itself does not provide a separate communication method.\n\n\nBOKURA: planet is a puzzle adventure game that must be played with two players, who communicate and work together to solve puzzles. It takes place in a different setting than BOKURA and has a whole new story, with different actions and gimmicks.\n\n\n[Same but Different: A game system like the previous game, but it plays completely differently]\nBOKURA: planet requires two players on two different machines to communicate while playing.\n\nPlayers need to share what they see on their own screens and cooperate to solve puzzles and progress through the stages, just like in BOKURA, but there is a new action: Push. You can now send the other player flying with the push of a button.\n\nSometimes you might get in the other player's way, or maybe even push them off a cliff... Cooperating isn't everything in this game.\n\nThe estimated playing time is approximately 3 hours.\n\nThe new action: Push! Careful where you use it, because you don't know what might happen...\n\n\n[Story]\nAfter Earth fell to ruin, the few remaining survivors had to rebuild civilization from the Stone Age. When they finally advanced to the age of space exploration, they decided to explore the far reaches of space, but the distance meant it would take them hundreds of years to arrive. For this expedition, humankind decided to send condemned convicts.\n\nOn the way to an unknown red planet, the expedition's spaceship breaks down, forcing two members of the crew to make a crash landing. They both have their own reasons for needing to return to Earth no matter what, but will they be able to make it back alive?\n\nWork together to solve puzzles and escape from the unknown red planet!\n\n\n[Hidden Objective Co-op Adventure]\n\nA puzzle adventure game that you can only play with two people. You have secrets that you cannot share, but you still have to work together to proceed.\nAs you proceed through the stages, each player will be presented with a hidden objective. Each player will only know their own objective, which will be hidden to the other player. You need to cooperate with the other player on your journey, but what on Earth do they know that you don't...?\nExperience a co-op game like no other, where even though what you and your partner see and experience is the same, you can never understand how the other feels.\n\n\n[A new title from tokoronyori, creator of Hitoribocchi Wakusei (Lonely Planet) and BOKURA]\ntokoronyori\n\nAn indie game dev who creates unique worlds with a distinctive art style, filling his games with originality and mystery. His 2016 smartphone idle game Hitoribocchi Wakusei (Lonely Planet) was a huge hit on social media. He created the exclusively two-player puzzle adventure game BOKURA in 2023 as a member of the first round of Kodansha Game Creator's Lab. He specializes in making experiences only possible through games with his characteristic game mechanics.\n\n[Creator Comment]\n\nThe idea for this game comes from something I thought up while planning BOKURA. I could have gone a completely different direction when making BOKURA, but for various reasons, BOKURA ended up the way it did.\n\nWhile I am proud of the decisions that led to BOKURA, at the same time, I kept wondering what scenery I might have seen if I'd gone in the complete opposite direction. In the end, I couldn't hold back. I ran the other way, which is how BOKURA: planet was born, and the view here is incredible.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "440 MiB"
 }

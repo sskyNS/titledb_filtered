@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135813/85a8f883dc2d76025ac30c10a8efe11023f020373f4bf61f7ac891693e2ab54f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135813/c1102e0fd1707671cf4537ed904f3f9d00b15d009459d4deca9e7dbfe0700bb5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/85a8f883dc2d76025ac30c10a8efe11023f020373f4bf61f7ac891693e2ab54f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ddb295bf4e485a4c8c46eca5d19d0d60cf2dc08c9550878156c603fa3679b475.jpg",
 	"publisher": "GAME NACIONAL",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/046d4740d6697641b23a9ee699e83829409486b4d6e1aa4a222898881b1de724.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2548db39e34125cb59476e4e1b6c48117e2dcae9a6a710c29bacd4f3895abaca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/13de4f17483a150a7f2354d285e017f594ab4f0898d6ea72df86e5834ac3d41e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/129b2762f9201f73a61db6ff8e3b875a642574a6b16dac5dd24b45bc67bbac49.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f5f9498b1fd8ec3ae19738980a802ac4d2604c8a7217d2861f99fe4bd8c61317.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a343bed5d6917213db90e24bc5b2c1f83919e86ccbd8df5506bfaf50cefd95d9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135813/046d4740d6697641b23a9ee699e83829409486b4d6e1aa4a222898881b1de724.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135813/2548db39e34125cb59476e4e1b6c48117e2dcae9a6a710c29bacd4f3895abaca.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135813/13de4f17483a150a7f2354d285e017f594ab4f0898d6ea72df86e5834ac3d41e.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135813/a343bed5d6917213db90e24bc5b2c1f83919e86ccbd8df5506bfaf50cefd95d9.jpg"
 	],
 	"releaseDate": 20261024,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Adventure",
+		"Lifestyle",
+		"RPG"
+	],
+	"intro": "A game created by Coliseum Studio.\nPlant a variety of seasonal crops, harvest them, and sell your produce to customers or directly at the local market.",
+	"description": "Expand and Customize Your Farm\n\nDecorate your farm however you like, creating your own unique place to grow and thrive.\n\n\nManage Your Store\n\nBuy a small, run-down shop and transform it into a successful business.\nIncrease the variety of items you sell as you produce new goods on your farm.\nExpand and decorate your store to attract more and more customers.\nHire and train employees to help you run the business and increase your sales.\n\n\nExpand the Market\n\nLocated along a road connected to an important trade route, this is the perfect place for a thriving market. Watch a small marketplace gradually grow into a wealthy and important trading hub.\nHelp construct new buildings.\nSell your products at the market.\n\n\nExplore a Vast World\n\nGather resources to craft items and expand your farm.\nExplore different environments in search of rare items.\nHunt animals and fight monsters to obtain valuable resources.\nExplore caves in search of precious ores, but be careful! The deeper you descend, the more dangerous it becomes.\n\n\nBuild Your Dream Home\n\nExpand and furnish your house to create the home of your dreams.\n\n\nSeasonal Events\n\nSeasonal events last for an entire season (28 days) and can either help or challenge the player. These events affect the world around you and can have a major impact on your business.\nFinancial Crisis: Product prices can drop significantly, making it harder to turn a profit.\nProsperous Season: During prosperous times, prices rise, allowing you to earn much more from the products you sell.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"de"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "297 MiB"
 }

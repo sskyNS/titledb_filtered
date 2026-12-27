@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133660/cf80d1dbb62e3bb8b1b01c9a662881154299ff24e336cc0f5203ed0d2ccad6b4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/97b2bd180a2f4bf5a9e30223638cda84_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cf80d1dbb62e3bb8b1b01c9a662881154299ff24e336cc0f5203ed0d2ccad6b4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a55f9d2b0ea50d7d6db9ec4c4bda637c14c1a756c5ef6b9ab20643f462b0dc36.jpg",
 	"publisher": "TB Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/06da6296cb5bc91d4906a9dad7e528e66cdfc9e6f726c70cc32f11ab1bea8bd6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/245f308ed5b2997c4a6cdc3107a9782566b7a9524e8b5d6f84fdf0b7af6521b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e3dcab6bba89d1ba562065ea36280b6326c69ac40f8b0f8a8be2549b264c420a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6b388503e47bb2cb47396d567711f6cac02af62bebbc1dbeb25c65e74c90d90.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c347e29f3a863cb72abb1fbb5a5be47028ff1f4062626d13abc6173a92dd4085.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/04d58b42bc1826f42cb82c67d1bf2cd302e9e23d5ffacaa3236f79e149380780.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133660/06da6296cb5bc91d4906a9dad7e528e66cdfc9e6f726c70cc32f11ab1bea8bd6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133660/245f308ed5b2997c4a6cdc3107a9782566b7a9524e8b5d6f84fdf0b7af6521b4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133660/e3dcab6bba89d1ba562065ea36280b6326c69ac40f8b0f8a8be2549b264c420a.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133660/04d58b42bc1826f42cb82c67d1bf2cd302e9e23d5ffacaa3236f79e149380780.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Utility",
+		"Practical",
+		"Training"
+	],
+	"intro": "Relax and quiet your mind with soothing, voice-guided meditations. Settle in, and be guided to a more peaceful place.",
+	"description": "Take a moment for yourself. Guided Meditations brings calming, voice-led meditation to your console \u2014 a peaceful space to relax, de-stress, and reconnect with a quieter mind, whether you have ten minutes or twenty.\n\nNo experience needed. Just pick a session, choose your setting, and let a warm, soothing voice guide you gently through every breath. Sink into tranquil visuals and softly flowing ambient sound, designed to ease away the noise of the day.\n\nWhether you're winding down before sleep, settling a busy mind, or simply carving out a little calm in your routine, this is your invitation to slow down and just be.\n\nFeatures\n\nSoothing voice-guided meditations for all experience levels\nTwo calming guide voices to choose from\nShorter and longer sessions to fit your time\nBeautiful, tranquil backgrounds you can select\nGentle ambient music to deepen your calm\nA simple, peaceful experience \u2014 sit back, breathe, and unwind\n\nFind your calm, one breath at a time.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Violent References"
+	],
 	"dlcs": [],
 	"size": "3.62 GiB"
 }

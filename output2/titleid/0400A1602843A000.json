@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131258/3258ae6de8e9b5f94225fca922e6085e49fd6c8b378f8f4556e631cc33d046f4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131258/84c675f7737944a557ce32bb44f56135ae03643f243f851b31b0c0ee791dfd23",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3258ae6de8e9b5f94225fca922e6085e49fd6c8b378f8f4556e631cc33d046f4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7dc0b1ee8052dd96a5a8895a91003c1a629e4eac2466b07dc715e0dfa2dc697b.jpg",
 	"publisher": "Strange Scaffold",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8f89b319808bc24b09a78fa596746456ca7858b9e6437b84545c782141c86632.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/81b75e773bd6fd498c890a33006593c8c3e3d9b0ecd01a2a82bfcb1880853801.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2401000d7f60248a108014608c3d3b7db82e1e9436dfa0f3698e8ec0cc06b16d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c07bbb2005f769335f013d95b5c2f2f8fcb7757e5532dc9216c946f74eac6c07.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b67aa672022099f1b2756c1aefad0c456e283601c827c81fbea758a5a745af20.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2c4f4bd456589942fc06cd98b031813c7256e1b2cde023c26a17f0cb176d940.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131258/8f89b319808bc24b09a78fa596746456ca7858b9e6437b84545c782141c86632.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131258/81b75e773bd6fd498c890a33006593c8c3e3d9b0ecd01a2a82bfcb1880853801.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131258/2401000d7f60248a108014608c3d3b7db82e1e9436dfa0f3698e8ec0cc06b16d.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131258/c2c4f4bd456589942fc06cd98b031813c7256e1b2cde023c26a17f0cb176d940.jpg"
 	],
 	"releaseDate": 20261020,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter",
+		"First-Person Shooter",
+		"Platformer"
+	],
+	"intro": null,
+	"description": "Hunt the military-industrial complex across stylish comic book micro-sandboxes in this fast-paced covert revenge thriller FPS from the developers of El Paso, Elsewhere.\n\nI Am Your Beast is a shortform covert revenge thriller FPS about getting hunted across the North American wilderness by the military-industrial complex--and turning the tables.\n\nYou are secret agent Alphonse Harding. Retired for six years, you've been asked to complete \u2018one last job\u2019, one too many times. Declining your latest mission sets in motion a furious guerilla war between you and the the Covert Operations Initiative (COI) that litters the forest with bodies and bullet casings.\n\nBreak your opponents. Use their own equipment against them. Duck into your tunnel network before enemy forces zero in on your location. Repeat.\n\nFeatures\n- Lightning-fast \"he's-in-the-walls\" player fantasy, complete with superhuman tree climbing and head explosions.\n- Fully voiced story campaign with 20+ levels.\n- Lush comic book-inspired art style.\n- Chase side objectives while getting the fastest times possible in replayable micro-sandboxes.\n- Wield pistols, sniper rifles, bear traps, and more.\n- Heart-slamming soundtrack from award-winning composer RJ Lake (Space Warlord Organ Trading Simulator, Unbeatable, El Paso, Elsewhere).\n- Innovative \"kinetic typography\" cutscene system.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.74 GiB"
 }

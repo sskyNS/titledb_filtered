@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103755/66078e55210d0b567acdee4231d2784f22e85b4bc50060c5cd7c47e7ce5baf16.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103755/5099421e703ad93897e849ff9c429d02626fbe7ae97c546969aa0670886b380e",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b76322a8f1db40bc0f17210303cfdca926ed4b430a3cca846d596d3cf643fad2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/063836c0535ff6ad9956cd02d533a08ee92f83e947da7c8ef41a401cd25f634b.jpg",
 	"publisher": "Bandai Namco Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f387e011103380879b9f5fff02c5105c811bb9c5109c61d165d74151ad36abe9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d4750e1c60f5d73800c7645832edea63bd0875da7a83763ccf514c367c56c07e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/29a748d954c016468c02db3b96c6e44f62ce8ccbbd48cf4dbeb3dc4ddd61d9d3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a3cb25fd1bf9d855f13d36cb2cd9672d8f956604fb11ae6292b16ba06abebc85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7479a0d2a88db92dd58eeaecaef9469b40bedb188f7b47747a15262222dffeb1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ae13f92c22670068e2886169c90873ce3e6e6001b329909d7a9984f1a416fdf9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103755/f387e011103380879b9f5fff02c5105c811bb9c5109c61d165d74151ad36abe9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103755/d4750e1c60f5d73800c7645832edea63bd0875da7a83763ccf514c367c56c07e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103755/29a748d954c016468c02db3b96c6e44f62ce8ccbbd48cf4dbeb3dc4ddd61d9d3.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103755/ae13f92c22670068e2886169c90873ce3e6e6001b329909d7a9984f1a416fdf9.jpg"
 	],
 	"releaseDate": 20260904,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action"
+	],
+	"intro": "ONE LAST SMASH",
+	"description": "SMASH through your enemies in MY HERO ACADEMIA: All's Justice! Take control of spectacular 3v3 battles, and experience U.A. High hero training and the climatic Final War!\n\nDive into a variety of game modes, including \"Team Up Mission\" where you'll experience hero life as a U.A. High 1-A student in a Virtual Space, \"Story Mode\" where you can relive the Final War storyline, \"Archives Battle Mode\" where you can experience past iconic battles, and more!\n\nMY HERO ACADEMIA: All's Justice is the super-powered 3D arena fighter where your favorite characters from the My Hero Academia franchise appear in their latest and most powerful forms, framed within a Refined Battle System.\n\nA DAY IN THE LIFE OF A HERO\nStep into the shoes of Deku and Class 1-A students in \"Team Up Mission\" and tackle training exercises in a Virtual Space! In this original game scenario, form a team with Class 1-A students as your allies and complete various missions and triumph over Villains in an exclusive map!\n\nJump into \"Archives Battle\" to experience iconic battles across the full story of My Hero Academia and \"Hero's Diary\" to see never-before-seen character moments! The two modes will be unlocked by completing Team Up Missions.\n\nRELIVE THE FINAL WAR STORYLINE\nExperience the final battle of MY HERO ACADEMIA from a new perspective in MY HERO ACADEMIA: All\u2019s Justice\u2019s story mode. Re-live Bakugo\u2019s fearless stand against All For One, experience Deku\u2019s heroic struggle to bring justice and redemption to his fated foe, and more in a unique and cinematic take on the climactic clash of MY HERO ACADEMIA.\n\nTHE LARGEST MY HERO ACADEMIA ROSTER\nHeroes and Villains collide in the gigantic roster of My Hero Academia characters! Play your favorite U.A. Students, including all of Class 1-A, Pro Heroes like Mirko and Best Jeanist, and Villains such as All For One, Shigaraki, and Dabi from across the full story of My Hero Academia, including their final and full-powered versions!\n\nUNLEASH YOUR QUIRKS AND POTENTIAL IN FAST-PACED STRATEGIC BATTLES\nTake control of your favorite U.A. Students, Pro Heroes, and Villains, and utilize their unique Quirks to pummel, blast, and trick your foes.\nUnleash each character's Quirk like never before by activating \u201cRising\u201d, which allows attack power, movement speed, and Quirk actions all enhanced.\nMix and match your team's Quirks to find synergies and add depth to your tactics and strategies. Chain combos while switching characters to seize victory!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Suggestive Themes",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "16.10 GiB"
 }

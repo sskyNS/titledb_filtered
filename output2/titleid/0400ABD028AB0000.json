@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128198/8522cabc521b4aa680906e3e386c8f5d75ff3c16d66bf93fb13c2f619490b98d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d9c514277858477e80c246b3f910463b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8522cabc521b4aa680906e3e386c8f5d75ff3c16d66bf93fb13c2f619490b98d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/43140fbe2613cda2500d9a590c27892ed85122d55fc05bdfe342e653becec9e5.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/64c3f03a8404250a9d861f98b78221ab90234613dfc48fb47421648db54a721c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c4171ccd502c2f03adc50e1d552e51ba2cf13aad971f4eb3a58444c35d863d14.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b024a9fa478e2996150edd3a2197d0f5eeae12814fa9ecc65fb1f6f1da22bae3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/280e33292968111e31da5c0b7a2b7f333734a92247c9d5b4e15076c8d826281f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b10e27555c69acfd65e50cf5a382f307f259920da0da6044b2411e6c3b086107.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/df6d320efd5b25c29ecf8dac46c15e75f7ce330f24721c3be2b839dc46ec570d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128198/64c3f03a8404250a9d861f98b78221ab90234613dfc48fb47421648db54a721c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128198/c4171ccd502c2f03adc50e1d552e51ba2cf13aad971f4eb3a58444c35d863d14.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128198/b024a9fa478e2996150edd3a2197d0f5eeae12814fa9ecc65fb1f6f1da22bae3.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128198/df6d320efd5b25c29ecf8dac46c15e75f7ce330f24721c3be2b839dc46ec570d.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Free, hence loving solitude;\nSolitary, hence longing for freedom.",
+	"description": "*The game includes only the Japanese version. In-game text is available in Japanese only.\n\n\"NEKOZAMURAI\" was released by HUMAN in 1999 for a 32 -bit home console.\nThe setting is the town of Fukagawa in Edo in the third year of An'ei.\nAs the Nekomata Jubei Otogiri, who left the swordsman group \"Mikagura-To\" and abandoned the life with his companions, let's live freely while interacting with various Nekomata and humans.\n\nThere are over 30 human (and cat) characters!\nFurthermore, there are over 150 types of events that occur depending on your conversations and actions toward them.\nHowever, this game is a work whose purpose is for you to enjoy life in Edo as a Nekomata.\nPlease feel free to live freely without obsessing too much over strategy or walkthroughs.\n\nAt the end of freedom and the loneliness that accompanies it, will Jubei truly be able to find your own place...?\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Partial Nudity",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.09 GiB"
 }

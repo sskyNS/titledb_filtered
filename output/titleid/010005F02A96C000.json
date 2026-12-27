@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139544/9f224f1f90df3a33a2ecc854f2675ae84b2c8428c58ec27dada7edb3c3c31c99.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139544/69e5384fc94ba540db3dbf825e87585503df919de3855a53568adda0c535a711",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9f224f1f90df3a33a2ecc854f2675ae84b2c8428c58ec27dada7edb3c3c31c99.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3230b55e4cb63a8a18c0f8883e689b44bc2baa8843553dde46d4ea8b3ceec6ef.jpg",
 	"publisher": "Relative Software",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e34adc1f166def9826fa76cf57cf925de8d838ce8dc3330e58eef34da0c2bfc5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4a75e1f821a3b108f10ab11280a3e1a995736e13547f8ad4a724c4a43491a4e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a82a184ce29e818723fed29fcadc089eacc9d45ca0f466c5d9b0598214a4472d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/32dce0f9cb1ef50a2154f998659c10c7c30352abe3a4190120ca21565176d7e1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/042b6c2300c5f8e364a1d3f302059cd0c175e3211b8aa259e9bc3931565f564c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e161681ccb1a298abbc6a237af9628053c2397800dbc7539a4125684a0c1eac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139544/e34adc1f166def9826fa76cf57cf925de8d838ce8dc3330e58eef34da0c2bfc5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139544/4a75e1f821a3b108f10ab11280a3e1a995736e13547f8ad4a724c4a43491a4e3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139544/a82a184ce29e818723fed29fcadc089eacc9d45ca0f466c5d9b0598214a4472d.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139544/1e161681ccb1a298abbc6a237af9628053c2397800dbc7539a4125684a0c1eac.jpg"
 	],
 	"releaseDate": 20261220,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Arcade",
+		"Action"
+	],
+	"intro": "Absorb. Switch. Survive.",
+	"description": "Two polarities. One way through.\n\nPolarity War is a vertical bullet-hell shooter built around one idea: bullets of your own color fuel you, bullets of the other color destroy you. Switch polarity in an instant to soak up a wall of fire, then dodge the next one.\n\nEvery bullet you absorb fills your Flux gauge. When it is full, unleash Break to wipe the screen clear and turn the fight around. Chain kills for a higher score, collect power gems to Overcharge your guns, and watch for swirling shots that no color can absorb.\n\nFight through seven stages, from the first patrol to the Dawn Citadel, each ending in a boss battle. Clear the game without continuing and a harder second loop begins. Clear that on a single credit to face the true final form and reach the true ending.\n\nPractice any stage or jump straight to any boss, then take what you learn back to a full run. Your best runs are saved for each user.\n\nPlay on the TV, in tabletop mode or in handheld mode, with buttons you can remap. In handheld mode you can also turn the console on its side and play vertically, with buttons or touch controls. Four color palettes include a color-blind-friendly option, and subtle HD Rumble can be switched off.\n\nThe soundtrack arranges classical music by Bach, Handel, Vivaldi, Mozart, Beethoven and Holst.\n\n\u2022 Switch polarity to absorb bullets of your color and dodge the rest\n\u2022 Fill the Flux gauge and unleash Break to clear the screen\n\u2022 Seven stages and their bosses, plus a harder second loop and a true ending\n\u2022 Practice mode for any stage or boss\n\u2022 Remappable buttons, four color palettes and vertical handheld play with touch controls\n\nDeveloped by Krazy Games.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "217 MiB"
 }

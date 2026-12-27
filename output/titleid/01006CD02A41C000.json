@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw04c01585/products/D70010000137582/heroBanner/f3e3d076ba66155cc2b37494c1bf52c62bfec67b94ed555db1f23e24d704c29b.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwff45b57e/products/D70010000137582/squareHeroBanner/390642c6c28837a6049b8beaafa8c4ec4f6450414d504d90acca132c4854967b.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/59b8ad135372a512398d9f4535a75d16989b6e820bca06d0850f3ae56b5a5052.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/390642c6c28837a6049b8beaafa8c4ec4f6450414d504d90acca132c4854967b.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f8c3dbbdba788f7d9ffa49732982148beb66466f54dafa072e028ed1c4041f78.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1ad2ec014a729909e333b50a19dd43577975b85cece4c1cedde5217151537d32.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d895acbc089f8c0308810108421f3f77d6f6bb47572d7d1c922704a9d488441f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ae81e86464cddac6d4b981b9900f6b10a4e22a77ea29e4e7554b646523a706c1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0a4b5acf1aa081831f897c4eaf787bd9186d06b7399a1b80af5f56f136f50b3e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/44cc4f8e294143d6759b55640c6cf4ce41393f93098a53964157cd56bfd3e0fd.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw743c87e1/products/D70010000137582/screenShot/05056411384a7dc445eff7911b22a1a34da62100913b68381a9aa3d0916143ff.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw20e369be/products/D70010000137582/screenShot/b06da51e2bd3e990ca5735ab7691cb570f651b42d533971d39158bc5994b6ad2.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw7bed999f/products/D70010000137582/screenShot/cdb8828cff9b70b1357230447fc03db2bf134efc2a50b4c9e70fa6a35da47dbe.jpg",
@@ -10,14 +16,28 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwdf4a3ede/products/D70010000137582/screenShot/e55174711fb3c04647482dde565282c8e3a1d3d73eb54600909e810755e548ba.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw82303bcc/products/D70010000137582/screenShot/44cc4f8e294143d6759b55640c6cf4ce41393f93098a53964157cd56bfd3e0fd.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261210,
+	"category": [
+		"Lifestyle",
+		"Communication",
+		"Simulation",
+		"Utility"
+	],
+	"intro": "He's making a list and you're at the top.\nWin over the Santa boys and unwrap exclusive images!",
+	"description": "The snow is falling, the cabin is warm, and a crew of Santa boys has landed with just one name on their list this year: yours.\n\nEvery minigame is a little challenge from the boys, and every win comes with a reward. Answer right, react fast, time it perfectly, and another image unlocks. The more you win, the more they let you see who they really are.\n\nThe quiet one with the warm smile. The cocky one who never misses. The one who keeps finding excuses to stand under the mistletoe with you.\n\nWho will you get closest to before the night is over?\n\n\nFEATURES:\n\n\u25cf FESTIVE MINIGAMES GALORE: Quizzes, quick reflexes and perfect timing. No two rounds feel the same, and every one you clear adds to your gallery.\n\n\u25cf EXCLUSIVE IMAGES TO UNLOCK: Every win reveals a new illustration of the Santa boys. Complete the whole collection.\n\n\u25cf GUYS WORTH GETTING TO KNOW: Sweet, cheeky, mysterious or bold. Each one cheers you on and reacts to everything you do.\n\n\u25cf MULTIPLE ENDINGS: Your choices shape where the night takes you.\n\n\u25cf SOMETHING SPECIAL AT QUESTION 150: Reach it and discover the moment they've been saving just for you.\n\n\nThe tree is lit, the cocoa is hot and the boys are already waiting.\nThis year, the best present is the one you unwrap yourself!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 12,
+	"ratingContent": [
+		"Sexual Innuendo"
+	],
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "295 MiB"
 }

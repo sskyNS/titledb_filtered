@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000132900/05add7de277298ca7dc6a93932948778dd0c326bbaeea2224d4a73aa520e12d2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a80b2875fdf346cd9403f31fd3dab8a7_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/05add7de277298ca7dc6a93932948778dd0c326bbaeea2224d4a73aa520e12d2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3976e446e3695a627f6f69fd7a171ca39ecd91af1850736cbf855a79d97620f7.jpg",
 	"publisher": "AlignmentSharp",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b14f509525ec99f5916de960bbab11a422905860063b7657705b58cd51d27229.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1079947245bd0625b8a55a9199dbaf387e6dfb0e482a333c6e08ea64ea41575a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8d536e935c73b640fe692861c9881bcdfac56ff10fcc1f0ba18724922b9d4046.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dadf13e5bf98329bb0f2d52d1c19033561e53675e03f65b4dbb85c9265b61ee5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9ee005e299c6f9e2a35943d196e348101fbb8d91f051728e95fdf98aa3c2d80e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/03d824dd1f1ec7fb3a8446ee0c23877fd0f6a2f55d2e4c2e63647ce8463c8ca2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132900/b14f509525ec99f5916de960bbab11a422905860063b7657705b58cd51d27229.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132900/1079947245bd0625b8a55a9199dbaf387e6dfb0e482a333c6e08ea64ea41575a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132900/8d536e935c73b640fe692861c9881bcdfac56ff10fcc1f0ba18724922b9d4046.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132900/03d824dd1f1ec7fb3a8446ee0c23877fd0f6a2f55d2e4c2e63647ce8463c8ca2.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "Why don't you join us in making Mamokko?",
+	"description": "This is a world inhabited by anthropomorphic girls called \"Mamokko,\" who possess the power of monsters.\nYou will travel to various locations, meet different Mamokko, deepen your bonds with them, and aim to become the strongest Mamokko Master.\nBesides befriending wild Mamokko, you can also create new Mamokko by \"Making Mamokko\" with other Mamokko Trainers.\nThere are 100 types of Mamokko in total. Befriend them all!\n\n\u30fbStory\nThe protagonist aims to become the world's best Mamokko trainer, the \"Mamokko Master.\"\nHaving reached adulthood, he sets out on a journey to become a Mamokko Master.\nHowever, Mamokko are stronger than humans, and the protagonist is no match for them.\nTo make Mamokko his companions, he needed to have a Mamokko himself.\nThe story begins with him creating his first Mamokko.\n\n*Character images and 3D character models are generated using AI.\n*Please note that save data from the trial version cannot be carried over to the full version.\n*To collect all the Mamokko, you will need to trade them via communication.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Sexual Themes",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "859 MiB"
 }

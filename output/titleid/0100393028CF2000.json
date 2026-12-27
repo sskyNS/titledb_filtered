@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129300/a84d1d6784fb626bfd081884540253083036c7f6561ca6f820cf11c062ac3523.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4c816c594634437d87eddead876096bf_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a84d1d6784fb626bfd081884540253083036c7f6561ca6f820cf11c062ac3523.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/17b00a56c9192ccd0e59cf980c59eaaf35b7bf964ef2281100b3583acd88fd3c.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8d6ee0fb7aa2d01595a47d51111d991c5d1843000690838fd307f64adca9a713.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e3560476b0fb2fcca731a5852114bc576f960d1b41cdf6cedc33036bf6decaf5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0e847e833d949a73e67e3a7aa72fd4fcdc0833af3cad88bea77ad340cbf3ceb8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3e8135156e08ee54586345954ba41e667d92f0166f3f469fd6d252bae07d7ca4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/57d1e47d26b1ce43d1c08aa5970508c1451885beb26f32892f026da58a5c5031.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c54aff15a60bda6fa7a5bfb2614e27a6d9b280bac0f5a0d23ef1139430c1a48a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129300/8d6ee0fb7aa2d01595a47d51111d991c5d1843000690838fd307f64adca9a713.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129300/e3560476b0fb2fcca731a5852114bc576f960d1b41cdf6cedc33036bf6decaf5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129300/0e847e833d949a73e67e3a7aa72fd4fcdc0833af3cad88bea77ad340cbf3ceb8.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129300/c54aff15a60bda6fa7a5bfb2614e27a6d9b280bac0f5a0d23ef1139430c1a48a.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Simulation",
+		"RPG",
+		"Video"
+	],
+	"intro": "They already picked their favorite.\nThirty nights to escape, or fall completely in love with your captors.",
+	"description": "A hooded figure meets you at the gate and welcomes you home.\n\nThe compound sits deep in the woods, lit by candlelight and old promises, and every woman inside has given herself to something bigger than fear.\n\nEach one is built around a different kind of devotion, twisted just enough to be dangerous. Some will love you. Some will test you. All of them are watching to see if you belong.\n\nEvery conversation is a choice you can't take back. Comfort the wrong one and you lose ground. Push too hard and a door closes for good. A private chat line keeps their voices in your pocket between visits, so the pressure never really stops.\n\nThe High Priestess speaks softly and controls the room without raising her voice. The Fanatic would burn the whole compound down to prove her loyalty to you. The Skeptic doesn't trust outsiders, least of all one the others already adore.\n\nAnd the Chosen One has thirty nights left before the ritual takes what's hers, and she's decided you're the one thing worth breaking the rules for.\n\nMoonlit courtyards, a shrine no one is supposed to enter alone, a ceremony room that only opens once. This compound was built to keep secrets, and it's starting to let you in.\n\nThirty nights. A circle of women who could love you, or ruin you completely. The ritual doesn't wait for anyone.\n\n\nFEATURES:\n\n\u25cf A CIRCLE OF UNFORGETTABLE WOMEN: Every member of the cult is built around her own twisted devotion, no two the same.\n\n\u25cf DIALOGUE CHOICES THAT MATTER: Say the wrong thing and a door closes forever. Say the right thing and she opens up completely.\n\n\u25cf A DEVOTION SYSTEM THAT DEEPENS EVERYTHING: Grow closer through dates, private moments, and secrets no one else gets to hear.\n\n\u25cf EXCLUSIVE GALLERY IMAGES: Every bond unlocked reveals a piece of her story, and a piece of yours.\n\n\u25cf MULTIPLE ENDINGS: Not every path leads to romance. Some lead somewhere much darker.\n\n\u25cf 30 NIGHTS BEFORE THE RITUAL: The countdown is real. Every night you waste is a night one of them stops waiting for you.\n\n\nThe gate only opens once.\nWill you belong to them, or become their next warning?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "1.47 GiB"
 }

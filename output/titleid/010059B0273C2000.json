@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126092/fd842c19aa8e0b57e5d741f9c2ace7d36bbe112230a4300f77956c0e069a55d9.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126092/ae9c363189aa691118dbd6079090a267b19dad5bdb15d117763d6ee6846be42d",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fd842c19aa8e0b57e5d741f9c2ace7d36bbe112230a4300f77956c0e069a55d9.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3037b9b578d05880dd04490a31d45757d746f4a856267dfa1ee1b09979fabb1a.jpg",
 	"publisher": "Rigel Gameworks",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/283d05d91a83499fee2b2c2875d36be4966ce99f426d0d8b163855d79d65c910.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/37726d6c57eba6d5e4d3f8ba4b77504ff27d3ffab86cb7ee3b9e7ee5087fb98c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dcf7ccff253224f9d3ecda2b20d4432036d42a1f30298a2b1e755158558b53f4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bb33281b425a5c2763ce2fda0d4369c1c66a47c4b79d0f7aafe019890b3996ec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1a0b6d1a6dc8be3e6d27641d5921bcc7c349ec26f86645fbca5d4c0666ea2cc8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1cb2e6f51cd785ad5619b1b6f8c0f9e8adffc5a8371dde421c4622a657e359d0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126092/283d05d91a83499fee2b2c2875d36be4966ce99f426d0d8b163855d79d65c910.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126092/37726d6c57eba6d5e4d3f8ba4b77504ff27d3ffab86cb7ee3b9e7ee5087fb98c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126092/dcf7ccff253224f9d3ecda2b20d4432036d42a1f30298a2b1e755158558b53f4.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126092/1cb2e6f51cd785ad5619b1b6f8c0f9e8adffc5a8371dde421c4622a657e359d0.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"\uc561\uc158",
+		"\uc288\ud305"
+	],
+	"intro": "\uace0\uc804\uc801\uc778 2D \uc561\uc158 \ud50c\ub7ab\ud3ec\uba38 \uac8c\uc784 \u2018BioMenace\u2019\uac00 \ud5a5\uc0c1\ub41c \uadf8\ub798\ud53d\uacfc \ub2e4\ub4ec\uc5b4\uc9c4 \uac8c\uc784\ud50c\ub808\uc774\ub97c \uc790\ub791\ud558\uba70 \ub3cc\uc544\uc654\uc2b5\ub2c8\ub2e4.",
+	"description": "\uc704\ud5d8\ud55c \ub3cc\uc5f0\ubcc0\uc774\ub4e4\uc774 \ud729\uc4f4 \ub3c4\uc2dc\ub97c \ud5e4\uccd0 \ub098\uac00\uba70, \uc778\uc9c8\ub4e4\uc744 \uad6c\ucd9c\ud558\uace0, \ube44\ubc00\uc744 \ucc3e\uc544\ub0b4\uba70, \uc810\uc218\ub97c \uc313\uc544\ubcf4\uc138\uc694. \uc774\ubc88 \uacf5\uaca9\uc758 \ubc30\ud6c4\uc5d0 \uc788\ub294 \ube44\ubc00 \uc5f0\uad6c\uc18c\ub97c \ucc3e\uc544\ub0b4\uace0, \ub9e8\uae00 \ubc15\uc0ac\uac00 \uc138\uacc4\ub97c \uc7a5\uc545\ud558\ub294 \uac83\uc744 \ub9c9\uc544\ub0b4\uc138\uc694!\n\n\uc774 \ub9ac\ub9c8\uc2a4\ud130 \ubc84\uc804\uc5d0\ub294 \uc640\uc774\ub4dc\uc2a4\ud06c\ub9b0, 60 FPS, \uc0c8\ub86d\uac8c \uc7ac\uc791\uc5c5\ub41c VGA \uc2a4\ud0c0\uc77c \uadf8\ub798\ud53d, \ub808\ubca8 \uc911\uac04 \uc800\uc7a5 \uae30\ub2a5, \ubb34\uae30 \uad50\uccb4 \uae30\ub2a5 \ubc0f \uadf8 \ubc16\uc758 \ub2e4\uc591\ud55c \ud3b8\uc758\uc131 \uac1c\uc120 \uc0ac\ud56d\uc774 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.\n\n\ub3c4\uc2dc, \uc232, \uc9c0\ud558 \ub3d9\uad74, \ube44\ubc00 \ud558\uc774\ud14c\ud06c \uc5f0\uad6c\uc18c \ub4f1 \ub2e4\uc591\ud55c \ud658\uacbd\uc744 \ubc30\uacbd\uc73c\ub85c \ud55c \uc624\ub9ac\uc9c0\ub110 3\uac1c \uc5d0\ud53c\uc18c\ub4dc(36\uac1c \uc774\uc0c1\uc758 \ub808\ubca8)\uc640 \uc644\uc804\ud788 \uc0c8\ub85c\uc6b4 4\ubc88\uc9f8 \uc5d0\ud53c\uc18c\ub4dc(15\uac1c \uc774\uc0c1\uc758 \ub808\ubca8)\ub97c \ud0d0\ud5d8\ud574 \ubcf4\uc138\uc694. \uc778\uc9c8\uc744 \uad6c\ucd9c\ud558\uace0 \ub2e4\uc591\ud55c \uc704\ud5d8\ud55c \uc801\uacfc \uc704\ud5d8 \uc694\uc18c\uc5d0 \ub9de\uc11c\uba70, \uc804\ud22c\uc640 \ud50c\ub7ab\ud3fc \ud50c\ub808\uc774 \uc2e4\ub825\uc744 \uc2dc\ud5d8\ud574 \ubcf4\uc138\uc694.\n\uc218\ub958\ud0c4\uacfc \ud2b9\uc218 \ubb34\uae30\ub97c \ucc3e\uc544 \uc720\ub9ac\ud55c \uace0\uc9c0\ub97c \uc810\ub839\ud558\uc138\uc694. 9\uba85\uc758 \ub3c5\ud2b9\ud55c \ubcf4\uc2a4\ub4e4\uacfc \uaca9\ub3cc\ud558\uace0, \ubaa8\ub4e0 \uc810\uc218 \uc544\uc774\ud15c\uc744 \ucc3e\uc544 \ubaa8\uc73c\uba70, \ub2e4\uc591\ud55c \ube44\ubc00 \uc2a4\ud14c\uc774\uc9c0\ub97c \ube44\ub86f\ud55c \uc798 \uc228\uaca8\uc9c4 \ube44\ubc00\ub4e4\uc744 \ubc1c\uacac\ud558\uc138\uc694! \uac8c\uc784 \ub9ac\ub354\ubcf4\ub4dc\uc5d0\uc11c \ucd5c\uace0 \uc810\uc218\ub098 \ucd5c\ub2e8 \uae30\ub85d\uc744 \ub193\uace0 \uacbd\uc7c1\ud558\uace0, \uacc4\uc18d\ud574\uc11c \ub298\uc5b4\ub098\ub294 \uc720\uc800 \uc81c\uc791 \uc2a4\ud14c\uc774\uc9c0 \uceec\ub809\uc158\uc744 \ub9cc\ub098\ubcf4\uc138\uc694.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 15,
+	"ratingContent": [
+		"\uc57d\ubb3c"
+	],
 	"dlcs": [],
-	"size": "118 MiB"
+	"size": "196 MiB"
 }

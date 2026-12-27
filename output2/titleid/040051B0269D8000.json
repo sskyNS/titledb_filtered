@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115091/51547391043b0f2188eac0f820f1994f3160c75241a5ac6d598aedf40bfac709.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/dcf4de073e114d2d927bc8bddc7eb7f7_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/51547391043b0f2188eac0f820f1994f3160c75241a5ac6d598aedf40bfac709.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b0846b3313795cde4b6bd80139e7952ba44abe8a15939796add9c7f211a7c338.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9cecc1fa3eaf62bd626529e20e01f5a58049127630ca815055355b6d692c5aef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/77b7004188eb9ff7e43fb60d4b78146afc34b80e83604e818da70bb0cd6676a8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7579cefde833a3ca2a54d40795a07abafe39bbdafabefbe05e6780aebba75f32.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ff4e51f76f6b4500d72f115211ea2a2426d7fcff0ac76f0cf7ae370570f05c6d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18d504c129b821701b5be7cfc36844274b07abb8e352d84d417883b028b2eb68.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0aede33a78537c46ed8bc72b59b44ed80831e0ad019160d8eb007b304621572.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115091/9cecc1fa3eaf62bd626529e20e01f5a58049127630ca815055355b6d692c5aef.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115091/77b7004188eb9ff7e43fb60d4b78146afc34b80e83604e818da70bb0cd6676a8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115091/7579cefde833a3ca2a54d40795a07abafe39bbdafabefbe05e6780aebba75f32.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115091/e0aede33a78537c46ed8bc72b59b44ed80831e0ad019160d8eb007b304621572.jpg"
 	],
 	"releaseDate": 20260212,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "MEGA ZONE! FURTHER INTO UNKNOWN CRISIS...",
+	"description": "\"Arcade Archives 2 MEGA ZONE\" is a shooting game released by KONAMI in 1984.\nPilot your tank and head for the enemy base with the goal of destroying the core hidden in its deepest depths.\nBy collecting items, two tanks can combine to power up. Gain the strength you need to prepare for the battle against an unknown enemy!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "86 MiB"
 }

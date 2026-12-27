@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000143594/493fea4286ab66ae99f9743d93cce1eac5c23df5112d3816e1a803138bbbb253.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ac77e44381e54d28b2c4ae85460bc240_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/493fea4286ab66ae99f9743d93cce1eac5c23df5112d3816e1a803138bbbb253.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c1c859f4cd4062a1144e32dc5064b87edac6f2a7b75c9f88b92b54d78add7b3c.jpg",
 	"publisher": "SaShiSuSe Soft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a754f931a846ffa2eb6f3342c50f2485f76717af74af146c99dc03ddcd55c134.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d639085470a7e02e7f283fe30a5869964f99c4c9ad279ce4264c78c44be1acc3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/25bb1ed12f1c174daa7f25d562dff60e00448bc24cdacc97469789bd5d868aae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/82c2bdd8741af21e1599215286e31dc0c825fc617a01b6fd5b532a5c25be56c6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b490809371b60937ac44631350cbcccc76d24621510cee18a3d7ae552d291dbf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/34eb5dd28f4faec895c44e0b0cccd30e4096dbbd13cff0e6e9311cda59f6135f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143594/a754f931a846ffa2eb6f3342c50f2485f76717af74af146c99dc03ddcd55c134.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143594/d639085470a7e02e7f283fe30a5869964f99c4c9ad279ce4264c78c44be1acc3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143594/25bb1ed12f1c174daa7f25d562dff60e00448bc24cdacc97469789bd5d868aae.jpg",
@@ -11,13 +17,19 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143594/34eb5dd28f4faec895c44e0b0cccd30e4096dbbd13cff0e6e9311cda59f6135f.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Training"
+	],
+	"intro": "Travel the world through 24 breathtaking views.\nA relaxing brain-training jigsaw puzzle, from 24 to 1,000 pieces.",
+	"description": "Asia, Europe, the Americas, Africa, and Oceania.\nPiece together 24 breathtaking views from around the world.\n\nThe rocks of Ha Long Bay, the aurora over Iceland, the mirror sky of Salar de Uyuni, the lagoon of Bora Bora...\nFit each piece into place and watch a beautiful landscape slowly come to life.\n\n\u25a0 From 24 to 1,000 pieces\nChoose from 7 sizes: 24, 48, 96, 150, 300, 500, or 1,000 pieces.\nStart small and easy, or settle in for a long 1,000-piece session.\nAll 24 pictures are available from the start.\n\n\u25a0 Helpful features\n\u30fbShow the reference picture anytime\n\u30fbShow only the edge pieces\n\u30fbScatter the pieces to sort them again\n\u30fbZoom and Lock View\nStop anytime\u2014your progress is saved for each piece count.\n\n\u25a0 Revisit your completed puzzles\nYour completed pictures and best times are saved.\nLook back at any completed puzzle whenever you like.\n\n\u25a0 Play with touch or Joy-Con\u2122\nIn handheld mode, move pieces directly with your finger. In TV mode, play with Joy-Con.\n\n\u25a0 Streaming and videos welcome\nAnyone, individuals or companies, may freely stream, record, and post videos of this game without permission. Monetization is also fine.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "185 MiB"
 }

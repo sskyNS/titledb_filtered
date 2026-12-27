@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142256/dc5d4a54b0d14e3e3e6ef3f797252867cf8f3b61a4e5548cf4e65ca84d85ca00.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142256/eab269b62867fedb5104644686604ed8c845fdc63cc5c85de19626d3e7803a5c",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dc5d4a54b0d14e3e3e6ef3f797252867cf8f3b61a4e5548cf4e65ca84d85ca00.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/49d1e2501e76ef2523bf20d925501ce9d35d57cdaf7b77fa339b6a014c1a9d85.jpg",
 	"publisher": "SaShiSuSe Soft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b9362a571b4959c8797a4dc9db7c272cc0bc952bfa9d6ed2e51ce5bc8e475645.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ee45b12d4a29fd07f23f1ed0ba04e3871667c234eb32907cafc493fdfb96f099.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dff24ab16ee66cca4e0630686f45a9780a69e5bd4f05f7118f3dd7b556d020d7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/407143d8a750934e52c463b584b6d1447b2356b9fbf89af31ad743307e740e37.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7852e8fcbee92ad5815a833d288cc8c21f1982a2d786c5c77a4e2b2dc719369e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/774f32b5baefabd549868e5d5b8498832d744c800ce7a7424e235120e0aa6b7b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142256/b9362a571b4959c8797a4dc9db7c272cc0bc952bfa9d6ed2e51ce5bc8e475645.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142256/ee45b12d4a29fd07f23f1ed0ba04e3871667c234eb32907cafc493fdfb96f099.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142256/dff24ab16ee66cca4e0630686f45a9780a69e5bd4f05f7118f3dd7b556d020d7.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142256/774f32b5baefabd549868e5d5b8498832d744c800ce7a7424e235120e0aa6b7b.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation"
+	],
+	"intro": "One night, he saved you.\nNow he will never let you go.",
+	"description": "On your way home one night, you are attacked in a dark alley \u2014 and rescued by a quiet young man who runs the flower shop nearby.\nHis name is Minato Kurose.\n\nGentle and soft-spoken, he becomes the one person you can lean on. But that night, the two of you began to share a secret. And the deeper his love grows, the more he begins to break.\n\nEvery choice you make changes the fate of the five people around you: your best friend, your ex, your senior at work, Minato's younger sister, and the detective who will not stop asking questions.\n\nWho will you protect? And who will you lose?\n\n\u25a0 Features\n- A dark suspense romance visual novel\n- Your choices decide who lives and who dies\n- 11 different endings \u2014 only one narrow path saves everyone\n- See at a glance who is still alive, and look back on everyone's fate at the end of each chapter\n- Auto-save and fast-forward for easy replays\n- Playable in English and Japanese\n\n\u25a0 Streaming and video\nYou are welcome to stream this game and share videos or screenshots of it. No permission is needed.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "233 MiB"
 }

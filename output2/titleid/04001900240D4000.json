@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100021/29fbce2a483eff6f5994cd4b8491ff3e61afc572acd2830f537c1fcaf6f6a579.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100021/c5872eacb580d7b231d5ab895f49842a18cfaaa99e95448191b7f313d0e53996",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/29fbce2a483eff6f5994cd4b8491ff3e61afc572acd2830f537c1fcaf6f6a579.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/260d2e5e051f78f65d0bcf159e6e4b7f60e1d0170bdfbbbe92d3ba0c39b525a4.jpg",
 	"publisher": "MY.GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e8b9915d3c58234655a72ddd9496def9a35ec426db43ac1636fc3c2730f09ae4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0bfd91dded98327a5e74a995bc95972829cce018d429466bf0e3d70fe4353783.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/afa6e428b79ff06813c33f2f7657768e922d0297daeae10ab017a469ea77cffa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c82a5c61e8d0d6576d01436e939ca34a136eb401efda83bcbada6ddae5c749c9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bbe4361ed5cd3b9c83c9477b1a1e1e21ed81f2ef4d200d40feac458f35a0e3ad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/13bccdec254d8292ce30dd088656fece0fa92194e32635116f040994810e483e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100021/e8b9915d3c58234655a72ddd9496def9a35ec426db43ac1636fc3c2730f09ae4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100021/0bfd91dded98327a5e74a995bc95972829cce018d429466bf0e3d70fe4353783.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100021/afa6e428b79ff06813c33f2f7657768e922d0297daeae10ab017a469ea77cffa.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100021/13bccdec254d8292ce30dd088656fece0fa92194e32635116f040994810e483e.jpg"
 	],
 	"releaseDate": 20261201,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "When the old can no longer protect the land, the small must learn to carry the tune.\n\nFor as long as anyone can remember, a kind witch has cared for the forest and the creatures who call it home. But now, as the world begins to fall out of harmony, the witch who has always protected it is growing ill.\n\nHer tiniest familiars must venture beyond the shelter of home and learn to carry the responsibility that once belonged to her. Though she cannot join them, her magic is never far away\u2014a gentle hand, ready to lift them back to safety.\n\nPlaying as a brave little mouse, you will journey through a vast world shaped by the beauty and wonder of Swedish nature, helping those you meet and restoring harmony one act of kindness at a time. Along the way, you\u2019ll uncover deeply moving stories rooted in the lives of the land\u2019s inhabitants.\n\nHela: of Mice & Magic is a heartfelt 3D open-world adventure about care, courage, and discovering how much even the smallest among us can do. Explore alone or share the journey with friends in local split-screen and online co-op.\n\nCARRY HER KINDNESS INTO THE WILD\n\nThe witch has spent her life caring for the world around her. Now, it\u2019s your turn to care for her by continuing the work she can no longer carry alone.\n\nGather ingredients and brew magical remedies, using their special properties to solve playful environmental puzzles and lend a helping paw to animals and communities throughout the land. Each small act brings you closer to restoring harmony to the land and helping the witch who has long cared for you and all the forest\u2019s inhabitants.\n\nSEE THE WORLD THROUGH TINY EYES\n\nTravel through a lovingly crafted playground inspired by the landscapes of Northern Sweden, from rugged mountain trails and magical forests to tranquil lakes and misty wetlands.\n\nTo a mouse, even familiar places become enormous. Everyday objects become obstacles, useful tools, and invitations to play, while hidden paths and story fragments reward those who pause, listen, and look a little closer.\n\nGlide through the air, climb to new heights, experiment with the world around you, and find your own way through an adventure filled with quiet wonder.\n\nSHARE THE JOURNEY\n\nSome adventures are meant to be shared. Experience the full adventure solo, with a friend in local split-screen, or in online co-op for up to four players.\n\nWork together to explore the landscape, overcome challenges, and discover playful solutions. When you play solo, the Shade System lets you create magical copies of yourself to assist with puzzles and interact with the world, ensuring that every part of the journey remains open to you.\n\nMEET FROGGY\n\nYour magical Froggy backpack is more than just a useful tool: it\u2019s your constant companion on the road ahead.\n\nUse Froggy to leap, swing, glide, gather resources, interact with the environment, and solve puzzles. As your journey continues, you will discover new ways for Froggy to help you reach hidden places and navigate a world built for curiosity.",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Comic Mischief"
+	],
 	"dlcs": [],
 	"size": "5.62 GiB"
 }

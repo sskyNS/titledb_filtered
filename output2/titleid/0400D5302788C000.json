@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121106/e7200824041808289d4a65589ed368f7e08dc2e538a5fd7ee9f8d39e58015c24.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121106/9611e36537194fd53348de179fcfa526863fae40d7dcece5cf49f466461ef52e",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e7200824041808289d4a65589ed368f7e08dc2e538a5fd7ee9f8d39e58015c24.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/04fc7d4a865dbd9b8b39d19ea329cad3a4e818d41ce1ba84f449d9cac8ad3bbb.jpg",
 	"publisher": "Electronic Arts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/486740e4131a17790e89102e205eeee7563921a5f19cabc2eb190890ba363dc3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/428121a0928b1bbd0a77adb0e5af900b5661285c5a4d351953b922499bb7c099.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/180e9d55bdda95ef93e073abfdfcb99ae6dd9afd6cd3290ddecbda02aa46deed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7c6f3338e91cbf13d72ca1593c9054016e59adad73826a4de4be9e213a04fe3b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01a0ca30e1f19a6c4ee121bcd6e107fc7586fbcc0952890f48049bd19c94bb2c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/25f1bb8df00fc986ecc7ea5c6f94ca3e6885f110338b2090ffc7df9f870e8f42.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121106/486740e4131a17790e89102e205eeee7563921a5f19cabc2eb190890ba363dc3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121106/428121a0928b1bbd0a77adb0e5af900b5661285c5a4d351953b922499bb7c099.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121106/180e9d55bdda95ef93e073abfdfcb99ae6dd9afd6cd3290ddecbda02aa46deed.jpg",
@@ -11,13 +17,37 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121106/25f1bb8df00fc986ecc7ea5c6f94ca3e6885f110338b2090ffc7df9f870e8f42.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Puzzle",
+		"Platformer",
+		"Adventure"
+	],
+	"intro": "We're Better Together",
+	"description": "Play as the clashing couple Cody and May, two humans turned into dolls by a magic spell. Together, trapped in a fantastical world where the unpredictable hides around every corner, they are reluctantly challenged with saving their fractured relationship.\n\nMaster unique and connected character abilities in every new level. Help each other across an abundance of unexpected obstacles and laugh-out-loud moments. Embrace a heartfelt and hilarious story, where narrative and gameplay are interwoven in a uniquely metaphorical experience.\n\nKEY FEATURES\nPure Co-Op Perfection\nInvite a friend to join for free with Friend\u2019s Pass**, and experience a thrilling adventure built purely for two. Choose from couch or online co-op with split-screen play, and face ever-changing challenges where working together is the only way forward.\n\nGleefully Disruptive Gameplay\nFrom rampaging vacuum cleaners to suave love gurus \u2013 with It Takes Two, you never know what you\u2019re up against next. Filled with genre-bending challenges and new character abilities to master in every level, you\u2019ll experience a metaphorical merging of gameplay and narrative that pushes the boundaries of interactive storytelling.\n\nA Universal Tale of Relationships\nDiscover a touching and heartfelt story of the challenges in getting along. Help Cody and May learn how to overcome their differences. Meet a diverse cast of strange and endearing characters. Join forces, and go on an adventure you\u2019ll treasure \u2013 together!\n\nNew Ways to Play Together\nInvite a friend to join the adventure for free with Friend\u2019s Pass, even if they don\u2019t own the game. Play together across platforms or use GameShare to connect with Nintendo Switch\u2122 players.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Animated Blood",
+		"Comic Mischief",
+		"Fantasy Violence",
+		"Language",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "36.96 GiB"
 }

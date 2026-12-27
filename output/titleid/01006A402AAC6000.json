@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140217/cf3be79aaa9b92ffcbf88c2b4b2ff1085a1ef1429b70470496831796c94aa139.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5d8ccad7bc4a4a39b655b2049034ab01_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cf3be79aaa9b92ffcbf88c2b4b2ff1085a1ef1429b70470496831796c94aa139.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0217ee06a4fcf6633e266f415ef3393bae25d1699c4973da7c2fe3d465369091.jpg",
 	"publisher": "Sprakelsoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3b8603decb72eb16c55ee68098ba18441b033032df9e472a899b634a44d6a8c1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/39fedc17c70ecac4722fb5ded10fd103d1874c38fab9157ba9b695d95cb9101b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7a9e4b573d74a8bed4a7ae1d1f86f48bd5236a9641fa8af0365724a47cbd5d02.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b368d593e0e1a5237cc824aa9fed6453d25467f5f5b1c6a9a55c3a5551af37d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f2703da399eb2004a08afcf9f2192760a2c79d4d7c2fc17f1f3adc7e8b3ad14d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7129041e2044b248d1d48d310141119dfec8007b792501693db70573b1550f18.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140217/3b8603decb72eb16c55ee68098ba18441b033032df9e472a899b634a44d6a8c1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140217/39fedc17c70ecac4722fb5ded10fd103d1874c38fab9157ba9b695d95cb9101b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140217/7a9e4b573d74a8bed4a7ae1d1f86f48bd5236a9641fa8af0365724a47cbd5d02.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140217/7129041e2044b248d1d48d310141119dfec8007b792501693db70573b1550f18.jpg"
 	],
 	"releaseDate": 20261221,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Arcade",
+		"Action"
+	],
+	"intro": "Build it. Share it. Play it! Create your own platformer levels and take on countless creations from players around the world.",
+	"description": "Croc is back \u2013 and this time, you're the level designer!\n\nCroc's World Construction Kit 3 puts a complete 2D platformer level editor in your hands. Lay down ground, slopes, bridges and water, add enemies, blocks, cannons, moving platforms and bosses \u2013 then test your level instantly. Once you've beaten it yourself, upload it and let players all over the world take on your challenge.\n\nBUILD\n\u2022 Four worlds, each with its own look and atmosphere\n\u2022 Dozens of building parts: enemies, power-ups, coins, cannons, spikes, falling rocks, fire chains, moving platforms and much more\n\u2022 Five boss fights to place in your own levels\n\u2022 Maps up to 300 \u00d7 150 tiles \u2013 resize them at any time\n\u2022 Undo and redo, decorations at the push of a button, adjustable time limit\n\u2022 Test-play your level whenever you like\n\nSHARE\n\u2022 Publish your levels online \u2013 only levels the creator has completed can be uploaded, so every level can be beaten\n\u2022 Rate the levels you play and report inappropriate content\n\nPLAY\n\u2022 Browse new, popular and featured levels\n\u2022 Find levels by difficulty \u2013 easy, medium or hard \u2013 based on how often other players reach the goal\n\u2022 Look up a friend's level directly by its ID\n\u2022 Run, jump, stomp, swim and fly through the air shot from cannons\n\nPlay with the controller and an on-screen cursor, or build directly on the touch screen in handheld mode.\n\nAn internet connection is required to upload and download levels.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
-	"size": "405 MiB"
+	"size": "500 MiB"
 }

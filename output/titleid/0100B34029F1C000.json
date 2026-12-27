@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135904/5fa2675b665a3273e164066ad6907420ea2877cae8fb773579ffbaa9f466ed00.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135904/ac7c4cb5b668123defec8a9dcc434c5b3340c3970bea8cea399d151d7a458359",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5fa2675b665a3273e164066ad6907420ea2877cae8fb773579ffbaa9f466ed00.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/64662b0969c549a6f353170a9d068a0cbeb9ab63f1adbcd35235d0f810ce1ae2.jpg",
 	"publisher": "Finite Reflection Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/efb525353d01cc83762aa9a12085ca1de10d7a8448e857c15e6caf7f53273e6e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a37c8fed4642c0a7b0a66831b969077244911f47ac6e6952feaf9cbbe311c876.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/61bce8992e257a86a415ccd7ee48708240162277d6384f9a514c75f0081a6635.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b7510cb9fd01451454e7e9dc97014aa3bd78b422eb6367a8c3b4dd4340dee93b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/512bb7fbe3a83866f3dda8b5abc237ddc7e1a2299e43e5cecab269346a999932.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5398bc991ff62708a52fa3b69718e9b1d843eadf98f2ce9a81e2d2fe808bdfd4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135904/efb525353d01cc83762aa9a12085ca1de10d7a8448e857c15e6caf7f53273e6e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135904/a37c8fed4642c0a7b0a66831b969077244911f47ac6e6952feaf9cbbe311c876.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135904/61bce8992e257a86a415ccd7ee48708240162277d6384f9a514c75f0081a6635.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135904/5398bc991ff62708a52fa3b69718e9b1d843eadf98f2ce9a81e2d2fe808bdfd4.jpg"
 	],
 	"releaseDate": 20261208,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Go back to simpler times with Raider Kid, a bite-sized retro metroidvania.",
+	"description": "Parental supervision is overrated!\nPlay as Alex, a kid who\u2019s itching to explore the nearby ruins while everyone else is busy attending a lecture about\u2026 rocks?! As a mysterious voice calls you into action, unraveling the secrets of The Ruby Chest becomes the only way to go back home.\n\nPocket-sized adventure, giant-sized fun!\nSet out across a world filled with tricky puzzles, mischievous enemies, and retro handheld vibes! Leave no stone unturned (or better yet, unbroken) as you earn new abilities, discover hidden passages, and vandalize a priceless landmark in search of donuts and broccoli. Yep, that\u2019s what kids did when they got lost before cellphones were invented.\n\nBut wait, there is more!\n- Explore over 5 different regions filled with puzzles and bosses\n- Find new equipment to gain game-changing combat abilities and earn access to new areas\n- Enjoy vibrant visuals and catchy chiptune music, true to Game Boy Color palette and sound limitations\n- Collect stickers! Because everything is better with stickers",
+	"languages": [
+		"en",
+		"es",
+		"pt"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Crude Humor",
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "206 MiB"
+	"size": "281 MiB"
 }

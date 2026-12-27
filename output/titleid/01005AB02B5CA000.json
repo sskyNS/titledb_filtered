@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000144540/8c7387096cb86b19a70cf6f851c1f91e072c9742acfe350e1ac2e7d29d5d5fa6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3ee2da28b0024935b63965cf3cfcf86e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8c7387096cb86b19a70cf6f851c1f91e072c9742acfe350e1ac2e7d29d5d5fa6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f2863697a74a97b89a1c0759f9aaac11ce7e324c8327521c0c5b0833caed7719.jpg",
 	"publisher": "codeArts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4d271f9939c0ceaa8cbd23c5c0548e5b89bc47de940c74773dfa12be6cfacb88.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a91eae1362845e49d442b1f5b0c60198c989291522a71461100850d8312c352c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cce3894b6df7213d8ab3d46abe86920e43c7646531c3a4b27934e8782f2f52b2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e735392dc7397b2632904861b42f3c720b0e6a55a76bd8ec57c3cc395a5c9fd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c24c059083422205f1430fd86034b5c468e5192e42333812138a8eb5ea61987b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144540/4d271f9939c0ceaa8cbd23c5c0548e5b89bc47de940c74773dfa12be6cfacb88.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144540/a91eae1362845e49d442b1f5b0c60198c989291522a71461100850d8312c352c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144540/cce3894b6df7213d8ab3d46abe86920e43c7646531c3a4b27934e8782f2f52b2.jpg",
@@ -10,13 +15,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144540/c24c059083422205f1430fd86034b5c468e5192e42333812138a8eb5ea61987b.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Strategy",
+		"Study"
+	],
+	"intro": "Help the doggy dig up some treats!",
+	"description": "\"Dog Puzzle\" is a challenging puzzle game that lets you take your time and think carefully without worrying about any time limits.\n\nThe rules are simple, but 60 brain-teasing stages await you.\nDon't worry, though\u2014if you get completely stuck, you can always use the \"Give Up\" option to see the solution!\n\nEvery time you clear a level, an adorable dog video will soothe your soul.\nGive it a try!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "202 MiB"
 }

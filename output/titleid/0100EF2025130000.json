@@ -3,20 +3,21 @@
 	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/13642e4e28b923ff707a52dc3ce24dc1fdd5fc7df40ddd46b564c69ecb18bcb6.jpg",
 	"publisher": "Nerd Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0e249cfd45bdfe13bcb37b78d91b8be54a26799a2ce0d7607579c3a234299675.jpg",
 		"https://img-eshop.cdn.nintendo.net/i/ffcd3cc2fa3b97c803d00f1c4f16a971d4cba0c72aacfbd85422d184c593c581.jpg",
 		"https://img-eshop.cdn.nintendo.net/i/2df659b7fcc849348336e285d1ab05f629a1bea6d5b78110d38f520e3f720a34.jpg",
-		"https://img-eshop.cdn.nintendo.net/i/0e249cfd45bdfe13bcb37b78d91b8be54a26799a2ce0d7607579c3a234299675.jpg",
 		"https://img-eshop.cdn.nintendo.net/i/255fe4398f699d77c9231172601a5fe75c234f22eda8202a01007081ea920f01.jpg",
 		"https://img-eshop.cdn.nintendo.net/i/a62dad1fc078e0b8769e187f56bd8375df6411b3e1da0976e5f26c0a59a32bd5.jpg"
 	],
-	"releaseDate": 20260815,
+	"releaseDate": 20261128,
 	"category": [
 		"Simulation",
 		"Adventure",
+		"Action",
 		"Other"
 	],
 	"intro": "Dig, gather, sell, and upgrade your equipment as you venture ever deeper underground.",
-	"description": "Relic Digger is an action-adventure exploration game centred around subterranean excavation.\n\nWith every dig, you may uncover hidden treasure \u2014 or perhaps unravel an ancient mystery.\n\nTake on the role of an explorer searching for relics, rare minerals, and long-forgotten secrets buried beneath the earth as you progress through your adventure.\n\nCollect the resources you discover and sell them for profit. Use your earnings to purchase new tools, more powerful equipment, and special items.\n\nThe more you upgrade your gear, the deeper you can explore, unlocking even greater rewards \u2014 along with increasingly dangerous challenges.\n\nFeaturing engaging visuals and addictive gameplay, this is the perfect game for players who enjoy the thrill of exploration, progression, and valuable discoveries.",
+	"description": "With every dig, you may uncover hidden treasure \u2014 or perhaps unravel an ancient mystery.\n\nStep into the role of an explorer searching for relics, rare minerals, and long-forgotten secrets buried beneath the earth as you progress through your adventure.\n\nCollect the resources you discover and sell them for profit. Use your earnings to purchase new tools, more powerful equipment, and special items.\n\nThe more you upgrade your gear, the deeper you can explore, unlocking even greater rewards \u2014 along with increasingly dangerous challenges.\n\nFeaturing engaging visuals and addictive gameplay, this is the perfect game for players who enjoy the thrill of exploration, progression, and valuable discoveries.",
 	"languages": [
 		"ja",
 		"en",
@@ -26,11 +27,11 @@
 		"de",
 		"it",
 		"ru",
-		"zh"
+		"zh-Hans"
 	],
 	"numberOfPlayers": 1,
-	"rating": 3,
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "293 MiB"
 }

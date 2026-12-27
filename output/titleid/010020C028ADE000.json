@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128327/e5dbb01dcbdbfc95763954526314e1f9443d48e2343298ba84704abb72b07905.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128327/a40960a7125935e313c4c7f2262e7d0b5c8f5714d64dd4c8cf3b4e654a6f803c",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e5dbb01dcbdbfc95763954526314e1f9443d48e2343298ba84704abb72b07905.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1fc187eead836d759b29339aec9b50672ff8dd1c8f02cc77528d47201f2fdf8e.jpg",
 	"publisher": "PlayForFun",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/093884637dd6612e595839b010930c065760083f30dbe15f19ce3d174512c684.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e03868b1863da6aefd4c65c61614b0d60c982080cb66701a4f313a2fb8c0d862.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/12a782d66fc0fac91d6237d9cafb210d27fc52f74a54db5594fcfea9a8b9333c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/846571492fac842732b871f96ac33d4b4b647f655e0abfc15cf6fd1a1a8c972c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/83d93571fad3a7c5730656865f54622aceb9659755c23f5b75e2f9675317e602.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0ea824d18a3cc642aed8671597933222b2cf1437af9cffa5d08dbc0b3ec104a1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128327/093884637dd6612e595839b010930c065760083f30dbe15f19ce3d174512c684.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128327/e03868b1863da6aefd4c65c61614b0d60c982080cb66701a4f313a2fb8c0d862.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128327/12a782d66fc0fac91d6237d9cafb210d27fc52f74a54db5594fcfea9a8b9333c.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128327/0ea824d18a3cc642aed8671597933222b2cf1437af9cffa5d08dbc0b3ec104a1.jpg"
 	],
 	"releaseDate": 20261010,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Simulation",
+		"Sports",
+		"Racing"
+	],
+	"intro": "Choose your car and start your drifting journey.",
+	"description": "Feel the tires scream, the engine roar, and the asphalt disappear beneath you as you push every corner to the limit! Enter a high-speed world of precision drifting where split-second reactions, perfect control, and fearless driving are the keys to becoming a true drift master.\n\nChoose your favorite car from the very beginning and hit the track with nothing holding you back. Throw your car into every corner, control the slide, balance the throttle, and chase the perfect drift as you take on increasingly demanding challenges. Every turn is an opportunity to prove your skill, and every mistake can cost you the perfect run.\n\nKey Features:\n\u2022 5 Cars Available From the Start: Choose from 5 unique cars and start drifting immediately.\n\u2022 20 Challenging Levels: Master 20 tracks filled with demanding corners and technical turns.\n\u2022 Advanced Drift Physics: Control every slide with responsive handling and realistic weight transfer.\n\u2022 Master Every Curve: Improve your lines and drifting technique across every challenging track.\n\u2022 Immersive Racing Audio: Feel every drift with roaring engines and screeching tires.\n\nChoose your car, fire up the engine, and put your drifting skills to the ultimate test. Hold the slide, conquer every corner, and become the driver everyone remembers!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 3,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "844 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100092/58dee298de89609c4b6a4894aa07f8026f7833fea6c1ad27e79e4e743a0a840f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100092/805036e8794c7317986b5139cdcf4a24de0ffa587741a4f63999303f7baaea07",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/58dee298de89609c4b6a4894aa07f8026f7833fea6c1ad27e79e4e743a0a840f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/79b5233325b9aee3ab39117eeef34b0a6166a839b70931d50059fdef34547641.jpg",
 	"publisher": "RAWRLAB Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7440bf3305588b962cf4a0c072349f4b5296bbc95990e4637184ff87b2fa5297.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/56067b5143259ad3bd9c286ccba8fd4cb9214e881937b48703765bd0fc93cdd3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2a715b2a06f3334db4bff67448c7d953809a0c6daaa8c333a3e851af8cf44aad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ea1eb2d8b910df289ae2bfe76deb179a7a7777668c55f271fb472192557fd694.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8d568f3d8692990b0830afd9a162bf7f158445d82b15ea05ca749f8af06388e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/460f9087739316e1da4bf34ffaaa1271fe01dff0f262ab57f95a081ff3744dfe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100092/7440bf3305588b962cf4a0c072349f4b5296bbc95990e4637184ff87b2fa5297.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100092/56067b5143259ad3bd9c286ccba8fd4cb9214e881937b48703765bd0fc93cdd3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100092/2a715b2a06f3334db4bff67448c7d953809a0c6daaa8c333a3e851af8cf44aad.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100092/460f9087739316e1da4bf34ffaaa1271fe01dff0f262ab57f95a081ff3744dfe.jpg"
 	],
 	"releaseDate": 20260730,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Adventure",
+		"Action"
+	],
+	"intro": "Join Roll the Valkyrie as she subverts fate. Climb, dash, jump, and glide your way up a falling sky island, to stop it from destroying the world below.",
+	"description": "Valkyrie Saga is an indie, retro platformer styled after 1994 3D platformer classics, giving you a chance to embark on an epic odyssey! Play as Roll the Valkyrie, a divine warrior tasked by the gods with one mission: Stopping a floating island from crashing into the earth. Ascend the ancient skyborne land, explore ancient ruins, unlock their secrets - and stop the cataclysm!\n\n* PLAY A TRUE RETRO GAME\n\nValkyrie Saga captures the original 1994 3D platformer gamefeel with era-authentic visuals, a deeply immersive soundtrack, and gameplay that recreates the magic that defined a generation.\n\n* EXPERIENCE A VALKYRIE'S LIFE\n\nAs the divine warrior, you'll have to master both the art of soaring across the skies across the plummeting island, and the way of the spear, confronting otherworldly foes!\n\n* DISCOVER COMPLEX LORE\n\nHidden among the ruins, cryptic scribblings, and odd twists of the world is a complex story to piece together, detailing what happened to the civilization that once occupied the island. Can you find out the truth before it is too late?",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "695 MiB"
 }

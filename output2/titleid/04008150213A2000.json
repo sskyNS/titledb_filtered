@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101043/27e7c0866bfdf82d63a1486122e2dff215a5604794b7c8311256fb5d60a650b0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101043/13cefcc6efb3ae19ca1d2ca0251f4d24373415adb9eeac76479e3b03d57ac3ad",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/27e7c0866bfdf82d63a1486122e2dff215a5604794b7c8311256fb5d60a650b0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b9cbcf013d9773ab7c97c116b10aca87791fb7e0ee7120578a240aadcf626d0b.jpg",
 	"publisher": "Ubisoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a84d3fc77995ec699dc770fe1a3b2e5dc2aa3521c0d9e8c130f51d5c30b60678.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01a5078449adce58986dd9657b50dd49bebcba9995d3f0e760e356451269a419.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cd78f78516fc3ad03c703ebff2f4f48fefc62dc02fb50b2f6de08ff97257decf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2013a2278a51465fca7758c7cd3587f30f7fb78e53ce4efefc1d5058b00f779b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a007ce4d5dd7b763d73ac5a9f282bedb7b618225902b300fa3bfd4cc7ba1fe41.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97fac375415ac25c7999610f381dbb6a8a8355facc2973423f07531e8c272488.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101043/a84d3fc77995ec699dc770fe1a3b2e5dc2aa3521c0d9e8c130f51d5c30b60678.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101043/01a5078449adce58986dd9657b50dd49bebcba9995d3f0e760e356451269a419.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101043/cd78f78516fc3ad03c703ebff2f4f48fefc62dc02fb50b2f6de08ff97257decf.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101043/97fac375415ac25c7999610f381dbb6a8a8355facc2973423f07531e8c272488.jpg"
 	],
 	"releaseDate": 20251202,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "Experience Assassin's Creed Shadows in a whole new and unique way with the Nintendo Switch\u2122 2, whether you are at home or on the go! Discover specific features tailored for the Nintendo Switch 2 version, including intuitive touchscreen controls for menus and map navigation but also hideout building.\n\nMASTER THE DEEPEST STEALTH MECHANISMS OF THE SERIES AND FIGHT IN VISCERAL COMBAT\nPlay as Naoe, a quick-witted shinobi, and use light, sound, and shadows to evade detection. Infiltrate enemy strongholds with many parkour options including the new grappling hook, distract guards with shuriken or smoke bombs, and assassinate your targets with your Hidden Blade. As the samurai Yasuke, use silent bow takedowns or unleash devastating melee combos with your katana or naginata.\nSwitch between these two heroes to adapt your strategy and experience feudal Japan through two radically different approaches \u2013 stealth and strength, shadows and steel.\n\nDEEP-DIVE INTO THE CAPTIVATING WORLD OF ASSASSIN'S CREED SHADOWS\nStep into feudal Japan like never before! From majestic castle towns to serene shrines and sweeping countryside, Assassin\u2019s Creed Shadows offers a breathtaking open world where dynamic seasons, shifting weather, and environmental destruction affect your tactical approach.\nAnd, to get full immersion, experience the game through Japanese voiceover.\n\nA GLOBAL HIT\nWhether you are a veteran Assassin\u2019s Creed player or new to the franchise, feudal Japan awaits you, with a community of millions of players!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Language",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "68.95 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139734/5c346ef4020f0234f7281c3f952dac8038d5a1d5e61d2a0469fdf2faf7018627.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/37c6276590ed42aa8bfb2842500d6514_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5c346ef4020f0234f7281c3f952dac8038d5a1d5e61d2a0469fdf2faf7018627.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/39b2b2d89b6ce1990a6f9f58c1a543bb07e4e7c70a10242eb7dbaeeb8abb4f0a.jpg",
 	"publisher": "TB Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/527813577fee000330328d6da7bcd65a829de036f4a550c02031097cab907e2a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/98c4e1f51dbcc7745417f9880aec2c08da151d7f7ea93bffd45d82a018b25a67.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/796e7eff8fdec4364972e7363db9caec9bc9c141f7f5ac17eb01e7df10cde725.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/772db1fba403df95d090e9fb60087d6efd922ca629a7ab49b0298708ab120393.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/630c52ce196994ccfa8ef85e393959cbaa00bcc660b59a0da9baca8ea2136d57.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd523312517cb1a01b461b42ab6f3c812f26d57438e93673c963f73a0052ba15.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139734/527813577fee000330328d6da7bcd65a829de036f4a550c02031097cab907e2a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139734/98c4e1f51dbcc7745417f9880aec2c08da151d7f7ea93bffd45d82a018b25a67.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139734/796e7eff8fdec4364972e7363db9caec9bc9c141f7f5ac17eb01e7df10cde725.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139734/bd523312517cb1a01b461b42ab6f3c812f26d57438e93673c963f73a0052ba15.jpg"
 	],
 	"releaseDate": 20261224,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Puzzle",
+		"Board Game",
+		"Action"
+	],
+	"intro": "Thaw the candy kingdom - pop your way to the Crown!",
+	"description": "When the Confection Witch steals the Sugar Crown and freezes the candy kingdom into grey stone, only Pip - the smallest unicorn in Sugar Vale - is left to do something about it. Too little to be frozen, Pip finally has the chance to be the big hero he's always dreamed of being, thawing the world one sweet region at a time.\n\nMarble Saga - The Unicorn's Sugar Crown is a story-driven spin on the classic marble shooter. A chain of colored marbles winds along a twisting track toward the frozen heart of the kingdom; from Pip's glowing horn, you aim and fire marbles of your own, matching three or more of a color to burst the chain and drive it back. Powerups keep every run exciting - explosions, a precision dart, a rainbow marble that connects with anything, a time freeze, and a last-second time revert that rewinds the chain before it reaches the end. Clear the track to win, bank your score, and watch the next part of the story open.\nA complete, self-contained adventure in the Marble Saga series, this is Pip's story told across 150 handcrafted levels - each a new environment with its own winding track, its own look, and its own surprises. The further you go, the deeper the tale runs: what starts as a race to thaw a frozen kingdom hides the saddest, most tender secret in the whole series.\n\nFeatures:\n\u2022 150 levels set across a frozen candy kingdom, each with a fresh environment, a new winding track, and its own decorations and surprises\n\u2022 Classic marble-shooter gameplay - match three or more of a color to burst the chain before it reaches the frozen heart of the kingdom\n\u2022 A full story that unlocks as you play - clear a level and the next beat of Pip's tale is revealed\n\u2022 Game-changing powerups: explosion marbles, a pinpoint dart, a rainbow marble that connects with any color, a time freeze, and a last-second time revert\n\u2022 Combo scoring and star ratings that reward fast, clever play over button-mashing\n\u2022 Easy to learn and deeply satisfying to master - relax into it or chase a perfect run\n\nThe smallest hero. The sweetest world. The deepest heart.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "561 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135784/feee02bb4f21bff95a1242a09a9dc9c8811a9962dbe3f85a85eba7cf9e2f5f58.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135784/6ce591ce7374b5acf0adde78dacbde0407c63bf0af9cafd97000a5ffe74cf515",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/feee02bb4f21bff95a1242a09a9dc9c8811a9962dbe3f85a85eba7cf9e2f5f58.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2cf01c37cbb77043ec382891fe03a512f627f8dfaf371ef41c6ff9fca3c9be04.jpg",
 	"publisher": "Com2uS Holdings",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e7f68e237ddbf966bd9c5f1ee7378ad457a0eb52fa6715306aa364060273650a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7f28e930f920d0c6331ada8349fc1e9ae79f192d34fce66cc59aabdd8355d25a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3cd24b89e463594c66965707ebee9e84a26339a5262c104b39ba776bb7754ad9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/71be9fc895d3d8b36023d2f2bcac7d2dfac11a215492771bc9cffbea46adf3e6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f7808dbe12b5dbe7f72d4cc3e6b06f76fc8c886d4097f9788c12634f8772eebc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42c043bad3a78771b707fcd7f9c8a658bba64ee2c712f62843fa065008730984.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135784/e7f68e237ddbf966bd9c5f1ee7378ad457a0eb52fa6715306aa364060273650a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135784/7f28e930f920d0c6331ada8349fc1e9ae79f192d34fce66cc59aabdd8355d25a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135784/3cd24b89e463594c66965707ebee9e84a26339a5262c104b39ba776bb7754ad9.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135784/42c043bad3a78771b707fcd7f9c8a658bba64ee2c712f62843fa065008730984.jpg"
 	],
 	"releaseDate": 20261014,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action"
+	],
+	"intro": "Remember the RPG that defined a generation?\nZENONIA is back\u2014faithfully restored.\nRelive the adventure that kept you playing for hours.",
+	"description": "Where It All Began\nBefore smartphones. Before app stores.\nZENONIA set the foundation for mobile RPGs.\n\nNow, this iconic action RPG returns in its original form.\n\nA Classic, Reimagined\nBringing back the original charm\nwhile adapting seamlessly to today\u2019s platforms.\nWhether you're here for nostalgia\nor a brand-new adventure\u2014\nZENONIA is ready.\n\nClassic RPG, Timeless Depth\nChoose your path from three distinct classes:\nWarrior \u2013 Balanced and resilient\nPaladin \u2013 Defensive and reliable\nAssassin \u2013 Fast and lethal\nCustomize your stats and gear\nto build a playstyle that\u2019s truly yours.\n\nA Journey Driven by Choice\nIn a world where light and darkness collide,\nevery decision matters.\nUnfold a rich story filled with unexpected events,\nand shape your path between good and evil.\n\nEndless Progression\n- Hundreds of items across multiple tiers\n- Deep systems combining skills, gear, and character growth\nThere is always more to discover.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 7,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
-	"size": "235 MiB"
+	"size": "429 MiB"
 }

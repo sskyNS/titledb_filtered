@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000095785/6d4b4b71d3d37828c3c9c02678c016c28c2989e5102f8378a82c65768a698f0a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5cbb3341487e4340a12e268f4c554e89_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6d4b4b71d3d37828c3c9c02678c016c28c2989e5102f8378a82c65768a698f0a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/663130113937efa8632e09e3e8cfee6dcc9a5d7bbc95c42cb53b241905d450ba.jpg",
 	"publisher": "BANDAI NAMCO Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8a223f6627825bfd83db400a814850b1cd01dfda0106a38bb1094c53d6d32acc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1d675304799da2d4a6b0346bc6a37fe24f61b533498d963d2bddfaa643611c9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbcca74264bb3a96f947ae305060fb76d8644b90a9951c3da04d917c19b96690.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6b8abe450fcde4ad87c3994f62fb835460327306fb63f596ec1ffd69c832b037.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/96f57d500ce1f6c5f789c38d0b24dfc2c559faa47980cf6768e4ccf8d6017039.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6be555079be7a024f680a2d11102581616259e4b8441d54832cb201dda9400cc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095785/8a223f6627825bfd83db400a814850b1cd01dfda0106a38bb1094c53d6d32acc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095785/f1d675304799da2d4a6b0346bc6a37fe24f61b533498d963d2bddfaa643611c9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095785/cbcca74264bb3a96f947ae305060fb76d8644b90a9951c3da04d917c19b96690.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095785/6be555079be7a024f680a2d11102581616259e4b8441d54832cb201dda9400cc.jpg"
 	],
 	"releaseDate": 20251010,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Platformer"
+	],
+	"intro": "(Re)-Discover Little Nightmares, now enhanced in stunning 4K and 60 FPS.",
+	"description": "(Re)-Discover the dark whimsical tale of Little Nightmares, now enhanced in 60 FPS.\n\nThe Complete Edition includes the Enhanced Editions of:\n- Little Nightmares\n- Little Nightmares - Secrets of The Maw Expansion Pass\n\nWith the Enhanced Edition, enjoy 60 FPS, higher resolution, and improved visual effects. Additional helpers have been added to deliver an overall smoother experience.\n\nImmerse yourself in Little Nightmares and confront your childhood fears! Play as Six, a lone child trapped in the Maw, a massive vessel inhabited by monstrous, distorted versions of adults. Sneak, hide, and survive in a world where your childhood fears come to life.\n\nUnveil all the secrets in a parallel escape story where you play as the Runaway Kid, another prisoner looking for a way out of this place of misfortune. On his journey, The Kid will explore hidden parts of the Maw offering a different perspective on Six\u2019s adventures.\n\nSave data is not compatible with the original 2017 game: Little Nightmares.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "4.50 GiB"
 }

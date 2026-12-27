@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119573/9f1c7049deb6c31a8f85c860f87b53360fc2a0e2d2a34970174a34f8d7b6d426.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119573/a9225d281916e8756bab961f6fab7c2c782574111907abbe6bd4915a9c2e9a29",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9f1c7049deb6c31a8f85c860f87b53360fc2a0e2d2a34970174a34f8d7b6d426.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b482d7e1d0c5b0aab1c1464508fb91a40475ac8e403321ad1ff42321d1640c21.jpg",
 	"publisher": "Survios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/102c129717a5483104b7d041143397588c6eb1384840f6941dd6ca9c454899ad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dbe40af405f7a84ed9a1f8106be2accc6a0a8124fb55f119a0b0e9c350319421.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/10ef68964aee9c2593c3bf5225c2e7553d9244952864ca3f00fdcfc034140133.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97019db3075b6e0297a559333c4920e4333a4fae8321c0234765fc14ea7fecf4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cef94a4b0ce02c0ef2d92f4c78270a44f47c34dbd920ea192c3e81617d1a5049.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/91d3ed930c861163dd964dc9a0bd8b2fe4ffa68f882aa6c739fd053667a88b8f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119573/102c129717a5483104b7d041143397588c6eb1384840f6941dd6ca9c454899ad.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119573/dbe40af405f7a84ed9a1f8106be2accc6a0a8124fb55f119a0b0e9c350319421.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119573/10ef68964aee9c2593c3bf5225c2e7553d9244952864ca3f00fdcfc034140133.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119573/91d3ed930c861163dd964dc9a0bd8b2fe4ffa68f882aa6c739fd053667a88b8f.jpg"
 	],
 	"releaseDate": 20260421,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter",
+		"First-Person Shooter"
+	],
+	"intro": "Made for Alien fans. Built for action-horror. Re-envisioned for Nintendo Switch\u2122 2.",
+	"description": "Play as rogue Colonial Marine Zula Hendricks in the terrifying first chapter of a two-part saga set between the Alien and Aliens films. Sent to investigate a distress call on the remote planet Purdan, Zula uncovers a secret Weyland-Yutani blacksite overrun by deadly Xenomorphs.\n\nStalking, hunting, and attacking at every turn, these Xenomorphs' ferocity is matched only by their unpredictability. Aided by your synth companion, Davis 01, fight and survive using your weapons, skills, and sheer determination against a deadly Xenomorph incursion in this gripping original story.\n\nRebuilt for Nintendo Switch 2\u2122, Alien: Rogue Incursion Evolved Edition delivers a cinematic action experience that makes you truly feel like you\u2019re inside the world of Alien.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "25.07 GiB"
 }

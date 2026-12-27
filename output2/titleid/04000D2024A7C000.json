@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102602/5cc769a61c646305041e9a10c884ae3c7900e01d6daacb603c50f0667f0bb49a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102602/90d2c8d6cd4faf3af5fab5443afd19a06cb64aed05b9f2f23d4400fd5d38dac1",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5cc769a61c646305041e9a10c884ae3c7900e01d6daacb603c50f0667f0bb49a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9c5f1df1b6521a15f3b45a5facf068666c3221e973d9aac072b9d2bcd3b91b10.jpg",
 	"publisher": "CAPCOM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1572ee453b3f974417a869e508c1fbf10b25776c3ee28d05087d19467e981d6e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/128fb92f79d050f5ac99797f9e1902ca974b15fa59471a27f3a4c81b230f0d13.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c00c2147a9a9cae723d01ad82a365702eebd21ca9a273cb6800afb3c5cc4c842.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/393b7d43acae17adf12c693f689a2000d69160b366e7d7b75ab0722fd225ae32.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd052f6fd26da1f2aa550890447db086dc738fcf0c40d11e050e792332394dce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/68e3f5ca3b4ee6cdb4bc493296d717ede5e338dcbb1e7e40352172518b8ff553.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102602/1572ee453b3f974417a869e508c1fbf10b25776c3ee28d05087d19467e981d6e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102602/128fb92f79d050f5ac99797f9e1902ca974b15fa59471a27f3a4c81b230f0d13.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102602/c00c2147a9a9cae723d01ad82a365702eebd21ca9a273cb6800afb3c5cc4c842.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102602/68e3f5ca3b4ee6cdb4bc493296d717ede5e338dcbb1e7e40352172518b8ff553.jpg"
 	],
 	"releaseDate": 20261204,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG"
+	],
+	"intro": "Monster Hunter Wilds arrives on Nintendo Switch\u2122 2 !",
+	"description": "The unbridled force of nature runs wild and relentless, with environments transforming drastically from one moment to the next.\nThis is a story of monsters and humans and their struggles to live in harmony in a world of duality.\nFulfill your duty as a Hunter by tracking and defeating powerful monsters and forging strong new weapons and armor from the materials you harvest from your hunt as you uncover the connection between the people of the Forbidden Lands and the locales they inhabit.\nThe ultimate hunting experience awaits you in Monster Hunter Wilds.\nStory\nA few years past, a young boy named Nata was rescued at the border of the Forbidden Lands, an unexplored region the guild has yet to survey.\nAfter hearing the boy\u2019s tale of his lone escape from a mysterious monster that attacked his village, the Guild organized an expedition into the Forbidden Lands to investigate.\nA Living World\nEnvironments within the Forbidden Lands can drastically change as the weather shifts constantly and suddenly. During the harsh Fallow and perilous Inclemency periods, ravenous monsters will venture out to hunt in packs, yet during the Plenty periods, wildlife is rich and abundant.\nMonsters\nThe monsters who inhabit these environments have been forced to adapt to the dynamic changes that occur, using their unique characteristics to survive and thrive.\nHunting\n As the world around them changes, so must the hunters and their tactics. Not only will hunters have a multitude of weapons and armor to choose from, but the art of the hunt itself has evolved as hunters learn to anticipate monsters\u2019 behavior and familiarize themselves with their environment.\nCharacters\nFrom hunting partners to fellow expedition members, you\u2019ll encounter plenty of those who will support you on your journey.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Crude Humor",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "36.39 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099884/c6081f9b2e194f0458e6355b392f1ee37e03ac586756e77a904f99394d2ee1ce.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099884/f6d881a5aaa2cb58e3f30ed9c5eae0acdd0482f68fabe48aa35a028fa360d8dc",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c6081f9b2e194f0458e6355b392f1ee37e03ac586756e77a904f99394d2ee1ce.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4f229a0778f11ecb34afb1c8cf2c82e1dc37133f0101edfff2da53c891ce06e1.jpg",
 	"publisher": "Kwalee",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6972cb03995d28efbe05eb079268feeb606854393a63b53bcf08277e2c5b2d34.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/930aa5fe10f67e53d6608a0013bec83ffc607423a7d0d31dd8213c7057b787b7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e87a9406e1185e2911f102624c561c3009b782e8d6ce70869b7df804d3ca3393.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0eea7548257640c08e7e5efe1c779e72665aac601e8db3591fe609bc90f1f2ce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0a31a1564b969ba4141c3f9124bd509a5339507723729c90fc6609021e7336de.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d1bff8787a418209ff74edf402ee489563c779f449d770d4388e3eeb6526d8fb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099884/6972cb03995d28efbe05eb079268feeb606854393a63b53bcf08277e2c5b2d34.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099884/930aa5fe10f67e53d6608a0013bec83ffc607423a7d0d31dd8213c7057b787b7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099884/e87a9406e1185e2911f102624c561c3009b782e8d6ce70869b7df804d3ca3393.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099884/d1bff8787a418209ff74edf402ee489563c779f449d770d4388e3eeb6526d8fb.jpg"
 	],
 	"releaseDate": 20260512,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Adventure"
+	],
+	"intro": "Unearth ancient horrors in this Lovecraftian narrative puzzle adventure",
+	"description": "All is not well at Miskatonic University. Professor Harry Everhart tries to ignore the shadows flitting at the corners of his vision, while student Evangeline Drayton is haunted with impossible dreams of an artifact uncovered a decade ago. In their search for answers, the pair will uncover revelations more ancient than anyone could have imagined.\n\nShocking Secrets\nCall of the Sea\u2019s object and observation-based puzzles return with new depth. Scour richly-rendered environments for clues. Swap between Harry and Evangeline to solve complex, multi-part problems across time and space. Choose your own difficulty level with toggle-able hints, icons, and journal entries.\n\nDizzying Marvels\nHarry and Evangeline\u2019s journey takes them from the firelit libraries of a New England mansion to the red sands of the Australian outback, through frozen wastelands and otherworldly cities out of time, all stunningly rendered in Unreal Engine 5 and featuring a soundtrack by multi-award-winning returning composer Eduardo De La Iglesia.\n\nA Shadow Out of Time\nFollow Harry Everhart and Evangeline Drayton as they search for the truth about their missing loved ones and come face-to-face with beings beyond their understanding. Inspired by H P Lovecraft's 'The Shadow out of Time', Call of the Elder Gods features a fully voice-acted story of grief, family, and sanity, starring returning talents Yuri Lowenthal (Spider-Man, Arcane, Final Fantasy VII Rebirth) and Cissy Jones (Firewatch, Starfield, Baldur\u2019s Gate III).",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Blood",
+		"Mild Language",
+		"Mild Violence",
+		"Use of Tobacco"
+	],
 	"dlcs": [],
-	"size": "15.86 GiB"
+	"size": "10.25 GiB"
 }

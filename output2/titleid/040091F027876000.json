@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121077/d5b9f6a79f708284a50ffcb43481e2579127692efb8d965bd9daa83c16eca51d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121077/43729f48b4e8a18b046e6f0fd6ced388f8d711f42b9aec5313a4950db5eb5947",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d5b9f6a79f708284a50ffcb43481e2579127692efb8d965bd9daa83c16eca51d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5b0c80027a2b43608d83a54911a3e9857df5c5c8df2704e145f1206c46b4487c.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f42badadfeaac28cdcdef8b2b0c33fee30540b9ee5d126454d52fbe3d212283a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/348f9814de28aa083ce74938f9bc5f94a39e444c333c2a4cedaeb50c3ce24cb5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4fd5523468dfbe5fb42012812f557d7ba03214c2b7117660845a64fdb57068be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eccbd96f3ac1f1de9e8f20c154fbfb885f10ba43bcf17862689ed11a37986b65.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3c9a5ea48857ea52d72a043d0c6ba6a0a7a4776655f723892bd5cc6273338924.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/763bef0cd1adc5d2b4c8193afc661485326c08b79383527777570d189d292f7f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121077/f42badadfeaac28cdcdef8b2b0c33fee30540b9ee5d126454d52fbe3d212283a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121077/348f9814de28aa083ce74938f9bc5f94a39e444c333c2a4cedaeb50c3ce24cb5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121077/4fd5523468dfbe5fb42012812f557d7ba03214c2b7117660845a64fdb57068be.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121077/763bef0cd1adc5d2b4c8193afc661485326c08b79383527777570d189d292f7f.jpg"
 	],
 	"releaseDate": 20260715,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action"
+	],
+	"intro": "TWO WORLDS, ONE FATEFUL ENCOUNTER.",
+	"description": "Experience your favorite classics on your Nintendo Switch\u2122 2!\n\nThe highly acclaimed second instalment in the STAR OCEAN series, returns as STAR OCEAN THE SECOND STORY R.\n\nBrought to life with a unique 2.5D aesthetic, which fuses 2D pixel characters and 3D environments, this remake includes everything that made the original release so great while adding new elements too!\nExperience new battle mechanics, full Japanese and English voice overs, original and re-arranged music, fast-travel and so much more! Discover the definitive version of a classic but modernized JRPG that\u2019s perfect for newcomers and long-time fans alike.\n\nSTORY\n\nSpace Date 366 - A Federation officer finds himself transported to a mystical planet. While searching for a way home, an encounter with a young girl draws him into a quest to save her people, just as an ancient prophecy foretold...\nChoose your path and witness an awakened destiny.\n\nKEY FEATURES\n\n- Fantasy and Science Fiction collide in a unique visual style\nFrom dangerous dungeons to bustling towns, the world of STAR OCEAN THE SECOND STORY R is depicted in a stunning 2.5D style that combines beautiful 3D graphics with nostalgic 2D pixel characters.\n\n- Experience a story with dual protagonists\nStart your journey with either Claude or Rena. Depending on your choice, the perspectives and the allies you can recruit will change.\nGet to know party members via the unique Private Actions system, grow relationships and unlock various endings.\nNew character illustrations have also been created by long-term series artist Yukihiro Kajimoto.\n\n- Thrilling, visually explosive battles!\nEnjoy fast-paced combat and use new mechanics to strategically defeat foes.\n \u201cBreak\u201d by continuously dealing damage and order your allies to follow-up with an Assault Action to deal massive damage.\n\n- Pair powerful gear with a plethora of skills\nCustomize party progression with a large selection of skills, including Cooking, Art, Metalcraft, and many more. Build up to Specialty levels and master the enhanced Item Creation system to craft ultimate equipment with different effects.\n\n- Japanese and English voiceover\nAll event scenes are now fully voiced using the same voice cast from the original game. In addition, the dialogue from STAR OCEAN SECOND EVOLUTION (2008) is also included and can be selected.\n\n- An iconic soundtrack rearranged by Motoi Sakuraba\nAll tracks have been re-composed, including full-band performance and strings sound. Exploration and movie scenes themes also have new recordings that take them to even greater heights.\n\n- 3 difficulty modes\nPick EARTH for a relaxing journey, GALAXY for a satisfying challenge or UNIVERSE\u2026 if you\u2019re brave enough to really put your skills to the test.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood",
+		"Mild Language",
+		"Mild Suggestive Themes",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "16.12 GiB"
 }

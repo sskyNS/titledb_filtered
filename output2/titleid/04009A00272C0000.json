@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118376/2f642b407ae5d6c0108566e9295255cc6665e1faf1f943712596e438fdba0b34.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118376/c327f97c1491ebeeb8ce685dd0761a20318cf64a99b6cdda492826b2dc374dd0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2f642b407ae5d6c0108566e9295255cc6665e1faf1f943712596e438fdba0b34.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7148b5a8da2d615e409883e042bcb0a4453f8769e1c6ad468a23dd598f1f9309.jpg",
 	"publisher": "AMATA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e845c004c633f23b9ba4c69808f89573cd8a9fd7ea9b2bce186b5035eb459b5d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4eaac035cf85848560f6c58f03c22365cdfc9615980fe3ddabe9034d110ca44c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dc670a2623a469242218ae77984012d411c75663fc4b9906a2947982c3ef5cb0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0a9f5dd57a2a6bba548917eae3f70a2f382868de5c33a23f265bc3e3680c599e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3051d47260d5c34623b07c616612310ecc46efe03b14f03b2b395036bd21992a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d79efee3a2c62f5e0d221f201f12de2a34c93908db862de8009c947d96c0bc1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118376/e845c004c633f23b9ba4c69808f89573cd8a9fd7ea9b2bce186b5035eb459b5d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118376/4eaac035cf85848560f6c58f03c22365cdfc9615980fe3ddabe9034d110ca44c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118376/dc670a2623a469242218ae77984012d411c75663fc4b9906a2947982c3ef5cb0.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118376/4d79efee3a2c62f5e0d221f201f12de2a34c93908db862de8009c947d96c0bc1.jpg"
 	],
 	"releaseDate": 20261202,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Action"
+	],
+	"intro": "\"FARAWAY TRAIN\" is a first-person nostalgic travel adventure game featuring beautiful views from train windows, a rich story, and puzzle-solving.",
+	"description": "In a train that runs forever,\nFollow the fall of an empire that had boasted of its glory for a long time,\nAnd the clues of a noble girl who was forgotten and tossed about by history.\n\nAt the end of it all, the train arrives at...\n\nFARAWAY TRAIN is an Atmospheric Narrative Adventure Game.\n\nYou wake up in an unfamiliar, old-fashioned train and are asked to trace the ephemeral life of Empress Roxelana, who led the world into collapse by using an ancient magical\ndevice called the \"Nebula Astronomical Disc.\"\nSearch the train for clues to uncover the date and location where she used the device.\n\nAlong the way, there will be locked cabin doors that impede your progress.\nThe date of each turning point in Roxelana's life serves as the key to opening these doors.\nFind and enter the number representing these dates to unlock each door while unraveling more of the story behind the abandoned Empress and the magical device.\n\nAs you explore the train, the beautiful, vast scenery outside the train windows will continuously change with procedural generation.\nEnjoy the unique scenery spreading out endlessly outside; you will never see the same landscape twice.\n\nThe game also offers a Free Mode where the player can freely walk around the train, sit in any seat, look out the train window, and read the ePUB file.\n\n\n\u3010About the Nintendo Switch\u2122 2 \u3011\nThe Nintendo Switch 2 offers the following enhancements over the Nintendo Switch\u2122 version.\n\nResolution:\n3840p (2160p)\n\nMaximum frame rate:\nUp to 60FPS\n\nMouse controls:\nSupported when using Joy-Con\u2122 2\n\n\u3010Please Note\u3011\nThis title can only be played on Nintendo Switch\u2122 2. A separate title, \"FARAWAY TRAIN,\" was released for Nintendo Switch\u2122.\nSave data is not compatible between this title and that one. Please be careful to avoid duplicate or mistaken purchases.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "6.09 GiB"
 }

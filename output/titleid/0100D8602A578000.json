@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138144/ad4d02d9c309a24776a0f07bda11e4c2f4730bdcf3bc022a9af1a852cec6fb64.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9dc19d557c344babb6a3e85951e72f27_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ad4d02d9c309a24776a0f07bda11e4c2f4730bdcf3bc022a9af1a852cec6fb64.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/45873eb97bca535b4dc416f3f40fdc8618bc4410caa87dff0d5bbd8d5d774455.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6da109265835a26bb9f2b843441c1a13513dd75b5ba0c3b992ed4cb6b08c952a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/be55b6705e5c82f3e35674245e0219fc70bc165205a1fcc275ecceaaebfc3ee1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9a6c5fa8260b132ff7c4778ddc0185b448cb50c5892d41e1252f77bd002fb61e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fa1adfe44773fccd55115e62af8a9c2b0be486dfbc50dc185f9489121109f53b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e36a225531ee4d69f298f8540bc08c48298084dcde19b2acffdd9ebb9830e419.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/87bced93dfca4398ba50e5177ff975ab7bf81e33caf3f05d5206aec864ad294c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138144/6da109265835a26bb9f2b843441c1a13513dd75b5ba0c3b992ed4cb6b08c952a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138144/be55b6705e5c82f3e35674245e0219fc70bc165205a1fcc275ecceaaebfc3ee1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138144/9a6c5fa8260b132ff7c4778ddc0185b448cb50c5892d41e1252f77bd002fb61e.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138144/87bced93dfca4398ba50e5177ff975ab7bf81e33caf3f05d5206aec864ad294c.jpg"
 	],
 	"releaseDate": 20261224,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Puzzle",
+		"Strategy"
+	],
+	"intro": "Pure Retro Vibes, Zero Fluff \u2013 The Ultimate Arcade Challenge!",
+	"description": "Skip the huge downloads, boring tutorials, and endless cutscenes.\nPixel Snake Classic delivers pure, instant action: just you, the grid, and a total obsession with smashing the high score.\n\nWhy You\u2019ll Get Hooked:\n\n* Clean Retro Style \u2013 Super readable, zero visual clutter, pure focus on surviving.\n\n* Sharp, Precise Controls \u2013 Hit every tight turn with responsive controls.\n\n* Instant Pick-Up & Play \u2013 Perfect for quick breaks, bus rides, or waiting in line.\n\n * Saves Your Battery \u2013 Minimalist graphics mean you can play for hours without draining your battery.\n\nTake a break from complex games and test your real reflexes.\n\nThink you\u2019ve got the skills? Let\u2019s see how high you can score!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "139 MiB"
 }

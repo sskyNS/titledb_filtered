@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100072/45435d3b01ec02578669dcd1abc95a725f158c7009c5c61eb4d7850accf4cced.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7268cfbd1d244f89a589fd4cea4801f1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/45435d3b01ec02578669dcd1abc95a725f158c7009c5c61eb4d7850accf4cced.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f11f8bdd7c1ddd7468fb457d84d89d3314d4a0c0a405c749df473812402e6a09.jpg",
 	"publisher": "Bloober Team",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/deb8cbe80e68a9b8bc32506754723624d46f4f3e28e43df4f1487498540b15a8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f644d49a19fc2c4b017b27f790c79ffd5914e7d8e77b2c38c4cf7b52251416e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/84534c9f2a7160d40182d7d9dfa019a95a2578862ecd3d4545ac035fca1fbe17.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/28003fdc69bd0958a64dda6d209fe042ac1cf3f414e381f1c5f26fde57904178.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7bfecc692f77b3365d743a2e5d3c5f2cfe3a7636615e0c793c8d3336bfefaff0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100072/deb8cbe80e68a9b8bc32506754723624d46f4f3e28e43df4f1487498540b15a8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100072/0f644d49a19fc2c4b017b27f790c79ffd5914e7d8e77b2c38c4cf7b52251416e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100072/84534c9f2a7160d40182d7d9dfa019a95a2578862ecd3d4545ac035fca1fbe17.jpg",
@@ -10,13 +15,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100072/7bfecc692f77b3365d743a2e5d3c5f2cfe3a7636615e0c793c8d3336bfefaff0.jpg"
 	],
 	"releaseDate": 20250905,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Adventure",
+		"Puzzle",
+		"Action"
+	],
+	"intro": "SURVIVE THE FUTURE. SALVAGE THE PAST",
+	"description": "Cronos: The New Dawn is a brutal third-person survival horror where you fight for the future by salvaging the past. Burn monsters before they merge. Extract souls from the living. Adapt or die.\n\nSURVIVE THE FUTURE. SALVAGE THE PAST\nSet in a grim world where Eastern European brutalism meets retro-futurist technology, Cronos: The New Dawn lets you experience a gripping story that straddles the line between past and future.\nIn the past, you will witness a world in the throes of The Change, a cataclysmic event that forever altered humanity. Meanwhile, in the ravaged wastelands of the future, every moment is a fight for survival against dangerous abominations that will test both your reflexes and your tactical thinking.\nYou are a Traveler working for the enigmatic Collective, tasked with scouring the wastelands of the future in search of time rifts that will transport you to 1980s-era Poland.\n\nADAPT OR PERISH\nIn a desolate world filled with ever-present danger, your survival hinges on your ability to strategize and plan ahead. The enemies you\u2019ll encounter are nightmarish creatures, born from the remnants of humanity \u2013 defeating them will require you to make full use of your arsenal.\nYou can manipulate temporal Anomalies to clear a path through the desolate environment, and will have to scavenge for resources to replenish your limited ammo and supplies. Good preparation is key. Once in battle, split-second decisions can mean the difference between life and death.\n\nDON\u2019T LET THEM MERGE\nThe creatures you kill won\u2019t stay dead for long. Fallen enemies can be absorbed by others \u2014 through a grotesque process called Merging \u2014 to become faster, tougher, and far deadlier.\nThe only way to stop them? Burn their bodies. And do it fast.\nIf you don\u2019t, you\u2019ll face ever-evolving abominations that will push your combat skills to their limits.\n\nHARVESTER OF SOULS\nYour mission is to locate key people from the past who perished in the ensuing apocalypse. Using your all-powerful Harvester, you can extract their Essences and have them accompany you into the future.\nBut be wary: these essences have a profound impact on your journey.\nThe more you carry, the more haunted your suit becomes \u2014 increasing your prowess on the battlefield but also bringing with them whispers in your ear and flickers into your vision, edging you ever closer to madness.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "17.43 GiB"
 }

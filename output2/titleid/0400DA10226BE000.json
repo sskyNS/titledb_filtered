@@ -1,20 +1,39 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098957/a8723e44e8f043ef5d8faa4a05af4107e11c9b496e9caef2a84005f995d65870.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3aef440b2ade40e3a7130af49965927e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a8723e44e8f043ef5d8faa4a05af4107e11c9b496e9caef2a84005f995d65870.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/75345674eef02f250d38ad4702f08bbc4a055edb969d02cd058246ae76862d3e.jpg",
 	"publisher": "2K",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/dcbcb281c230650e4a4fa81285f08d1ce9c6017a9f95527db7360aa36a9c7eae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/59417fd62de74f50590fc01e08f8f2bc57bc75486c852df4c1fa9fefce7a8578.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/55fbab9936f012aae285b682010f9b8f1926e4c605b17304ecc3496c1bbfcbd7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098957/dcbcb281c230650e4a4fa81285f08d1ce9c6017a9f95527db7360aa36a9c7eae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098957/59417fd62de74f50590fc01e08f8f2bc57bc75486c852df4c1fa9fefce7a8578.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098957/55fbab9936f012aae285b682010f9b8f1926e4c605b17304ecc3496c1bbfcbd7.jpg"
 	],
 	"releaseDate": 20250905,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports"
+	],
+	"intro": "Ball Over Everything",
+	"description": "Bragging rights are on the line in MyCAREER*, MyTEAM, MyNBA, The W, and Play Now\u2014leave no doubt that you wear the crown.\n\nPOWERED BY ProPLAY\u2122\n\nDominate every possession with immersive technology that directly translates NBA footage into realistic gameplay. Feel more connected to every dribble and crossover with revamped size-ups and experience fast-paced, dynamic movement with all-new ProPLAY features.\n\nSQUAD UP IN THE CITY\n\nBuild a transcendent MyPLAYER and climb the competitive ranks to reach the pinnacle of NBA stardom in an all-new MyCAREER journey. Team up with friends in a stunning, streamlined City, earn recognition and increase your REP, and battle rival squads for Park supremacy.\n\nUNITE STARS IN MyTEAM\n\nCollect and compete with NBA and WNBA superstars in MyTEAM. Assemble a star-studded roster, put your dream team to the test in new single-player and multiplayer modes, and acquire new cards to make your MyTEAM fantasy a reality.\n\nYOUR TEAM, YOUR STORY\n\nLead an NBA franchise as a General Manager in MyNBA. Choose from all 30 teams, experience 30 unique MyGM storylines with real-world inspiration, and chase the ultimate goal: to win a championship. Influence the future of the sport and leave an indelible mark on the league.\n\n*Internet connection and NBA 2K Account required to redeem and use bonus content. Terms apply.\n\nPlay Now, MyNBA, and The W are available offline. All other game modes and features require Internet connection and may require online account registration (varies 13+).",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors",
+		"Users Interact",
+		"In-Game Purchases (Includes Random Items)"
+	],
 	"dlcs": [],
 	"size": "71.16 GiB"
 }

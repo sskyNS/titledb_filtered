@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131967/b6eaff22a3b799c9dfd7ebda940f44b693bb44224bdf54faae9cba1a199fa53b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131967/78f812867b72d18a69ce7fcf393e91efa5864c1038a8742b454bde681ca40a1c",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b6eaff22a3b799c9dfd7ebda940f44b693bb44224bdf54faae9cba1a199fa53b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c67f682974399b73db747831437fba3354dbcd7b961171d8d99f3587a7b1782d.jpg",
 	"publisher": "CCMC",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bef9475609a4cd5c69f844387068a49b4e2ff57896a3e2514e4364910cb6b7dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3462945d65eb26083e06ebd50603b402dd29a9343212ea9cec04f27951862777.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/694b9926e241809d5d26a091c05f9b061e7f711da944366e7ab66a3c1bbb8282.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/29c7a86854e2f9eeb70c4e41fd2e92f5491e65ea5f48a37bbf966f13920deb4f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/efdd2ae65f8a42f14b75fc52bd8c34e362f044bd867fc70ab26692d4165b4a4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4a13dc9dbb68cdcabde5188fdc5fbb91bf2bc2907de868a6243132d2d6a0374e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131967/bef9475609a4cd5c69f844387068a49b4e2ff57896a3e2514e4364910cb6b7dc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131967/3462945d65eb26083e06ebd50603b402dd29a9343212ea9cec04f27951862777.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131967/694b9926e241809d5d26a091c05f9b061e7f711da944366e7ab66a3c1bbb8282.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131967/4a13dc9dbb68cdcabde5188fdc5fbb91bf2bc2907de868a6243132d2d6a0374e.jpg"
 	],
 	"releaseDate": 20261021,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Action",
+		"RPG"
+	],
+	"intro": "Enjoy a laid-back life in a fantasy world. Farming, fishing, mining, crafting, housing\u2026 and beyond the village, dungeons to explore and bosses to battle.",
+	"description": "\"holoVillage: Our Cozy Days\" is a game where you can live a carefree, laid-back life in a fantasy village together with your oshi.\n\n\u25a0 Enjoy a relaxing slow life of farming, mining, fishing, and more\nIn the village, you can till your fields, go fishing, craft with the materials you've gathered, open a shop to sell equipment, join the mini lives held on the beach\u2026 Play however you like and spend easygoing days with hololive members.\n\n\u25a0 hololive talents come to your village\nYou can welcome familiar hololive talents to your village as villagers and live alongside them.\nOf course they can lend a hand with farm work and other tasks, but you can also have them wear your favorite outfits, take photos together, and more...\nAs your Friendship grows, you may receive all kinds of gifts, such as lovely profile cards unique to each character and furniture.\n\nTake your time and build up memories together.\n\n\u25a0 Exciting dungeon exploration\nVast fields stretch out beyond the village.\nAll sorts of enemies appear, and there are even dungeons where powerful bosses lie in wait! You can enjoy thrilling adventures, too.\nMake the most of multiple weapon types, equipment customization and upgrades through smithing, the Job Ability tree, and more to reach ever greater heights!\n\n\u25a0 In-depth room design (housing)\nIn the rooms of your house and shop, you can freely arrange hololive-themed furniture, goods, and more to create an interior that's truly your own.\nThere are over 1,800 kinds of furniture!\nPlacement is extremely flexible: stack furniture on top of other furniture many layers high, hang items on the walls, and more.\nYou can also upload and publish the room you're proud of to the server, or go visit your friends' rooms.\n\n\u25a0 A huge variety of costumes and character customization\nIn this game, you can create your own character and change outfits.\nCreate a character that reflects yourself, or dress up as your favorite hololive talent...\nThere are over 1,300 costumes and character creation parts in total!\nYou can even have villagers wear the outfits you like.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "7.45 GiB"
 }

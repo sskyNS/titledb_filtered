@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000136990/a3586b3c63996969b6ec248d42f516e2c0089e11f5c59867d390b7b80962e68d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000136990/9475d7970a60369020858057c2a64a448651b0bfa500fae57802bb8c31cc505b",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a3586b3c63996969b6ec248d42f516e2c0089e11f5c59867d390b7b80962e68d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/232bee176fdb037cfae88a89edbcfaafd9d62486573454839ff508d6d445c779.jpg",
 	"publisher": "PUSHKA INTERACTIVE SOFTWARE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b1b7e94629a5d86ca9ebd8b156b1a05e840083d089b54aa7ea2371a0ecb70d56.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da6d6c7e694d6eb66ef30a4a13ad51afba1c32f61f650ca9936842881455e893.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30f59f860ad6c0eae652629b1cdf9ef9dcbf3e4a7f730b26813aefee63e1312e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/99b196f1e631be31a99bd1f890d8bde3c4c68156a1b30b8f258e5c0763303997.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc52ec8fef02bc72a1ad39f57898148558aa817dbaa1e232ae51dc0d3d27171b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/13bfe908c88093ce935240c7e5c08a06696f7f3b7ffbc4613d18cb3240fc8461.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136990/b1b7e94629a5d86ca9ebd8b156b1a05e840083d089b54aa7ea2371a0ecb70d56.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136990/da6d6c7e694d6eb66ef30a4a13ad51afba1c32f61f650ca9936842881455e893.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136990/30f59f860ad6c0eae652629b1cdf9ef9dcbf3e4a7f730b26813aefee63e1312e.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136990/13bfe908c88093ce935240c7e5c08a06696f7f3b7ffbc4613d18cb3240fc8461.jpg"
 	],
 	"releaseDate": 20261123,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Strategy",
+		"Utility"
+	],
+	"intro": "Jaden Industries is a relaxing factory-building puzzle game.",
+	"description": "\"Build. Optimize. Relax.\n\nWelcome to the Jaden Industries, Engineer - a calm Archipelago of floating islands awaiting exploration.\nAs an Engineer on an airship expedition, your task is to set up production across the skies by designing elegant systems of extraction, transport, and refinement. And even, maybe, you can try to uncover the mysteries at the heart of the Archipelago.\n\nA Tiny Factory-Builder Experience\nEach island is a self-contained engineering puzzle where precision and creativity shape the outcome.\nConnect conveyors, mixers, and processing machines to transform elemental resources into complex alchemical products - from raw dust to bottled elixirs or astral fabric. Stay within budget to earn higher rewards. Research technologies to unlock new machines and increase the efficiency for new islands or revisit earlier islands to refine your designs.\n\nBeginner-Friendly & Stress-Free\nThere\u2019s no rush or pressure - just the meditative rhythm of automation and the quiet satisfaction of making everything work in perfect harmony.\nJaden Industries invites you to think, experiment, and discover beauty in balance.\"",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "1.51 GiB"
+	"size": "600 MiB"
 }

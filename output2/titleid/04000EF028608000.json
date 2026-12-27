@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130778/38dfda47dba45e1ae264f35f8f27faedc016754a9957d0f30c17232357de0b5c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130778/168037c92f531e1b674c769f9d21c71076d742132f2ee696ebacbda871cea1d9",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/38dfda47dba45e1ae264f35f8f27faedc016754a9957d0f30c17232357de0b5c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/02648d6d0cec44aef78c7c267f3abc210bcdd7a540386173742eebc098bb4548.jpg",
 	"publisher": "Foot Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7e3dc0bd538fc14ef071eff39a64991d7ef056e026d19fd76af3ca217c06efd7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4be2692d19b527cde4e262d3fe1fd9845a2f4c1d5c9bf233b89af19d5f7c522e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b104b6358b4a6d02bd5949e0b8de82974696f536429fae5e0e4caba2fc67a691.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08b46e108a4460623062401c272ee248d91043a8f8cf8e2dcd56eb2177216e8e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a761c1e2f4857af8eab3d8a618e863c17a7b527c2891bf3ce0e30ab1e4b6162.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b411656167b595e7d744ed3af8aef83665f4328b518db059325ea46de770ab39.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130778/7e3dc0bd538fc14ef071eff39a64991d7ef056e026d19fd76af3ca217c06efd7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130778/4be2692d19b527cde4e262d3fe1fd9845a2f4c1d5c9bf233b89af19d5f7c522e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130778/b104b6358b4a6d02bd5949e0b8de82974696f536429fae5e0e4caba2fc67a691.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130778/b411656167b595e7d744ed3af8aef83665f4328b518db059325ea46de770ab39.jpg"
 	],
 	"releaseDate": 20260820,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Puzzle",
+		"Strategy"
+	],
+	"intro": "Dogpile is a roguelike deck builder about merging cute dogs into bigger dogs. Play dogs, get money, customize your dogs with special Traits, refine your deck, PLAY MORE DOGS! DOGS!",
+	"description": "When two of the same dog touch, BAM! You get a BIGGER dog. With careful placement, some clever purchases, and a can-do attitude, you can merge pups strategically and achieve the biggest dogs imaginable.\n\nYou really shouldn't adopt a dozen dogs, but now you can! Dogpile gets you to wrangle a cute collection of canines into the perfect deck, customize them, and play them expertly. Manage the clutter, upgrade and improve your cards as you go, and strive for the BIGGEST dogs.\n\nLike in real life, dogs come with quirks and untapped potential! You\u2019ll discover any variety of weird traits such as Barky, Sleepy, Timid, Cool and more. Take your dogs to the Dog Wash to add even more traits, and find Dog Tags that bolster and benefit from Trait synergy!\n\nUtilize a clever array of powerful Dog Tags to modify how your dogs and their Traits function. Find interesting synergies and unique combos to aid you in all of your merging endeavors. And always remember your ultimate goal: BIGGER!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Crude Humor",
+		"Mild Language",
+		"Use of Tobacco"
+	],
 	"dlcs": [],
-	"size": "832 MiB"
+	"size": "500 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136320/a66b4f37b388bcc7077661cf4f962e3229509407683222b2389ba4ea0cb68e96.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/be3f0a2e83f74d4d96125ddd1bbc5052_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a66b4f37b388bcc7077661cf4f962e3229509407683222b2389ba4ea0cb68e96.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a0b4df9be0209cd61d06a4b15d01b698b5031caf610f05af0ff2647f7e2c2317.jpg",
 	"publisher": "Piotr Rochala",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1d28889d818c58a01e944aee4fc870113af4093429082a30e33a0c4be7eb802d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2b692e43a43602e410b09fcd50f9ba79a6e0d5aac5d8b41fbf083ff06662a301.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c2697d2587265ba39c6ac67e28833bdd85afaad1614f1058457385b8707b636.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3eec45605e2d812ab8bd9df04b396e85e338db0077d91d727a3c4e6ae61acbee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b5cda688a8b84fa7a71511f2ffe583d27930b55b6c0616becf6fbaca280398d0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/84e548a714965ccd2c9561e35f6663a077f52b6da04a2fabea1882b852d2628a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136320/1d28889d818c58a01e944aee4fc870113af4093429082a30e33a0c4be7eb802d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136320/2b692e43a43602e410b09fcd50f9ba79a6e0d5aac5d8b41fbf083ff06662a301.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136320/1c2697d2587265ba39c6ac67e28833bdd85afaad1614f1058457385b8707b636.jpg",
@@ -11,13 +17,19 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136320/84e548a714965ccd2c9561e35f6663a077f52b6da04a2fabea1882b852d2628a.jpg"
 	],
 	"releaseDate": 20270114,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Strategy",
+		"Arcade"
+	],
+	"intro": "Wire runes into spells. Read the monster. Win the fight.",
+	"description": "Spellwire is a puzzle battler. Every fight is a grid: lay wire from your mana crystal through rune stones to build the spell that beats the monster in front of you.\n\nEach turn your crystal sends mana along the wire, one tile at a time, and every rune it passes changes it. Element runes turn it to fire, ice, wind, earth or arcane power, Amplify makes it stronger, and a Splitter sends it two ways. Whatever reaches the end of the wire fires as a Bolt, a Beam or a Blast. Your crystal is also your health, so a bigger spell leaves you less to survive on.\n\nFeatures:\n- Build each spell as a circuit, rune by rune\n- Elements, attacks, shields and splitters to combine\n- Your crystal is both your mana and your health\n- Monsters with weaknesses and traits that change your plan\n- A journey through the Forest, the Mountain, Hell and the Void\n- A match-three Arcade mode",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "211 MiB"
 }

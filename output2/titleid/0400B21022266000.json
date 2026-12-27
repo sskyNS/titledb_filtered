@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097826/2fef9ae0ce3c03fc5066e028fb9d0ca997b502a2a7cb6853911a623b18cf96c2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3c7af9b8381d4197b5730f20dc75f13e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2fef9ae0ce3c03fc5066e028fb9d0ca997b502a2a7cb6853911a623b18cf96c2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a892c4012a178672ff2a7712ead6436746c88ec2b09c886a50e03c7bcb4d2005.jpg",
 	"publisher": "2K",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3684519107cf945a55fbb76392cf00fcff5e8fba0d3b0fa0fce53103bf67dedb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/564d7db45bb3fe2d7de5cc3379a429bde17b978c5c93d234b772413172f83e0c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/029fe3ac829b433385b00ce139257268c700b54b771073330cd1e2a97c23656f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/58da40dbfdff1f21e7dc81d4f8805d2cd129a12cb15248ecad95b6f746e17e3e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e381826b8ed4bfd0cdade38db038d7e835e5ddf30999204d6d2cab631ffabc37.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d16218017a4634f1b0ae7bf09e1dcc902b046323b3ceb7601ce047a4b000d83.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097826/3684519107cf945a55fbb76392cf00fcff5e8fba0d3b0fa0fce53103bf67dedb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097826/564d7db45bb3fe2d7de5cc3379a429bde17b978c5c93d234b772413172f83e0c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097826/029fe3ac829b433385b00ce139257268c700b54b771073330cd1e2a97c23656f.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097826/4d16218017a4634f1b0ae7bf09e1dcc902b046323b3ceb7601ce047a4b000d83.jpg"
 	],
 	"releaseDate": 20250723,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Simulation"
+	],
+	"intro": "Rule Beyond the Ring",
+	"description": "RULE BEYOND THE RING\nIn a franchise first, step outside the ropes and onto The Island\u2014an immersive, WWE-themed world filled with epic arenas, challenges, and live events. Fight to join the Bloodline with \u201cThe Original Tribal Chief\u201d Roman Reigns, as you upgrade and customize your MySUPERSTAR through multiple storyline chapters.\n\n2K SHOWCASE: THE BLOODLINE'S DYNASTY\nThe all-new Showcase, hosted by \u201cThe Wiseman\u201d Paul Heyman, celebrates one of the most historic family dynasties in wrestling. Relive legendary showdowns or dream matches between The Bloodline and WWE Superstars and Legends.\n\nEXPANDED GAMEPLAY\nIntergender wrestling makes its long-awaited debut in the WWE 2K franchise! Additional features include the return of chain wrestling, Underground and Bloodline Rules match types, barricade diving, and more.\n\nMyGM GOES WORLDWIDE\nTake your show on the road with MyGM, now featuring online multiplayer. Draft WWE Superstars and Legends to your show\u2019s roster and lead your brand through multi-week seasons.\n\nYOUR UNIVERSE, YOUR WAY\nNew upgrades give greater control over your Universe experience featuring commentary-driven promos with new cutscenes, branching choices, and multiple outcomes.\n\nA UNIFIED MyRISE\nTake control of your Superstar from the women\u2019s or men\u2019s divisions in a singular multi-gender MyRISE storyline where Bayley, Kevin Owens, and other Superstars infiltrate NXT in an attempt to take control of the entire WWE universe. Featuring new brawl environments, unlockable arenas, characters, and more\u2014plus new ally storylines involving Jey Uso, Bianca Belair, and other WWE Superstars.\n\nA ROSTER FOR THE AGES\nWWE 2K25 brings you an unparalleled lineup of current Superstars, Legends and Hall of Famers. The 300+ stacked roster spans multiple generations and features Seth \"Freakin\" Rollins, Undertaker, \"The American Nightmare\" Cody Rhodes, CM Punk, Jade Cargill, and more.",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 8,
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Mild Blood",
+		"Mild Suggestive Themes",
+		"Use of Alcohol",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases (Includes Random Items)"
+	],
 	"dlcs": [],
 	"size": "77.26 GiB"
 }

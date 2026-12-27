@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112492/91e3ec7fcb49f59ad693abfd709950ce9e2a0a6402a5baee996990e57f2d931b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112492/6d7d0aa0cdf910e324459bad814a95149559e41e60129bacece2718301ee6b86",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/91e3ec7fcb49f59ad693abfd709950ce9e2a0a6402a5baee996990e57f2d931b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1be8cf21641b9752db2a9542d835339ff4ba0743640f2df402ff390d39719021.jpg",
 	"publisher": "AMATA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/016aec57f4fd603655caac03b24e08292131ce8b4afae234b857db4747c1c6cb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a15ac4f2534f9a9e4a07aaa68eb6b81ecbeda204b045a083e43afa89b0446c9f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7b31295d15808e86fc428c434fb72dc996b743b1613fee2b87fa571ca5f22f96.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b7cf9429ddf09d27b73ecbfafaf4c17f6024b2722dd3db2fb5d5cdc57d3f003d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d4cca952f7192ca6742258486aba1e19df803599a9e242d2a08e7e65da23ea4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d323df0ccce3bd8d5a20d2bba4a6ebae4fa94aad0a16cdb9a410ec5ad82d9d1c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112492/016aec57f4fd603655caac03b24e08292131ce8b4afae234b857db4747c1c6cb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112492/a15ac4f2534f9a9e4a07aaa68eb6b81ecbeda204b045a083e43afa89b0446c9f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112492/7b31295d15808e86fc428c434fb72dc996b743b1613fee2b87fa571ca5f22f96.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112492/d323df0ccce3bd8d5a20d2bba4a6ebae4fa94aad0a16cdb9a410ec5ad82d9d1c.jpg"
 	],
 	"releaseDate": 20260729,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Fighting"
+	],
+	"intro": "A Japanese-style horror TPS game where you can fight back against the spirits",
+	"description": "This game is not a classic Japanese horror game where you can't fight back against the spirits. In Kinki Spiritual Affairs Bureau, you're just as much of a threat as the spirits themselves!\n\nThe story takes place in Japan, where exorcisms are carried out by government agents. The protagonist is Mizuki Shiraishi, who is an exorcist from the Kinki Spiritual Affairs Bureau. Mizuki visits Saiga Village in Nara to investigate a mystery in which all trances of the village have been wiped off the internet. Upon her arrival, she discovers all villagers have gone missing and the village is infested with a disproportionate number of unlawful spirits.\nElectricity, communications, and the internet in the village have been all cut-off, and Shiraishi also finds out that someone is pulling the strings behind the incident.\n\nShiraishi pursues the mystery with radio assistance from her boss Kohinata and her junior co-worker Maruoka.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Intense Violence",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "5.27 GiB"
 }

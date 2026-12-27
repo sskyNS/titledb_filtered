@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103459/463c88b9defa517be9227d851857d27926c9e2ffe18337790d47a948a3af1ef5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/dae7c1d538294612b118c923cda53ba9_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/463c88b9defa517be9227d851857d27926c9e2ffe18337790d47a948a3af1ef5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c8cc7b7077f5340de35fbec612544fcc283ec91291384a79b0b73910494917ee.jpg",
 	"publisher": "Nintendo",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6c233749c2311251c1df347f5e46016b95c293d1568e1196b44d6712dcfae308.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d436e6809b6e3cb0ae48d70d27fe405c39045a4248098439f9ac431f8f2e167c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fbe77762b0ba94c9f42514a67214b710e7f43dc659fceab58c29d780e9a89aa9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8d0350383a2af078565350a1a11450738bace496269690a8d07e1faf7bc346e5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/688342401661bbc6d50eb97b4e6f706184e58341e6e3e5f59775bddfc0e7638d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/098d46c06e02364741a89c96bd91a194e817905c7f45b5f08ea76346d328742c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103459/5c64f5f77b2337252b379076edc705712a5beeaff08a104269a2ccf8fc9445c9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103459/6c233749c2311251c1df347f5e46016b95c293d1568e1196b44d6712dcfae308.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103459/d436e6809b6e3cb0ae48d70d27fe405c39045a4248098439f9ac431f8f2e167c.jpg",
@@ -12,13 +18,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103459/098d46c06e02364741a89c96bd91a194e817905c7f45b5f08ea76346d328742c.jpg"
 	],
 	"releaseDate": 20251106,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Fighting"
+	],
+	"intro": "Battle hordes of enemies in the untold story of the Imprisoning War",
+	"description": "Fight the war for ancient Hyrule! Step on to the battlefield as Princess Zelda, King Rauru, and other legendary heroes as you fight to reclaim your homeland\u2014and live the story of Demon King Ganondorf\u2019s invasion that was only briefly alluded to in The Legend of Zelda\u2122: Tears of the Kingdom game.\n\nFight alongside new and familiar heroes to defend Hyrule from the Demon King\n\nPrincess Zelda is not alone in this war! Join Mineru, the Sages, and even some brand-new heroes in battles against Ganondorf\u2019s forces. Combine powerful Zonai Devices with your heroes\u2019 signature abilities to take down powerful bosses and their legions of minions.\n\nTeam up with a friend in two-player local co-op via split screen or GameShare\n\nJoin up with a friend for two-player local co-op, and you can spread out to cover more ground as the war unfolds\u2014or stick together and combine your powers to smash the opposition. Play split-screen on a single system, or on two separate systems via GameShare*\u2014either way, only one person needs to have the game.\n\nTap any compatible amiibo\u2122 for extra items\n\nScan any compatible amiibo accessory** to get in-game rewards including crafting materials and other items that you might find helpful in your quest to defeat the Demon King!\n\nUse save data from Hyrule Warriors: Age of Calamity or The Legend of Zelda: Tears of the Kingdom to get additional weapons\n\nIf you have save data from the Hyrule Warriors: Age of Calamity game on your system when you play, you\u2019ll receive a High Guard\u2019s Claymore. If you have save data from the Legend of Zelda: Tears of the Kingdom game, you receive a High Guard\u2019s Sword. These weapons can be redeemed after returning to the Hyrule map upon completion of The Howling Tempests mission.\n\nUnlock additional challenges and rewards in free updates\n\nTake on extra battles and even more fearsome enemies in two free content updates. After completing the main story, you can replay certain battles to fight more powerful foes, including Phantom Ganon\u2014and you can even unlock Forbidden Difficulty for an even greater challenge!\n\nEarn additional in-game rewards including three weapons, a Sync Strike for Zelda and Calamo, Unique Skills for the Mysterious Construct, Pure Zonaite Steel for upgrading your weapons, and more.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "43.53 GiB"
 }

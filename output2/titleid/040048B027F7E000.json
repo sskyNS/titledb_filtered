@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123945/241f73a2c8ea7b1ef3df9709aacaf7f5c322fd143602213a1d620de94022c769.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a148d216765b4528bb8a4073e489f08c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/241f73a2c8ea7b1ef3df9709aacaf7f5c322fd143602213a1d620de94022c769.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/20af13f88afbf5cfb260685c80d653944659e34ec5680473a4ea96a526787798.jpg",
 	"publisher": "Outright Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1735352f7362eeda625ddbbfd06b555123eca87085ebfb322eb609e34eac17b7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1df553259ace5987a926c83414675714f04dabc273898a6e3a54f6dbcb02baf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad1d4a8dffa350344d077b95a4f933d9512f16346f37117173a2fd22927b5b9b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fabb2a664fee8261753f8b1ead53a7091b406b64f464030d06858fdd561db99e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/277f8953c3082c444e29e42ddf1755916ff94330466ee6e52a35f4ab897a7be7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1292487c752431678b02fd8a697c09d81fe1f06583f0ddbcf6907edbc93e1c02.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123945/1735352f7362eeda625ddbbfd06b555123eca87085ebfb322eb609e34eac17b7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123945/f1df553259ace5987a926c83414675714f04dabc273898a6e3a54f6dbcb02baf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123945/ad1d4a8dffa350344d077b95a4f933d9512f16346f37117173a2fd22927b5b9b.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123945/1292487c752431678b02fd8a697c09d81fe1f06583f0ddbcf6907edbc93e1c02.jpg"
 	],
 	"releaseDate": 20261002,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Action"
+	],
+	"intro": "Join the PAW Patrol and Rex on colossal missions across Dino Island. Create roar-some looks, play minigames with friends and more.",
+	"description": "ROARR! Sounds like trouble\u2026 Did that come from Dino Island? Mayor Humdinger is causing chaos, making the dinosaurs scared and run away.\n\nLeap into colossal rescue missions with Chase, Marshall, Rubble, Skye, Rocky, and Zuma. Explore the Dino Plains and care for dinos at the Paleo Center. Drive across the shores and jungle to discover collectibles.\n\nCreate roar-some new looks for your pup, vehicle, and dinosaurs. Play fun minigames in solo or in two-player mode.\n\nCan you stop the chaos before the volcano erupts? No dino\u2019s too big, no pup\u2019s too small in this prehistoric adventure!\n\nBE STRONG, BRAVE AND ROAR: Have Rex and Timmy by your side as you play with Chase, Marshall, Rubble, Skye, Rocky, and Zuma.\n\nRESCUE DINOS: Help lost dinosaurs find their way back to their families and care for them at the Paleo Center.\n\nFOSSIL-FILLED ACTION: Activate your pup\u2019s unique skills anytime to overcome obstacles and stop Humdinger\u2019s chaos.\n\nSTOMP AROUND IN STYLE: Uncover accessories, skins and decorations to upgrade your pup and dino\u2019s look.\n\nEXPLORE THE WILDS: Discover the Dino Plains, shores with secret pools, jungle filled with tropical fruit, and crystal caves in the volcano.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "3.43 GiB"
+	"size": "2.93 GiB"
 }

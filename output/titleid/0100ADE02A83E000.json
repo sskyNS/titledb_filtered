@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139115/09766e55a35cf8097ff6ec1e9b1fff39c0b53a305353896d9c92890f43fbda0f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3125819b8ca44a58beb57939bc3b7428_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/09766e55a35cf8097ff6ec1e9b1fff39c0b53a305353896d9c92890f43fbda0f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9411e2d5b98b9ccd7c4aa5bc539a074da15c6d736aafe3ab5fc37a5c4873887b.jpg",
 	"publisher": "Baltoro Minis",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/67e66f211f8b5a2920a18f615186ce16ddd8b0ca1dae512a7fb1e95eb2df7fb8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/297c9393f140b9609c22b9076e36aebaa07236e12e32f048869b9f8d9a6383a4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9059d9fdc96033e8bd807bc22c171868e2d609574a8547d8d6f4c68bf788d26d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9df7c8440b70915ede48feea935995d87535436c1629323c4b1e161465a792f3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a150e8b39ee0a0220edafae7475b012c4146b1d04f88930c0e6c2f20cd53e2c6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2823c2ef7a447f2d638303af2de8cc3b491beab35830a1df26a0263f822aeb71.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139115/67e66f211f8b5a2920a18f615186ce16ddd8b0ca1dae512a7fb1e95eb2df7fb8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139115/297c9393f140b9609c22b9076e36aebaa07236e12e32f048869b9f8d9a6383a4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139115/9059d9fdc96033e8bd807bc22c171868e2d609574a8547d8d6f4c68bf788d26d.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139115/2823c2ef7a447f2d638303af2de8cc3b491beab35830a1df26a0263f822aeb71.jpg"
 	],
 	"releaseDate": 20261225,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Simulation",
+		"Lifestyle"
+	],
+	"intro": "Where happy tails get stylish!",
+	"description": "Welcome to Pet Groomer Pupispa \u2013 The Ultimate Paw-some Salon!\n\nDo you love puppies and dream of running your very own pet spa? Grab your controller and become the top dog stylist in town! A pack of adorable furry friends is waiting for a bubbly bath, a trendy haircut, and super-cute dress-ups!\n\nWhat\u2019s Waiting for You in the Game?\n\n* Wash fluffy coats with gentle suds, rinse, blow-dry, comb out tangles, trim fur, and clip nails like a true professional groomer!\n* 12 Adorable Doggos! Meet 4 lovable breeds, each coming in 3 unique coat colors. Which pup will be your best friend?\n* Pup Fashion Runway! Style your furry clients with 8 fun hats, 8 stylish outfits, 8 colorful collars, 8 cool glasses, and 8 fancy tail accessories!\n* Cozy Backdrops! Choose from 4 lovely backgrounds to set the perfect mood for your salon photoshoots.\n* Relaxing Beats! Enjoy soothing, cheerful music while pampering happy pups!\n\nPut on your stylist apron and get ready to make every puppy smile and wag with joy!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"In-Game Purchases"
+	],
 	"dlcs": [],
-	"size": "304 MiB"
+	"size": "524 MiB"
 }

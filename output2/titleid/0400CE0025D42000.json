@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110123/ce773ca9bd3d7bb606fab8cd9fd91f2bcecaf53fdf753109e26fa46669ee9c6b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110123/c6710335573debd84e27332608514e346291f5221e5e206c348a449a2f4feec1",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ce773ca9bd3d7bb606fab8cd9fd91f2bcecaf53fdf753109e26fa46669ee9c6b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3bf11520cd9e2d2e4134020b838e8ff8c45a41f9df622974d72a56e3133a9a3e.jpg",
 	"publisher": "Electronic Arts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7e57f9cbb07268844c28954c329b0d5b85cf9b081042507cb755cd11c27b3132.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9dba8d033568e6ba6e649e30a20df213dddcabbd5766d0d6c50117b5aafb5491.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/38b3cb9a419551a74e60d92763f136ad1e3ce55c36bfcc7c42f25eb6f0572a90.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/48a43c5d6540cba02e74967865ea337b9e927b42601e262dadd18a86876ac65f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fa61788974fc4e64db2cd2558a0503bf6b6ee4e20a344019b007ed648d626465.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ecf4547e82a0e4977a4efbf5552e28e04e801bdd5da2787b95c58b16cb258b9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110123/7e57f9cbb07268844c28954c329b0d5b85cf9b081042507cb755cd11c27b3132.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110123/9dba8d033568e6ba6e649e30a20df213dddcabbd5766d0d6c50117b5aafb5491.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110123/38b3cb9a419551a74e60d92763f136ad1e3ce55c36bfcc7c42f25eb6f0572a90.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110123/7ecf4547e82a0e4977a4efbf5552e28e04e801bdd5da2787b95c58b16cb258b9.jpg"
 	],
 	"releaseDate": 20260925,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Simulation",
+		"Multiplayer"
+	],
+	"intro": "The World's Game",
+	"description": "Welcome to The World\u2019s Game in EA SPORTS FC\u2122 27.\n\nStep into The Grounds\u2021\u2021, a social football playground where the streets meet the stadium. From Kickabouts and 1v1s to teaming up with friends in Clubs, connect with renowned football mentors, improve your abilities, and express yourself on and off the pitch.\nFeel greater control in every game mode with more fluid, true-to-life gameplay, featuring dynamic corners, enhanced attacking awareness, player-focused defending tailored for competitive play, and more community-driven innovations.\nSign your next star in Manager Career through a rebuilt Transfer Market with realistic player values and active club bidding. Master new negotiation tactics, including performance and buy-back clauses, as Dynamic OVRs reflect player form, morale, and fitness across every club.\nImmortalise your dream club in Football Ultimate Team\u2122 with the brand-new FUT Gallery. Curate your favourite Player Items to grow your Gallery Level, earn rewards, and build your Club\u2019s identity throughout the new football season.\nExperience unrivalled authenticity in EA SPORTS FC\u2122 27, with match data from the world\u2019s top leagues powering 21,000+ licensed players.\n\n\u2021\u2021The Grounds mode, including Clubs, only available on Nintendo Switch\u2122 2 version.\n\nThis game includes optional in-game purchases of virtual currency that can be used to acquire virtual in-game items, including a random selection of virtual in-game items.",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Users Interact",
+		"In-Game Purchases (Includes Random Items)"
+	],
 	"dlcs": [],
 	"size": "76.39 GiB"
 }

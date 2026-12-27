@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131552/7afa7384c734843e621b1aae46e78bacb700510b95ffe49d94e30a21a76f01df.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cbcb0c943f5b41018c7f987ed9bda4d1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7afa7384c734843e621b1aae46e78bacb700510b95ffe49d94e30a21a76f01df.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6b3d564699f44fc489bc3df8224a57e6fa804cca17405381f6ff1f918d9a4b2c.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/dcadc3975014a84593370570b67995295e924cd0e9e556fe07010a691a46ae1b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f699b2e3b4d1f78f7cb07b1fc7aebbf62c2d10216d1bc821bb90cf24b2318d91.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4781eab2f502c3ea83bb5dfd1698a5e39051f145b7b0ed607c4ee49ec3d47857.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8cefbe82d65fd1a6ae6932fec7df085e84830b059003f90325112d77e2af08f8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e34bc82faec64542ea37b9eafaa7f2dd6c28b8230c13bbbc2e2c497d241a7e80.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/664a4ffd8f7b5b01c85f04a19dbf6476b7f8f9cfb5ef3111a722bc68c67f8016.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131552/dcadc3975014a84593370570b67995295e924cd0e9e556fe07010a691a46ae1b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131552/f699b2e3b4d1f78f7cb07b1fc7aebbf62c2d10216d1bc821bb90cf24b2318d91.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131552/4781eab2f502c3ea83bb5dfd1698a5e39051f145b7b0ed607c4ee49ec3d47857.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131552/664a4ffd8f7b5b01c85f04a19dbf6476b7f8f9cfb5ef3111a722bc68c67f8016.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "Can you defeat the mysterious army threatening the 4th Galaxy?!",
+	"description": "\"EXZISUS\" is a shooting game released by TAITO in 1987.\nControl Cosmo Fighter Robin and defeat the mysterious army infesting the 4th Galaxy using your blaster and missiles.\nEach item collected powers Robin up, allowing it to transform into Turbo Jet mode or summon bird and dog animal robots to support you in attack.\nAim for the weak parts of the giant robots waiting at the end of each stage.\n\nThe \"Arcade Archives\" series has faithfully reproduced many classic Arcade masterpieces.\nPlayers can change various game settings such as game difficulty, and also reproduce the atmosphere of arcade display settings at that time. Players can also compete against each other from all over the world with their high scores.\nPlease enjoy the masterpieces that built a generation for video games.\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "125 MiB"
 }

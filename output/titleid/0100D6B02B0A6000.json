@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142647/d02f15c7a3ce4df9ee2465e431b5b69269f6213a0b0fe10390d701e0fb370d37.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142647/cff46bd1dbf2dd0167c22527d03b3e457b413d2cd448152ba60ecdd6bab7daf4",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d02f15c7a3ce4df9ee2465e431b5b69269f6213a0b0fe10390d701e0fb370d37.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8cfc5217c2382667f90b4b2afddbc6bd268f938cb39414a627e929c0bf769dec.jpg",
 	"publisher": "SaShiSuSe Soft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/041895277fb02ea075df3626c34c5ceda0158421e76f2bf649f5de1ccf4ea3f8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f42d75d7e0e15b807b7f7e4f17207f0a049d097eb2c3e81f38c4ef06adc439f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/688d63a1e9f44264903adb108781f110c775a8b540c81096fb2bdd10173ecebe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d633087448eb5f18c659a825ce4a8c73d28b4d6558de0557cd32abea82f3cf3d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a710f9b3741c010858404f51c3778c44f2c9320b7c7cc6c537453ba7b9c491a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c02e227ea9edc4bcd80385efd9da3e7108ee067e16a9cf8bb2457cb0026819f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142647/041895277fb02ea075df3626c34c5ceda0158421e76f2bf649f5de1ccf4ea3f8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142647/9f42d75d7e0e15b807b7f7e4f17207f0a049d097eb2c3e81f38c4ef06adc439f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142647/688d63a1e9f44264903adb108781f110c775a8b540c81096fb2bdd10173ecebe.jpg",
@@ -11,13 +17,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142647/1c02e227ea9edc4bcd80385efd9da3e7108ee067e16a9cf8bb2457cb0026819f.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Squish, squeeze, and stretch!\nUnbox cute squishies, decorate them, and go live!\nA soothing ASMR game you can touch.",
+	"description": "You're a squishy streamer!\nUnbox today's cute squishy, decorate it, and show it off to your viewers.\n\nPeel the sticker and open the box.\nBagged squishies? Trace the dotted line and snip the bag open.\nAdd glitter and hearts, and then it's time to go live!\n\nPress, hold, and stroke.\nThe squishy feel and satisfying sounds get the chat buzzing.\nClear Tasks and answer viewer Requests to raise Satisfaction!\n\n\u25a0 20 squishies\nPaw pads, butter, bread, cat mochi, fried shrimp, marshmallow, pudding, shaved ice, bubble tea, and a water yo-yo.\nGet Rank S to unlock their sparkly Special versions.\n\n\u25a0 4 streamers\nMilk, Cocoa, Sora, and Shizuku each have their own special skill.\n\n\u25a0 Squish forever in Free Play\nNo timer, no score. Squish as much as you like and relax.\n\n\u25a0 Touch screen or Joy-Con\u2122\nSquish directly with your fingers in handheld mode, or play with Joy-Con\u2122 in TV mode.\n\n\u25a0 Streaming and videos welcome\nAnyone, individuals and companies alike, may stream, record, and upload videos of this game without permission. Monetization is also allowed.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "343 MiB"
+	"size": "388 MiB"
 }

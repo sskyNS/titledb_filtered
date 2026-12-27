@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140408/ef29fcb5fc902bfd4e2587496d6943fe9908f48c8cf58ea050ed973b5da2c5ef.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140408/c080fbcccc322f0e36eacea4adef01da559451c84cedec2bb41a56fce256b144",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ef29fcb5fc902bfd4e2587496d6943fe9908f48c8cf58ea050ed973b5da2c5ef.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c63191586ce0b1cc8ca2156c12bc4eb42ca66eb4b234b51b4baca47eb324db52.jpg",
 	"publisher": "Dinomore Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ca604a747d6dd5dace5cbd48bf83b276a4f4727524844ff6d544b796b9144cb4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c063b2a2def4f83295a845ed18e0ce37cf03ed511c19cac2ed094ca4a83e2c35.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4ceea63cba95f664337738d06e19caa80d9ce54acc37858fef68e9581e585a1d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3e74fcc3735d87267d422ed06cb5bf84be35d91f5af80b9c4f6f2849d6bd9103.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/69cbf954a6f8b5be64655e09405df49a86302e91373b8689a604a154d390c8f1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0e2ae0d4b8c9189641ffc99c517aa40626d3eb89e583cfa9d9561970989e68a9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140408/ca604a747d6dd5dace5cbd48bf83b276a4f4727524844ff6d544b796b9144cb4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140408/c063b2a2def4f83295a845ed18e0ce37cf03ed511c19cac2ed094ca4a83e2c35.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140408/4ceea63cba95f664337738d06e19caa80d9ce54acc37858fef68e9581e585a1d.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140408/0e2ae0d4b8c9189641ffc99c517aa40626d3eb89e583cfa9d9561970989e68a9.jpg"
 	],
 	"releaseDate": 20261128,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Education",
+		"Study",
+		"Arcade"
+	],
+	"intro": "How sharp are you feeling today?\nTake the Smartopus challenge.\nGive your best. Then beat it!",
+	"description": "A sharp memory? Quick reflexes? A head for numbers? Put your skills to the test in Smartopus: IQ Quest!\n\nDive into 21 playful mini-games, discover your strengths, and give your friends something to talk about. Compare results with each other: who shines at math, whose memory stands out, and who gets a surprising Brain Age result? A little friendly rivalry could be just the excuse for one more try!\n\nSeven categories, plenty to discover\nExplore Color, Identify, Knowledge, Math, Memorize, Reflex, and Visualize, each with three stages.\n\nPlay with colors, tell things apart, put your knowledge to work, tackle numbers, test your memory, react quickly, and challenge your visual thinking. Your favorite category might be obvious\u2014or it might surprise you!\n\nPick your challenge\nChoose a category in Single Mode for a quick brain break or a few more attempts at a favorite stage. Focus on one skill or switch things up. You don't have to be great at everything to enjoy finding out where you shine.\n\nUnlock more of your quest\nStart with the first stage in each category. Earn at least 50 points to unlock the next, and follow your progress on the map. Every new stage brings another challenge and another score to chase.\n\nGo on a Survival adventure\nReady to mix things up? Progress through all seven categories in Survival Mode, working through the stages as you unlock them. Keep switching gears as different skills take their turn in the spotlight!\n\nDiscover your Brain Age\nComplete your Survival run to reveal your Brain Age\u2014a playful result based on your performance. Compare it with your friends' results or see how it changes on your next completed run. What will yours be?\n\nSee where you shine\nVisit High Scores to compare your category scores. Are numbers your strong point? Does your memory deserve a little more credit? Your results can help you choose what to play next.\n\nGive a lower-scoring category another go, or return to your strongest one and set your friends a personal best to beat. Compare results together and let the friendly rivalry begin!\n\nOne more try?\nUnlocked stages are ready to revisit whenever you feel like another attempt. Get familiar with the challenges, chase your best scores, and enjoy those moments when a tricky task finally clicks.\n\nYour next personal best is waiting. Dive in with Smartopus!\n\nBrain Age is an entertainment feature based on your in-game performance, not a scientific or medical assessment.",
+	"languages": [
+		"ja",
+		"en",
+		"fr",
+		"pt",
+		"es",
+		"de",
+		"ru",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "193 MiB"
 }

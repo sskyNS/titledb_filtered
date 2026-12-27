@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135438/d3f0f9eada7e01780bd639f112be15bef29b0e41ce6d7ef1dca4aa6b5139e4f7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b0ab9cb6c5a442208cf38d1e7564c74b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d3f0f9eada7e01780bd639f112be15bef29b0e41ce6d7ef1dca4aa6b5139e4f7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/53f1e8c4b9182040f6e2b981edd5919128b90a5c5cc02b76495e18ffc66e3eff.jpg",
 	"publisher": "AM Factory",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bc48ab6ccf27560eab17eea895d134eb61d930fa4ee4975dc6442ddc9b3f24e6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c6cf51c5cc7a4680aa774d309aba30774fd6344698e0f5c3d8a89b446046ac12.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4df9b586fd27e70b2808b26152b014d9f6892f4ed5437e2f8495330a824f7c3c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/349d54a7c328caa6965d36b49fd61c3bf1c46796c53aa5d3a09f99ceae51add9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a91dac524ebc6b435d9eeef5fc135bd8c62d8953e26e574d3938fdc4d06852ba.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d5c041c8b0e11c51faca1495b2c09711970dd138a765e295fd381fa46a15a5c3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135438/bc48ab6ccf27560eab17eea895d134eb61d930fa4ee4975dc6442ddc9b3f24e6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135438/c6cf51c5cc7a4680aa774d309aba30774fd6344698e0f5c3d8a89b446046ac12.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135438/4df9b586fd27e70b2808b26152b014d9f6892f4ed5437e2f8495330a824f7c3c.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135438/d5c041c8b0e11c51faca1495b2c09711970dd138a765e295fd381fa46a15a5c3.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Shooter"
+	],
+	"intro": "Race through space and destroy the enemy fleet closing in!",
+	"description": "A thrilling vertical-scrolling shooter set at the far reaches of the galaxy.\n\nASTERANOVA is an arcade-style vertical-scrolling shooter set across the vastness of space.\n\nHumanity stands on the brink of extinction after an invasion by a mysterious alien force.\nAs humanity\u2019s last hope, take control of a powerful fighter, destroy the enemy fleets closing in, and venture deeper into the galaxy.\n\nEach stage throws you into intense battles against waves of enemy fighters and warships.\nDodge incoming fire, keep shooting, and fight your way through the battlefield.\n\nAt the end of every stage, a massive and powerful boss awaits.\nStudy its movements, survive its relentless attacks, and strike when an opening appears.\n\nFrom deep space to distant planets, each stage features a different battlefield.\nTake on a wide variety of enemies and environments as you uncover the truth hidden within the galaxy.\n\nASTERANOVA also features score attack gameplay for players aiming for higher scores.\nHow efficiently can you destroy your enemies?\nHow much risk will you take to earn more points?\nHone your skills and aim for an even higher score.\n\nRelentless enemies, intense bullet patterns, and massive bosses stand in your way.\nUse your piloting skills to break through an overwhelming battlefield.\n\nThe future of the galaxy is in your hands.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "378 MiB"
+	"size": "450 MiB"
 }

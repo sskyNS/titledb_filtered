@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106873/934dba73c9176e9f4039516c3bf0bb46970642ff6b2d8dd9dabd1d06234ba897.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/84abe785053a4c298c3e566b06bb65c2_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/934dba73c9176e9f4039516c3bf0bb46970642ff6b2d8dd9dabd1d06234ba897.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2d0f33a1c6aecabdac45c418aee78a33d23f51683af2a2444aa60b4b599ab7ee.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d95a164d44d3f2594a3092ae200b3303612afbdd2b837bbab3daf40b78201251.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fff7939755fbea0dfe64c21e9f7c5dce0dd5c8df28e9a2c934cace62eb924270.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3829f76b75e07e82934cc34e67ded136a9f4faf1e702c9dfd8e960513e64c8a9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed385ed6c1604694798b5d00c59b5650eb7c1df2f4b6df85514ef5816c348941.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5261b0545f42d6f7856139c5e8e616db34567920351971d39bc47d30255edef8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1864908214911cc619759fce08ae213f2702e161a5692f54b3317a1cd90312c4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106873/d95a164d44d3f2594a3092ae200b3303612afbdd2b837bbab3daf40b78201251.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106873/fff7939755fbea0dfe64c21e9f7c5dce0dd5c8df28e9a2c934cace62eb924270.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106873/3829f76b75e07e82934cc34e67ded136a9f4faf1e702c9dfd8e960513e64c8a9.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106873/1864908214911cc619759fce08ae213f2702e161a5692f54b3317a1cd90312c4.jpg"
 	],
 	"releaseDate": 20251113,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Fighting"
+	],
+	"intro": "Galactic Fighters: Which mecha will you pilot, which weapon will you fight with?",
+	"description": "\"GALACTIC WARRIORS\" is a fighting game released by KONAMI in 1985.\nJoin the \"Robot Fighting\" event, a major craze among galactic humanity in Cosmic Year HIT 30,000, and aim for victory.\nYour protagonists are three beloved machines: SAMSON, GAEA, and POSEIDON.\nThe warriors of the cosmos roar through the stadium!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "84 MiB"
 }

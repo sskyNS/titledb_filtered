@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000132117/43888ef3996c562697bbd39cfde3556c6bcb7537587fdafef21a09db8c8fcf55.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/568a964bc06c4026b5231312dedaaf7f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/43888ef3996c562697bbd39cfde3556c6bcb7537587fdafef21a09db8c8fcf55.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f2f702b971a6712e8a7bf5bfe33f72f58312be3642d15a0dfbda5b0426624a2a.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b117c92d913ae899983ae573e69fadd248b2db6c2b5b8ade89a10246f678907c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4973a132cc9d0d4fc6063c63a1102aeaff200c6130e3d8bf3da4fecb49105197.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01429b5c679acbb95e5498a6cac115162b1b16e29a8d59385cc43a0d65de928b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fc84a0e277c6d63c331c9966a5d949355f941c9a31b6a5fe63d13960524d8bd1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/904325f4b619de1e0fb87871afec54a6df976ed5192c066b066b0864d8400c56.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a2175241ff449cd060c67a24debce0e31ec4417bc4ee0e518848b3b13e3d4609.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132117/b117c92d913ae899983ae573e69fadd248b2db6c2b5b8ade89a10246f678907c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132117/4973a132cc9d0d4fc6063c63a1102aeaff200c6130e3d8bf3da4fecb49105197.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132117/01429b5c679acbb95e5498a6cac115162b1b16e29a8d59385cc43a0d65de928b.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132117/a2175241ff449cd060c67a24debce0e31ec4417bc4ee0e518848b3b13e3d4609.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Music",
+		"Arcade",
+		"Puzzle"
+	],
+	"intro": "Grab your scalpel and find the beat: every cute plush has a secret inside, and the Mayor wants to know what it is.",
+	"description": "Welcome to Happy Autopsy, a kawaii horror rhythm game where the patients are adorable, the music is unhinged, and nothing in town is quite as sweet as it looks.\n\nYou\u2019re the new coroner of a candy-colored little town, and business is booming. Fluffy bunnies, sleepy bears and giggling kittens are rolling in one after another, and it\u2019s your job to open them up and find out what happened. Tap the points as they pop up and slice between them in time with the music. Every cut, stitch and discovery lands on the beat, and the better your rhythm, the cleaner the autopsy.\n\nWatching over your shoulder are the ever-smiling Mayor and the town\u2019s very enthusiastic Doctor. They hand out your tasks, praise your work, and keep a close eye on everything you uncover. Some of what you find inside the plushies, they\u2019d rather you didn\u2019t see.\n\nAfter each patient, pick new upgrades for your tools and techniques to handle tougher songs and stranger cases. Your choices also decide which path you\u2019re on: follow orders, dig deeper, or start asking the wrong questions. Several endings are waiting, and not all of them are happy.\n\nRhythm gameplay built around tapping and slicing to the beat\nCute plush patients with dark little secrets\nA catchy, chaotic soundtrack that gets crazier as the story unravels\nUpgrade choices between every level\nMultiple endings shaped by your decisions\nA cozy-creepy art style where adorable and unsettling go hand in hand\n\nStay cheerful. Stay on beat. And don\u2019t ask the Mayor about the stuffing.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "1.20 GiB"
 }

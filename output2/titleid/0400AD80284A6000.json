@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125621/febc474585545fb83b685d67d6c51b4341555310a5ac8573a696ea0b8068186c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125621/ee696d4f355137d77d69481806781c49753e1d2ded175130080803a4a941b385",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/febc474585545fb83b685d67d6c51b4341555310a5ac8573a696ea0b8068186c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5ded5c434f03a6d0f8d23ba115bd89ecd587bef0097805724de9daf73db8fac8.jpg",
 	"publisher": "PQube",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/58e4b7b5142976cf3ab6b9b91d436c2761b44dceacc54c9ccef5bd5dddc7e1c6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f12853ecea4500d265da3836d81af007d8a8f0e616ec99852250a331c67317b3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8c2de3daa0ee776fc029d700f692987d847d17c2d3992e740b71322e91f619f9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f6d1e9c2ce74a2d22bf10b8308b33adbbdae5d6f62b52fcd2b4e13b58c3ed3a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/80784909e61bcd928bf560f250b569c73fd3e0adfa39ee6ea713d4e991235ceb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e4ede32636167ded9e7b5033ec40e5098b1b220f2923d2fe07c1ff95bbec5f91.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125621/58e4b7b5142976cf3ab6b9b91d436c2761b44dceacc54c9ccef5bd5dddc7e1c6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125621/f12853ecea4500d265da3836d81af007d8a8f0e616ec99852250a331c67317b3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125621/8c2de3daa0ee776fc029d700f692987d847d17c2d3992e740b71322e91f619f9.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125621/e4ede32636167ded9e7b5033ec40e5098b1b220f2923d2fe07c1ff95bbec5f91.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Explore peaceful natural landscapes as Boris, a curious baby boar.",
+	"description": "Adorable Adventures is a relaxing third-person exploration game where you play as Boris, a curious baby boar who must learn to use his nose to reunite with his family, who were separated after a forest fire.\n\nAcross rolling meadows, sun-dappled forest paths, deep caves, and rocky highlands, identify scents and follow trails to learn more about the world around you. Search for your brothers and sisters, uncover secrets, and expand your library of smells against the backdrop of a gentle and heart-warming story.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "1.48 GiB"
 }

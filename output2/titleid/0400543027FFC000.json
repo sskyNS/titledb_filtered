@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000124103/3654d3c7c10a891b92b2075b12907bd64a8452c587f56738271d79d273fca349.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9b6e21fd7d7546cd8b7d1f469794c8c1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3654d3c7c10a891b92b2075b12907bd64a8452c587f56738271d79d273fca349.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a64d2e4a7a011c84b8958ed5b931bcc65431864889182e5a070f44dcee06b26d.jpg",
 	"publisher": "tinyBuild Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ba786219b5f03dee03675a6d95713c222288f5c86d4861e0e1a1f44720003576.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5932a6e5870971fd9400b5ce62a5b0d078918a968de75c1265900fbd90d75768.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a83aeae923b4b31a35469c4e93fc50ba6fdc6b9d6931c67cc03af180b01c2ce8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f943daaebf3cad4b80e24e5c9b20a7baec9f18a0239913d2194edc32d1785d4d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e76bfca53010a3d253e0df818ea982ca8d1889b2be87f9199693cb17e697f41.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/58d171b146fc4186b8d69c569adcfd79bffd0d9af9449a5947cb02ba42db6af1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124103/ba786219b5f03dee03675a6d95713c222288f5c86d4861e0e1a1f44720003576.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124103/5932a6e5870971fd9400b5ce62a5b0d078918a968de75c1265900fbd90d75768.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124103/a83aeae923b4b31a35469c4e93fc50ba6fdc6b9d6931c67cc03af180b01c2ce8.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124103/58d171b146fc4186b8d69c569adcfd79bffd0d9af9449a5947cb02ba42db6af1.jpg"
 	],
 	"releaseDate": 20260922,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"RPG"
+	],
+	"intro": "Manage your graveyard, rebuild the Town and lead undead armies into battles!",
+	"description": "You are the Grand Inquisitor now! Restore the town and lead your undead army into battle to save the realm from a zombie apocalypse. Welcome to Graveyard Keeper 2 - the sequel to the original, unhinged classic!\n\nManage. Grind. Automate!\nBuild and manage your own medieval graveyard. Harvest as much flora, fauna, and human remains as you can to build extraordinary machinery, automate production, and expand your graveyard for pure profit.\n\nSave the Kingdom!\nBecome the Inquisitor and lead your undead army into battle to save the Kingdom from a zombie apocalypse. Build towers and fortifications, craft powerful armour and weapons, arm and train your not-so-smart troops, and slash your way to victory!\n\nRebuild The Town. For Profits!\nHelp the townsfolk restore their homes and turn their problems into revenue. Complete quests throughout the city, as your undead workers take care of the heavy lifting behind the scenes. With zombie-based automation and structured systems, you can transform local efforts into a scalable and profitable operation.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"pl",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Suggestive Themes",
+		"Use of Drugs and Alcohol",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.22 GiB"
 }

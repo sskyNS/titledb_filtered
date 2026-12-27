@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116556/c1ed13f27444ded4b8ef6b7f403b7d0bf2402197d39df680d1a513ec0def6950.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116556/3f33b75503bfa68e1df9cabd1f7efcb57b81cbcc6a468531f7a0f7f6dd34d876",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/59d44d40ef19a810a36f72d6325537bf4082c93769a4cba8871dd7db2bd507ce.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/67078a3987c725b8df5c645653f0d676b57dc8fbaa252b4fd178a939820949c0.jpg",
 	"publisher": "Annapurna Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e962f91e955495cada6ae22240ae1685bce75a4cf90fa4bb2e42702e242ce4fc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/55b59f0c430afafe4cf98ed09edbbd91006aaff309ff3790ca47ab073ed5c695.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f00c9aadbc8d2f38b00f5259647842eba93a192a9087d4b82025e3be42875411.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c96d538e1d6967d46abc3245a3fa87d8a4dd4092bcb279be608fb22ca3a22dbe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abcdef2309084e75e54163d01abf81e14a39ddc4d6bd03bf85bbdb5151c0b737.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/220578846fa03843411f54f8472a09b7c994be8ed2c77790a58848987e6030c5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116556/e962f91e955495cada6ae22240ae1685bce75a4cf90fa4bb2e42702e242ce4fc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116556/55b59f0c430afafe4cf98ed09edbbd91006aaff309ff3790ca47ab073ed5c695.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116556/f00c9aadbc8d2f38b00f5259647842eba93a192a9087d4b82025e3be42875411.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116556/220578846fa03843411f54f8472a09b7c994be8ed2c77790a58848987e6030c5.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Join Alfred on his emotional road trip as he journeys north to find closure",
+	"description": "Following a tragic stroke of fate, Alfred embarks on a journey north in search of redemption. In this single-player road trip adventure, you'll travel to beautiful places, capture memories with your camera, meet interesting characters, and even make some new friends.\n\nDiscover Stories\nExperience a nuanced and heartfelt story about broken dreams, loss, and regret\u2014but also courage, hope, and true friendship. Learn about the stories, beliefs and struggles of characters you meet along the way, brought to life by renowned voice actors.\n\nEmbark on an Unforgettable Road Trip\nExplore beautiful environments, ranging from serene forest trails to dusty barrens sweltering in the desert sun. Examine and interact with objects to learn about your surroundings and the people living there.\n\nCapture Memories\nTake pictures with Alfred\u2019s good ol' instant camera to document your journey and solve small environmental puzzles.\n\nRelive True Love\nPlay through a lifetime of love as Alfred with your sweetheart Audrey, experiencing a true love that transcends time. Featuring an original soundtrack by Clark Aboud (Slay the Spire, Kind Words).",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "7.92 GiB"
 }

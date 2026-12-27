@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131181/d703f69bf8c7362c245dcd9c9885084123b270fee0eca1bc9184dcc88bcf2ba3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131181/138ec4fd3735d90dcc888922508aba023e2cf6159b4a4fbb14ad26f541c45d99",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d703f69bf8c7362c245dcd9c9885084123b270fee0eca1bc9184dcc88bcf2ba3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ef1985c6aa07948c8737fbd14a4c971ecabecddb1bcef50e8978ec0915574714.jpg",
 	"publisher": "Annapurna Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/728089df5f424365a4b87e1b7da3a34090de5cc8188b337658117f96bdc71c03.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7cf515bfb9372fddbd63e15046839ddec697436f4351c7f88b6f803ac0f32ea7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5326adb19be80a802a8321a841c9bbc22a1647f432015d4d70daee80957dfd1b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bece3a83b346e605d32e9db242de5e8595ccc8f3e9ae9755067356fdac837f0a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4337763972ab6b54fc59d63bb68363cb8d3480267fcf5c2142bed72c9b3f8928.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131181/728089df5f424365a4b87e1b7da3a34090de5cc8188b337658117f96bdc71c03.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131181/7cf515bfb9372fddbd63e15046839ddec697436f4351c7f88b6f803ac0f32ea7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131181/5326adb19be80a802a8321a841c9bbc22a1647f432015d4d70daee80957dfd1b.jpg",
@@ -10,13 +15,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131181/4337763972ab6b54fc59d63bb68363cb8d3480267fcf5c2142bed72c9b3f8928.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Puzzle",
+		"Action"
+	],
+	"intro": "Connect stars to extend your fleeting life and build your score.",
+	"description": "Faraway is an endless procedurally generated, mastery-driven arcade game about a shooting star that creates constellations to stay alive.\n\nConnect stars to harvest their energy, extend your fleeting life, and build your score. Shape constellations freely, and take risks with advanced techniques to earn additional energy and points.\n\nFaraway\u2019s simple rule-set and flowing controls are easy to approach but demanding to master. Every run begins from nothing, in a universe generated in real time around your performance. As your skills grow, you will travel faster, score higher in the leaderboards, and reach increasingly challenging regions of space.\n\nAlongside its endless core mode, Faraway includes 16 handcrafted puzzle stages that invite you to rethink its mechanics, discover new techniques, and sharpen your skills.\n\n\u201cI am a shooting star! A spark meant to shine and vanish in a blink. But I will travel! I will mark my trail in every firmament. I will live to see the universe.\u201d\n\nCreated single-handedly over more than a decade by game designer, creative coder, and musician Steph Thirion, creator of the cult game Eliss, Faraway is an elegantly minimal game of deep expressive play. With visuals generated entirely in real time, it is an immersive audiovisual experience made for discovery, replay, and long-term mastery.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "459 MiB"
 }

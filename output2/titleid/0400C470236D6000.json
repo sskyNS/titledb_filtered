@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103674/a14c58e4dc940a4210e837bce19f458afbe49d2824f6ede6d6a78d476fad4de2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3402100b3e914e9287a92bb3d8403cf8_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a14c58e4dc940a4210e837bce19f458afbe49d2824f6ede6d6a78d476fad4de2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e2ee4d246bc8c4f5276616e2819d20c16b8b767f44c83930acc0274c3331a2bb.jpg",
 	"publisher": "D3PUBLISHER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/08bce7b698539e606bbb46e838b1f71698439b54f43cc49276c599db73b39ce6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d66f8ea58204e973a9f5d1fed90ece7a4139412ab31f67dd65459ad9122d8837.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42e31d265a138e71fce7b507713b83a2b4cb0198fbe224948f0f2e6ab8141b17.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d250ce6ade55e612e08844a4645453291967ae75b9200676f14eb85e680b1126.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c2ef6b0ba55fe9bd3245ce11d7995841a2a09a664f6f794f94324e5fa1cc472.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/27eaca384155e71aecf2b4c26d29918ebea36be663bb80bb09ed8a92d01c9752.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103674/08bce7b698539e606bbb46e838b1f71698439b54f43cc49276c599db73b39ce6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103674/d66f8ea58204e973a9f5d1fed90ece7a4139412ab31f67dd65459ad9122d8837.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103674/42e31d265a138e71fce7b507713b83a2b4cb0198fbe224948f0f2e6ab8141b17.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103674/27eaca384155e71aecf2b4c26d29918ebea36be663bb80bb09ed8a92d01c9752.jpg"
 	],
 	"releaseDate": 20251023,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter"
+	],
+	"intro": "Full metal schoolgirl destroys an exploitative enterprise! (...while being livestreamed)",
+	"description": "\u3010Story\u3011\nIn the year 2089, the United Federation of Japan is an industrial powerhouse, while also being one of the world's leading countries in overtime work.\nIn this sickening future, the economy is booming and working 24 hours a day is considered virtuous.\nThe core of this country\u2019s industry, economy, and social system are controlled by a single giant corporation.\n\n\u3010The rampage of a fully mechanized schoolgirl\u3011\nA fully armed cyborg heroine storms into a giant corporation and unleashes a relentless barrage of gunfire and sword action in this exhilarating cyborg schoolgirl action adventure. The feeling of immorality is irresistible when you break into an office and wreak havoc.\n\n\u3010A story of revenge against a giant exploitative enterprise\u3011\nThe enemy is the world's largest corporation, Meternal Jobz. The cyborg corporate slaves known as the \u201cWorking Dead\u201d who relentlessly fight as corporate warriors even to their death, block your path. They will attack you in droves, relying on their numbers. Show no mercy\u2014scrap them all!\n\n\u3010Close Quarters Combat in an ever-changing building\u3011\nThe battlefield is a 100-story skyscraper. The evil CEO awaits on the top floor. Each floor changes its structure every time you enter, and there is also a trap-like security system. Own the battlefield on each floor to reach the top.\n\n\u3010Live-streamed battles!? Use the donations for upgrades!\u3011\nUse materials and rewards obtained from defeating enemies to upgrade and customize your Machine Girl. The equipment and enhancement programs obtained from the Item Box, as well as pre-deployment modifications, include over 100 basic elements. Utilize these to face the challenge over and over again. Even if you feel powerless, remember that you are not alone\u2026the viewers of your livestream are cheering you on. As the number of viewers increases, so does the support. Fund your upgrades with the donations that you receive.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Mild Language",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "4.78 GiB"
 }

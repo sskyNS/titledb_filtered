@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139203/cbe534b79d6706f0e6e04ee9391958c4a1f1d4b707016751baf513e475180ab2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139203/3171d849f463c6ab49df85fabec52b042a89685dda331314861a6e9dc8153720",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cbe534b79d6706f0e6e04ee9391958c4a1f1d4b707016751baf513e475180ab2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e8f11581b1af99b0257ea77257f58602d118cca0d905e7e7068a0366b92a58dc.jpg",
 	"publisher": "Entity3",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/45885d48c4e6b04a5cc291ee3f702ad3869147923d185b51dd9a37ed7a3cf997.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/68289939976e1ceea0b2631b18044f11815ab6b1cda67dbbeae6212fe86a6e13.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dee3db20112ff19f6c9b9b49d0770e0ea9cbb992ed6b5afab4959f05f63a6692.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/954cb13ca310d2b1fb817ab7dca00a3458599c40e727e1a53a82ff582c07eef3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/177151f670c6691d63ddeb2322b81634b2e4be604ac825867a8768e0a87e2dbc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139203/45885d48c4e6b04a5cc291ee3f702ad3869147923d185b51dd9a37ed7a3cf997.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139203/68289939976e1ceea0b2631b18044f11815ab6b1cda67dbbeae6212fe86a6e13.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139203/dee3db20112ff19f6c9b9b49d0770e0ea9cbb992ed6b5afab4959f05f63a6692.jpg",
@@ -10,13 +15,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139203/177151f670c6691d63ddeb2322b81634b2e4be604ac825867a8768e0a87e2dbc.jpg"
 	],
 	"releaseDate": 20261128,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Arcade"
+	],
+	"intro": "Aim Match Pop and Clear",
+	"description": "Take aim, match the colours and send the balls tumbling in this arcade puzzle game! Fire coloured balls into the moving formation and hit the matching colour to break connected groups free. Watch as balls pop loose, tumble toward you and clear the way for your next shot. But keep your aim sharp\u2014the formation is constantly moving closer. Choose your angle carefully, bounce shots off the sides and target the right colours before the remaining balls reach the danger zone. Clear every ball to complete the level and see how far you can go!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "393 MiB"
 }

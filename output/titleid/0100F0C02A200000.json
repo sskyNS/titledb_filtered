@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137040/22b358963250e57d94237800079f1c28636cb5dcec8149cb8c0372fca26c659a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/df101edb9916415c8e7d63b7b3063c03_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/22b358963250e57d94237800079f1c28636cb5dcec8149cb8c0372fca26c659a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7d8a7907b7820a1d88d8138273bfc76775dcd142adb8cb777360c9c208c01e57.jpg",
 	"publisher": "TB Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6e7f420cb5ab3a3d4445b1386fcaed7d95276131a5a5efd3d27ff43a6158ec26.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e3be67af3268053c3b1ef960bd402f99b6eea3c25fd49728cf2c808f78344b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/29332826e8bb86b8f2ab0489486ad2db9e49349db4a47cc5e45525f20ae81271.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f2c511d8e30ca6adc9b84323dda901ac1e8d24ba158995ed2906dc22e4515f48.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6e6a2951d4075885bec1e8a5349115f152643139cdf02b7b576fa700aba50e57.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c9dddaa1bcf1b649aa01edd662a1fb9f02ca4de7da8b734fee9c2a3d0da93fe5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137040/6e7f420cb5ab3a3d4445b1386fcaed7d95276131a5a5efd3d27ff43a6158ec26.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137040/1e3be67af3268053c3b1ef960bd402f99b6eea3c25fd49728cf2c808f78344b1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137040/29332826e8bb86b8f2ab0489486ad2db9e49349db4a47cc5e45525f20ae81271.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137040/c9dddaa1bcf1b649aa01edd662a1fb9f02ca4de7da8b734fee9c2a3d0da93fe5.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Education",
+		"Study",
+		"Puzzle",
+		"Board Game"
+	],
+	"intro": "Swing into the jungle! Hunt for Leo and Mia hidden in lush, bustling scenes full of monkeys, toucans and sleepy tigers. A cozy hide-and-seek adventure for kids and parents.",
+	"description": "Grab your explorer's hat and venture into the deep green jungle - the newest hide-and-seek adventure in the Where are Leo and Mia? series!\nSomewhere in these lush, buzzing jungle scenes, two little adventurers are playing the world's best game of hide-and-seek. Leo is crouched behind a mossy temple stone, watching a troop of monkeys scamper past. Mia is tucked away somewhere in the leaves. Can you and your child spot them both?\nEvery scene is packed with life and tiny stories to discover together: monkeys swinging from the vines, toucans and parrots gliding overhead, a tiger dozing in a sunbeam, tiny frogs and butterflies hidden among the flowers. Slow down, point at the screen, laugh at the details - and cheer when you finally find Leo and Mia hiding in plain sight.\nMade from the ground up for little ones and the grown-ups searching alongside them:\n\u2022 Gentle, no-pressure gameplay - no timers, no losing, no scary bits\n\u2022 Big, cute, colorful scenes made for pointing and exploring together\n\u2022 Rewarding star animations and happy sounds every time you find someone\n\u2022 Simple controls small hands can manage\n\u2022 The perfect calm game for parent and child\nMade for that special \"I found them!\" moment - and all the giggles that come with it. Welcome to the jungle. Leo and Mia are already hiding.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "707 MiB"
 }

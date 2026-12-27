@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwe7c82127/products/D70010000141050/heroBanner/c6594451d4ed6aa0cde2038eefb779ee48bf7c9a6acde49589a5c10911ce2565.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw3adc11fa/products/D70010000141050/squareHeroBanner/7e6e4a94585f1b19bc0e90ed164b0eec3cc60037f14882fc9ac7a7b10250d20a.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c6594451d4ed6aa0cde2038eefb779ee48bf7c9a6acde49589a5c10911ce2565.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7e6e4a94585f1b19bc0e90ed164b0eec3cc60037f14882fc9ac7a7b10250d20a.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b3828e037ef1d923e467c4998110fc9f709b94c2440f7691f6572e35aba8112f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3bb9d711ed42575cdd2dac89696a6b01984f15fc3ddd26f6bce60ff3083cb505.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30c4465e0833b6844f3b353e6b9bf27e2b876b9df08ff51ad662a328d1fabb78.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d389a80327121a3150610247aeb161e7fe9d320206a4bba0dd76eebd3a098817.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8dbb34d0fedea9455d35caa123f76249a4fb2af6180cbe0ae4b89712c6ad7420.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ab71864b6f9e9a299ca1513e29e26a856c2f1ea4e18329d31f7adf799ad3da0.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwc692c3a5/products/D70010000141050/screenShot/b3828e037ef1d923e467c4998110fc9f709b94c2440f7691f6572e35aba8112f.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwf9dd9076/products/D70010000141050/screenShot/3bb9d711ed42575cdd2dac89696a6b01984f15fc3ddd26f6bce60ff3083cb505.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwfa136301/products/D70010000141050/screenShot/30c4465e0833b6844f3b353e6b9bf27e2b876b9df08ff51ad662a328d1fabb78.jpg",
@@ -10,14 +16,28 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwdb652d61/products/D70010000141050/screenShot/8dbb34d0fedea9455d35caa123f76249a4fb2af6180cbe0ae4b89712c6ad7420.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw4db3e7d1/products/D70010000141050/screenShot/7ab71864b6f9e9a299ca1513e29e26a856c2f1ea4e18329d31f7adf799ad3da0.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261224,
+	"category": [
+		"\u30b7\u30df\u30e5\u30ec\u30fc\u30b7\u30e7\u30f3",
+		"\u30b3\u30df\u30e5\u30cb\u30b1\u30fc\u30b7\u30e7\u30f3",
+		"\u30a2\u30c9\u30d9\u30f3\u30c1\u30e3\u30fc",
+		"\u305d\u306e\u4ed6"
+	],
+	"intro": "\u30b2\u30ec\u30f3\u30c7\u306f\u30ab\u30c1\u30b3\u30c1\u3002\u3067\u3082\u3001\u5f7c\u5973\u305f\u3061\u306f\u30a2\u30c4\u3044\u3002\n\u4e00\u7dd2\u306b\u904a\u3076\uff1f",
+	"description": "\u300eWTF \u30a6\u30a3\u30f3\u30bf\u30fc\u30b2\u30fc\u30e0\u30ba\uff1a\u30a2\u30cb\u30e1\u30b9\u30ad\u30fc\u30ac\u30fc\u30eb\u30ba\u5927\u66b4\u8d70\u300f\u3078\u3088\u3046\u3053\u305d\u3002\u3053\u3053\u306f\u5c71\u3067\u3044\u3061\u3070\u3093\u30ab\u30aa\u30b9\u306a\u30b9\u30ad\u30fc\u30ea\u30be\u30fc\u30c8\u3002\u30b2\u30ec\u30f3\u30c7\u306f\u30a2\u30a4\u30b9\u30d0\u30fc\u30f3\u3001\u30b8\u30e3\u30b0\u30b8\u30fc\u306f\u6e80\u54e1\u3001\u305d\u3057\u3066\u5f7c\u5973\u305f\u3061\u306b\u304a\u3068\u306a\u3057\u304f\u3059\u308b\u6c17\u306f\u307e\u3063\u305f\u304f\u306a\u3044\u3002\n\n\u53cd\u5c04\u795e\u7d4c\u3092\u8a66\u3057\u3001\u30bf\u30a4\u30df\u30f3\u30b0\u3092\u898b\u6975\u3081\u3001\u77e2\u7d99\u304e\u65e9\u306e\u30af\u30a4\u30ba\u306b\u7b54\u3048\u3066\u3001\u5c71\u304c\u6b21\u3005\u3068\u4ed5\u639b\u3051\u3066\u304f\u308b\u30e0\u30c1\u30e3\u306a\u8a66\u7df4\u3092\u4e57\u308a\u8d8a\u3048\u3088\u3046\u3002\n\n\u30df\u30cb\u30b2\u30fc\u30e0\u3092\u30af\u30ea\u30a2\u3059\u308b\u305f\u3073\u306b\u65b0\u3057\u3044\u753b\u50cf\u304c\u89e3\u653e\u3055\u308c\u3001\u65c5\u306f\u3055\u3089\u306b\u30cf\u30c1\u30e3\u30e1\u30c1\u30e3\u306a\u65b9\u5411\u3078\u8ee2\u304c\u3063\u3066\u3044\u304f\u3002\n\n\u7121\u9244\u7832\u306a\u30b9\u30d4\u30fc\u30c9\u72c2\u3001\u8155\u306b\u3057\u304c\u307f\u3064\u304b\u306a\u3044\u3068\u30b9\u30ad\u30fc\u677f\u306e\u4e0a\u306b\u7acb\u3066\u306a\u3044\u30c9\u30b8\u3063\u5b50\u3001\u305d\u3057\u3066\u6bce\u30e9\u30a6\u30f3\u30c9\u3092\u4e16\u754c\u9078\u624b\u6a29\u306e\u6c7a\u52dd\u306e\u3088\u3046\u306b\u6226\u3046\u8ca0\u3051\u305a\u5acc\u3044\u3002\n\n\u5c71\u5168\u4f53\u304c\u5927\u66b4\u8d70\u3057\u3066\u3082\u3001\u3064\u3044\u3066\u3053\u3089\u308c\u308b\uff1f\n\n\n\u30b2\u30fc\u30e0\u306e\u7279\u5fb4:\n\n\u25cf \u30cf\u30c1\u30e3\u30e1\u30c1\u30e3\u306a\u51ac\u306e\u30df\u30cb\u30b2\u30fc\u30e0\uff1a\u30af\u30a4\u30ba\u3001\u53cd\u5c04\u795e\u7d4c\u30c6\u30b9\u30c8\u3001\u30bf\u30a4\u30df\u30f3\u30b0\u30c1\u30e3\u30ec\u30f3\u30b8\u306a\u3069\u3001\u3069\u308c\u3082\u524d\u3088\u308a\u3055\u3089\u306b\u5947\u5999\u306a\u3082\u306e\u3070\u304b\u308a\u3002\u30af\u30ea\u30a2\u3057\u3066\u30ae\u30e3\u30e9\u30ea\u30fc\u3092\u57cb\u3081\u3088\u3046\u3002\n\n\u25cf \u9650\u5b9a\u753b\u50cf\u3092\u89e3\u653e\uff1a\u96ea\u307e\u307f\u308c\u3067\u3001\u6e6f\u3051\u3080\u308a\u306b\u5305\u307e\u308c\u305f\u3001\u3068\u3053\u3068\u3093\u3076\u3063\u98db\u3093\u3060\u77ac\u9593\u3092\u96c6\u3081\u305a\u306b\u306f\u3044\u3089\u308c\u306a\u3044\u3002\n\n\u25cf \u307e\u3063\u305f\u304f\u843d\u3061\u7740\u304d\u306e\u306a\u3044\u5f7c\u5973\u305f\u3061\uff1a\u7121\u9244\u7832\u3001\u30c9\u30b8\u3001\u8ca0\u3051\u305a\u5acc\u3044\u3002\u5fdc\u63f4\u3057\u305f\u308a\u6311\u767a\u3057\u305f\u308a\u3057\u306a\u304c\u3089\u3001\u30e9\u30a6\u30f3\u30c9\u3054\u3068\u306b\u3042\u306a\u305f\u3068\u306e\u8ddd\u96e2\u304c\u7e2e\u307e\u3063\u3066\u3044\u304f\u3002\n\n\u25cf \u30de\u30eb\u30c1\u30a8\u30f3\u30c7\u30a3\u30f3\u30b0\uff1a\u65c5\u306e\u7d50\u672b\u306f\u3044\u308d\u3044\u308d\u3002\u4e2d\u306b\u306f\u3001\u3072\u3068\u304d\u308f\u7518\u3044\u3082\u306e\u3082\u3002\n\n\u25cf 150\u554f\u76ee\u306b\u96a0\u3055\u308c\u305f\u79d8\u5bc6\uff1a\u305d\u3053\u307e\u3067\u305f\u3069\u308a\u7740\u3051\u3070\u3001\u5c71\u304c\u6700\u5f8c\u306e\u30b5\u30d7\u30e9\u30a4\u30ba\u3092\u7528\u610f\u3057\u3066\u3044\u308b\u3002\n\n\n\u30ea\u30d5\u30c8\u306f\u52d5\u304d\u51fa\u3057\u3001\u5f7c\u5973\u305f\u3061\u306f\u5c71\u9802\u3067\u5f85\u3063\u3066\u3044\u308b\u3002\u3053\u3053\u306b\u5b89\u5168\u904b\u8ee2\u3092\u3059\u308b\u4eba\u306a\u3093\u3066\u3044\u306a\u3044\u3002\n\u30b9\u30ad\u30fc\u677f\u3092\u624b\u306b\u53d6\u308d\u3046\u3002\n\u3044\u3088\u3044\u3088\u5927\u66b4\u8d70\u306e\u59cb\u307e\u308a\u3060\u3002",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 12,
+	"ratingContent": [
+		"\u6027\u7684\u307b\u306e\u3081\u304b\u3057"
+	],
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "286 MiB"
 }

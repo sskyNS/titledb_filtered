@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000138610/a90419158b28b17732eed52ea6824f6c959d7fa8ffc56290fa6077cc010d1e16.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000138610/28344cec31307ea9c2951a14eca73247889a62410f925013dd5a1521f14936f8",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a90419158b28b17732eed52ea6824f6c959d7fa8ffc56290fa6077cc010d1e16.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c3846830c6dab13b4e15f2ffdb65f90ba8a76ca50700afe5ce7e42befa432133.jpg",
 	"publisher": "Bedtime Digital",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/53737efc7651b4f1dbaf063bfff5bc3541d191682f1267bafa84ca732efa0e3e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b28373d4960ab42e9d5e0588fd16cd83b6997e40a20debfc4e9f47cdf5841edb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5c65b454046b80e334756a2cde1e80f8ec7ea53451ac835e2ee7abbead40b964.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b3bc4fe70be31ff4a70dbc362b4f47c58a9dbfe9dca8f3c8a0d32e233d2c0e78.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ca13f8be88fdeb72264579809584af5894ec231fbcbd2dbec2d853793bc31089.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d44409c76f978939f7fdd46ddfd844a01817020f8415d618d6ed9c85a08e14a3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138610/53737efc7651b4f1dbaf063bfff5bc3541d191682f1267bafa84ca732efa0e3e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138610/b28373d4960ab42e9d5e0588fd16cd83b6997e40a20debfc4e9f47cdf5841edb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138610/5c65b454046b80e334756a2cde1e80f8ec7ea53451ac835e2ee7abbead40b964.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000138610/d44409c76f978939f7fdd46ddfd844a01817020f8415d618d6ed9c85a08e14a3.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Action",
+		"Puzzle",
+		"Music"
+	],
+	"intro": "Piano bridges, dancing plants and musical showdowns. Will you muster enough courage to dive into the human psyche?",
+	"description": "Now with 60 fps at 1080p and enhanced graphics on Nintendo Switch\u2122 2!\n\nFigment 2: Creed Valley is an action-adventure game set in the human mind. Nightmares are spreading chaos and enemies have overrun once-peaceful lands. Join Dusty, the Mind\u2019s courage, as you make your way through puzzles, musical boss fights and unique environments. Face your fears head-on.\n\nNightmares have shattered the Moral Compass, making The Mind unable to function properly. Dusty and his ever-optimistic sidekick, Piper, must travel to Creed Valley, where The Mind\u2019s ideals are formed to restore peace. A journey filled with musical showdowns and mind-bending puzzles awaits.\n\n\u2022 Musical Showdowns\nNightmares have their own theme songs, shining light on why they have appeared. Dodge and weave as they taunt you.\n\n\u2022 A Living, Rhythmic World\nChat with The Mind's ever-changing opinions and tune in to the world's rhythm.\n\n\u2022 One Mind, Two Perspectives\nExplore The Mind\u2019s two fundamental states: Open-minded and Closed-minded. Switch between states and adapt to the shifting environment to move forward.\n\n\u2022 Rack Your Brain, Hone Your Sword\nProve your mental and physical strength through mind-bending puzzles and fights timed to the soundtrack.\n\n\u2022 Companion Mode\nWe should never have to face our fears alone. Piper is now a controllable character for local co-op.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "1.32 GiB"
 }

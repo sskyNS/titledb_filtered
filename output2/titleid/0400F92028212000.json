@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000124861/108c367363c04255fd16400fb6405545b8c0f39b395e57fdd0ff2ea406cdb98c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1cf8889854b04956a61ee3b8db174271_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/108c367363c04255fd16400fb6405545b8c0f39b395e57fdd0ff2ea406cdb98c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8d481a612eebc57c4115582525ab402d8c369d1aa5a288de0c304f3157f660b3.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bdd645116c01e2277375d9a772104b5e8995a154febe8cd6c30813b16233d3bd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/12079cdde47c9430ba776d34bf8337d6f9aa0eb453432bf8edb654c1f132c315.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f0f9dbdeeba423bd8aa302cf12d11036eb3e9fe1603d115ca4ee3bd27ecb2e77.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/735423b59ad6c781bdfdb0684c948fe509725683e0611fa0d1b8a934540fc526.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/028abe283b3624cb14776f916bf889ed9ce05c224f611ac7b477d5d41a46920a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3d2ec02dfdfdf11a12e17409dd3b03b24155adf068eefee45c5c8e42b27bc73f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124861/bdd645116c01e2277375d9a772104b5e8995a154febe8cd6c30813b16233d3bd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124861/12079cdde47c9430ba776d34bf8337d6f9aa0eb453432bf8edb654c1f132c315.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124861/f0f9dbdeeba423bd8aa302cf12d11036eb3e9fe1603d115ca4ee3bd27ecb2e77.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000124861/3d2ec02dfdfdf11a12e17409dd3b03b24155adf068eefee45c5c8e42b27bc73f.jpg"
 	],
 	"releaseDate": 20260820,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Racing"
+	],
+	"intro": "It all comes down to cornering! Know the track, and attack!",
+	"description": "\"CYBER CYCLES\" is a racing game released by NAMCO LIMITED (current Bandai Namco Entertainment Inc.) in 1995.\nThis game featured a large bike-style cabinet design that stood out at arcades at the time.\nSet against the backdrop of near-future motorcycle racing, choose from a lineup of unique machines with different performance features, and cross the finish line ahead of all your rivals!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "232 MiB"
 }

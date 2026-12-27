@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135834/c3d2f20a05c0df386d50384bb48ebd639be6f2f3d442171d398ad8222b941bcb.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135834/ee64bb206d5f8161754c4b98b33009d70ca1a8b0842fe1c810388c4c283cc2c9",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c3d2f20a05c0df386d50384bb48ebd639be6f2f3d442171d398ad8222b941bcb.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ad88977408f882a33baeaaf1dcde068a1e8c04604514d5ed31b60cd65fb81f60.jpg",
 	"publisher": "TOMCREATE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4607a94cf78356b90f92ac0be3a342436f0e3f8dcc2682bb721312a66bd17bae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4bae8a18c2140156538d6cbe04034063472190240e68b8a46a0bdb5fcfc78756.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/58b68fe61afec9d17a3e793580b80ffd313e6896aad40612dc693d1be729375e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/efbe1fc7d05fd38e363ced018a48d893637a8115b1c9a679f607fb15d5b1a215.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c10a6065b24871b06e00e1328211451a4810380908e78de4787a23dacfb88f68.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d6c9be5fc1b51a4330dd3cc11012c8f852903f9853faf847d8c825b5155adea1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135834/4607a94cf78356b90f92ac0be3a342436f0e3f8dcc2682bb721312a66bd17bae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135834/4bae8a18c2140156538d6cbe04034063472190240e68b8a46a0bdb5fcfc78756.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135834/58b68fe61afec9d17a3e793580b80ffd313e6896aad40612dc693d1be729375e.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135834/d6c9be5fc1b51a4330dd3cc11012c8f852903f9853faf847d8c825b5155adea1.jpg"
 	],
 	"releaseDate": 20261224,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Action",
+		"RPG",
+		"Puzzle"
+	],
+	"intro": "Throw swords and wipe out your enemies!",
+	"description": "SWORD FLINGER is a deck-building roguelite where you throw swords, spears, and other weapons to defeat enemies!\n\n\u25bc Find the Perfect Angle for the Ultimate Throw!\n\nAdjust the angle and power of your throws to aim at your enemies!\nThrown weapons bounce off enemies and walls, hitting more enemies along the way!\nThere's nothing quite like the thrill of pulling off perfectly aimed ricochets and combos!\n\n\u25bc Collect Weapons and Discover Your Own Fighting Style!\n\nCombine a variety of weapons, items, and skills you find throughout your adventure to build your own unique deck!\nMake the most of each weapon's unique characteristics to develop your strategy!\n\n\u25bc An Adventure You'll Want to Play Again and Again!\n\nRoutes, events, and the weapons you find change with every adventure!\nTake on new challenges, strengthen your character, and face the powerful enemies that stand in your way!\n\nThe fun of throwing weapons and the satisfaction of landing the perfect shot.\nMake every throw count and claim victory!",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "265 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104301/eef30ef50fde7d3be49fcaeed06e2967442a8793081fa52feb11d2f18d536cad.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/87b8c79311514aa1b98151c8c5849289_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/eef30ef50fde7d3be49fcaeed06e2967442a8793081fa52feb11d2f18d536cad.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5c2f0544f96d09dde81d69ba9d1ad193fca7ad539f0fa57c813b0d61dc153434.jpg",
 	"publisher": "CAPCOM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4e408543ac29ad3c2b0a1872cb7d01d3a5adaff7ad19326a73a2a0c04c33eb71.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0cd10d82100c80e9ab917a7b27ee93e6f9c9a00a59ca115cddd2b47d525c9259.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/40c3b394c021eb8d39822bfbeb293235ec9303f2d7ff8373e399c2d040e92384.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4bd358b7ad5d170e65bf592107eca717f106dbc3ce3b3f44135dfacb6439b903.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c7f08f9d43efc6f1b8a0b736c85b10ba6d2c1f0348d130131e3a044d383cd762.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/df4dec2bbf146afc691af2a96dff7a188236057afea415f6dc0afc8edeafe839.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104301/4e408543ac29ad3c2b0a1872cb7d01d3a5adaff7ad19326a73a2a0c04c33eb71.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104301/0cd10d82100c80e9ab917a7b27ee93e6f9c9a00a59ca115cddd2b47d525c9259.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104301/40c3b394c021eb8d39822bfbeb293235ec9303f2d7ff8373e399c2d040e92384.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104301/df4dec2bbf146afc691af2a96dff7a188236057afea415f6dc0afc8edeafe839.jpg"
 	],
 	"releaseDate": 20260227,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter"
+	],
+	"intro": null,
+	"description": "The nightmare continues in this thrilling, critically acclaimed sequel to Resident Evil 7: biohazard. Several years after the horrifying events of the Baker incident, Ethan Winters and his wife Mia are living peacefully in a new location, free from their past nightmares. Just as they are building their new life together, tragedy befalls them once again...\n\nPlayers once again assume the role of Ethan and experience every terrifying moment through a first-person perspective, stunningly rendered in Capcom's RE Engine. From the return of Chris Redfield, shrouded in seemingly sinister motives that betray his heroic past, to a host of iconic new adversaries such as the statuesque stalker Lady Dimitrescu, Ethan faces unprecedented danger as he attempts to uncover the truth behind this new nightmare.\n\nThe Gold Edition includes:\n- Resident Evil Village main game\n- Winters' Expansion additional content\n- Street Wolf Outfit\n- Mr. Raccoon Weapon Charm\n- Survival Resources Pack\n- Trauma Pack DLC (Samurai Edge - AW Model-01, Resident Evil 7 Found Footage Filter, Resident Evil 7 Tape Recorder Save Point, Saferoom Music \"Go Tell Aunt Rhody\", Mr. Everywhere Weapon Charm, Unlock \"Village of Shadows\" Difficulty, The Tragedy of Ethan Winters Artwork, The Baker Incident Report)",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "24.53 GiB"
 }

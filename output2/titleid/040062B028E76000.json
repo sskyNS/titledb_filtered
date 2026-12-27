@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129965/ad4ca250a6af81b570279be849ed9440bb9eb111ab88930ede3bc6ab1169e73b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129965/7b863ba10659b47cc2bb8b44b6fe47113bab47e0d118ff3635a81bbc901699ca",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ad4ca250a6af81b570279be849ed9440bb9eb111ab88930ede3bc6ab1169e73b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/16aed1034a3c714984b598f67573e4179845d97e0e1dccf6f957bcd068b93e59.jpg",
 	"publisher": "Spry Fox",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1a866828fd6d97fb4f376f13ed8cfb49394802be2d7584ecef50229c0bb91d2e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a3cb5469cb6ff1ec95734112bd6ac842f7f11934e4c96c705e794fc951c679cc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f898d73f6628452e9cee0891d86d56ed0dd0667224a2408854bd1672c7407d3a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/885229851a3b90d295ca5ad95b043627d6dc9d692f7fb4ef9c957824da95ea34.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/34d9133cccbe65a8be956d932e7ed9fe57a16f6491bd50222893e05d84c66b8a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3a9ec43607175faa40864eac67dcfd3aa9bf9f46e7f9d6e5f1c8fff1a25d60d7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129965/1a866828fd6d97fb4f376f13ed8cfb49394802be2d7584ecef50229c0bb91d2e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129965/a3cb5469cb6ff1ec95734112bd6ac842f7f11934e4c96c705e794fc951c679cc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129965/f898d73f6628452e9cee0891d86d56ed0dd0667224a2408854bd1672c7407d3a.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129965/3a9ec43607175faa40864eac67dcfd3aa9bf9f46e7f9d6e5f1c8fff1a25d60d7.jpg"
 	],
 	"releaseDate": 20261116,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Multiplayer",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "Welcome to your strange new home.",
+	"description": "Glide through pastel clouds, heal troubled spirits along the way, and design your own home nestled high on a mountain peak. Befriend strangers around a warm campfire, or share memories while lazily fishing in the sky with a friend.\n\nIn Spirit Crossing, you can play together or by yourself, for as long as you like. Each stranger you befriend blooms into color, revealing the unique person behind their gray shadow.\u00a0 Make a friend, or just quietly share the same little corner of the world. Our game is built around small acts of kindness, and the way even brief connections can make us feel a little less alone.\n\nShow off your style with hundreds of hairstyles, dyes, head coverings, prosthetics, and mix-and-match outfits, then bring it all to life with dozens of expressive emotes. Come as you are, or try on someone new! Then design the ultimate space to host your friends, from cozy cottage to full-blown castle. Fill it with enough furniture, plants, rugs, lamps, and tiny trinkets to ensure no shelf goes tragically undecorated.\n\nFrom Spry Fox:\nSpirit Crossing has been in development for over five years. At the heart of this project is our belief that games should bring people together, encourage kindness, and reduce loneliness in this chaotic world we live in.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Drug Reference",
+		"Language",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
-	"size": "1.40 GiB"
+	"size": "1.32 GiB"
 }

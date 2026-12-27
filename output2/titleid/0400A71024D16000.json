@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103529/c9f8be812f03ade6732c039d4e8d858b77f124d856080610dfb9f5d574fa7026.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103529/90216f93311fa7ea79404a962bfa5fe9b02578cf5a8b7a06acd63c6dcb33a79a",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c9f8be812f03ade6732c039d4e8d858b77f124d856080610dfb9f5d574fa7026.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/df1875e85fa7653b092f65458e37fc86731dfff18cd5e02e4e04e997da9e220d.jpg",
 	"publisher": "Bethesda",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/09eb6ebd27dc8328eabe6cff8cc1e2724ef459028db0ece05add9d29b6d567ab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0b4c29c40789df804a520aa3cbec0c011b918623a7d7e6ed5f750aa25daed2c4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/51e34a5c0f8e75b6ca8b2b429c4e7e3c14715e3836a43ba7511f0d04fb7139d7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1eb9dd5b6d1b8ce1a4da2b32c99766b688192b0422c0b620abbf70c3405b9b04.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/21e4447806216a668627c6962f437b8ae270ce319967bb4a01cc4020ca792f0d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103529/09eb6ebd27dc8328eabe6cff8cc1e2724ef459028db0ece05add9d29b6d567ab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103529/0b4c29c40789df804a520aa3cbec0c011b918623a7d7e6ed5f750aa25daed2c4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103529/51e34a5c0f8e75b6ca8b2b429c4e7e3c14715e3836a43ba7511f0d04fb7139d7.jpg",
@@ -10,13 +15,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103529/21e4447806216a668627c6962f437b8ae270ce319967bb4a01cc4020ca792f0d.jpg"
 	],
 	"releaseDate": 20260811,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action"
+	],
+	"intro": "All Roads Lead Back to Oblivion",
+	"description": "The Elder Scrolls IV: Oblivion\u2122 Remastered modernizes the 2006 Game of the Year with all new stunning visuals and refined gameplay. Explore the vast landscape of Cyrodiil like never before and stop the forces of Oblivion from overtaking the land in one of the greatest RPGs ever from the award-winning Bethesda Game Studios.\n\nRediscover Cyrodiil\nJourney through the rich world of Tamriel and battle across the planes of Oblivion where handcrafted details have been meticulously recreated to ensure each moment of exploration is awe-inspiring.\n\nNavigate Your Own Story\nFrom the noble warrior to the sinister assassin, wizened sorcerer, or scrappy blacksmith, forge your path and play the way you want.\n\nExperience an Epic Adventure\nStep inside a universe bursting with captivating stories and encounter an unforgettable cast of characters. Master swordcraft and wield powerful magic as you fight to save Tamriel from the Daedric invasion.\n\nThe Complete Story\nExperience everything Oblivion has to offer with previously released story expansions Shivering Isles, Knights of the Nine, and additional downloadable content included in The Elder Scrolls IV: Oblivion Remastered.\n\n***\n\nThe Elder Scrolls IV: Oblivion includes:\n\n\u2022 Digital base game\n\u2022 Shivering Isles and Knights of the Nine story expansions\n\u2022 Additional downloadable content: Fighter\u2019s Stronghold, Spell Tomes, Vile Lair, Mehrune\u2019s Razor, The Thieves Den, Wizard\u2019s Tower, The Orrery, and Horse Armor Pack",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pl",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Sexual Themes",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "61.74 GiB"
 }

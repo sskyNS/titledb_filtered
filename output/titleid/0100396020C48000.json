@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133411/44bcf54de86f45e4ac2ca46f93bc04919cdc672cb55e6d04a57e828b41ff1c4b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/28fdf47086ec467fb1413502457f2103_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/44bcf54de86f45e4ac2ca46f93bc04919cdc672cb55e6d04a57e828b41ff1c4b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/32b418aa09b84b2ca6f796d11d119da4b15ec778bb8e63f3b9c63d0ae7efebd8.jpg",
 	"publisher": "Something Classic",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1a4b56b4fe2ffc56ae9d643f9737bcc91f61524758d79c975c7f44efa348f1fd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9867a24ad4957f3ccae673d46c0e5ae60dc8c54496661e896bc8c8b6531853e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0a3b8c57349274f117690e8d663dd06839702cea51da56fb808e4b566e482226.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0672f92991d0ae3ef8fb3a0cfda41c70bb6a8f1850673bd36c12dbcf0fd1a85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8642b10b6dcea72255b3abc371f033846f242f29c3c7b399ac8dac4a3b2d5646.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a352c6717fdc0044eda41ec64d1f9cef4c80b4a0cbdfc93c5f48498966a07b97.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133411/1a4b56b4fe2ffc56ae9d643f9737bcc91f61524758d79c975c7f44efa348f1fd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133411/9867a24ad4957f3ccae673d46c0e5ae60dc8c54496661e896bc8c8b6531853e7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133411/0a3b8c57349274f117690e8d663dd06839702cea51da56fb808e4b566e482226.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133411/a352c6717fdc0044eda41ec64d1f9cef4c80b4a0cbdfc93c5f48498966a07b97.jpg"
 	],
 	"releaseDate": 20261111,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Adventure"
+	],
+	"intro": "A retro RPG that asks the age old question: would you take a world of riches in exchange for being chased by an immortal, killer snail?",
+	"description": "Once upon a time, a commoner was granted his wish to become the king of a vast nation. In exchange, he is constantly chased by an immortal killer snail. Now the king is facing his end of the bargain.\n\nA retro jRPG mixed with elements of cozy games. Turn based combat is mixed with an idle quest system, dojo battle gauntlets, fishing, and a world equal parts funny and mysterious.\n\nClass system with wacky choices such as the Codwalloper who attacks with dead fish, Souschef who cooks enemies to turn them into items, the survivalist Scrounger, a parlor magician Rinkydink, and an essential oils salesperson known as the Oilist.\n\nBattle strange and occasionally fierce foes using golf clubs, foam rollers, projectile fish in classic side-view combat reminiscent of the 90s. Fill up the ZEST bar and activate it to give a character a huge boost!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Language"
+	],
 	"dlcs": [],
 	"size": "464 MiB"
 }

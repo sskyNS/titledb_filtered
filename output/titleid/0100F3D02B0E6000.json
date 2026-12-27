@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142802/cee0713df0f75fbf7847ee7e95039a548045d5711484c2f003566aebe8b8e5db.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/345170242111448baa3fbe16db761b6f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cee0713df0f75fbf7847ee7e95039a548045d5711484c2f003566aebe8b8e5db.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c3a3348d7a8346a3abc2f0137d078dbd6ac6a41f257c68857c2f1b3520d6ec80.jpg",
 	"publisher": "UMURO",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8197a5bebcafe5161341c9101f9714c7d2c16a37aaffe0835eee20c3c65d3b64.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/769d3f9d25865c8b9f46af2af429fc80ce0e22f0d59fc36abc8dd34c10ae66d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/672c93b6a634c8565b7daac9d73daca40db4bdb27d6bdf39cf27e6e1a8de2aa0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/811c30586aeeb1f5f8a8d7e0115c203cfbbad018b0b162e967a2d60002a734db.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/35e5e9eb66f93cc4b6285a40d15304179dcfcf19dc219d76b93b39b27c0da7ad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/32de20f14bd3cfc0a9adf4955d2a6697fc40687c03f970754f765b11765a1c02.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142802/8197a5bebcafe5161341c9101f9714c7d2c16a37aaffe0835eee20c3c65d3b64.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142802/769d3f9d25865c8b9f46af2af429fc80ce0e22f0d59fc36abc8dd34c10ae66d4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142802/672c93b6a634c8565b7daac9d73daca40db4bdb27d6bdf39cf27e6e1a8de2aa0.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142802/32de20f14bd3cfc0a9adf4955d2a6697fc40687c03f970754f765b11765a1c02.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Action",
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "Hunt. Cook. Sell. Upgrade. The galaxy is hungry!",
+	"description": "The galaxy's favorite space diner is open\u2026 but the pantry's empty!\n\nAstro Chef: Cosmic Kitchen is a cozy cooking adventure powered by fast, auto-attacking dungeon runs. Suit up as a bubble-helmeted astronaut chef, dive into monster-filled planets, and scoop up the ingredients your foes drop. Back in the kitchen, cook them in your cauldron and sell the dishes to a line of hungry aliens. Every coin goes into a giant Skill Tree, so each run hits harder, lasts longer, and pays more.\n\n HUNT ON 4 PLANETS\nFight your way down 4 floors on each of Mushroom Planet, Aquarium Moon, Lava Forest, and Crystal Mine. Your main attack fires on its own: just move, aim, and mow through swarms of 13 monster types, from Spore Shrooms to Crystal Fairies. Deeper worlds bring toxic slime, biting flytraps, and falling crystals.\n\n COOK UP 16 RECIPES\nFind recipe scrolls in the dungeons, toss your haul into the cauldron, and serve up Spore Soup, Cockatrice Sushi, Galaxy Dumplings, Milky Way Ice Cream, and more. Add a pinch of seasoning and a dish sells for three times the price.\n\nSERVE THE GALAXY\nAlien customers line up at your counter. Stack servings into silver, gold, and cosmic dishes, chain sales combos, and watch your gold climb from a handful of coins into the trillions.\n\n GROW A GIANT SKILL TREE\nSpend gold, gems, and rubies on nearly 300 skill nodes: longer runs, more hearts, treasure chests, enemy waves, faster cooking, and new weapons and powers like the Rolling Pin, Spinning Spatulas, and Chain Lightning.\n\n CRACK THE CROWNED CHESTS\nFill the progress bar, drop through the portal hatch, and fight your way to the crowned chest on each planet's final floor. Break it open to unlock the next world. And deep in the Crystal Mine, something legendary is waiting\u2026\n\n COZY AT HEART\nFainting is gentle: your loot is safe. With bite-sized runs, 35 quests that reward rubies, and 9 achievements, it's just as easy to squeeze in a quick run in Handheld mode as it is to settle in for hours in TV mode.\n\nGrab your ladle, Chef! Let the ingredient hunt begin!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"pl",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "223 MiB"
 }

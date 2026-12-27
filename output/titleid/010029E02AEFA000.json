@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141966/95401039ab09349e3fc4c3c5922edb0a47d15f47ffd76ea45e90fa3bf4004617.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/020fc332854247db854074430a2f6654_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/95401039ab09349e3fc4c3c5922edb0a47d15f47ffd76ea45e90fa3bf4004617.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8bb61141673e52305c3880f1d9ff0b9dc7f1cfa7955ceaae643539d08f7b0f65.jpg",
 	"publisher": "Upscale Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f6e074b0b3fb168c366efdde81c8e469831194fec5a1e05728728e54958ba33c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/347bede6ed48a6130ad7e57cbb6cd9768d5a741b2020434135e19ab7acbfaa92.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/247bbf0b47cb2a01c46497bf3e55d7fbd868bc9dc4057b868a12d6cb9af17414.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d358d82daeeca29a5d1fc4ddcfed96100c983b7b7ba8f88c5f5899f650232dce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3da8ad43b25c4b9d07477eb334e02f97fa72934d86b672f275c8b4556a4607a9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/35f28a96cd45d9b061e59e940dfe5bdb2457410c2f83695e7c0f0b88363a629e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141966/f6e074b0b3fb168c366efdde81c8e469831194fec5a1e05728728e54958ba33c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141966/347bede6ed48a6130ad7e57cbb6cd9768d5a741b2020434135e19ab7acbfaa92.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141966/247bbf0b47cb2a01c46497bf3e55d7fbd868bc9dc4057b868a12d6cb9af17414.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141966/35f28a96cd45d9b061e59e940dfe5bdb2457410c2f83695e7c0f0b88363a629e.jpg"
 	],
 	"releaseDate": 20261127,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Action",
+		"Adventure"
+	],
+	"intro": "Big House is for Big Troubles!",
+	"description": "Experience the world through the eyes of a curious toddler in this charming 3D family adventure simulator! Crawl, climb, and play across a massive two-story house filled with fun puzzles, hidden toys, and harmless pranks!\n\nMom is trying her best to keep the house tidy, but you have an entire afternoon to explore! Dash through the living room, climb bedroom furniture to reach high shelves, solve clever environmental brainteasers, and set up funny, harmless pranks to keep Mom on her toes. Enjoy a cozy, low-pressure sandbox where curiosity is always rewarded.\n\nKey Features:\n\u2022 3D Kid Adventure Simulator: Experience everyday living spaces from a child\u2019s floor-level view. Crawl under tables, climb couches, and jump across playful obstacles!\n\u2022 Explore a Sprawling Two-Story Home: Roam freely across a detailed modern house, including the colorful nursery, cozy living room, fully stocked kitchen, bathroom, and upper lounge.\n\u2022 Playful Pranks on Mom: Set up lighthearted, funny scenarios to catch Mom off guard and trigger hilarious, heartwarming reactions throughout the day.\n\u2022 Hidden Toys & Environmental Puzzles: Search behind cupboards for lost toys, push boxes to climb higher, and solve simple household puzzles to unlock new rooms.\n\u2022 Relaxed, Family-Friendly Sandbox: Enjoy smooth, easy-to-learn controls and a stress-free casual experience designed for players of all ages.",
+	"languages": [
+		"en",
+		"es",
+		"pt",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Crude Humor",
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "341 MiB"
 }

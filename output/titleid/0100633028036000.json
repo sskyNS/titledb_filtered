@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000124202/91eb8cbd6f21c9c3e5825f24a72ef4572bfdaa5815277cbcd3cfde6fe4dda26c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000124202/76fe4da5f8dfc48a4ebe47c75499494ed3dd0df5d1511c061cc3a5708db6a911",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/91eb8cbd6f21c9c3e5825f24a72ef4572bfdaa5815277cbcd3cfde6fe4dda26c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/febb07e3a7f25643e2f82feb0ecb19e1d4055d8d652a463caa770d19fe7221a4.jpg",
 	"publisher": "Global Games Publisher",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/575e58f46a987c7a75f0415383ed16ebe3d215fd374ea01dbd782125bf44cc01.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f72f2099007594e571e993024b187ad81cd70dd24cca9ca143ff7d63d7fdb54c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/443eedf30046228df9be199b13019b3f72cdc08b95ca511a55de2481a60227e5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b10062ac960c73b6cb8e6024144f4f5abc0c1df20b5d62e049a1bed5c9b77415.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d9d1a99515564fe878893b86dd40a59a80678a04a59be33660acb0a21781755b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/53a8dc84e667f7dc9dbbe6d256869415b9013ace56ad66092d4cf831f47af199.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124202/575e58f46a987c7a75f0415383ed16ebe3d215fd374ea01dbd782125bf44cc01.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124202/f72f2099007594e571e993024b187ad81cd70dd24cca9ca143ff7d63d7fdb54c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124202/443eedf30046228df9be199b13019b3f72cdc08b95ca511a55de2481a60227e5.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124202/53a8dc84e667f7dc9dbbe6d256869415b9013ace56ad66092d4cf831f47af199.jpg"
 	],
 	"releaseDate": 20261017,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Simulation",
+		"Arcade"
+	],
+	"intro": "Every mission is a new test of your leadership.",
+	"description": "Step into the world of Counter Squad, an intense tactical shooter where every operation demands skill, teamwork, and smart decision-making. Command an experienced special forces unit as you clear hostile territory, eliminate armed threats, protect civilians, and complete dangerous assignments in enemy-controlled locations. Success depends on careful planning and flawless execution.\n\nFeatures:\n\t\u2022\tLead an Elite Squad \u2013 Take charge of a professional tactical unit trained for high-risk combat operations.\n\t\u2022\tPlan Every Assault \u2013 Use strategy, positioning, and quick decisions to overcome heavily defended enemies.\n\t\u2022\tAction-Packed Combat \u2013 Experience exciting firefights with realistic weapons and responsive shooting mechanics.\n\t\u2022\tChallenging Operations \u2013 Complete a variety of mission objectives while unlocking new equipment and increasingly difficult assignments.\n\t\u2022\tMultiple Combat Locations \u2013 Fight through city blocks, industrial facilities, military compounds, and other hostile environments.\n\t\u2022\tConstant Battlefield Pressure \u2013 Adapt to unexpected enemy movements, reinforcements, and evolving combat situations.\n\nEvery mission puts your leadership to the test. Stay focused, protect your team, and complete every objective to prove that Counter Squad is ready for any challenge.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "3.58 GiB"
 }

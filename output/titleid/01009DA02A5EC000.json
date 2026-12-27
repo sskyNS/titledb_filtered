@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138995/9aaadd10e1c012c18e9f355583d150a105e77219bbbf182bff198b19c09153ab.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138995/131202e808e371034fd79d003ee9838b14eea403156027a8b8f084bd3a734a1d",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9aaadd10e1c012c18e9f355583d150a105e77219bbbf182bff198b19c09153ab.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1b0a4b9807620f20dd868dc46fa817d4b62b47597ddaf48d426bf0ab9c869093.jpg",
 	"publisher": "Doghowl Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a14e2ae0b1099835fd93c4f0e18d05c63f9bcc80abc135c87f561a6363225b34.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dee23afc602fa05911441125bc98e9108e7d6c13ce2e51aa0d1ab5c6ed765ea4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fbd0e64e629ef495f1785b7bb38e5afae9c6ac0e010d9968ee1768358d0d7560.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad3068712bae87ec11ab9c1b573d458f5fda3b0b68c31fac5153033a56f588d8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6e56c0baaaa01b1426782ceb2250e8b2e3f307914bef8f202847e8eaeff53e3e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/80dd10b2cba967325491feceedfbec4fdf6fcf6978a76e372916e92beecfbc13.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138995/a14e2ae0b1099835fd93c4f0e18d05c63f9bcc80abc135c87f561a6363225b34.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138995/dee23afc602fa05911441125bc98e9108e7d6c13ce2e51aa0d1ab5c6ed765ea4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138995/fbd0e64e629ef495f1785b7bb38e5afae9c6ac0e010d9968ee1768358d0d7560.jpg",
@@ -11,13 +17,37 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138995/80dd10b2cba967325491feceedfbec4fdf6fcf6978a76e372916e92beecfbc13.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter",
+		"Adventure"
+	],
+	"intro": "Dig by day, fight by night in this blend of mining and Tower Defense",
+	"description": "You\u2019re a Spotter, the unlucky soul stationed at the worst gas station in Nevada. Your mission: hold the line against mutant hordes spilling from the ruins of Las Veganos, while awaiting a message from the President himself. But when a colossal sandstorm wrecks the base and ruins your only receiver, you lose your one chance of contact. Now everything hinges on repairing it in time. Dig by day, fight by night, and reclaim the signal before the world\u2019s last hope is lost.\nDescend into a mine to scavenge for resources, discover roguelike artifacts that rewrite the rules, and turn your rusty junkyard into an impenetrable fortress in this unique hybrid of digging simulator and Tower Defense.\n\nDIG\n\nDaylight is your best friend. Fatigue is your worst enemy. The underground is your salvation. Descend into the ground to haul out life-saving resources. Upgrade your rusty shovel into a planet-cracking drill, supercharge your jetpack, and enhance your character and gadgets to brave the post-apocalyptic world. Every expedition is a race against time and a test of your own greed. Spoiler: greed almost always wins.\n\nDEFEND\n\nNight is when the bill comes due. Hordes of glowing mutants think your gas station is the hottest party spot in town, and you\u2019re the only one not on the guest list. Show them that your door policy is VERY strict. Set up automated machine guns, laser cannons, and rocket launchers. Erect barriers, lay down traps and mines. And when the night hits its climax\u2014jump behind the main turret yourself and personally turn the tide of battle. This is your gas station. Don't let it fall.\n\nEVOLVE\n\nTurn rusty scrap into instruments of vengeance. An upgrade tech tree allows you to carve out your own unique playstyle. Will you be a Hunter, picking off mutants with a precise Railgun shot? A Suppressor, holding back the horde with a continuous beam from a Tesla Cannon? Or an Artillerist, turning the battlefield into a fiery hell with a Cluster Grenade Launcher? Every run is a new strategy. The choice is yours.\n\nEXPLORE & BREAK THE RULES\n\nSometimes the universe decides you\u2019ve suffered enough and throws you a unique artifact. Each discovery changes your gameplay, offering a powerful ability in classic roguelike fashion. Add slowing projectiles to your turrets, gain the ability to call in a controllable kamikaze drone, or install a power shield over your base. No two runs will ever be the same.\n\n\u25cf Two games in one: Meditative digging by day, adrenaline-fueled Tower Defense by night.\n\u25cf Deep progression: Evolve through three independent tech trees (Character, Turret, Base) and choose one of three weapon specializations.\n\u25cf  You\u2019re the Heart of the Defense: Don't just build\u2014take personal control of the most powerful turret and change the outcome of the fight.\n\u25cf  Story-driven goal: Your mission isn't just to survive, but to repair the main receiver and finally hear the President\u2019s message that could decide the fate of all survivors.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Crude Humor",
+		"Language",
+		"Simulated Gambling",
+		"Use of Drugs",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.63 GiB"
 }

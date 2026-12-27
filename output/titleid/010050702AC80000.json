@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140998/12ad2b3acd25f3fcbeeedbd7a1900876db48d1feb3ab0c1256e1e9a5b8f4fb8d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7e53a67ec4fd43179c531adcee6906d6_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/12ad2b3acd25f3fcbeeedbd7a1900876db48d1feb3ab0c1256e1e9a5b8f4fb8d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5425993114c5ca32e52a5f7e2168ff61a664940f6469e26d12cf9801501c205b.jpg",
 	"publisher": "Ratalaika Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/948b053db9d099a7b851299bdcce639991846f341642c473a471e202f23eac37.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2c3ee2b4a7ed1092604981162080b82b007c44e409789d8ea8114c58819e7483.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/080d74e1dc175c2ec29786c4bdc8ae7cf398b1a00babbf509b4bc21d8a79b8a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a44c18d416864c81c5cf00295a3b81e2e1ae1ebc2ef67111b4df018fe4c969e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ba471e3f8f25e3a50d8003db186f0f52be3bf18d39cab26247200024ffa99d56.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4edd7ee03bb5d699788098556f25c8d492e565d61dad1e9c3d6d88b48cf8913c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140998/948b053db9d099a7b851299bdcce639991846f341642c473a471e202f23eac37.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140998/2c3ee2b4a7ed1092604981162080b82b007c44e409789d8ea8114c58819e7483.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140998/080d74e1dc175c2ec29786c4bdc8ae7cf398b1a00babbf509b4bc21d8a79b8a1.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140998/4edd7ee03bb5d699788098556f25c8d492e565d61dad1e9c3d6d88b48cf8913c.jpg"
 	],
 	"releaseDate": 20261218,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Take on a unique journey through magical lands.",
+	"description": "Your masters have put their trust in you to find the mythical Grandmaster Hand, an enigmatic figure who disappeared many years ago. He is the one man capable of stopping the gathering unrest that is threatening your world. To find Grandmaster Hand you will need to travel through four mysterious islands, finding clues and challenging their infamous masters - the so-called Fingers of Hand! The masters are experts in martial arts and finding them will be not always be easy.\n\nYour quest will take you on an epic point and click adventure across unique islands and weird worlds where you will meet amazing friends and terrifying foes. So many distractions await but do not forget your aim.\n\nCan you reunite a troubled world? Can you find the elusive Grandmaster Hand? Your destiny awaits...\n\n\nFEATURES:\n* An epic quest spanning many wonderful lands.\n* Around 10+ hours of gameplay!\n* An impressive cast of intriguing, bizarre, amusing and lovable characters.\n* Get ready to meet companions who will aid and follow you in your adventures!\n* Traditional point and click adventure game elements such as puzzles, inventory system and dialogue interactions.\n* Unique graphics and animations.\n* A turn-based RPG style fighting system that is easy to learn and fun to play. Learn new combat moves, increase your HP and fight enemies.\n* Mini games galore! Many of these are skippable or optional, if mini games aren't your cup of tea!\n* Animated cut scenes.\n* Original soundtrack reflecting the atmosphere of the special worlds visited by the hero.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "444 MiB"
 }

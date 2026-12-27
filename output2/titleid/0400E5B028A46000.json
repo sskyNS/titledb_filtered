@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128064/ca89b23ec9b92b21fafcd6ea657731100c7bf85277e88719bc924b4e3457d271.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128064/b4cfff417f95b26c47d80e20a053b2419fed484e510521efd19566928f4d8afb",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ca89b23ec9b92b21fafcd6ea657731100c7bf85277e88719bc924b4e3457d271.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a75b75369744759e7558d07d714fa94db02fa0bf5a164c0ce5d8ae58f49dbc70.jpg",
 	"publisher": "Atlantis Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d22470502f6c2216e3145f6ee8d13c6cbe1181c8eeac3d3b21cd0326f5462572.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5980a4c5f78d096cd4fdf94e3f7d85d07574f6a26eef4079c4670837e4b3b36c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d1b477cc22bfc713aa7e39e15d745d457af111fef8728578d77dcde731e927fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/55d0638d6bfcbb3d1e1081499ca053d2a1bc19bb0d1753579cbd198f67cf606f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0897e9c2692e1343b256f9900fa52eb08fb7b53698a667b7427f0de7af8096fe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bcde15dc89bde7569bfb053256fd01ea69e040fcb3e88ec1f9a96e5b1f034c60.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128064/883322ad856898dd19e612be1dcf0fe4346e22165b36dd666f84ff1ca1d71111.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128064/5980a4c5f78d096cd4fdf94e3f7d85d07574f6a26eef4079c4670837e4b3b36c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128064/cbabfce8ed7d10875326dd4d8bd72c9ba08f9abe46b9540152cb39b88c7f10e5.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128064/a66e6f08a4e8a54d7f90a065b2bb6a5f2967cc5d3625adb6b5aa3f3375162aa3.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Multiplayer",
+		"Arcade",
+		"Communication",
+		"Other"
+	],
+	"intro": "FACE YOUR FEARS\u2026 TOGETHER",
+	"description": "It takes two to escape in Beyond the Dark: Nightwatch, a cosy horror escape game in asymmetrical co-op.\nExplore a mysterious and experimental house, solve its puzzles, and survive together.\nGAME REQUIREMENTS:\n\u2022\tTwo players and two consoles are needed. One of the consoles at least must be a Nintendo Switch\u2122 2.\n\u2022\tSolo play is not implemented, and two players can't use the same console.\n\u2022\tHowever, both players can use a single copy of the game.\nAN ESCAPE GAME DESIGNED FOR TWO PLAYERS\nTHE EXPLORER roams the house in first-person perspective, searches the rooms, looks for clues, and braves the danger.\nTHE SUPERVISOR uses the surveillance cameras, analyzes the documents, manages the inventory, and guides their partner.\nEach player has their own tools and information. Communication and cooperation are critical to move forward.\nTHE GLOAM IS HUNTING YOU DOWN\nA mysterious entity is tracking you. Be careful not to make any noise! Hide, distract its attention, and discover secret passages to get away from it.\nEach attempt brings you closer to the exit.\nMULTIPLAYER OPTIONS:\n\u2022\tLOCAL: Play together with two Nintendo Switch\u2122 2.\n\u2022\tONLINE: Play remotely with two Nintendo Switch\u2122 2.\n\u2022\tGAMESHARE: Share your game locally from your Nintendo Switch\u2122 2 with a Nintendo Switch\u2122 1, Nintendo Switch\u2122 Lite, or Nintendo Switch\u2122 2.\n\u2022\tFRIEND\u2019S PASS: Your partner doesn't own the game? They can download the Friend's Pass for free on their Nintendo Switch\u2122 2 to play with you.\nA Nintendo Switch Online subscription is required to play online.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "6.85 GiB"
 }

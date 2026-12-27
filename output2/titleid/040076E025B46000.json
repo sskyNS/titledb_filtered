@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000108172/01741b5ebc547b23a6bdab3582f1cbbf4bdd9b3954432f281fc694607ae978d7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000108172/203dda83bfe2f915d934af73d4fbd5bda4f81bcb114cc69192c071f568840427",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/01741b5ebc547b23a6bdab3582f1cbbf4bdd9b3954432f281fc694607ae978d7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a792310c41e31cf2e824f03386d1ef77307f72b0e6af6c46c1a7cd2324b8db82.jpg",
 	"publisher": "Daedalic Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/de3760c63b9be4c85ad326e34d7f4e9068994bd3aceebcc1780a5ad896a52b95.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e19a692c4af084413e75f7352797bc6e5421c492ff068ed7ee41e34ae2c053bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/88ee50d55758d678ed65f4d8493dad0664f84bd3b3b7d5b9d57584fc5251b0f0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4983edf506f55a213f6c03a238717ef0aeaf1dac7433a0a42530a36221a0db8f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7093c4c196313f758c71863f282421df0d937ae0d2d702ccd26471e70c9ebca0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1373122071ee85cfae60af3817fe75dda6b251807155a4ae481f6b51e729923c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108172/de3760c63b9be4c85ad326e34d7f4e9068994bd3aceebcc1780a5ad896a52b95.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108172/e19a692c4af084413e75f7352797bc6e5421c492ff068ed7ee41e34ae2c053bc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108172/88ee50d55758d678ed65f4d8493dad0664f84bd3b3b7d5b9d57584fc5251b0f0.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108172/1373122071ee85cfae60af3817fe75dda6b251807155a4ae481f6b51e729923c.jpg"
 	],
 	"releaseDate": 20260218,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy"
+	],
+	"intro": "Set a course... for home.",
+	"description": "Star Trek: Voyager - Across the Unknown is a story-driven survival strategy game in which the fate of the iconic starship is in your hands. Take the helm, manage the ship and resources, and make difficult decisions. Will you be able to bring home the ship and its crew?\n\n\u201cWhat if?\u201d Scenarios\nDid you ever wonder what would have happened had Captain Janeway decided differently? If an important crew member had followed a different path? Or what the outcome would have been had the crew of the U.S.S. Voyager embraced Borg technology to increase their chances of survival?\n\nWonder no more: Star Trek: Voyager - Across the Unknown allows players to take control and shape the journey of the U.S.S. Voyager as they want. Take a risky approach or play it safe. Be diplomatic or let phasers do the talking. Research technologies that were shunned by the crew.\n\nDeep Ship Management and Research\nAfter being moved forcefully into the Delta Quadrant, the U.S.S. Voyager ends up heavily damaged and in dire need of repairs as well as internal reconstruction. Restore destroyed rooms, secure life support and energy supplies.\n\nExploration and Resource Acquisition\nThe dangers and opportunities of the Delta Quadrant beckon to be discovered by you and your crew. Scan celestial bodies to locate precious resources that fuel your journey. Find points of interest and oddities along your way, but beware: While the Delta Quadrant may reward the bold, it punishes the careless just as quickly. As captain, you have the final say in plotting a course and defining an approach.\n\nShip Combat and Away Missions\nThe journey of the U.S.S. Voyager would not be possible without both combat between ships and away missions to planets or space facilities.\n\nFor away missions, put together a team based on the individual talents of your crew. A team with skills that complement each other might be best suited for the task, but it is up to you to call the shots.\n\nWhen diplomacy fails, the U.S.S. Voyager and its crew are ready to enter ship combat at your command. From the bridge, you give commands for offensive and defensive maneuvers, targeting enemy ship systems and using special weaponry.\n\nAlternative game mode: Q Trials\nThe omnipotent being known as Q seeks entertainment once more, and to find it, he delights in presenting lesser beings with a challenge called \"Q Trials\".\nQ Trials is a rogue-lite game mode focused on a faster, run-based gameplay experience with a layer of meta progression. Choose your captain and crew from a pool of characters, set modifiers to customize your run and, if you dare, add Q challenges to make the run more demanding. In Q Trials, there is no story or Away Missions that define the framework of your journey through the Delta Quadrant! Instead, your adventure is generated differently for each run and how you tackle it is completely up to you. An improbable character in the captain's seat, an unlikely combination of crew members, an unheard-of path through the quadrant - the choice is yours. Characters you unlock and technologies you research are unlocked for future runs, making Q Trials the definitive game mode for gameplay-focused and progression-driven players looking for extra replayability.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"pl",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Language"
+	],
 	"dlcs": [],
 	"size": "11.08 GiB"
 }

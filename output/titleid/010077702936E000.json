@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131602/c1a2a332fe9a8a74b39982c50fe19a6b1b1781dd9f0d603ae2d123879a448c69.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131602/9229ce1130eb039ae4424d3f9158a31036de2a65452ab7a3a82efcef4be12a38",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c1a2a332fe9a8a74b39982c50fe19a6b1b1781dd9f0d603ae2d123879a448c69.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bcb0db787b556c12096c36beeb96b9537e53714a3cb69b2bb657c36151bf465c.jpg",
 	"publisher": "Orube Game Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6ff987392f9bf4a1d34bf57cece76cf1cac808ec75ae7fd989ccb111dcd058c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c061ca99e7cec6d49ad6d5167513fd182bcd9e7604c4e747bde165e4609dcb38.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/faee285d1d421bf977e15830bede22c0bf7fdad415aac2acbaa81849fd72abdc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f854368748cead9c93517fa380d16169ead347a215c216d1390f44995802723.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7fa78178a05ebe62e2a2a450ec397cd5a399ee7221519acf9e51056a989fb375.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131602/6ff987392f9bf4a1d34bf57cece76cf1cac808ec75ae7fd989ccb111dcd058c7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131602/c061ca99e7cec6d49ad6d5167513fd182bcd9e7604c4e747bde165e4609dcb38.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131602/faee285d1d421bf977e15830bede22c0bf7fdad415aac2acbaa81849fd72abdc.jpg",
@@ -10,13 +15,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131602/7fa78178a05ebe62e2a2a450ec397cd5a399ee7221519acf9e51056a989fb375.jpg"
 	],
 	"releaseDate": 20261202,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Adventure",
+		"Platformer",
+		"Puzzle"
+	],
+	"intro": "Explore new worlds in this 2D platformer with powerful forms and a mighty army of pets! The world needs our little purple hero once again!",
+	"description": "A high-energy platformer packed with action and adventure! Battle monstrous enemies and take on insane challenges to unleash jaw-dropping combos. Unlock powerful forms and master MOMB\u00c1STIC abilities as you explore unforgettable worlds!\n\n  Master incredible combos across hundreds of levels!\nJourney through epic worlds, each filled with tougher enemies and deadlier traps. Complete unique challenges in every stage to trigger a MOMBO COMBO! How high can you score on each level?\n\n Unlock powerful new forms!\nTransform Mombo to reach impossible heights and break speed limits! Each form comes with special abilities you can unlock to customize your playstyle. Get ready to take your combos to absolutely insane levels!\n\n  Style your Mombo with awesome skins!\nCollect fabulous skins and combo your way through the world in style! Choose a unique look for each form and swap whenever you like. Each skin is cooler than the last!\n\n  Collect and evolve your pets!\nFind Orumons to join you on your adventure! Each one boosts you in a different way. Evolve them to become stronger and mix and match your Orumon team to create unbeatable strategies!\n\n  Take down monstrous bosses!\nThink you\u2019ve got what it takes to crush the most terrifying bosses around? The world is counting on the prophesized hero once again. Show them who\u2019s the boss with skill, courage\u2026 and a whole lot of tongue!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
-	"size": "1.15 GiB"
+	"size": "1.17 GiB"
 }

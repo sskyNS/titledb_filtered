@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137395/15a469987e1f668c2425286b9eb22fd676c392b0f80f32b48d39cf08a97c6d6f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c6ec527a92c9464091e03bea9dc9ff7d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/15a469987e1f668c2425286b9eb22fd676c392b0f80f32b48d39cf08a97c6d6f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bb6ca1f3cf6fa1bf85087ad24057b2f73e4cd0aa4411d5981a5fa0035c0c8209.jpg",
 	"publisher": "PlayDate Digital LLC",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3ed93179687f728b71681320badfad6f5fc67caaa0d82a1071d4e646dca1211f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1a174f8238c3e5c05d2b6c1681247ecf3508c1162df6317c6d4c2564ffbee1a8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/575821960b4f7173e63f0a6dd89b93aa874dea63e025cfb9b0c4a17b62b6054b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c0462f20d455c615dfa0f6fb3a149bec920cc199eb650a72fb2bfc263f07871c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97f066a94fde5472c88f82dff3c0daf626064caf1098a8b810e134231a2f00e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4c433b6c73b86ee8560d8feb9b5c58aa8c5de28b6e0b32f6480d0f9c63182246.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137395/3ed93179687f728b71681320badfad6f5fc67caaa0d82a1071d4e646dca1211f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137395/1a174f8238c3e5c05d2b6c1681247ecf3508c1162df6317c6d4c2564ffbee1a8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137395/575821960b4f7173e63f0a6dd89b93aa874dea63e025cfb9b0c4a17b62b6054b.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137395/4c433b6c73b86ee8560d8feb9b5c58aa8c5de28b6e0b32f6480d0f9c63182246.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Education",
+		"Adventure"
+	],
+	"intro": "An interactive space adventure where young explorers discover the planets, uncover fascinating facts, and learn through play in a safe, engaging experience designed for curious kids.",
+	"description": "Join us on an exciting voyage through the solar system!\nDesigned for curious minds, this app features brilliantly illustrated animations which are sure to engage and entertain.\nWhy is Mars called the Red Planet? Which is the brightest Planet? How many moons does Neptune have? What is the Asteroid Belt? Explore Planets, learn facts, and play games as you rocket through the solar system. Your space enthusiast will love learning all about the wonders of space and the universe. The mini games reinforce the learning and interactive activities will keep kids engaged.\n\nFeatures:\n\u2022 Lots of fascinating facts about our solar system, its planets, and more!\n\u2022 Featuring mini games including Space Winter Rush, Comet Ceasefire, Solar System Sorting, Gas Planets and more!\n\u2022 Over 10 other interactive activities related to your space adventure.\n\u2022 Educational content and animations will entertain and engage while teaching simple astronomy basics.\n\u2022 \u2018Read to Me\u2019 text\n\u2022 Collect solar system and planet badges as you complete each level\n\nLearning Goals:\n\u2022 STEM: Introduce young learners to astronomy and science methods.\n\u2022 STEM: Expand young learners\u2019 curiosity and knowledge of the world around them.\n\u2022 Counting and Quantifying: Identify and organize groups of objects logically.\n\u2022 Visual Discrimination: Distinguish between different shapes, sizes, colors.\n\u2022 Visual Memory: Remembering and recalling visual information.\n\u2022 Color Recognition and Differentiation: Identifying and naming colors.\n\u2022 Shape Recognition and Classification: Identifying objects based on different shapes.",
+	"languages": [
+		"en",
+		"es",
+		"pt",
+		"fr"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "206 MiB"
 }

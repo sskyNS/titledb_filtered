@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131092/11c2c5f8e9daa41d3c42f89bd83905f1d4d0f965f7d632dd7299fd4bacadd5d3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131092/feb3a689cf1b9bf9ea305960aae63fcf7417eba1ba932b8fe2595711e932ffd7",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/11c2c5f8e9daa41d3c42f89bd83905f1d4d0f965f7d632dd7299fd4bacadd5d3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c6dc77128e75fca9cfc12e7fec9479244c17034d8cf7fc270cc2ed8fe7df2431.jpg",
 	"publisher": "Stormind Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9b504d5bee1dc23d15aae7d866cea728a1fd9d77c2138ac077d1a9382bdbea85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f52baeac27e96abf8f1b181056868053d7355de14fe9f80be13fc6c782147a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/341ab85959513db7ceee5fad50197492653a627d4cef02e3004532bf930f7443.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/adbd51af4c6b91ae31c4b8bc013b9a8fd48c55e2c23181b01486d84edd95f900.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8805000d9d5761811dce019b46b515aa52a7746b8bb8ccb7f6c55169cd66f9ab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e1b8f5ab81e8a6cef4d9a2422b27282fc13c014caa13047f24c2615dc2364e8b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131092/9b504d5bee1dc23d15aae7d866cea728a1fd9d77c2138ac077d1a9382bdbea85.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131092/9f52baeac27e96abf8f1b181056868053d7355de14fe9f80be13fc6c782147a3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131092/341ab85959513db7ceee5fad50197492653a627d4cef02e3004532bf930f7443.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131092/e1b8f5ab81e8a6cef4d9a2422b27282fc13c014caa13047f24c2615dc2364e8b.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "Your daughter has been kidnapped. In the trilogy\u2019s final chapter, enter a nightmare to save her, survive what hunts you, and uncover the Red Nun\u2019s truth through retrocognition, mirror abilities and moth manipulation. A modern return to classic survival horror with an Italian neo-giallo twist.\n\nKEY FEATURES\nSurvive horrific Stalkers\nChallenge your survival instinct to escape murderous enemies: hide, evade and fight back in critical moments. Every mistake can be fatal.\n\nMaster Hypnosis Powers\nUse retrocognition, mirror abilities and moth manipulation to read forgotten memories, reveal hidden paths and twist the environment to your advantage.\n\nA modern return to classic survival horror\nStep into a love letter to classic 3rd person survival horrors, with modern pacing, controls and production values.\n\nExplore a richly detailed environment\nInvestigate every room, find clues and key items, and solve puzzles to access new areas and progress toward the final revelation.\n\nUncover the secrets of the Cristo Morente\nDiscover the forgotten story of the Sicilian convent where the myth of the Red Nun began: a place of burned faith, buried guilt and forbidden rituals.\nCreated to captivate both newcomers and longtime fans of the Remothered saga, Red Nun\u2019s Legacy is a modern survival horror inspired by classic horror games, blending stealth and psychological horror with new mechanics centered on perception, hypnosis and environmental manipulation, and closing the Red Nun\u2019s story once and for all.\n\nACCLAIMED MUSIC AND VOICE TALENT\nOriginal soundtrack by legendary composer Akira Yamaoka\nBAFTA Games Awards winner Cissy Jones as Susan\nThe Game Awards winner Maggie Robertson as the Red Nun\n\nTHE STORY\nSometimes, seeking the truth means losing yourself.\nOver a year after six young girls vanished in Sicily, a new clue reopens the nightmare.\nWhen a mysterious recording rekindles the hope that her daughter might still be alive, Susan, against all reason, decides to go to the place where everything seems to have begun: a decaying noble residence isolated on the slopes of Mount Etna and once owned by the Ashmann family.\nWhat starts as a desperate search soon becomes a journey into terror, where family secrets, memory, and obsession intertwine. Susan finds herself drawn into a labyrinth of relentless stalkers, hidden symbols, and hypnotic phenomena. As reality fractures and dark powers rise, every step brings her closer to the truth\u2026 and to a terror older than herself.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Intense Violence",
+		"Sexual Themes",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "19.98 GiB"
 }

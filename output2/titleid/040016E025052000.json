@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104507/419a83ddcb23c997484fb638153ba47cfbe45046783b56dcf54c4ac1d1011b13.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cdddd7804726404fb19692b00653e3f1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/419a83ddcb23c997484fb638153ba47cfbe45046783b56dcf54c4ac1d1011b13.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ce09faad17c40adb36989d55fe883d80f81bb0a29ec03ab71fee67f12e0f688f.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/feb394a1e64446d153ce6426daa9e7206f5400f9bac8354ffe47c753f79ecb7a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b288bb651494115440fddbe6a33e5456bf2bf005f99cd949de64f675bd813d61.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/22acf7075575933bd724abe0ce396b8cea0ab91a45dbf7e2124ce1b42c502616.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c3450f55d46c516f192ef73646876ccac4ec2950bb28b480b633ff0c96a3cb9d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d36770e9324296c7c0c0a8db3adcd7b76b7ad20fa23c5767f984899547a77fb0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dbc553a77ba5d69001a745228165f74c9984928934c428a543e1773bb9a314e0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104507/feb394a1e64446d153ce6426daa9e7206f5400f9bac8354ffe47c753f79ecb7a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104507/b288bb651494115440fddbe6a33e5456bf2bf005f99cd949de64f675bd813d61.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104507/22acf7075575933bd724abe0ce396b8cea0ab91a45dbf7e2124ce1b42c502616.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104507/dbc553a77ba5d69001a745228165f74c9984928934c428a543e1773bb9a314e0.jpg"
 	],
 	"releaseDate": 20251002,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Board Game"
+	],
+	"intro": "Puts the PUNCH!",
+	"description": "\"GEE BEE\" is a brick breaker released by NAMCO LIMITED (current Bandai Namco Entertainment Inc.) in 1978.\nA monumental title, and the first arcade game developed in-house by Namco, it gained popularity for its unique gameplay that adds pinball elements to a classic block-breaker. The Arcade Archives version supports mouse controls, making it even easier to play.\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "122 MiB"
 }

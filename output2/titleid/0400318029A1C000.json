@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133967/9af4e528d1cbdc0fc17cd081ddc69ebe79c01400ea4c2650154eaa4f5d9893c5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133967/6c340aca3e37aa2c9a8b3f4dd97603cadc125700a3085b3fd20f45e3c5045a88",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9af4e528d1cbdc0fc17cd081ddc69ebe79c01400ea4c2650154eaa4f5d9893c5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/eae382dd46c1037ca7afd61b890a46e976328fdf3b7e7d50953e9b64beafbff3.jpg",
 	"publisher": "NIS America",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f1fac476d63aeab1e77a001af4f2d35db9c2d6c26550538a7332fd37ef8f1c4c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ef0d4e5c43f39729896a5b5e4c373e3e40a17d36731209a3e90bca676120f951.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0d26241a835426cdd84d89aeba7957b431b94323974cac021b2ca097cd4b4e1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/758b72b4f4e9683b7d9a4237822c61b28b37d413eba4cfcec5637d116780217a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/328112fb05ac16689701ef5ae4264f4920e9a36a55d27d19057b9b38e08fc6f9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2c58a1f03e0e05ecff8508c99f69461a277b03fb0ba98bdda75db503817934b2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133967/f1fac476d63aeab1e77a001af4f2d35db9c2d6c26550538a7332fd37ef8f1c4c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133967/ef0d4e5c43f39729896a5b5e4c373e3e40a17d36731209a3e90bca676120f951.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133967/e0d26241a835426cdd84d89aeba7957b431b94323974cac021b2ca097cd4b4e1.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133967/2c58a1f03e0e05ecff8508c99f69461a277b03fb0ba98bdda75db503817934b2.jpg"
 	],
 	"releaseDate": 20270513,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": null,
+	"description": "The first console game based on The Eminence in Shadow series! It's an action roguelite with multiple playable characters, all with their own unique playstyles. Gain an edge in combat by combining over 50 types of character-exclusive enhancements with equipment shared across the entire cast.\n\nIn addition to a fully voiced story mode--which fills in the gaps in the upcoming theatrical film \"Lost Echoes\" and was supervised in full by the original author--this game has loads of extra content, such as voiced side events, a Survival Mode, and more!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Mild Language",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "5.00 GiB"
 }

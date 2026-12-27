@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw0d8ec9b4/products/D70010000143544/heroBanner/09abb5c351641b94f72850aa796d2412e6ae5a8447e9376225984a5e3e164a50.jpeg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd8417a2b/products/D70010000143544/squareHeroBanner/0a720d702b2016f2cff04e63b8bb9b54934460af19290750ce2559198ea2d0d6.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/09abb5c351641b94f72850aa796d2412e6ae5a8447e9376225984a5e3e164a50.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0a720d702b2016f2cff04e63b8bb9b54934460af19290750ce2559198ea2d0d6.jpg",
 	"publisher": "Upscale Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1b22155f61df0bf8e3185c36e0f212ced05fb6e71cb0346cbcf250c7c5668164.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2eaf4a10042104d983640c2d2687e15a9d999bf52494a579725575d1a63e97ec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7c40017f5c06969eda758218de128648ce6a6d3fbbc1565242b3f00111e4067f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/801087341b9f35654d741b6916eb0dee94b96f0a480212826745c673d7d0c8d9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6a36d4ebcc4881d1a3b6d00b70dcd2ce8e8e452df51d64a6f4220bd6e8288ed7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0dda3ed67910fc8c6a37fcff87c50c74eb650954bf127c52e8c9abea4d59d0e.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw961bc56b/products/D70010000143544/screenShot/1b22155f61df0bf8e3185c36e0f212ced05fb6e71cb0346cbcf250c7c5668164.jpeg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw9395a3a8/products/D70010000143544/screenShot/2eaf4a10042104d983640c2d2687e15a9d999bf52494a579725575d1a63e97ec.jpeg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw3a057ffd/products/D70010000143544/screenShot/7c40017f5c06969eda758218de128648ce6a6d3fbbc1565242b3f00111e4067f.jpeg",
@@ -10,14 +16,23 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw0de0d762/products/D70010000143544/screenShot/6a36d4ebcc4881d1a3b6d00b70dcd2ce8e8e452df51d64a6f4220bd6e8288ed7.jpeg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw0a66692c/products/D70010000143544/screenShot/d0dda3ed67910fc8c6a37fcff87c50c74eb650954bf127c52e8c9abea4d59d0e.jpeg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261222,
+	"category": [
+		"Simulation",
+		"Action",
+		"Adventure"
+	],
+	"intro": "Ring-Tailed and Ready for Trouble",
+	"description": "Tricky Lemur is a funny first-person animal simulator. You play as a lemur who lives to prank zoo visitors! Throw fruit at tourists. Shake the fence. Strike silly poses. Every shocked face earns you points, so the crazier you get, the better you score.\n\nExplore your 3D zoo habitat as a fast, jumpy lemur. Climb, leap, and swing across your enclosure. Use physics-based throwing to hit your targets. Help strange animal neighbors with even stranger favors. Then plan your great escape! Spend your prank points on funny hats, wild fur colors, and new lemur skills. Make your lemur look as silly as you play.\n\nKey Features:\n\u2022 First-Person Lemur View: See the zoo through a lemur\u2019s eyes and use your own paws.\n\u2022 Prank the Tourists: Throw fruit, make noise, and shake the fence to scare the crowd.\n\u2022 Physics-Based Fun: Toss, bounce, and knock things around your 3D habitat.\n\u2022 Animal Neighbor Quests: Do odd jobs for nearby zoo animals to earn rewards.\n\u2022 Mini-Games and Escapes: Beat timed challenges, solve simple puzzles, and sneak out.\n\u2022 Unlock Silly Styles: Get hats, outfits, and fur patterns for your lemur.\n\u2022 Easy to Play: Simple controls and casual fun for all ages.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Crude Humor",
+		"Mild Violence"
+	],
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "278 MiB"
 }

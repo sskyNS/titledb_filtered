@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw5aafd9e3/products/D70010000137672/heroBanner/252f5c06dfdab8e6beed623f7913c1bce4098bebf45cc9b4cca13f9bc1b4ba9a.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw591eb2b8/products/D70010000137672/squareHeroBanner/aef0ff6ffbfa4c5ad5061d13a907a44e887c8d9227af885bd9fe22cace58a75f.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/252f5c06dfdab8e6beed623f7913c1bce4098bebf45cc9b4cca13f9bc1b4ba9a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a9aeae9eabe40464c0a0ff02ca9da093dd94e7e69b66ae9072b3eac3ab0cd70d.jpg",
 	"publisher": "TozukuGames",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/68366e03dbf29204305574ddcd59a6d90659c173929a936358273409c13f50cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1cfea960502d6ca0c38a801c27d65267240b44e0d05d74248e53e910c0140b24.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c0e64045873e18640ca4b5ac94b96340d0edb6011280698883fc8cbcdbf3ead.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ea8d0ce364d92af17c9dd6c73d1719b19ecef967bd9351a7d569675e9125d7c9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7bd0673ae17a8f34dac4741593a55a0b384a33642096f89753b20688467246ab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbc8ba653f328269c4195dae2a366d50a6b1d6707a0619bdb8577b5676b71677.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwfc6807d1/products/D70010000137672/screenShot/68366e03dbf29204305574ddcd59a6d90659c173929a936358273409c13f50cf.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw1e247162/products/D70010000137672/screenShot/1cfea960502d6ca0c38a801c27d65267240b44e0d05d74248e53e910c0140b24.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw75b4dc7f/products/D70010000137672/screenShot/592646921adbb4c35cfd01e9c96dbd64bdbc6f905ddd0329adb811b520285e87.jpg",
@@ -10,14 +16,23 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw773dd782/products/D70010000137672/screenShot/7bd0673ae17a8f34dac4741593a55a0b384a33642096f89753b20688467246ab.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwec59f25d/products/D70010000137672/screenShot/fbd6bcc4741ff0b48049c5b85a2bd115c6ae9f10bf1c39295360509cc27b9e06.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261210,
+	"category": [
+		"Adventure"
+	],
+	"intro": "This Love, This Curse \u2014 Only 7 Days Left\nA stylish, slightly dark, yet heartfelt horror romance about youth, fear, and self-control.",
+	"description": "A flashy high\u2011school girl ghost suddenly appears in your home and begins enjoying life with you\u2014completely uninvited.\nShe will never take your life.\nAfter all, for reasons unknown, she has fallen deeply in love with you.\nBut you are a high school teacher.\nAny inappropriate incident would destroy your career and social standing.\nKeep your distance, resist her advances, and survive seven nights without letting your life fall apart.\n\n\u25c6System\nExplore your home in first-person and complete nightly missions to make it through each day.\nThe ghost is always looking for chances to get closer.\nToo much physical contact is strictly forbidden\u2014run away when necessary.\nStop her from bringing her belongings into your house\nand from posting your photos on social media.\nProtect your peaceful, ordinary life at all costs.\n\n\u25c6Story\nMarch, just before graduation.\nWithout warning, a ghost in a school uniform appears in your home.\nThe uniform belongs to a student from your school\u2014\nyet you don\u2019t recognize her face.\nAs confusion sets in, the ghost gently takes your hand.\nInside is a short message:\n\u201cJust seven days.\u201d\nCan you protect your morals and your career?\nAnd where will this bold ghost girl\u2019s unwavering affection lead?\nA strange seven-day cohabitation\nwhere fear and affection slowly invade everyday life.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 12,
+	"ratingContent": [
+		"Sexual Innuendo"
+	],
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "4.98 GiB"
 }

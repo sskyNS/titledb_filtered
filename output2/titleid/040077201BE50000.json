@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103775/61c47511e5fc392c271d6f4736fa0575e2aed19c30e6fe73b50906cadb9b2996.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0badbf59b53346db8022c1c003277025_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/61c47511e5fc392c271d6f4736fa0575e2aed19c30e6fe73b50906cadb9b2996.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/82f972cae430204d18db811f321a98630be4a7b488150008f71f1919699ee0ae.jpg",
 	"publisher": "Nintendo",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4f647898656deeede484a491afee6dd97da93b48fab3eb0636932cab07c309fb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/23e7a16efe6b022a2e7b3922dc9648759ca6d2a47fbc4ee8c65b4b396564524a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8180c3dd23888e9bd4b1fde2425e5d910207c0faba3de8c03f42e1a5573d67e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c89f59d8b1050622415049f6345fde16dc686bbd8b544caebc3c33ef126affe8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e768e9d31466485bae75e3bed3073b612e0d87b4431fc682f478c6ba168c0799.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed9e8fa142123e6d4a76e733049e5b2fd44071447db7178b8d337cbec5d3dfae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103775/4f647898656deeede484a491afee6dd97da93b48fab3eb0636932cab07c309fb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103775/23e7a16efe6b022a2e7b3922dc9648759ca6d2a47fbc4ee8c65b4b396564524a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103775/e8180c3dd23888e9bd4b1fde2425e5d910207c0faba3de8c03f42e1a5573d67e.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103775/ed9e8fa142123e6d4a76e733049e5b2fd44071447db7178b8d337cbec5d3dfae.jpg"
 	],
 	"releaseDate": 20251120,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Racing",
+		"Adventure"
+	],
+	"intro": "Charge, boost, and spin to attack your rivals in this vehicle action game featuring Kirby and crew",
+	"description": "Pick your rider, pick your machine, and mount up for competition! Take on your rivals in frantic arena battles or fast-paced races on the ground and in the air. Use the Boost Charge button to brake and control your turns as your machine automatically fights for top speed. Fill your Boost Charge Gauge as you drift around the bend and release it to trigger an explosive dash!\n\nChoose from a variety of riders like Kirby, Meta Knight, King Dedede, and Magolor from the Kirby\u2019s Return to Dream Land\u2122 game, and machines including the Warp Star, Wheelie Bike, Chariot, and more. Each combo handles differently, with its own set of stats and Specials, and each rider can grab Copy Abilities off their foes to get an edge in the fray.\n\nCompete in a variety of modes, all of which you can play casually or in competitive ranked matches\u2014whether online*, locally on a single system, or via local wireless**.\n\nTake on highly varied arena battles in City Trial, or race to the finish in Air Ride and Top Ride\n\nZip around the city of Skyah in City Trial: a free-for-all battle for 16 players online* or 8 players via local wireless** . Roam around Skyah to find machines, collect power-ups, and survive through unpredictable Field Events ranging from falling meteors to powerful boss battles. After five minutes of powering up, you and your rivals will compete in one of a whole host of different Stadium contests, each with its own objective. These include drag races, battle arenas, skydiving for points and more, so it helps to be ready for anything!\n\nIf more straightforward racing is to your liking, check out Air Ride: a frantic dash against 5 other Riders online or via local wireless. Attack opposing Riders, or trail close behind their wake, to gather up stars\u2014and use the speed boost they provide to beat your rivals to the finish line. For a different perspective altogether, try Top Ride, where you view your Rider from a bird\u2019s eye vantage and the entire track is on screen from start to finish.\n\nDiscover the story of Zorah in the single-player Road Trip mode\n\nComplete stages of single-player challenges, featuring all the playstyles found in the game\u2019s multiplayer modes, to progress through a wild and unusual story. Choose any Rider you like, and put your skills to the test to learn more!\n\nMeet up with other players in the Paddock and trade with them at the Machine Market\n\nGather groups of up to 32 players online in the Paddock, a lobby where you can hang out to play matches in City Trial, Air Ride, Top Ride, and more.\n\nYou can also buy and sell machines, using an in-game currency called Miles, at the Machine Market! As you compete and complete challenges, you\u2019ll earn Miles that you can spend to unlock cosmetic options like accessories, decals, patterns, special effects, and more. Customize the look of your machine, put it up for sale on the market, and other players will be able to spend their Miles to purchase your creations. You can also purchase and use other players\u2019 customized machines.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "21.88 GiB"
 }

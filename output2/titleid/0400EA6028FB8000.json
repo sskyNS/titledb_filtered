@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130300/4ae2a204d4b2f9406981995f8f22f0a2b8da1310e8a6983472104dc3025af91b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7c9602af5b8a4cb89bc938286f72d0e7_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4ae2a204d4b2f9406981995f8f22f0a2b8da1310e8a6983472104dc3025af91b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/496f4224f508526d2162327155477e1192910373b54d56e4d1f5ddfa4fedb6dc.jpg",
 	"publisher": "Trailmark Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/879cf224e5fab9aa6e64752c90de28a9e5866e70a3d646035b8c14e5abef22ca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2d24ce1a20b1547ad5c5583e95f58c9e7a078e2b9e047d9e52ed0e947f4ffd2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74f7d5ad61717cdb768b1eaf6e510b5d52b2a731c26f27e525d6ec7d86df7b2a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0ac341d742b70625fb77030b175c978cdbdf0ee61bee3dbcdcc5808360dac24.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c30262cd7d50a9b0a697ba66a323754a0e435aad0ed88daab4e1451ed8ca1c8b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130300/879cf224e5fab9aa6e64752c90de28a9e5866e70a3d646035b8c14e5abef22ca.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130300/c2d24ce1a20b1547ad5c5583e95f58c9e7a078e2b9e047d9e52ed0e947f4ffd2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130300/74f7d5ad61717cdb768b1eaf6e510b5d52b2a731c26f27e525d6ec7d86df7b2a.jpg",
@@ -10,13 +15,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130300/c30262cd7d50a9b0a697ba66a323754a0e435aad0ed88daab4e1451ed8ca1c8b.jpg"
 	],
 	"releaseDate": 20261023,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Action",
+		"Fighting"
+	],
+	"intro": "Forge your destiny, defend your Clan, and live the life of a true Warrior Cat.",
+	"description": "Warrior Cats: Clans of the Forest is an immersive action-adventure game set in the Lake Territories of the beloved Warrior Cats book series.\n\nEmbark on a variety of quests to gain favor with your Clan and battle others in turn-based combat to strengthen your cat and grow your legend. Learn new combat moves to take down your rivals. Encounter a wide range of enemies, including mice, squirrels, badgers and more, all leading to epic battles. Forage the land and find materials that can be used to craft items in your den. Travel across iconic territories including ThunderClan\u2019s dense forests, RiverClan\u2019s marshlands, ShadowClan\u2019s dark pine swamps, and WindClan\u2019s open moors. Your adventure will also take you to the famed sacred locations The Moonpool and The Island. Climb trees, pounce through undergrowth, track scents, solve environmental puzzles, and uncover the mysteries of StarClan itself.\n\nAN ORIGINAL STORY\nEmbark on a brand-new journey with iconic cats and locations from the Warrior Cats franchise.\n\nCREATE YOUR OWN WARRIOR CAT\nUsing the robust cat creator, name and create your very own Warrior Cat.\n\nGAME FEATURES:\n* 3 Game types: Prophecy Mode, Defender Mode, Skirmish Mode.\nProphecy Mode - Four original stories about the trials and tribulations of Clan life.\nDefender mode -  Test how long you can last while battling all of the game\u2019s fiercest enemies in a single run.\nSkirmish mode -  Battle other players online asynchronously.\n* Create your own unique Warrior Cat with millions of possible customization combinations.\n* 6 iconic locations from the book series: ThunderClan territory, RiverClan territory, ShadowClan territory, WindClan territory, The Moonpool and The Island.\n* Turn-based combat system with up to 3 versus 3 battles.\n* 75 unique combat moves to discover and unlock.\n* Interact with 9 cats from the beloved book series.\n* Battle a large variety of enemies including badgers, vicious foxes, imposing Dobermanns, rival Clan cats and many more.\n* Track and hunt birds, rabbits, squirrels and other prey.\n* Visit your friend's camp online asynchronously.\n* You can also help friends with by crafting items or gifting them necessary resources and materials.\n* No two playthroughs are the same as characters, quests and stories are procedurally generated.",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "2.82 GiB"
+	"size": "1.17 GiB"
 }

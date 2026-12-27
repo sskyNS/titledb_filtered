@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133958/a5b271558324f7598e4c307156774bf47d19597798e23c190a415b91f279bdcd.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133958/64eef56a227eed95ede8e497a2b2cc10c9a3b3435b686f02b0ed65f951a7ffd7",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a5b271558324f7598e4c307156774bf47d19597798e23c190a415b91f279bdcd.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d0b96cd7fffa44d77c1482fe9e0468fcf0d0c38c6c1530a207a8ae3602824a17.jpg",
 	"publisher": "Strange Scaffold",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f45fdf44683e66d79d856066dc73eeaae19fb33cecc81bf89ccc5d1f3f3565f1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1f6271e04a0d47895b3bd41e245b8f7ea94c83e19683ea074dc88408e7838a1a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8c2a3b19016bc907511ebe943f7cdc646882a41189340165092a70ed714a7b8e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd296ea177698433d4c2615ae2022690333dd5fcefd98c834bf3e2bbbda14173.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9a179a767e3460f6eb9c6de2a8b932629e14dec39d12fc272573c08cb027a1a0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9fd8f8a06830b4d5af16dc1225edb11e78085e83ca117d1c3712d97a42b43d85.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133958/f45fdf44683e66d79d856066dc73eeaae19fb33cecc81bf89ccc5d1f3f3565f1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133958/1f6271e04a0d47895b3bd41e245b8f7ea94c83e19683ea074dc88408e7838a1a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133958/8c2a3b19016bc907511ebe943f7cdc646882a41189340165092a70ed714a7b8e.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133958/9fd8f8a06830b4d5af16dc1225edb11e78085e83ca117d1c3712d97a42b43d85.jpg"
 	],
 	"releaseDate": 20260914,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Racing"
+	],
+	"intro": "Run over pedestrians as Truck-kun, make deliveries, and defeat the Skeleton King across two worlds in this chaotic run-based anime isekai-themed driving game!",
+	"description": "BUCKLE UP AND DRIVE FOR HER LIFE!\nCarissa Ward was all set to start her new job as the VP of marketing--until YOU hit her with your truck and transported her consciousness to a world of fantasy and magic! Rather than accept her fate, gathering a party and going on a journey of growth and self-discovery, Carissa uses all her knowledge of anime tropes and Japanese RPGs to find a different path:\nUnrepentant vehicular manslaughter.\nPressed into the service of the newly-incarnated buff anime elf, you'll speed your magic delivery truck to complete objectives across two worlds, running over pedestrians, sending them to another world as Truck-kun, and helping Carissa power up a Galactic Gate with the stars you generate together. The Skeleton King waits on the other end of the great divide, and the only way Carissa is getting home is to take a Scroll of Resurrection from his weird, dead, bony hands.\nGood luck!!!\n\nFEATURES\n- Dodge cops, make deliveries, and smash through objects in the chaotic small town of Wenvale, USA!\n- Complete objectives across two worlds to power up a Galactic Gate with stars and unlock a subversive, heartwarming story rooted in our love for anime.\n- Run over pedestrians to turn them into monsters Carissa can slay for stars and XP. It's fine! Don't worry! Stop thinking about it!!\n- Energetic, ska-inspired soundtrack by award-winning composer David Mason (Dredge, Creepy Redneck Dinosaur Mansion 3).\n- A giant, screaming man whose meat you can legally drive through.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "730 MiB"
 }

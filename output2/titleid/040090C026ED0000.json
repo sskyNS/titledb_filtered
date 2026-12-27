@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116953/32da48f93d677d3c2c8b7198447ae3da7b9b12a7fe372291a39d2af63d5b27c4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116953/7e8f05843f86a543d64ff1ea3a5963073e882ec2f988494cbc7fecdd51678b18",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/32da48f93d677d3c2c8b7198447ae3da7b9b12a7fe372291a39d2af63d5b27c4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dfc0787827d0804d3bf1264d4c8a27a0ee05d7c09c6f56848689aff3093e4142.jpg",
 	"publisher": "2K",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0e7e64aadb89b19e15605083c549b7b3167c3b6793b04fd12b4c5c813fffe5c8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/837af188df0f930c240c9faae324e2d1f5b7ce8aa31e7ad06711c5b7daddbc88.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da2b428151353aebc850627376061abdc5d89f90ec7953fe111566a1106962b7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dab6e376a41ca34b2ac625ebca6b479089c09bf5a5f1b19d768db845cd6b6908.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8509d9450bf9a21f9d6ac6b7f4392b984f66ff9dc8225768e8c9411c06146e17.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f9ef604f3767706a1a2196d80387dca95c2792f6d01437af4ac031836b58b939.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116953/0e7e64aadb89b19e15605083c549b7b3167c3b6793b04fd12b4c5c813fffe5c8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116953/837af188df0f930c240c9faae324e2d1f5b7ce8aa31e7ad06711c5b7daddbc88.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116953/da2b428151353aebc850627376061abdc5d89f90ec7953fe111566a1106962b7.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116953/f9ef604f3767706a1a2196d80387dca95c2792f6d01437af4ac031836b58b939.jpg"
 	],
 	"releaseDate": 20260904,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports"
+	],
+	"intro": "Ball Over Everything",
+	"description": "The hustle doesn\u2019t stop and the run never ends in NBA 2K27. Chase greatness around the clock in MyCAREER*, MyTEAM, and MyNBA, and make your hoop dreams a reality.\n\nTHE CITY\n\nPut The City on your back and lead the next generation of MyPLAYERs, representing every hooper, fueled by basketball. Let your passion power your unique style on and off the court, team up with friends at the all-new Crew HQ, and dominate the courts at The REC, Park, and beyond.\n\nMyCAREER\n\nFor the first time in MyCAREER, play through NBA history and compete against legends from five iconic eras, and experience a legacy-defining story in the Modern Era. Create a MyPLAYER that transcends playstyles and rewrite the record book on your way to the Hall of Fame.\n\nPOWERED BY ProPLAY\u00ae\n\nMaster your skills with new gameplay animations directly translated from real NBA action. Use an array of ProPLAY\u00ae features to cook defenders with ankle-breaking crossovers, show off your range with enhanced shooting mechanics, and become a matchup nightmare every time you step on the court.\n\nMyTEAM\n\nCollect your favorite NBA and WNBA stars with ease and build a fantasy squad for the ages. Grow your collection and assemble endless lineup combinations. Take control of your MyTEAM and put it to the test in single-player and multiplayer modes, with challenges inspired by NBA performances.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Users Interact",
+		"In-Game Purchases (Includes Random Items)"
+	],
 	"dlcs": [],
 	"size": "82.57 GiB"
 }

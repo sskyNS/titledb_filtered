@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103193/d9fa0e5b90ecb609a8f571e1f33bc58be9a0aa889157a0cb4ec414929b568340.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2f74bc8fb44f4c32a4acf3899ebdb0d1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d9fa0e5b90ecb609a8f571e1f33bc58be9a0aa889157a0cb4ec414929b568340.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9234c07d1d1d821b3063ae2ef2e216d1907478a8cc990712c344e46b8a602c7f.jpg",
 	"publisher": "Bethesda",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ea85fd1d20ddb58cfd396bc0ee6fe5d2a85760a418e210fb52bbb414149d1574.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/516e3d981024ef734ec4176a27153cb870d20134eff83837939496940b335529.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/877990dc623b7ea6eac65a01d1376895e4c2fb1a7b930efdce512616eff53dbb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8bdac15fb2da19a0d61b1190e804c164ccb2d56b3dc0f38a5ab8fc9753e13435.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/61af91bab932e36571f12ed35eb86c2e0cea54eed7348098e80a4729c114c1f6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f8a8005f8c06ac19c4dddde1939871b1a2a9a12010464b3920dd0fbd7337bd09.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103193/ea85fd1d20ddb58cfd396bc0ee6fe5d2a85760a418e210fb52bbb414149d1574.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103193/516e3d981024ef734ec4176a27153cb870d20134eff83837939496940b335529.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103193/877990dc623b7ea6eac65a01d1376895e4c2fb1a7b930efdce512616eff53dbb.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103193/f8a8005f8c06ac19c4dddde1939871b1a2a9a12010464b3920dd0fbd7337bd09.jpg"
 	],
 	"releaseDate": 20251209,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action"
+	],
+	"intro": "Embark on the legendary open-world adventure!",
+	"description": "Winner of over 200 Game of the Year Awards, The Elder Scrolls V: Skyrim redefined open-world fantasy over a decade ago. Now, experience the full epic adventure like never before with the Anniversary Edition, newly enhanced for Nintendo Switch\u2122 2.\nThis ultimate version includes:\n\u2022 The Complete Skyrim Experience: Includes the critically acclaimed base game and the three official expansions: Dawnguard, Hearthfire, and Dragonborn.\n\u2022 Enhanced Performance for Nintendo Switch\u2122 2: Updated visuals, improved load times, and optimized performance take full advantage of the Nintendo Switch\u2122 2's advanced hardware.\n\u2022 Hundreds of Unique Creation Club items: Anniversary Edition includes Creation Club content. Enjoy quests, weapons, armor, spells, dungeons, and more to enrich your adventure.\n\u2022 Play Your Way: Be who you want and do what you choose in a world that responds to your actions.\n\nWhether you're a returning adventurer or discovering Skyrim for the first time, the Elder Scrolls V: Skyrim Anniversary Edition on Nintendo Switch\u2122 2 delivers the definitive fantasy RPG experience.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Language",
+		"Sexual Themes",
+		"Use of Alcohol",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "53.16 GiB"
 }

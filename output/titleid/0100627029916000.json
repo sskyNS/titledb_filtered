@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133600/d1d77a599c2eb8ec0eb4087753e6ab2a602d40ea159c435fb127d5837728e210.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cc736bb832b74168bf8a9b6644bca01e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d1d77a599c2eb8ec0eb4087753e6ab2a602d40ea159c435fb127d5837728e210.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5b4e2749983f7d53f627f1420a3714e8ec57667b275e0612e78514f1e5c8af69.jpg",
 	"publisher": "SAT-BOX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/af815c55ab988b37bb81f6a102293ef9d6e360a20cd22acddc4682d99b4365e6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0d2b6ce418f6ac76fb68546cd5eaddd52cf33b76e78f7e96f32d6b7bb57d8769.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed93ad9109fd0cef91905ce68feda8b3542016e939a7a6fd05ba4ad9ffb2a9e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a0705a4a1eabda6fd9d481c6e04985746dfea76bff628280f0a814b365ad8b6f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/79a39df8a7d59bcb5afe8038cbff70e41ae2bd2f0ec4d6c897863646f59689ff.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133600/af815c55ab988b37bb81f6a102293ef9d6e360a20cd22acddc4682d99b4365e6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133600/0d2b6ce418f6ac76fb68546cd5eaddd52cf33b76e78f7e96f32d6b7bb57d8769.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133600/ed93ad9109fd0cef91905ce68feda8b3542016e939a7a6fd05ba4ad9ffb2a9e3.jpg",
@@ -10,13 +15,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133600/fc2b16d5a71cb072971d10591a635e85119ebdb4a39d535b73ec4bd586dbf853.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"\uc544\ucf00\uc774\ub4dc",
+		"\ud30c\ud2f0",
+		"\ud37c\uc990",
+		"\ucee4\ubba4\ub2c8\ucf00\uc774\uc158"
+	],
+	"intro": "\ucd95\uc81c \uc0ac\uaca9 \uac8c\uc784\uc774 \ub354\uc6b1 \uac15\ub825\ud558\uac8c \uc9c4\ud654\ud588\ub2e4!\n\uc870\uc900\ud558\uace0 \uc3d8\uba70 \ub2e4 \ud568\uaed8 \uc88c\ucda9\uc6b0\ub3cc \uc0ac\uaca9 \ubc30\ud2c0\uc744 \uc990\uaca8 \ubcf4\uc790!",
+	"description": "Nintendo Switch\u2122\uc5d0\uc11c \ud55c\uce35 \uc9c4\ud654\ud55c \uc0ac\uaca9 \uac8c\uc784\uc744 \uc990\uaca8 \ubcf4\uc790!\n\uc815\ud655\ud558\uac8c \uc870\uc900\ud574 \uacbd\ud488\uc744 \uc4f0\ub7ec\ub728\ub9ac\uace0 \uc0ac\uaca9\uc758 \ub2ec\uc778\uc744 \ub178\ub824\ub77c!\nJoy-Con\u2122\uc744 \ub098\ub220 \uc7a1\uc73c\uba74 \ucd5c\ub300 4\uba85\uae4c\uc9c0 \ud568\uaed8 \ub300\uc804\ud560 \uc218 \uc788\ub2e4!\n\n\uc544\uc774\ud15c\uc744 \uc798 \ud65c\uc6a9\ud558\uba74 \ub2e8\uc228\uc5d0 \uc5ed\uc804\ud560 \uae30\ud68c!\n\uc5f0\uc18d\uc73c\ub85c \ud0c4\ud658\uc744 \ubc1c\uc0ac\ud558\uac70\ub098 \uac15\ub825\ud55c \ud0c4\ud658\uc73c\ub85c \ud070 \uacbd\ud488\uc744 \ub178\ub9ac\uace0, \ub54c\ub85c\ub294 \ub77c\uc774\ubc8c\uc744 \ubc29\ud574\ud560 \uc218\ub3c4 \uc788\ub2e4!\n\n\uac8c\ub2e4\uac00 \ubd84\uc704\uae30\uac00 \uc804\ud600 \ub2e4\ub978 3\uac1c\uc758 \uc2a4\ud14c\uc774\uc9c0\uac00 \ub4f1\uc7a5!\n\uacc4\uc18d\ud574\uc11c \ub098\ud0c0\ub098\ub294 \uacbd\ud488\uc744 \ub178\ub9ac\uba70 \uc0ac\uaca9 \uc2e4\ub825\uc744 \uc2dc\ud5d8\ud574 \ubcf4\uc790!\n\n\u3010\ucd95\uc81c \uc2a4\ud14c\uc774\uc9c0\u3011\n\ucd95\uc81c \ubd84\uc704\uae30\ub97c \ub9c8\uc74c\uaecf \uc990\uae38 \uc218 \uc788\ub294 \uc815\ud1b5 \uc0ac\uaca9 \uac8c\uc784!\n\uc815\ud655\ud558\uac8c \uc870\uc900\ud574 \ub2e4\uc591\ud55c \uacbd\ud488\uc744 \ub9c8\uad6c \uc4f0\ub7ec\ub728\ub9ac\uc790!\n\n\u3010\uc2a4\uc704\ud2b8\ub79c\ub4dc \uc2a4\ud14c\uc774\uc9c0\u3011\n\uacfc\uc790\uc640 \ub180\uc774\uacf5\uc6d0\uc744 \ud14c\ub9c8\ub85c \ud55c \ud65c\uae30\ucc2c \uc2a4\ud14c\uc774\uc9c0!\n\uc774\ub9ac\uc800\ub9ac \uc6c0\uc9c1\uc774\ub294 \uacbd\ud488\uc744 \ub178\ub9ac\uace0 \uacfc\uc790\ub97c \uc794\ub729 \ud68d\ub4dd\ud558\uc790!\n\n\u3010\uc720\uc801 \uc2a4\ud14c\uc774\uc9c0\u3011\n\uc218\uc218\uaed8\ub07c\uc758 \uc720\uc801\uc5d0\ub294 \ub2e4\uc591\ud55c \uc7a5\uce58\uac00 \uae30\ub2e4\ub9ac\uace0 \uc788\ub2e4!\n\ud0c0\uc774\ubc0d\uc744 \uc798 \ub9de\ucdb0 \uc720\uc801\uc758 \ubcf4\ubb3c\uc744 \ubaa8\uc73c\uc790!\n\n\u3010\uc2a4\ucf54\uc5b4 \uc5b4\ud0dd\u3011\n\uc81c\ud55c \uc2dc\uac04 \uc548\uc5d0 \ucd5c\ub300\ud55c \ub9ce\uc740 \uacbd\ud488\uc744 \uc4f0\ub7ec\ub728\ub9ac\uc790!\n\uba87 \ubc88\uc774\uace0 \ub3c4\uc804\ud574 \ucd5c\uace0 \uae30\ub85d\uc744 \ub178\ub824\ub77c!\n\n\u3010\ub300\uc804\u3011\n\ucd5c\ub300 4\uba85\uc774 \ud568\uaed8 \uc990\uae30\ub294 \uc0ac\uaca9 \ub300\uacb0!\n\uacbd\ud488\uc744 \uc11c\ub85c \ucc28\uc9c0\ud558\uace0 \uc544\uc774\ud15c\uc744 \uc5b8\uc81c \uc0ac\uc6a9\ud560\uc9c0\ub3c4 \uc2b9\ubd80\uc758 \uc911\uc694\ud55c \ud3ec\uc778\ud2b8\ub2e4!\n\n\u3010\ub7ad\ud0b9\u3011\n\uc804 \uc138\uacc4 \ud50c\ub808\uc774\uc5b4\uc640 \ucd5c\uace0 \uc810\uc218\ub97c \uaca8\ub904 \ubcf4\uc790!\n\uc0ac\uaca9\uc758 \ub2ec\uc778\uc744 \ub178\ub824\ub77c!",
+	"languages": [
+		"ja",
+		"en"
+	],
+	"numberOfPlayers": 4,
+	"rating": 0,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "343 MiB"
 }

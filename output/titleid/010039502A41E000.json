@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137586/62565795496a807df8f06c1c7daad60621d576d63411fdcd6292c42a25490bd2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1c5a556464dc449794057e85c4231743_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/62565795496a807df8f06c1c7daad60621d576d63411fdcd6292c42a25490bd2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f893709d93bbe6977d83a51c581fd5a1566eebd56bdefa40c50eb911b2544f48.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/35ef63bcb31916b37705d3da6973ebac978274d46167693b3cbfe728e3b731a0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6fab151b8db5571be8ffb8ef67a4d801e91936a8d34478d7d60c4087d311244c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/150b669cbf135cacbe07741e3e009dde755dba83af83044ae2334569ff316b3c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8997b585e39462817495d6e63d7f51e64befd2c9b41de940e321cd417c2bbc7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d10d102757d15c0712412d1d9e458ae92cbdfc03a71ca018c55b9347443f0e72.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30f70f79b55933030929742e5460eb1214af6130ab1349f812d2b0235aa0c8de.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137586/35ef63bcb31916b37705d3da6973ebac978274d46167693b3cbfe728e3b731a0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137586/6fab151b8db5571be8ffb8ef67a4d801e91936a8d34478d7d60c4087d311244c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137586/150b669cbf135cacbe07741e3e009dde755dba83af83044ae2334569ff316b3c.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137586/30f70f79b55933030929742e5460eb1214af6130ab1349f812d2b0235aa0c8de.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Simulation",
+		"RPG",
+		"Strategy"
+	],
+	"intro": "You beat the Minotaur. Now she wants a rematch... over dinner. Capture mythical beasts, turn them into goddesses and unlock exclusive images!",
+	"description": "Zeus left Olympus alone for one weekend. Now the mountain is overrun with angry mythical beasts, and somebody has to deal with it.\n\nThat somebody is you.\n\nFight Medusa, the Minotaur, harpies and worse in turn-based battles. Beat them, capture them and transform them into gorgeous anime goddesses who kept a few traits from their old life. Then take them on dates. Yes, really.\n\nWho\u2019s waiting for you up there?\n\n\u25cf Medusa: one look used to turn men to stone. Now it just makes them blush. Snake hair included.\n\u25cf The Minotaur: tough, stubborn and very competitive. Lose to her at anything and you\u2019ll never hear the end of it.\n\u25cf The Harpy: loud, wild and impossible to pin down. She\u2019ll steal your lunch and act like you owe her.\n\nTen minutes ago she wanted to eat you. Now she wants to hold hands. Is this how mythology was supposed to go?\n\n\nFEATURES:\n\n\u25cf CAPTURE & TRANSFORM: Defeat legendary creatures and turn them into anime goddesses. Same attitude, much better looks.\n\u25cf TURN-BASED BATTLES: Choose your moves, wear them down and land the capture. Strategy first, flirting later.\n\u25cf DATES & VISUAL NOVEL CHOICES: Say the right thing and she opens up. Grow your bond to unlock special scenes and illustrations.\n\u25cf COLLECT EVERY MYTHICAL GIRL: Each creature has her own anime form and personality. Upgrade your gear to catch the stronger ones.\n\u25cf MULTIPLE ENDINGS: Your choices decide how her story ends. Not every legend gets a happy one.\n\n\nThe old heroes slew the monsters.\nYou\u2019re taking them out to dinner.\nHomer never saw this coming.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "1.41 GiB"
 }

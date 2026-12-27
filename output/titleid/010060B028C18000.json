@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128877/4f544b89a5306c0589ce74b5f6044fc5ea9b7491d58b7dbd4cc40fa7080f5801.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000128877/402a6350d5dae6af8254b0961f6411e468faff49c13756e7380829d3d2c64973",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4f544b89a5306c0589ce74b5f6044fc5ea9b7491d58b7dbd4cc40fa7080f5801.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/27d4118888df47848c22982ea205fdfaef36c64204c041d1b929e14eab87b136.jpg",
 	"publisher": "Phoenixx",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/34494a35ecf4c6bff631c67fd4e177843f8b3b54260fc7cbed687669610b5d64.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bf53daa27bfb146a9fd4efe566eb0583bcde80a001ae92236bc5c67c2b105591.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e016ac5260909eb4c2505060c5c69d255b94cf4c3b6044588ec90da04ba2f253.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/066191825a5bb89cb3b32c4191be8053482905019f4d44848834c191aa3f2758.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/843f701e343bcab025d0b28cf59221999b624c4ac4200bb5dfc576852ffd1584.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/46e1f27aaa1938431e91b936ee3e3a9b53809630f96f525ed8ccc0d0e9f37678.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128877/34494a35ecf4c6bff631c67fd4e177843f8b3b54260fc7cbed687669610b5d64.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128877/bf53daa27bfb146a9fd4efe566eb0583bcde80a001ae92236bc5c67c2b105591.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128877/e016ac5260909eb4c2505060c5c69d255b94cf4c3b6044588ec90da04ba2f253.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000128877/46e1f27aaa1938431e91b936ee3e3a9b53809630f96f525ed8ccc0d0e9f37678.jpg"
 	],
 	"releaseDate": 20261216,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Save the world\u2014with the power of zombies. A \u201cReverse\u201d Zombie Game Where Zombies Save the World. Make friends, make zombies, take over Tokyo!",
+	"description": "A \u201cReverse\u201d Zombie Game Where Zombies Save the World!\n\nA zombie game where the protagonist is humanity\u2019s first zombie?!\nA young man arrives in Tokyo with a mission to lead humanity to a new stage.  He was just an ordinary guy\u2014until one day, he suddenly became humanity\u2019s first zombie.\n\nRather than dwelling on his new zombie life, he embraces his tireless new body and decides to save the world by turning everyone into zombies!\n\n\u25a0Don\u2019t Fight Zombies. Make More of Them!\nThe goal of this game isn\u2019t to defeat zombies\u2014it\u2019s to create more of them!\nGet \u201cfriendly\u201d with the humans going about their daily lives and turn them into zombies. Grow your group of buddies until the streets are overflowing with zombies!\n\n\u25a0Your Zombie Buddies Have Your Back\nTurn humans into zombies, and they\u2019ll become dependable buddies!\nGather buddies from all walks of life from people to animals as you make your way to the next city.\n\n\u25a0Turn Tokyo into a City of Zombies\nFrom Shibuya, Shinjuku, and Ueno, explore and take over familiar Tokyo cities with your buddies and paint the town red!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Blood",
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "635 MiB"
 }

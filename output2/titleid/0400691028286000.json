@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125000/98ac9e5c55f37182d6290979e436e8d864eeb8128837d0ee7b291b344b11b372.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5f98c62200524f698bd6e9676b628d52_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/98ac9e5c55f37182d6290979e436e8d864eeb8128837d0ee7b291b344b11b372.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/310ce77b4c1ca9f415873cc9818a240c736671706ef69d26cbebfe0f6cd1a363.jpg",
 	"publisher": "SEGA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f687aa0444fd0c97bf4f5c934af09b607c38f3bf6d2b0cf57647d5ba93bba335.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8571f4e4b938461694f3cd68ad2e79168854ecbaa4c8c143f3798ae2d4ee302e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f19ba6f8fd13684a4cb7c3e4227c9b35a528a2a6b3c907b24539dc7d8b3c1ff1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b8098607fa12c75ceacbf9fd9d31db896fffb38347897397495394675053df83.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/67ca5af3f4900136e25fbb85bb4f517576e44e190c364d9d4a3c76398c494def.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b2c4842cf21cc8bed6bb591701998ebdd0f5f45592f3b40dfc25918830961b9d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125000/f687aa0444fd0c97bf4f5c934af09b607c38f3bf6d2b0cf57647d5ba93bba335.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125000/8571f4e4b938461694f3cd68ad2e79168854ecbaa4c8c143f3798ae2d4ee302e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125000/f19ba6f8fd13684a4cb7c3e4227c9b35a528a2a6b3c907b24539dc7d8b3c1ff1.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125000/b2c4842cf21cc8bed6bb591701998ebdd0f5f45592f3b40dfc25918830961b9d.jpg"
 	],
 	"releaseDate": 20260916,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Strategy",
+		"Other"
+	],
+	"intro": null,
+	"description": "Behold the Full Health Collection, bringing you Two Point Hospital and ALL the DLC in one easy to swallow bundle! This complete collection of DLCs offers you a wealth of new locations, new hospitals, new items, new gameplay and more!\n\nFor the first time ever on consoles, cure a creative crisis in Culture Shock, aid anachronistic ailments in A Stitch in Time, and manage unorthodox ambulances in Speedy Recovery, introducing 9 new hospitals to manage, new gameplay mechanics, and over 80 new illnesses to cure - and that's not all! The Full Health Collection also includes Bigfoot, Pebberley Island, Close Encounters & Off the Grid expansions PLUS a booster of free items, including the Retro Items Pack, Fancy Dress Pack, and more!\n\nIt\u2019s time to build, cure and improve in style.\n\nAbout Two Point Hospital\n\nDesign and build your own hospital!\n\nBuild up a hospital from nothing to a masterpiece as you design the most beautiful \u2013 or functional \u2013 healthcare operation in the whole of Two Point County.\n\nOptimise your hospital design to increase patient (and cash) flow, arranging corridors, rooms and waiting areas to your exact specifications. Expand your hospital to multiple buildings as you look to get as many patients through the door as possible.\n\nPlace decorative and functional items around your hospital to improve its prestige, lower patient boredom, increase happiness and keep those end of year awards flowing in.\n\nCure unusual illnesses!\n\nDon\u2019t expect Two Point County to be populated with your usual types of patients. In this world, you\u2019ll experience all kinds of unusual illnesses; from Light-headedness to Cubism \u2013 each requiring their very own special type of treatment machine.\n\nDiagnose illnesses, build the right rooms to handle them, hire the right staff, and then get ready, because curing just one of these illnesses is just the beginning.\n\nOnce you\u2019ve conquered an illness, research improved cures and machines and turn your hospital into an unstoppable healthcare juggernaut.\n\nYour first hospital is where it begins, but what next?",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Animated Blood",
+		"Crude Humor",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "5.64 GiB"
 }

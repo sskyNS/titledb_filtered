@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118169/147ff993217382806d14ab71dd726a998b2a9b2fc3f62bfa3c92ea4850c90edc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/49928e034eac450d975f0b33481388ae_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/147ff993217382806d14ab71dd726a998b2a9b2fc3f62bfa3c92ea4850c90edc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bc9664109f63a30d612750e8dee81b72a685422a362649a268a8cde387e9d33c.jpg",
 	"publisher": "Clear River Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4d301570f9661ab19cb27aa6d65e539580547b1e4ae08fd3141d0574ac3ac60c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ac96e6aaa084d95eab3b35604d878b1862192f08c0e459d4bc022840fdb6eabf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4cedbe2310c3377a5ac623e84346c210cc43d2c9bd3e379420dfea26a055d30c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b71b6397ab35aa19440b7d2f1841216626fbee6cdac1fde46769fcba4cd880c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b8d1203e947f51db805f77e930a39d33c1a01eeecde0515e784672cf7942946c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9907f95e27f03156b086d7d06ada0f3e3d218c7896d8ba19dc801992ac0145fb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118169/4d301570f9661ab19cb27aa6d65e539580547b1e4ae08fd3141d0574ac3ac60c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118169/ac96e6aaa084d95eab3b35604d878b1862192f08c0e459d4bc022840fdb6eabf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118169/4cedbe2310c3377a5ac623e84346c210cc43d2c9bd3e379420dfea26a055d30c.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118169/9907f95e27f03156b086d7d06ada0f3e3d218c7896d8ba19dc801992ac0145fb.jpg"
 	],
 	"releaseDate": 20260730,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Shooter",
+		"Arcade"
+	],
+	"intro": "IT'S ON LIKE TRUXTON!",
+	"description": "IT'S ON LIKE TRUXTON!\nTruxton Extreme delivers white-hot shooter thrills for masters and novices alike. Take down hordes of alien invaders with your Power Shot, Truxton Beam, Thunder Laser, Homing Shot, Star\u2011mine Shot, and more! Don't forget to breathe as you face off against gigantic bosses in the ultimate battle for humanity\u2019s survival!\n\nRETRO FURY, MODERN FIREPOWER\nThe game\u2019s content, sound, and visuals have all evolved since the 80s. Truxton Extreme is now fully rendered in 3D while preserving the series\u2019 iconic design. Staring insect-like faces, writhing metal tentacles, long mechanical serpents, glowing eye-like lights, and spikes\u2026 In Truxton Extreme, you\u2019ll face your worst nightmares\u2014and blow them to pieces!\n\nA SOUNDTRACK TO SAVE THE WORLD\nTruxton has always been famous for its soundtrack, and Truxton Extreme is no exception. Original mastermind Masahiro Yuge returns with an explosive new score, packed with excitement and atmosphere. Experience iconic Truxton tracks reimagined from the original games alongside brand-new music. It\u2019s the best of both worlds!\n\nTOGETHER OR ALONE?\nThere are multiple ways to enjoy Truxton Extreme. The main mode is Story, where you follow three characters, level up as you go, and experience the narrative through an epic (and animated) manga series. For traditionalists, there's Arcade, and if you want more firepower, Team will let you play together with a friend and share your lives and score. Then there's a blistering score-attack Arena, Training and Tutorial too!\n\nTHE MASTER OF UNLOCKING\nDo you love unlocking bonus content in games? Well, it\u2019s your lucky day! In Model Viewer, you can check out the enemies you\u2019ve defeated. And don\u2019t forget to visit the mysterious Pipiru Village, home of all the cute Pipiru creatures. What happens when you evolve their home\u2026?\n\nTHE PIANO PROGRAMMER WITH LASER DREAMS\nTruxton was conceived by Masahiro Yuge during his time at Toaplan, with the goal of creating a scrolling shooter where muscle memory was key. But Yuge wasn\u2019t just a programmer, he was a classically trained pianist, bringing a unique and critically acclaimed approach to game design.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood",
+		"Mild Language",
+		"Mild Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "10.13 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000115180/fbaf37eb0b4fab43d56194d30bb90b889a6bd6f0b2cb267aad6412045057a0ec.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000115180/16c368d5df9f88e15104f5744b04d23021d5d433c2451965b80b186ae59004f7",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/085fbbbd8cf613eeee98b0b9c4451c2e5cd85a457d5dfdf5c1ba5066cff48fae.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e8f3752eeee0ecccd4d80ce09fc70090b9214329a5814ebc0c4f538b77db548f.jpg",
 	"publisher": "Peaksel",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/db3dd755b52cffc2f08f5ef29201cc0ca886b91c5de321467302fa76c4385060.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b004d2bd7260d307e03785348473bb196502f4d00ed52548eeb6f3bbf0086c45.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dde81664f7162bc43c49b4f6f027e45bb8e0bb324ba592810d6c9d52dc5620c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ca5cb44bbccca62c0dd3347e1b13142e978a14e344876600bbc84548bea02703.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/efdb1577f824053cdec9733ac5a223b847ec0da8c95422e39867bd6a1db90c04.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74de50ef0a03e5532538ffba69d8713c6a7eed4dfc839b52431f5eabc8a25b76.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115180/db3dd755b52cffc2f08f5ef29201cc0ca886b91c5de321467302fa76c4385060.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115180/b004d2bd7260d307e03785348473bb196502f4d00ed52548eeb6f3bbf0086c45.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115180/dde81664f7162bc43c49b4f6f027e45bb8e0bb324ba592810d6c9d52dc5620c7.jpg",
@@ -10,14 +16,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115180/efdb1577f824053cdec9733ac5a223b847ec0da8c95422e39867bd6a1db90c04.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000115180/74de50ef0a03e5532538ffba69d8713c6a7eed4dfc839b52431f5eabc8a25b76.jpg"
 	],
-	"releaseDate": 20260924,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261029,
+	"category": [
+		"Puzzle",
+		"Adventure"
+	],
+	"intro": "Step into the thrilling world of The Vault: Logic Puzzle Box, an immersive 3D safe-breaker puzzle game. Unlock safes to reveal the hidden secrets of Mars.",
+	"description": "Discover the secrets of Mars by unlocking safes and solving 3D puzzles!\n\nIn The Vault: Logic Puzzle Box, you will embark on a mystery puzzle box journey that will challenge your brain like never before! Solve unique 3D puzzles to unlock each safe and get incredible artifacts in this The Vault: Logic Puzzle Box game.\n\nFEATURES OF THE VAULT: LOGIC PUZZLE BOX GAME:\n\n- Immersive 3D safe puzzle gameplay\n- Intricate mystery 3D safes with a variety of logic puzzles and challenges\n- Progressively challenging safe breaker levels\n- Difficult puzzle box safes and cool mechanics\n- Collect valuable items\n- Use hint or skip without worries, it renews\n\nUNCOVER THE MYSTERIES OF MARS\n\nIn The Vault: Logic Puzzle Box game, two fearless researchers, Mister Nathan Reed and Miss Zoe Vega, team up to go to Mars! Their task is to discover the secrets of this red planet and you need to help them! Each unlocked safe brings you closer to the truth in this 3D puzzle box game. Using your knowledge and courage, solve all 3D logic puzzles and uncover the mysteries of Mars and its civilization!\n\nThe Vault: Logic Puzzle Box is more than just a mystery puzzle box game. Each safe you crack open reveals a part of Mars\u2019 mysterious history.\n\nTACKLE MIND-BENDING PUZZLES\n\nEvery locked box in The Vault: Logic Puzzle Box offers a unique 3D puzzle that tests your logic and reasoning. Unlock safes, and reveal the treasures this mystery puzzle box game hides. Each locked 3D safe is challenging yet captivating. Whenever you crack open one of them you triumph as a master puzzle solver.\n\nCOLLECT VALUABLE ARTIFACTS\n\nOpen the box in The Vault: Logic Puzzle Box to find incredible artifacts, each a piece of Mars\u2019 grand civilization. It's not just about unlocking safes, but discovering the wisdom and power these items hold.\n\nThe adventure through The Vault: Logic Puzzle Box game is filled with challenges. Stay sharp and determined on your path as a 3D mystery puzzle box expert. Each 3D puzzle you tackle tests your skills, as you strive to unlock the treasures that hold the unbelievable powers. Dive in, solve puzzles, and let the adventure begin!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 3,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "1.02 GiB"
 }

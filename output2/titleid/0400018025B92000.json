@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000108770/f85ebaae8860ab5539488951fede68e43bf2f96b33ee5eabaf8fc93ffeab825c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a339beb983584e98b615c7713cd3cd4e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f85ebaae8860ab5539488951fede68e43bf2f96b33ee5eabaf8fc93ffeab825c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/634aa428864cda73438b7470c7d70e9a038efa45ae370efea811b695a2ccfc31.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/820e5a70476d2315149b5b25fa83b335c454e32f30fe15375eb3ffb023a2623e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fea134875a09270b5afb69af63737d9063afc85bac7b1a9fd7e1ac746ee46881.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2ba0688ea70041fb5e0e543305ee85e853ea1eff7cb4b8b6445d74747446565a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/04cd62a2a732b87eec4cbbf53c246c6e5bad8189fd38619dae2840e053fec017.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/71c1283d9b4ef86de36d93d1443d781fa4f5eecc593ab0be581d119f1c422862.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/93380384111cd57cda9f73714bc3feb756c4ce4fc7079884b83023af90672731.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108770/820e5a70476d2315149b5b25fa83b335c454e32f30fe15375eb3ffb023a2623e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108770/fea134875a09270b5afb69af63737d9063afc85bac7b1a9fd7e1ac746ee46881.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108770/2ba0688ea70041fb5e0e543305ee85e853ea1eff7cb4b8b6445d74747446565a.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108770/93380384111cd57cda9f73714bc3feb756c4ce4fc7079884b83023af90672731.jpg"
 	],
 	"releaseDate": 20251211,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Capture the \u201cROC\u201d BIRD",
+	"description": "\"ROC'N ROPE\" is an action game released by KONAMI in 1983.\nIn pursuit of the lucky bird, the Roc, you must climb higher and higher through various locations, including cliffs and ice caves.\nUse the rope, which can be fired diagonally upwards, to create the optimal route for a safe ascent!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "82 MiB"
 }

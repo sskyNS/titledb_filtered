@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137610/5292fdf1f06fd37a1cb55f4355f5d70d7b1846ce10e9e15ed73cc07bf0240fa8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9a0f439a2edd4c168f73e4f5631825fb_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5292fdf1f06fd37a1cb55f4355f5d70d7b1846ce10e9e15ed73cc07bf0240fa8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/797a4b4a743c593662650ef2e6f3c26c9b8a9f4e466d70e460de67540d7107c2.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9be4dfc57a1612ea56d0dcdd1a617c4b0018cfb250fc337f29b5928a9fa2be94.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08c3a8cabda22a39570204d0f0b5790fe56d67cfce94a7efc6e1cbabd471e69c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/27e2009163583c0910f6e48b7a9c19cba04177c2fbf076af4d1ab86ebd17cd6f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/59f668cd92aa1af54473171034517a02baaadcefb9c29ec5d47105c01141103f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7edb1657dc45737096e490496c599df2551e759f47d8e1947748978c6f687738.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ec6f1c2d1e7e4626443c5379c24816679bd5b1136216f58e437eb1a1cb4ce2d8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137610/9be4dfc57a1612ea56d0dcdd1a617c4b0018cfb250fc337f29b5928a9fa2be94.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137610/08c3a8cabda22a39570204d0f0b5790fe56d67cfce94a7efc6e1cbabd471e69c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137610/27e2009163583c0910f6e48b7a9c19cba04177c2fbf076af4d1ab86ebd17cd6f.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137610/ec6f1c2d1e7e4626443c5379c24816679bd5b1136216f58e437eb1a1cb4ce2d8.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Lifestyle",
+		"Simulation",
+		"Communication",
+		"Video"
+	],
+	"intro": "Royal women.\nForbidden feelings.\nA secret only you can keep.",
+	"description": "The palace looks flawless from the outside.\nMarble halls, silent guards, and a court that never misses a detail.\n\nBut behind the ceremony, something else is moving.\nA princess who smiles at you a little longer than protocol allows.\nA knight who keeps one hand on her sword and her eyes on you.\nWomen raised to hide what they feel\u2026 and tired of hiding it.\n\nIn Royal Secret Love: A Crown Between Us Girls, you enter an adult story about attraction, duty, and the risk of wanting someone you shouldn't.\n\nYour time at court becomes a chain of private encounters, shaped by what you say, what you notice, and what you choose to keep quiet.\n\nThese are women bound by titles, alliances, and a crown that watches everything. Winning their trust isn't about grand declarations. It's about reading the room, choosing the right moment, and proving you can be discreet.\n\nEvery answer changes how close they let you get. A careless word in the wrong hallway can end a connection before it starts. The right one can open a door no one else knows exists.\n\nAs the days go by, loyalties crack, secrets surface, and the throne starts to cost more than anyone expected. Not every path ends in romance, and not every secret stays buried.\n\nThis is a visual novel built on tension, presence, and the thrill of a love the whole kingdom must never see.\n\n\nFEATURES:\n\n\u25cf ADULT STORY DRIVEN VISUAL NOVEL: A mature narrative about forbidden attraction, duty, and the price of desire.\n\n\u25cf CHOICE BASED DIALOGUE: Every answer shapes trust, distance, and how much each woman is willing to risk for you.\n\n\u25cf MULTIPLE ROUTES & ENDINGS: Your decisions lead to distinct outcomes, some sweet, some bitter.\n\n\u25cf CHARACTER FOCUSED ENCOUNTERS: Princesses, knights, and noblewomen, each with her own rank, rules, and reasons to keep you at a distance.\n\n\u25cf ROYAL PALACE SETTING: Throne rooms, hidden gardens, and quiet corridors where one glance says everything.\n\n\u25cf ANIME VISUAL NOVEL: Expressive art that captures every stolen look and every hesitation.\n\n\nKeep her secret, and she might keep you.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "895 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119345/1af2a8ddbe3597d81d12dfd4828048d9b63a75cfd59ddb63a8ba42b686de1a01.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119345/4946a3225c6a5182b7be4e00abe0a2457ba0fa8aabeb4a83656e56e6aed65a43",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1af2a8ddbe3597d81d12dfd4828048d9b63a75cfd59ddb63a8ba42b686de1a01.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ed6b343135b788974ab7078af01b2f3baf1afca46760eef31e0f46c0bf6a162f.jpg",
 	"publisher": "Annapurna Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3ab0f0b61131f6f7552a5e1fd6324577688ecb488ffd50501b1c745f017c90d8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74d4429ebb428b5f8b27bbf046d2050d1bcf1eaf8740a3ed7a27fd371479f172.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6eba0b7dc65699f1a2a7e6c1b75ebbeef144683e482f46b3d38305f555040067.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f402a73ff58fffcb695a9f96d69c1bd718afda68bf4884733dfaf2cb712b2434.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d4588e71f3a30748d46a212a9aa497efdf97c0154b909c3d6a9fb92bbd7dc05f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/313254d1ddcddb4e1d03beca63fbb2af4fc3ef53ef8c216a5b0e806d48d1af7f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119345/3ab0f0b61131f6f7552a5e1fd6324577688ecb488ffd50501b1c745f017c90d8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119345/74d4429ebb428b5f8b27bbf046d2050d1bcf1eaf8740a3ed7a27fd371479f172.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119345/6eba0b7dc65699f1a2a7e6c1b75ebbeef144683e482f46b3d38305f555040067.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119345/313254d1ddcddb4e1d03beca63fbb2af4fc3ef53ef8c216a5b0e806d48d1af7f.jpg"
 	],
 	"releaseDate": 20260528,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Adventure",
+		"Platformer"
+	],
+	"intro": "A stray cat must untangle an ancient mystery to escape a cybercity.",
+	"description": "Lost, alone and separated from family, a stray cat must untangle an ancient mystery to escape a long-forgotten city.\n\nStray is a third-person cat adventure game set amidst the detailed, neon-lit alleys of a decaying cybercity and the murky environments of its seedy underbelly. Roam surroundings high and low, defend against unforeseen threats and solve the mysteries of this unwelcoming place inhabited by curious droids and dangerous creatures.\n\nSee the world through the eyes of a cat and interact with the environment in playful ways. Be stealthy, nimble, silly, and sometimes as annoying as possible with the strange inhabitants of this mysterious world.\n\nAlong the way, the cat befriends a small flying drone, known only as B-12. With the help of this newfound companion, the duo must find a way out.\n\nStray is developed by BlueTwelve Studio, a small team from the south of France mostly made up of cats and a handful of humans.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Animated Blood",
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "8.02 GiB"
+	"size": "1.46 GiB"
 }

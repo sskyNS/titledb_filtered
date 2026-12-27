@@ -1,20 +1,27 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140156/ead1d41b7516df88eea73d513ab6b16469335c014710ee5d0f5be07cdc087446.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/95f9317c1931493aa026278b90236f22_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ead1d41b7516df88eea73d513ab6b16469335c014710ee5d0f5be07cdc087446.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/341b5d38bc7b66cc4991f9915595dd0d98e9d59dfe5b81563242a5dc3001da0e.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6d70be98447e1091cb1d39b0905d07f2b9bf421a0fd7495ad0b3972240794592.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b450893040d95082058dc16354148943f54f508e9045f4f7e95a946e6977b19f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/62b9204db83ac424e0c9af98acb044e74a889468948b8887a74a20e85da6f19c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140156/6d70be98447e1091cb1d39b0905d07f2b9bf421a0fd7495ad0b3972240794592.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140156/b450893040d95082058dc16354148943f54f508e9045f4f7e95a946e6977b19f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140156/62b9204db83ac424e0c9af98acb044e74a889468948b8887a74a20e85da6f19c.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Match colorful jelly pieces, create satisfying chains, and trigger explosive combos in a bright puzzle adventure. Plan your moves carefully, clear each goal, and keep the board from filling up.",
+	"description": "Match, merge, and clear colorful jelly pieces in a bright and satisfying puzzle experience where every move can create a bigger chain reaction.\nPlace jelly blocks on the board, connect matching colors, and watch them combine as you work toward each level\u2019s goals. Plan ahead carefully, because every new piece changes the board and a poorly placed move can quickly leave you without space.\nBuild longer chains, trigger powerful combos, and use helpful tools when the puzzle becomes especially tricky. Hammers can help remove troublesome pieces, while shuffling gives you another chance to reorganize the board and continue your strategy.\nWith cheerful visuals, simple rules, and increasingly challenging layouts, this is an easy game to pick up but a rewarding one to master.\nFeatures:\n- Colorful jelly-matching puzzle gameplay.\n- Connect matching colors to clear pieces from the board.\n- Create chains and satisfying combo reactions.\n- Complete different color-based goals.\n- Plan carefully to avoid filling the board.\n- Use helpful boosters such as hammers and shuffles.\n- Bright, playful presentation with simple controls.\n- Increasingly challenging puzzles that test your planning and logic.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "83 MiB"
 }

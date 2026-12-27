@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139300/9d3e48d2d783442d78e18db03300b2c07b58323a1b36b9218664c7564ada4ad7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ab6d1bfc8aa94d0abec8eb94f2798892_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9d3e48d2d783442d78e18db03300b2c07b58323a1b36b9218664c7564ada4ad7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6db6ef6f1a1177e703b075c663f95b6606377695d6a64637382c7dd1b8f5c11f.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f6b07e0c890a399c7109ed5c2dc39091ed5bbb2c932f5a96a886643d650ec1a8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15bad138d541f349931266553bd8f1e4013ed50608ac8ec822d8876834bbadab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/72c0a8f1405cf32f07b9ddff636d0e3952f5be609bf9aacf5d68f55182a1d26e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4b73356c6d3af628225ef8d26305e8da2aec12d6a1b82eb18af853dbbd46390.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/705ab08354dd7ae16cf27d0c5596ba0ebe78fdf95dfcdb7abfdc4d7c5ff67950.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a34f5daf0cbc7dadbd3bad38144a843680838355fef0b53df1e698bb875cb9eb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139300/f6b07e0c890a399c7109ed5c2dc39091ed5bbb2c932f5a96a886643d650ec1a8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139300/15bad138d541f349931266553bd8f1e4013ed50608ac8ec822d8876834bbadab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139300/72c0a8f1405cf32f07b9ddff636d0e3952f5be609bf9aacf5d68f55182a1d26e.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139300/a34f5daf0cbc7dadbd3bad38144a843680838355fef0b53df1e698bb875cb9eb.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Evade the missiles!",
+	"description": "\"SPACE CHASER\" is an action game released by TAITO in 1979.\nControl your spaceship to erase all the dots in the map while avoiding incoming missiles.\nWhether you use the terrain in the center to dodge them or spend fuel to accelerate away, shaking off the missiles offers a special kind of thrill.\n\nThe \"Arcade Archives\" series has faithfully reproduced many classic Arcade masterpieces.\nPlayers can change various game settings such as game difficulty, and also reproduce the atmosphere of arcade display settings at that time. Players can also compete against each other from all over the world with their high scores.\nPlease enjoy the masterpieces that built a generation for video games.\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "118 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097770/f43df7d34be1b2a65c5cd1d14bd7c90737de956f06f2bb0a115a0cee5689481e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097770/2f38431f900de078c4e5057f8ed8604ca63ae15ff64f509c3619d355368712c0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f43df7d34be1b2a65c5cd1d14bd7c90737de956f06f2bb0a115a0cee5689481e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2f38431f900de078c4e5057f8ed8604ca63ae15ff64f509c3619d355368712c0.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cf171e4554ed0cfad184c592efffbd2fe748613b44be1d113d98acd4cd97c553.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7e74187a1f32826a8fca968891bd91e4d69f766a14357787c9d15e56d16efa50.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8b29a975d6aa16159b210e02d7bd0becbfe2adee92b851f9a0bb0ca608716328.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8d605b7d258a954e188c7a157ca13bbba5f5815a072d83f976e3c476f7e05bd2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1b92f11706f97501859057a9379eda6b8e297a461e64b746d9e5e7c4ae491445.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3a86284da4cd4da3ad1b1ab73eb1ec4578292acad94f42483b422b3140b39dd2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097770/cf171e4554ed0cfad184c592efffbd2fe748613b44be1d113d98acd4cd97c553.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097770/7e74187a1f32826a8fca968891bd91e4d69f766a14357787c9d15e56d16efa50.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097770/8b29a975d6aa16159b210e02d7bd0becbfe2adee92b851f9a0bb0ca608716328.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097770/3a86284da4cd4da3ad1b1ab73eb1ec4578292acad94f42483b422b3140b39dd2.jpg"
 	],
 	"releaseDate": 20260924,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "The entirety of the ageless Erdrean adventure, all in one package!",
+	"description": "*This game is only compatible with Nintendo Switch\u2122 2. Please be aware that it cannot be played on Nintendo Switch\u2122.\n*There is also a Nintendo Switch\u2122 version of this game. Please select the version you require carefully.\n\nKnow this! The Luminary is the root of all evil, and will bring naught but misery to our realm!\n\nThe eleventh installment in the fabled DRAGON QUEST series, taking the tale of the legendary heroes right back to its origins, comes to Nintendo Switch\u2122 2!\n\nWhat does it mean to be a hero? A young lad from a country village sets out to find the answer to this question, embarking on an epic adventure that will lead him to uncover the secrets that lie at the heart of his world. DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition for Nintendo Switch\u2122 2 contains all of the content added in the original Definitive Edition for Nintendo Switch\u2122, including:\n\u2022 New story chapters where the party members take centre stage.\n\u2022 Japanese voices and additional English voices.\n\u2022 The ability to switch between 3D and 2D mode.\n\u2022 An orchestral score.\nThis new edition for Nintendo Switch\u2122 2 also introduces new optimisation modes, allowing you to prioritise graphics or performance.\n\nContains:\n\u2022 The base game.\n\u2022 Japanese and English voices.\n\u2022 Super special item sets!\n    \u25e6 The Trodain Set (containing equipment that can change the hero's appearance)\n    \u25e6 The Baby Boar Set (containing equipment that can change Veronica's appearance)\n    \u25e6 The Happy Adventurer Set (containing five bottles of pep pop and five seeds of skill)",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Crude Humor",
+		"Fantasy Violence",
+		"Mild Blood",
+		"Simulated Gambling",
+		"Suggestive Themes",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "23.18 GiB"
 }

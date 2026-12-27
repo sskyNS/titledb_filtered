@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097796/002e7b2af77b3b1ffad99be06504271a57c5663eb23d33f35a649f30497ae89e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a7fd96e1d0504decb6d5ce4df7b0f151_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/002e7b2af77b3b1ffad99be06504271a57c5663eb23d33f35a649f30497ae89e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b2ded8fc4c0c9773726d43a47bc06dcbeb882df25f9a87fb8ce6a0b0bfe62292.jpg",
 	"publisher": "Inti Creates",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6b44b8492ad44d54bfecde0188a9f02e0bb4947a78958cec2820133e3a0f0b3c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/133eb68523776c40db123d154cef083fc29a9c79d17aa0463572b3d84452053c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/929a7f8328617ced6fe551adc5e79d17e6e54c56a8d47386e44dff5075b9273d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2691e61edd453661b04ec383701bf73b9832eff68b18c6fe0933b2567758594e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a928802fdf37eb366a316dcd90878eedb575d80e2764f9d02024f38bb6019427.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f5213413c8b0724fe3038c91237c6d110665a3e147b32bdc9a26bb9b823571f4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097796/6b44b8492ad44d54bfecde0188a9f02e0bb4947a78958cec2820133e3a0f0b3c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097796/133eb68523776c40db123d154cef083fc29a9c79d17aa0463572b3d84452053c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097796/929a7f8328617ced6fe551adc5e79d17e6e54c56a8d47386e44dff5075b9273d.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097796/f5213413c8b0724fe3038c91237c6d110665a3e147b32bdc9a26bb9b823571f4.jpg"
 	],
 	"releaseDate": 20251030,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Paper craft character action!\nMajogami - the story of one girl who cuts gods like paper.",
+	"description": "Majogami stars Shiroha, a young woman who has lost her memory, who travels alongside Shiori, her father who has been turned to paper. With her katana, \"Kamikiri\", in hand, she travels through a bizarre world and cuts through the horrors she finds there in this 2D character action platformer.\nPlayers take control of Shiroha who can move and attack instantly with her \"Setsuna\" ability, taking out enemies without missing a beat.\nAlong her journey, Shiroha will collect cards imbued with her memories called Recarte, and face off against the diverse Majogami, divine \"Craft Witches\" who control the world.\nThese Majogami, with twisted hearts and powerful magic, stand in Shiroha's way as she tries to escape their domain. In addition to her Setsuna attack, she can rely on Shiori's defense sigils and the power of the guardians she meets, the Astrals, to transform herself into new fighting forms.\n\nBy defeating these Majogami, Shiroha can slowly regain her memories of both her and Shiori's life, deepening their bonds and revealing her story.\nExperience the touching family story and see Shiroha's determination to make it through this twisted world to the end.\n\n\u25a0Nintendo Switch\u2122 2 features\nMajogami for Nintendo Switch\u2122 2 features the option between 4k resolution display or 120 FPS gameplay, as well as enhancements to the overall image to best experience the beautiful and high-speed action.\n\n\u25a0Experience a strange and unique world!\nIn a brand new setting created by INTI CREATES art director Yuji Natsume, Majogami combines paper craft and dark visuals in the world, characters, and game design.\nBe immersed in the lush setting and artwork as you delve into the action gameplay.\n\n\u25a0\"Setsuna\" brings unprecedented speed and freedom to combat!\nUse Setsuna to dive fearlessly at powerful enemies to slice them up quickly!\nWith a single button press, summon a unique Japanese-inspired effect as you slice your foe in two.\nNot only a mere attack, Setsuna will allow you move to areas you wouldn't otherwise, as well as allow you to dodge attacks when timed correctly.\nMaster Setsuna, and you'll experience satisfying combat like no other.\n\n\u25a0\"Astralize\" with the power of song!\nWith the energy you charge using Setsuna, you'll be able to transform Shiroha by borrowing the power of the gods known as Astrals.\nA lush animation accompanies these powerful transformations as Shiroha powers up.\nWhen she \"Astralizes\", Shiroha can weave a song together with the Astral to summon her ultimate ability, the Celestial Serenade.\nIts overwhelming power can send her cleaving through even the world itself, becoming a crucial tool in your arsenal.\n\n\u25a0A rich story with a colorful cast\nThe Majogami standing in your way each have a unique and charming design.\nEach sporting their own \"obsession\", these witches will make the fight a tough one for Shiroha, showing off their prowess with a full-screen animation.\nYou'll also unlock new sub-stories that reveal more about the lives of Shiori and other characters' pasts beyond the main story.\nPlease enjoy the world and its story, all presented with full Japanese voice acting.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
-	"size": "4.80 GiB"
+	"size": "4.49 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104126/4df741ca5d92e9df49dc01d7cb184753d6e1bb3ddb74e2353b72f8b61986b59b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e41e6023e12c4f5792f3f72de75dcd1a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4df741ca5d92e9df49dc01d7cb184753d6e1bb3ddb74e2353b72f8b61986b59b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/38e381790751f9cf7ea2eb90fcd9f3410e2b53d0fd70b66f0e61bc0676236250.jpg",
 	"publisher": "Aladdin X",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f4856c704842f8980d5efef7b1df79cc5d3f233e8cefa26062b471a0490adca4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0869b71a3edd700251683006cf16e56d6dbfce0817ac67afcc209d4436c5151c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/280e6d0a5c02db2e14256dc2632082b7c171280b3ae9f2d10875ef03fea4c183.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/84b751af08501f6a5ef41e31d2a96464d144ba1f99506d92feb10e8d89cb8f8b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eae373379e0272f0990b9c6cd25ff77bf34e910b5745a94475a7081565e001e6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dbdde8aa3d101cdff5942cac6c1ed65f066b8299da3d92bc5cc812ca00f6aff9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104126/f4856c704842f8980d5efef7b1df79cc5d3f233e8cefa26062b471a0490adca4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104126/0869b71a3edd700251683006cf16e56d6dbfce0817ac67afcc209d4436c5151c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104126/280e6d0a5c02db2e14256dc2632082b7c171280b3ae9f2d10875ef03fea4c183.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104126/dbdde8aa3d101cdff5942cac6c1ed65f066b8299da3d92bc5cc812ca00f6aff9.jpg"
 	],
 	"releaseDate": 20260105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Party"
+	],
+	"intro": "A new Suika Game is here from a new setting in space!\nTurn, target, and aim for the watermelon!",
+	"description": "Drop the fruits freely from any direction as \"\"Poppy\"\" flies 360\u00b0 around the planet. Make fruits of the same type collide to make them \"\"evolve\"\" and aim to create watermelons for a high score!\n Make a lot of fruits \"\"evolve\"\" to enter the new \"\"Super Evolution Time\"\" mode! Special background music, dramatic effects, and a bonus score bring the excitement to a peak!\n\nFurthermore, the Nintendo Switch\u2122 2 version of \"\"Suika Game Planet\"\" supports \"\"GameShare (local communication)\"\" and allows up to four players to enjoy cooperative play!\n Work together to aim for the watermelon!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "955 MiB"
 }

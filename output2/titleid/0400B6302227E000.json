@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116884/585f6d8f18cbeb7a7e12aa90061cebc80b18a34cdbc860ba005cb6ff7999a72c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116884/92db9e8397161aa90889e090c0d0b2de9878959812ab0461c5547d69d9a92a94",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/585f6d8f18cbeb7a7e12aa90061cebc80b18a34cdbc860ba005cb6ff7999a72c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4914c08cef998f73071bbee33483b5f303b1a9355d2384b3c514fc01a6e22e8f.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/84c9aeb2f293313ddaa4c987c6336a1f17bb01e65956475e4b5c39250b290851.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01954c2e0100c9a1644e14c4486e96fa91d77d63ed7d94801200f4c3800e210a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d2485df69f1c320e008bcfec0cf30b19e8e8a1ccbe47cdd3beee438bced6f66c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/100451cd746259f0bcaaaa096e4835c3f3fba7993bcf7048a4cd9d66133cf4ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f5f811c63d7058ef67101c9362873f3f0fe0b551e8b9512b6deed912cfa877bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2f3d1121378164948059d58601b8794299083f0a34637571441ea1e5536cd710.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116884/84c9aeb2f293313ddaa4c987c6336a1f17bb01e65956475e4b5c39250b290851.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116884/01954c2e0100c9a1644e14c4486e96fa91d77d63ed7d94801200f4c3800e210a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116884/d2485df69f1c320e008bcfec0cf30b19e8e8a1ccbe47cdd3beee438bced6f66c.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116884/2f3d1121378164948059d58601b8794299083f0a34637571441ea1e5536cd710.jpg"
 	],
 	"releaseDate": 20260618,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"RPG",
+		"Action",
+		"Adventure"
+	],
+	"intro": "Hope is Timeless",
+	"description": "A brand-new action RPG from the creators of OCTOPATH TRAVELER and BRAVELY DEFAULT \u2013 The Adventures of Elliot: The Millennium Tales combines stunning HD-2D visuals and exciting action-adventure gameplay for the first time!\n\nIn a corner of a continent overrun with beast tribes, the Kingdom of Huther is humanity\u2019s sole bastion, kept safe by a magic barrier.\n\nAfter the discovery of heretofore unknown ruins, the adventurer Elliot and his fairy sidekick Faie brave the dangers outside the kingdom on a journey across four ages to fulfill a thousand-year mission.\n\nOpen new paths as you explore this untamed continent and reveal the world\u2019s mysterious history. Enjoy intuitive and rewarding action-based battle with a healthy dose of strategic support abilities from a fairy.\n\nHerein are intertwined the fates of one adventurer and one fairy. It is time to unravel the threads of history.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Language",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "14.52 GiB"
 }

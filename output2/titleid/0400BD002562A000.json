@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106326/317c084b0573c593b9535755d3fb3a9a0a2fe046f7ff53c10825ff9c84456822.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106326/9877b790a35f290a6e4289042923706547a7217689dbacd369957bc9f2e82875",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/317c084b0573c593b9535755d3fb3a9a0a2fe046f7ff53c10825ff9c84456822.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8fbf91c528b41fee1d54628ccd9be796e21de3f477fbdf23a8ffbf789dd65d9d.jpg",
 	"publisher": "D3PUBLISHER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6829ab7c7a2575be3353e66815421637fa36f450a78574e1b77ae2c9698273d6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30cf6bffffe1a2f4b46c75572f7afd15f0c3716fcd236b27409b683072deb116.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b9b813fa35a15a8c8dd9cd0e3295d27252e7f8564b4f34a1411d2d2b568e9552.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6b27b9389d1a8f7d441d10795e7b6f276709fcf269bf3324b47cfa1e2051fbff.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7c8cbda3caa3e1daf09d4bf8cd146844cd5bdd5aa6c7993997a97f0d943cd657.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7cf9ff6cd2c8c4f3c086f011e3748d8ee4795cfd9dbac67a061052c95d67c9f7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106326/6829ab7c7a2575be3353e66815421637fa36f450a78574e1b77ae2c9698273d6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106326/30cf6bffffe1a2f4b46c75572f7afd15f0c3716fcd236b27409b683072deb116.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106326/b9b813fa35a15a8c8dd9cd0e3295d27252e7f8564b4f34a1411d2d2b568e9552.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106326/7cf9ff6cd2c8c4f3c086f011e3748d8ee4795cfd9dbac67a061052c95d67c9f7.jpg"
 	],
 	"releaseDate": 20260528,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Board Game",
+		"Study",
+		"Practical",
+		"Party"
+	],
+	"intro": "GameShare Matches!\nWhether you bring your own consoles to play together in person or play online, this is all you need!",
+	"description": "The game includes four-player mahjong, two-player mahjong, and even three-player mahjong! Start a match right away based on how many players are gathered!\n*This game features RIICHI MAHJONG, a Japanese-style mahjong game.\n\nCasually play online matches with mahjong fans from all over the country!\nSupports national rankings! Aim to become the top mahjong player in the country!\n\nPlay the robust online mode and get a variety of avatars!\nAnother great feature is that you can play mini-games against the CPU while waiting for a match to be set up, ensuring a comfortable online gaming experience.\n\nIt\u2019s not just online! It\u2019s incredibly fun to play solo, too!\nWe\u2019ve prepared Free Play where you can play under your preferred conditions, an Arcade Mode where you clear stages, and Ranking Challenges where you compete with all users for the highest score when clearing objectives!\n\nFeaturing beautiful graphics and exhilarating effects, this latest installment of authentic 3D online mahjong fully utilizes Nintendo Switch\u2122 2-exclusive features like mouse controls and GameShare!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Users Interact"
+	],
 	"dlcs": [],
-	"size": "856 MiB"
+	"size": "800 MiB"
 }

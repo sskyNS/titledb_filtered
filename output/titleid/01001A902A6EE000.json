@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138675/9e65224abaddd5701b85293a55ca6bd45eab33f8493e5f7c0945e5206a5093ad.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cf35100e8f61456ebaf2e29550d834e2_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9e65224abaddd5701b85293a55ca6bd45eab33f8493e5f7c0945e5206a5093ad.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4f182cbc63456b0fd280caf0db1097597904c1b5c3fc7fcdb080052bac4bab9b.jpg",
 	"publisher": "17Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4ccbb090f90d9c35b17c830c47759c4e302a434180a4bb2fa2f0e0ce8c699b4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/373f608034a63f2b27d2fb50c9a236ff75791e93c6563c6f1919f129faabd1f6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0a4bb587142fe632c1a07c2bd6ac5e6dbf0ddfe491037eef39fb7629a33dbdd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b5b6b3024db7a3e1c9f84c87aeed1b2fb2f7317755d9db039333fef6389ad0ef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/14f2ae3dc355a45246518c157ecbce3a72fe98a7ae8612164c528859927bda1c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138675/4ccbb090f90d9c35b17c830c47759c4e302a434180a4bb2fa2f0e0ce8c699b4e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138675/373f608034a63f2b27d2fb50c9a236ff75791e93c6563c6f1919f129faabd1f6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138675/e0a4bb587142fe632c1a07c2bd6ac5e6dbf0ddfe491037eef39fb7629a33dbdd.jpg",
@@ -10,13 +15,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138675/14f2ae3dc355a45246518c157ecbce3a72fe98a7ae8612164c528859927bda1c.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Strategy",
+		"Party"
+	],
+	"intro": "Relaxing puzzles with beautiful animated anime girls.",
+	"description": "Assemble vibrant puzzles featuring animated anime-style images of beautiful girls. Each image is divided into small diamond-shaped pieces\u2014find the right spot for each one and reconstruct the picture step by step.\n\nCompleting puzzles unlocks new images, while the gradually increasing difficulty keeps the gameplay engaging. Simple, intuitive controls make it easy to select a piece and place it in the correct position.\n\nOnce a puzzle is finished, the image comes to life, allowing you to admire the animated scene in full detail. Relaxing music enhances the atmosphere, letting you play at your own pace.\n\nFeatures:\n\n\u2022 Unique puzzles made of diamond-shaped pieces.\n\u2022 Beautiful animated anime-style images of girls.\n\u2022 New images unlocked as you progress.\n\u2022 Simple and intuitive controls.\n\u2022 Gradually increasing difficulty.\n\u2022 Ability to view completed animated scenes.\n\u2022 Soft, relaxing music.",
+	"languages": [
+		"ja",
+		"en",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Partial Nudity",
+		"Sexual Themes"
+	],
 	"dlcs": [],
 	"size": "203 MiB"
 }

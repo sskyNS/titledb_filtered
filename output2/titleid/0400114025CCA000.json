@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115483/bd88826a5b1635c311a4af08aa34324a2c6f0daef8904a3df3506ae4c518e9f6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115483/4eec00472054a5444acc213730b4150beb73dd1b954b4a672742debdd6a0c361",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bd88826a5b1635c311a4af08aa34324a2c6f0daef8904a3df3506ae4c518e9f6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6160200ec489a503c156f21a232ae673eb135df91ac3f016811cf0a4ed42279f.jpg",
 	"publisher": "Daedalic Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/73236e229c61665f1203c8e09e5f91620c59e51189660cc151d45ef2ba69d54a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d29dbd6ac96f5aea67292f9b0748d7f6a44d530315227e0c5e5b97db99bd84e8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f672202991816876cc9a5907826ad78af65d32606c1de72e655ce9964ccf0fae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1528687f5ae183e31c37606565bc11cd36ccd3b10d14d4e029c4e1307bd24ed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b3f6aae49e94858c43104ebfa8c2192ce5129abc8c426aec7dfd2de9ae0d58b3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f211ee99349e15238bec7d8bf2753c4cea53acff7e10ee302731c54739508932.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115483/73236e229c61665f1203c8e09e5f91620c59e51189660cc151d45ef2ba69d54a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115483/d29dbd6ac96f5aea67292f9b0748d7f6a44d530315227e0c5e5b97db99bd84e8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115483/f672202991816876cc9a5907826ad78af65d32606c1de72e655ce9964ccf0fae.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115483/f211ee99349e15238bec7d8bf2753c4cea53acff7e10ee302731c54739508932.jpg"
 	],
 	"releaseDate": 20260318,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Action"
+	],
+	"intro": "Explore ancient Japan in the Edo era.",
+	"description": "Shadow Tactics is a hardcore tactical stealth game set in Japan around the Edo period.\n\nTake control of a team of deadly specialists and sneak in the shadows between dozens of enemies. Choose your approach when infiltrating mighty castles, snowy mountain monasteries or hidden forest camps. Set traps, poison your opponents or completely avoid enemy contact.\n\nThe group is composed of very different personalities. Working together as a team seems impossible at first. Yet over the course of many missions, trust is won and friendships are made. The characters develop their own dynamic and each member will have to face their own personal demons.\n\nThe player has to carefully evaluate his options in order to master the challenging missions: how will the characters behave as a team? Which one is best equipped for each task? How can they best master the given missions? Come up with your own ingenious tactics to vanquish enemies and complete missions.",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "8.70 GiB"
 }

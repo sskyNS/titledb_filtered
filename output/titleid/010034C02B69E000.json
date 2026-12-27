@@ -1,22 +1,40 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw3704d166/products/D70010000144852/heroBanner/f39ac9e28e62972a3f19c9886f578b0bf6676ca697e264c735a71edcb0560268.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw8dc2f2a1/products/D70010000144852/squareHeroBanner/144da1ab4eb0c1a252d88a715f1cf927a8346d14bd2504d65234c75a2e5236d6.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c759526c50c0653a85d7053f0468c97345cb5293539b1d27964fe82f8f51e18d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/144da1ab4eb0c1a252d88a715f1cf927a8346d14bd2504d65234c75a2e5236d6.jpg",
 	"publisher": "Error300 Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5aa99f061cac61cc509b05e5ee3d631581e7c70c2f3f36ea1818ef9f6d90521f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9be8f852e45028ac6e10c7af57237a97ca83eeb786a3dbfd6e6933227933c144.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd885fef68c6468b362b96f753193bc1940de40f054c4d3ce6aa1d784b63f788.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d9c60b77c24f312d3794c4583b5bcc8dadf168cccccf6a91c2046d6bfcb739a4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/87a4172c3b08def4cf41f299594c6f401eb5a0cdf04d4aefbaebda65730bef0a.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw60c3221f/products/D70010000144852/screenShot/4a58c7e9f7969312fde2bdc11b0e57866abe8b081cf2d1827988837932672ac6.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwc5fd201d/products/D70010000144852/screenShot/291a3dd8bf44c73bb960d6668fbb8492e7b20dd684b1fc2cda2301b96fa30d75.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwc9076575/products/D70010000144852/screenShot/e01e48fd9e4c87b0ac0b2dd918ea5ed5473d0fc0080f9a11ccf631b72e8dc782.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwcded464f/products/D70010000144852/screenShot/2e90a22c55ce63dacc2d66fdaf119cbbbf3f204a34a353f58c92f2e608c8d9d5.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwac199cc7/products/D70010000144852/screenShot/56e9d2fb6ae13d3eee3730fd7d186358060f572c336cff754697c4d43e544ecd.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261221,
+	"category": [
+		"Puzzle",
+		"Education",
+		"Other"
+	],
+	"intro": "Step into the role of an urban architect and solve 100 meticulously crafted grid puzzles of increasing difficulty, perfect for both beginners and puzzle masters alike!",
+	"description": "100 Skyscrapers is a relaxing and challenging puzzle game designed to test your logic and spatial reasoning.\n\nYour goal is to place buildings of different heights on a grid so that no two buildings of the same height appear in any single row or column. Each puzzle is surrounded by clues showing how many skyscrapers are visible from that vantage point\u2014taller buildings block the view of shorter ones behind them.\n\nKey Features:\n- 100 Unique Puzzles: Enjoy hours of brain-teasing gameplay that gently scales from relaxing warm-ups to expert-level challenges.\n- Cozy & Relaxing Atmosphere: Unwind to a smooth, soothing soundtrack that helps you focus and stay in the zone.\n- Play at Your Own Pace: A built-in timer lets you race against the clock for your best times, or it can be completely turned off for a stress-free, meditative experience.\n- Handy Clue System: Stuck on a tricky intersection? Use the clue option to get a gentle nudge in the right direction without spoiling the solution.\n\nSharpen your mind, tune out the noise, and build your way to the top!",
+	"languages": [
+		"ja",
+		"en",
+		"fr",
+		"ru",
+		"pl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 3,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "115 MiB"
 }

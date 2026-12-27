@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128380/fbf21f8401fed0b6c42aa55a1d25354bf98d7b24a2f09af9ca8e9013f5b5b8b3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/483cf977c02747dea06d480d8869be2f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fbf21f8401fed0b6c42aa55a1d25354bf98d7b24a2f09af9ca8e9013f5b5b8b3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/07fa670210aaf5915c279567f88e58816a60e122d52984b7612672537bc1f475.jpg",
 	"publisher": "KEMCO",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/479df434d98e93b2af96fae5485e4de8674fcd0992493349782c21919483b39c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/72f4d68d395777d9c08c1f7ee05f187dde050a7cd2f6f869ac511cabe6b89f0e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d5b3cfaafb8f56bb389a3d53e8b46db15ec6aafffae4a1dfa2c93034bc16e7f2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b51df525e5d5c7424e89a8fd7fcae73d909b6d2efd0aec674ee0a0ff3716a94.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/487089125ee0a12728438107ef05033039c0fd93fb8fb7767576f7cfc52a66a7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ee14f0dff3cb6a55a308779da80ddd22b62d5b84d6565ceffb34f5da5e03aa2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128380/479df434d98e93b2af96fae5485e4de8674fcd0992493349782c21919483b39c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128380/72f4d68d395777d9c08c1f7ee05f187dde050a7cd2f6f869ac511cabe6b89f0e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128380/d5b3cfaafb8f56bb389a3d53e8b46db15ec6aafffae4a1dfa2c93034bc16e7f2.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128380/7ee14f0dff3cb6a55a308779da80ddd22b62d5b84d6565ceffb34f5da5e03aa2.jpg"
 	],
 	"releaseDate": 20260716,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation"
+	],
+	"intro": "A haunting adventure where love lingers beyond death!",
+	"description": "One day, without warning, you become a ghost. You lived an honest life and committed no wrongs, so your soul should surely find peace\u2026 right? But the thought of being separated from the one you love is more terrifying than the abyss itself. If you can no longer stay by his side, then you must bring him with you before your soul passes on. Torn between love and obsession, you struggle against fate in this dark, emotional pixel-art visual novel about devotion, loss, and the desperate choices made in the afterlife.\n\nDecollate Decoration is a pixel-style visual novel adventure with point-and-click and command selection gameplay. As a girl who has become a ghost, you must influence your beloved through conversations, poltergeist activity, dream visits, and even curses. Because he lacks spiritual awareness, direct communication is nearly impossible, requiring careful experimentation and strategic choices. The branching narrative features six different endings, with each playthrough lasting around 15 minutes. Additionally, the game features a prologue and epilogue side stories, a save function, an ending list, and unlockable bonus illustrations, encouraging replayability and full completion.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "272 MiB"
+	"size": "200 MiB"
 }

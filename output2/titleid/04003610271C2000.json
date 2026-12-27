@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118060/4056ade26f517aed5b3151dccfbee75f490f911611cc1e116d92223ffca3b52a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118060/11644c69c7c0e5dea44e01f4f87053ab7e174a3f56f5364481c0725d8d5ff274",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4056ade26f517aed5b3151dccfbee75f490f911611cc1e116d92223ffca3b52a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/be97635a8bf10c397d8d07ca8786b7ee14abdbfc296b4b051ace78ca321ad1b7.jpg",
 	"publisher": "Rokaplay",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/68b00e51105da2dff2c2f3d27e9b5423e086ccc9e3aaee60b942c4e06d13adcd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e48f7b322bedc28961868350ca8fb50e0c84b60303c7775487c3eb26074688be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/24cc9fd96424d3427f9b3c66eae722d31824f63c3f4369acd33b3d43530cece4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18a1542f37739bc8db9a29cae07f50cecdfde23eaa2885107ff2836c5f45cefe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/636e4eb16b1013fdb3f9a036191b6a296a42fac5e8b6e75ef9cbe28ea75401d8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0baf030fb1c9214256303a6a924245f0a7247c141dcc9889dad93ede10229478.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118060/68b00e51105da2dff2c2f3d27e9b5423e086ccc9e3aaee60b942c4e06d13adcd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118060/e48f7b322bedc28961868350ca8fb50e0c84b60303c7775487c3eb26074688be.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118060/24cc9fd96424d3427f9b3c66eae722d31824f63c3f4369acd33b3d43530cece4.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118060/0baf030fb1c9214256303a6a924245f0a7247c141dcc9889dad93ede10229478.jpg"
 	],
 	"releaseDate": 20260608,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation",
+		"Multiplayer",
+		"Lifestyle"
+	],
+	"intro": "Build and decorate your dream home base alone or with friends in this relaxing survival game set in a technically advanced world of floating islands.",
+	"description": "Solarpunk is a relaxed survival craft sandbox game, handcrafted by just two devs.\nAlone or together with your friends, you can construct creative buildings, decorate your home with a huge selection of furniture and objects, grow and cook food, craft gadgets, and explore distant islands in your own airship.\n\nUse sunlight and wind to create an energy system and automate your processes, like gathering resources and watering your plants.\n\n- Build freely\nDesign your dream home base with a wide range of materials and decorations. You\u2019re free to build cozy spaces, add tiny details, and make your island feel just like home.\n\n- Energy system\nGenerate electricity using wind and solar energy. Weather conditions affect how much energy you produce, so you\u2019ll need to plan ahead. Store energy in batteries and use wireless power to keep your base running smoothly.\n\n- Multiplayer\nPlay solo or with friends. Everyone has their own inventory, and you can decide whether to build something together or create your own little corner in the sky.\n\n- Animals & Farming\nIn Solarpunk, you live in symbiosis with animals. There is no exploitation, only coexistence. Pigs, for example, will dig up truffles if treated well. Growing fruits and vegetables is your main source of food. Plant seeds in the ground and harvest them once they\u2019re fully grown.\n\n- Automation\nAutomate your tasks using transport drones to gather resources, giving you more time to build and explore your skybound home.\n\n- Airship\nEach player can build their own airship. Use it to travel to surrounding islands and discover new resources.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors"
+	],
 	"dlcs": [],
 	"size": "696 MiB"
 }

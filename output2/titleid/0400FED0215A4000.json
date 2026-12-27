@@ -1,21 +1,46 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000095790/455ca5fbddbef43bacd8d8c3f91f6dbb0e2dee372cddfdd7ad912ffcc1d6b329.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2f8ae0ff7d72412b96d9bd5b47ad2063_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/455ca5fbddbef43bacd8d8c3f91f6dbb0e2dee372cddfdd7ad912ffcc1d6b329.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e3c76611ae2cffc939c10dd793ed6d571c0e4703b19b530b063ef5b9d4c5aae8.jpg",
 	"publisher": "Ubisoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/aadd825ad67b944182e99e0496b680283d04c75fed4d5a5ae536c3c004a3e028.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed631fc12cfbb1d353db938103fffe78a9fdd0f89974d82fab6041db268b0176.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/63da34c20a553a71c27134fc33a872b5cfab390bdbaecf7cb45a9fef68f7c462.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3e54fc7d3f631a756ebc8da272e70a6855f34eef9b39b6547adad82cefe40c66.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095790/aadd825ad67b944182e99e0496b680283d04c75fed4d5a5ae536c3c004a3e028.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095790/ed631fc12cfbb1d353db938103fffe78a9fdd0f89974d82fab6041db268b0176.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095790/63da34c20a553a71c27134fc33a872b5cfab390bdbaecf7cb45a9fef68f7c462.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000095790/3e54fc7d3f631a756ebc8da272e70a6855f34eef9b39b6547adad82cefe40c66.jpg"
 	],
 	"releaseDate": 20250904,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "Experience the ultimate galactic adventure with Star Wars Outlaws on Nintendo Switch\u2122 2! Whether at home or on the go, enjoy an optimized handheld mode, immersive motion controls for key features, intuitive touch controls for menu navigation, and select minigames.\n\nWith the Star Wars Outlaws Gold Edition, get access to the base game and the Season Pass, including:\n- Star Wars Outlaws: Wild Card story pack\n- Star Wars Outlaws: A Pirate's Fortune story pack\n- Jabba's Gambit exclusive mission\n- The Kessel Runner character pack\n- The Hunter's Legacy bundle\n- The Cartel Ronin bundle\n\nDISCOVER A GALAXY OF OPPORTUNITY\nExplore distinct locations with bustling cities and cantinas. Race across sprawling outdoor landscapes on your speeder. Each location brings new adventures, unique challenges, and enticing rewards if you\u2019re willing to take the risk.\n\nEXPERIENCE AN ORIGINAL SCOUNDREL STORY\nLive the high-stakes lifestyle of an outlaw. Turn any situation to your advantage with Nix by your side: fight with your blaster, overcome enemies with stealth and gadgets, or find the right moments to distract enemies and gain the upper hand.\n\nEMBARK ON HIGH-STAKES MISSIONS\nTake on high-risk, high-reward missions from the galaxy\u2019s crime syndicates. Steal valuable goods, infiltrate secret locations, and outwit enemies as one of the galaxy\u2019s most wanted. Every choice you make influences your ever-changing reputation.\n\nJUMP INTO THE PILOT SEAT\nPilot your ship, the Trailblazer, as you engage in thrilling dogfights with the Empire and other foes. Find the right opportunities to chase, evade, and attack to get the upper hand.\n\nIf you\u2019re willing to take the risk, the galaxy is full of opportunity.\n\nOffer, content, and dates subject to change.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Language",
+		"Simulated Gambling",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "19.43 GiB"
 }

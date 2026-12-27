@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133611/7d83e9c4156dff109b43e9642145a403cfd157a21bd981eb2bde2ff6d859436e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133611/a0203e1ed1431edaf7f4bb24d55b683adceab775940825a1012fc2c8a2885e71",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7d83e9c4156dff109b43e9642145a403cfd157a21bd981eb2bde2ff6d859436e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/50c34bc0e374e4f5c8a4fd5b7105a8818a9c6f1a93629122a53377f6ea236a9a.jpg",
 	"publisher": "Assemble Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/def1f43816b6c5f0cd8718e044e5ee093d5f194d946ab3d30ad47bcf18de6107.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/60ab49a2623ea94a0410e3f293ad79ef529067865dd5fd594bd19f461f41c5f1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbd80ade9b56077bb7522d9b2690d70e105804c429c6f8b275b4b9e540e14400.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b00d3f216f024060d75aa89c5d8a7ef7d8f93c1184053effadf35a3eb55606c0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/95b826485f3cf7d7747ed68e8600d61be16fe0ce79fb68c2ee975fce2323895a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a66a038e8d496c8219fd354c4a9ee1fe0a1118d4f6456a65574799b46f501fd8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133611/def1f43816b6c5f0cd8718e044e5ee093d5f194d946ab3d30ad47bcf18de6107.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133611/60ab49a2623ea94a0410e3f293ad79ef529067865dd5fd594bd19f461f41c5f1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133611/cbd80ade9b56077bb7522d9b2690d70e105804c429c6f8b275b4b9e540e14400.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133611/a66a038e8d496c8219fd354c4a9ee1fe0a1118d4f6456a65574799b46f501fd8.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Fly, sail, roll, solve puzzles, uncover secrets, and travel through time and continents in this adventure platformer!",
+	"description": "Deep inside the Archive of Memory, forgotten letters sleep in endless drawers. But one little letter has other plans. Awakened by a mysterious spark, it escapes through a Time Glitch and sets off on an adventure across time and continents. Somewhere out there, someone is still waiting to read it. And that letter? That's you!\n\nFrom moonlit gardens to the Wild West, every world has a story to tell and a clue to uncover. Are you ready to deliver the most important letter of all?\n\nFeatures\nA Cozy Adventure: Unwind with a heartwarming journey full of charming moments, light puzzles, and the occasional challenge.\n\nWorlds Full of Surprises: Drift down peaceful streams, glide over the rooftops of Venice, or race through mysterious mines. Every world brings something new.\n\nA Journey Through Time: Explore different eras and places, each with its own atmosphere, secrets, and clever environmental puzzles.\n\nTransform and Explore: Become a paper boat, plane, shuriken, and more! Every form comes with unique abilities and new ways to play.\n\nYour Own Pace: No combat, no pressure. Just curiosity, exploration, and a little paper magic.",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "4.94 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139001/02866ba4e912fa0d18942943c3400b579cbb87e4309bd8ed16f90f2a5379f9fe.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139001/2a2c8b74c00f75b3a4b2f2f449b293a53e3d69f22963b4ca6df43ce4550503f0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/02866ba4e912fa0d18942943c3400b579cbb87e4309bd8ed16f90f2a5379f9fe.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ba31cc2001abc061a575dbbc25edc923900633d01217df6c8f918b95c0f9928d.jpg",
 	"publisher": "Lightning Rod Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/03e6995bc6f950fdac9482b12686a7a9ccda3c098434f75a639a37a3d5ac69ba.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7777bf703edf13bef8b8fdba35b3c830cc2862b149a8ef11144a1f2493b894bb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4db21f86f4faf041683bbe02cb9301890f6fe615e424a291848fb4fa304dc877.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fc9c9d669081794458f7bb9571b79c44de6831262e5cb3493e12c1135dc39ab1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3a82085e7bb30f79feb0841126366f08f4fe2ecdb21e2f1511e61f5f1901d375.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/850602f7ab047344af7289ec46195658adeaf1ffd6434d338a06d67e9723fa23.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139001/03e6995bc6f950fdac9482b12686a7a9ccda3c098434f75a639a37a3d5ac69ba.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139001/7777bf703edf13bef8b8fdba35b3c830cc2862b149a8ef11144a1f2493b894bb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139001/4db21f86f4faf041683bbe02cb9301890f6fe615e424a291848fb4fa304dc877.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139001/850602f7ab047344af7289ec46195658adeaf1ffd6434d338a06d67e9723fa23.jpg"
 	],
 	"releaseDate": 20261128,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Adventure",
+		"Platformer",
+		"Other"
+	],
+	"intro": "The award-winning paper folding puzzle game has been recrafted",
+	"description": "The award-winning puzzle game, A Fold Apart, has been Recrafted with new art, new music, new game mechanics, two bonus chapters, and a brand new epilogue!\n\nAfter career choices force them along separate paths, a Teacher and Architect vow to make their long-distance relationship work at any cost. Experience both sides of their story as the couple navigates the complexities of (mis)communication and the emotional ups and downs that separation brings. By flipping, folding, unfolding, and rotating the paper puzzles in their handcrafted worlds, you can help the couple overcome the emotional barriers of their relationship \u2014 but will love endure...?\n\nFeaturing:\n- A relatable, true-to-life story of a long-distance relationship.\n- Over eighty handcrafted paper folding puzzles.\n- Beautiful 3D graphics with a tactile, \u201chomemade\u201d paper aesthetic.\n- The ability to choose the couple that best represents you!",
+	"languages": [
+		"ja",
+		"en",
+		"fr",
+		"pt",
+		"es",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "2.40 GiB"
 }

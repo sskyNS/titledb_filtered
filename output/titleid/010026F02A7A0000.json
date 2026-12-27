@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw0fa03c1f/products/D70010000138932/heroBanner/55f0964aa865acd6db23abbeb2256fcdb30aaba63f5bf34de8956b5ba3a2f4e2.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw9fab9c50/products/D70010000138932/squareHeroBanner/d6b9f4de3e608d27edc5b10dec3f4826aaf34b9819a02060aa290aa258ec18a3.jpg",
-	"publisher": "D4\u30a8\u30f3\u30bf\u30fc\u30d7\u30e9\u30a4\u30ba",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b7d82379bf328b5b9356fc175f6e737843295165556912994cbc12755dae7c42.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c9f85fc62b0ae1d15b76f0ea714e23fc4df441a113d2f930a368432806ea92d3.jpg",
+	"publisher": "D4 Enterprise",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/57578a6e351c444f125c2fdc5a7a6661200a371a81e05a9a512aaea2438cc558.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01516aa4d6a9e745440db2914b3fbe1f9b316edaf6faa6852376ca36b2d62d84.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3a19e9c694b7b5dc6d296f44ee65b697ce19695c30191dd9fdc0661615acaf10.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7b497b9466a68259327a05c4538b258f1b9c7c9dba181c5772a1e7cad934404a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/080a9af51ca71115f69a4a1dc9f3319edc06c7edfc2dc2538b86c24b63c95b84.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1345d1bef93e435095ce8d183cca0659b1059ee582479a61cd05e9552d7e131c.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw5a580870/products/D70010000138932/screenShot/4b946c8af7186dc0bcb70c8d8ec6e4abaee28fd8859ff31d983bdc9cbd8646ff.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwb304bcb7/products/D70010000138932/screenShot/01516aa4d6a9e745440db2914b3fbe1f9b316edaf6faa6852376ca36b2d62d84.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd13d7776/products/D70010000138932/screenShot/3a19e9c694b7b5dc6d296f44ee65b697ce19695c30191dd9fdc0661615acaf10.jpg",
@@ -10,14 +16,23 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw4ad51798/products/D70010000138932/screenShot/080a9af51ca71115f69a4a1dc9f3319edc06c7edfc2dc2538b86c24b63c95b84.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw29301557/products/D70010000138932/screenShot/cfa3da220f488d930612a4279da81325cff5580923e161b4438759daa1709410.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261224,
+	"category": [
+		"Adventure",
+		"Shooter"
+	],
+	"intro": "Experience cinematic scale and breathless momentum! Two intertwined perspectives on Earth and in space unravel a lost probe in this legendary sci-fi adventure.",
+	"description": "This title is an adventure game released by T&E Soft in 1988. A sci-fi suspense story depicting the loss of communication with the manned interstellar probe \"Septemius 2\" and the mysterious disappearance of its designer, the plot unfolds in the near future through the perspectives of two protagonists: Keith McDonnell and Huey Markfield. While fundamentally a command-selection adventure game, it also incorporates unique twists, including action sequences where players explore 3D dungeons depending on the scene.\n\nA standout feature of this game is how the storylines of the two protagonists\u2014who never directly cross paths\u2014are intricately connected beneath the surface. Along with the gripping drama woven through the dual perspectives of Huey in outer space and Keith on Earth, the experience is further elevated by elaborate full-game animation cutscenes and innovative puzzle-solving utilizing the bundled \"Melody Module.\" True to its original tagline\u2014\"A dynamic scale and sense of speed, giving you the feeling of playing a game inside a movie theater\"\u2014it is a title that delivers a fast-paced, truly cinematic adventure.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "72 MiB"
 }

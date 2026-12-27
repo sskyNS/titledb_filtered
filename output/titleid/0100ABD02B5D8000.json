@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000144563/634a923e26ca3f935784dd7ea39d60c8f50addb200d6bee3ee4490120f5929e4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000144563/87679d6dbc55237a1d1deb0071d23e059692e841e43adc01a72c9b3c8a3820ce",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/634a923e26ca3f935784dd7ea39d60c8f50addb200d6bee3ee4490120f5929e4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cfec23aaa516230d6e386307ae83cb246198882dc5b99ed715fc3447ab47d1a0.jpg",
 	"publisher": "Andrei Ivashentsev",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/56eb440d170080a2c8b209cff6504116d2ff6cff24fceb0950ac0fa8feb7e94e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ac64f49053f10c66d0386b687676ea9027540134a502b9c3136c6173420c6ff9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/23120f993638f9993b47eb891f86fee7c322766efd1e98170717803c90d5547c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6be4999115516c9746a79243a569c14b35453c62d02f6c115bd05cbd490d85f6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7a64e48d326fc0d45ca919b6acf3a6a6f495b9d96c2c328a67b8f99d4715715a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e24c8adba72f83fb95480cb50ecb644b0b0f69d158ad26245c3bf18cf830595b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144563/56eb440d170080a2c8b209cff6504116d2ff6cff24fceb0950ac0fa8feb7e94e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144563/ac64f49053f10c66d0386b687676ea9027540134a502b9c3136c6173420c6ff9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144563/23120f993638f9993b47eb891f86fee7c322766efd1e98170717803c90d5547c.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144563/e24c8adba72f83fb95480cb50ecb644b0b0f69d158ad26245c3bf18cf830595b.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Racing",
+		"Action",
+		"Arcade",
+		"Simulation"
+	],
+	"intro": "The road keeps going. Make the journey your own.",
+	"description": "Get behind the wheel and explore an ever-changing world in Beyond The Miles, an endless driving game with responsive arcade handling. Cruise through summer countryside, golden autumn landscapes, snowy roads, and sunlit deserts as day turns to night and the weather changes around you.\n\nTake it easy and enjoy the scenery, or hit the nitro and chase the horizon. Along the way, smash through hay bales, leaf piles, snowmen, and cacti to earn permanent upgrades and unlock endless modes dedicated to your favourite season.\n\nFind your soundtrack, switch to cinematic cameras, and watch the miles roll by. Go far enough to unlock Autodrive, then sit back and enjoy the ride.\n\nNo finish line. Just you, your car, and the road ahead.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "583 MiB"
 }

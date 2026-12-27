@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139992/56a681a29742b5917f4e3e0655061725ae1e73cf3b8fdf770f686f7d613b7993.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3f54429a5e294c588ac6927481f8502b_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/56a681a29742b5917f4e3e0655061725ae1e73cf3b8fdf770f686f7d613b7993.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/68f73b725bf3978d140553503210af7f58f8573c9a6ea6f78d2cd50f48ca8285.jpg",
 	"publisher": "kanamect",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ffb1c74dd34b0743364717345f2e8edcbd534be178a00a246bdd8f0280190d91.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1301523a45d4c0492987683c95bc2d555cb5d07bc30f1b09feae05a5d2f6e806.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce667eddb4783111eae1c28755c3f63b80b99cb983d1ae04bbedba9328d43e87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4cd61148e6c70b1307684a27b661953af06d916e806e3212ec71cd3d0ee5636f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/de0c1167f7e29c0d569f632be5d680997191caca6d9c91ac8f7537addfe034bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c7ed48ae49cc4bc15eacb2ad6a32143a662e31b28a728f75cc6e2214504a3f9e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139992/ffb1c74dd34b0743364717345f2e8edcbd534be178a00a246bdd8f0280190d91.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139992/1301523a45d4c0492987683c95bc2d555cb5d07bc30f1b09feae05a5d2f6e806.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139992/ce667eddb4783111eae1c28755c3f63b80b99cb983d1ae04bbedba9328d43e87.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139992/c7ed48ae49cc4bc15eacb2ad6a32143a662e31b28a728f75cc6e2214504a3f9e.jpg"
 	],
 	"releaseDate": 20261114,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Platformer",
+		"Study",
+		"Education"
+	],
+	"intro": "The citizens led by Saitama rise up in rebellion! The epic battle to defeat Tokyo begins now!\nGet hooked on the unique, wobbly limb controls!",
+	"description": "Beat Overconfident Tokyo with up to 8 players!\n\nUnite the power of local pride and \"hometown (jimoto: your local roots)\" across the nation in this innovative action game!\n\n\n[Game Overview]\n\nTake control of the team led by Saitama Prefecture, joined by allies from across Japan.\n\nStages are set in carefully selected \"hometowns (jimoto)\" from Japan's 47 prefectures!\n\nNavigate fields filled with familiar landmarks and local specialties!\n\nThe game rules are simple: jump and bounce to avoid falling off the stage and reach the goal.\n\nIt's a classic side-scrolling platformer.\n\nHowever, your character is completely limp, making even walking a challenge.\n\nThe key to the game is mastering its unique controls.\n\nOnce you get the hang of it, you can even dash and perform big jumps. Give it a try!\n\n\n [Ally System]\n\nClear stages to recruit new prefectures as allies!\n\nThey might help you by creating platforms or throw in unexpected challenges...\n\nHarness the power of \"hometowns\" to pave the way to Tokyo's defeat!\n\n\n[Local Pride is Your Ultimate Weapon]\n\nYour attacks are powered by regional specialties! For example, Saitama wields Fukaya leeks, while Osaka throws takoyaki...\n\nUse hometown pride to overcome stage obstacles and gimmicks.\n\n\n[Boss Battles with Local Trivia for Major Damage]\n\nDuring boss battles, answer quizzes about your local area to deal massive damage to Tokyo!\n\nPacked with features that let you rediscover the charm of Japan while you play.\n\nStep into the battle with local pride in your heart and beat Tokyo!",
+	"languages": [
+		"ja",
+		"en"
+	],
+	"numberOfPlayers": 8,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "679 MiB"
+	"size": "1012 MiB"
 }

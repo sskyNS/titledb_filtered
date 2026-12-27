@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129426/ffc6d56c920f7c752caef9a425aa2b94a70e4437cf3a57eab648cf5fe26d22a6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129426/07bd16a1fe46f3492d65e1615e0c03d0c072f700f10a4b344baeb06f3c9730e5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ffc6d56c920f7c752caef9a425aa2b94a70e4437cf3a57eab648cf5fe26d22a6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/514f808726868fc4aa7783a0fb56da5e109325aa821f4fd58a2a687ead89f43f.jpg",
 	"publisher": "Ratalaika Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a827bf2346c7029a3a10a4490bf6d5946695b6dada5b8240ecda04470419c723.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c0a65d52475de7cdcca6da55e088e40999791ea7414f98df312eb7de5b9af9dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a2b3053754f811148e672e38f402506ac572120c1a2bd962badf343aad5b1cd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/61d1a90f024deadc4171ba37ac1e241c5a2b2e4b3b75ccf52d12c24c3471a379.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/46c3afb8e42d11b37ed302017ee80241356b9fa5d3d7aa4ab0207a86b67e6eb9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e4a8dae5873e5ef4ec135f0dc052c4e9d8cf6bfc7bf9020a3255de4ff92b0b02.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129426/a827bf2346c7029a3a10a4490bf6d5946695b6dada5b8240ecda04470419c723.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129426/c0a65d52475de7cdcca6da55e088e40999791ea7414f98df312eb7de5b9af9dd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129426/5a2b3053754f811148e672e38f402506ac572120c1a2bd962badf343aad5b1cd.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129426/e4a8dae5873e5ef4ec135f0dc052c4e9d8cf6bfc7bf9020a3255de4ff92b0b02.jpg"
 	],
 	"releaseDate": 20261113,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Adventure"
+	],
+	"intro": "Swing, launch and survive!",
+	"description": "Help Mr. Sticky make his way through challenging physics-based levels filled with ropes, moving platforms, lasers, traps and deadly obstacles. Use the environment and your timing to swing, bounce and launch Mr. Sticky towards the finish.\n\nEvery level brings a new challenge, with clever obstacles and physics-based mechanics that will test your timing and precision. Keep an eye on the timer and try to complete each level as quickly as possible without losing control.\n\nCollect all the stars and beat the clock to earn a 3-star rating! Can you conquer every level, set your fastest times and become a true ragdoll master?\n\n\nFeatures:\n* 32 levels\n* Fun physics ragdoll mechanics\n* Different traps to avoid\n* Collect all 5 stars\n* Easy to play hard to master",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "52 MiB"
 }

@@ -1,20 +1,42 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119764/f19b2fca7ad2184d90a5633b144d0217672a7d018b61d79abf9f22672616d4b3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119764/09dbf92af227647026eaa383e13d403125b72f87099680f566cc0df69aa56632",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f19b2fca7ad2184d90a5633b144d0217672a7d018b61d79abf9f22672616d4b3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dbd65e0d15a9fbac1143c509cf912d8d53df840965a618e9666d4eb3ecf57a1b.jpg",
 	"publisher": "FRONTIER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e8cfaeec9d4f8549f8e59e22fad918318162bf0e2e61bed53630b0600ddcf889.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad47d9cd8460dbcbca29e6c1d67208ce0c1ae121304bb695419dbf93c067cffa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d3b6059b86873da1344350eed539178a50fcf36a5e41bdd8490d7300fdfbd8b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119764/e8cfaeec9d4f8549f8e59e22fad918318162bf0e2e61bed53630b0600ddcf889.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119764/ad47d9cd8460dbcbca29e6c1d67208ce0c1ae121304bb695419dbf93c067cffa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119764/1d3b6059b86873da1344350eed539178a50fcf36a5e41bdd8490d7300fdfbd8b.jpg"
 	],
 	"releaseDate": 20260730,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Strategy"
+	],
+	"intro": null,
+	"description": "Jurassic World Evolution 2: Complete Edition is the award-winning sequel to Frontier\u2019s ground-breaking 2018 management simulation game, Jurassic World Evolution. The game offers\u00a0a narrative\u00a0campaign\u00a0voiced\u00a0by\u00a0cast members from across\u00a0the Jurassic\u00a0World film franchise from Universal Pictures and Amblin Entertainment,\u00a0exciting\u00a0new\u00a0features,\u00a0four engaging game modes, and an expanded roster of awe-inspiring dinosaurs with 11 content packs worth of extra content all included.\n\nContent Packed\nPacked with every piece of DLC released since launch, Jurassic World Evolution 2: Complete Edition features over 120 dinosaurs and 11 content packs including the Jurassic World Evolution 2: Dominion Biosyn Expansion which offers an immersive new campaign inspired by the events from Jurassic World Dominion, from Universal Pictures and Amblin Entertainment. All of which have been optimised to offer the best possible experience on the Nintendo Switch\u2122 2.\n\nAn Original Jurassic World Story\nLearn what it takes to be a park management master in Campaign mode, a compelling, original narrative that puts you at the heart of the action following the dramatic events of\u00a0Jurassic World: Fallen Kingdom. Work alongside iconic characters from the films, including\u00a0Dr.\u00a0Ian Malcolm (voiced by Jeff Goldblum) and Claire Dearing (voiced by Bryce Dallas Howard), and lead the\u00a0efforts to control, conserve, and contain wild dinosaurs now rampaging across the USA.\n\nCreate Your Own Jurassic World\nTake control with deeper management tools and creative options. Construct a range of customisable new buildings, hire new Scientists, and shape your park to meet the needs of both your guests and dinosaurs. Unleash\u00a0your creativity in\u00a0Sandbox mode or test your skills in Challenge mode as you deal with diverse locations and environmental calamities.\n\nPlay With Chaos Theory\nPlay through\u00a0key moments of\u00a0iconic films -\u00a0with a twist.\u00a0Experience\u00a0\u2018what-if\u2019 scenarios\u00a0from\u00a0Jurassic World and Jurassic Park films, each level set across\u00a0eras and locations from all five movies. Dive into Jurassic World and see how events unfold when you take control.\n\nDiscover Awe-Inspiring Dinosaurs\nThis Complete Edition features over\u00a0120 different\u00a0prehistoric\u00a0species come to life in\u00a0Jurassic World Evolution 2, including highly\u00a0requested\u00a0flying and marine reptiles. These animals feel more alive than ever as they preside over territory, fight for dominance, and react intelligently\u00a0to the world around them. Use bioengineering to customise dinosaurs with bold new colours and alter their genomes to unlock traits.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "12.61 GiB"
 }

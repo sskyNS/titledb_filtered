@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104269/98dae016e8b1dd2f85e7abeeff660e6556b56b20a48bf42c860633d1325bc292.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1f89052d186b428283f34490845a6b76_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/98dae016e8b1dd2f85e7abeeff660e6556b56b20a48bf42c860633d1325bc292.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/35fb481592a4f42537fb6b4085c3a9717700a4ae3dc3377c0a5041acef313fcd.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0d0c6c3b4a008ac0296e4b2c6cdd9e3d87d4504242ae086ed8e4280657e64185.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f96a444f199d321a904ac3aede8e9c2d4ed56c9d80e40be47051a4edf5757989.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cea2e4ca4212f3875447a09146d5a95cbff4e33f41be8caca533079a553c997f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bbfc2a7ec0ec11bc4f85b931312c9265e419bf02aacf175c6c0f14d879b53f13.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/31dad29d8587de8238263cf8b34d338973cf2cdb3798e58c4966cb2fe17e55d7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/29ef304b598fc2acb8c7904118dc0e381e2e39f94b8827bef360a4f0996d0a93.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104269/0d0c6c3b4a008ac0296e4b2c6cdd9e3d87d4504242ae086ed8e4280657e64185.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104269/f96a444f199d321a904ac3aede8e9c2d4ed56c9d80e40be47051a4edf5757989.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104269/cea2e4ca4212f3875447a09146d5a95cbff4e33f41be8caca533079a553c997f.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104269/29ef304b598fc2acb8c7904118dc0e381e2e39f94b8827bef360a4f0996d0a93.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Will he end up as a Fool,\nor change the nation of Japan?",
+	"description": "*The game includes only the Japanese version. Please note that all in-game text is in Japanese only.\n\n\"Nobunaga Oda den\" was released by KOEI in 1998 for a 32-bit home console.\n\nThis simulation RPG vividly depicts the glorious life of Nobunaga, who ushered in Japan\u2019s early modern era.\n\nExperience historically accurate battle scenes, including the Battle of Okehazama, the Siege of Inabayama, and the Battle of Nagashino.\nA branching storyline where your choice of tactics and battle outcomes can lead to alternate historical paths.\nA cast of 22 key figures, including members of the Oda clan, warlords from various provinces, and cultural figures.\nCommand allied forces by analyzing intelligence and executing precise strategies...\n...and enjoy all the rich elements that bring \"Nobunaga Oda den\" to life!\n\nCan Nobunaga escape the blazing flames of Honno-ji and finally bring an end to the Sengoku period?\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "332 MiB"
 }

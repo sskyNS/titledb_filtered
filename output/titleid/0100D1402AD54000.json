@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141340/57955db70d95cb88f00836051b23026011d4c0ac33408e8e74c746890bf00fb4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141340/6ecc4ed65a50e981d8ffbb2b7671c91273a34f0c9d9f43db080710323ffe4f90",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/57955db70d95cb88f00836051b23026011d4c0ac33408e8e74c746890bf00fb4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4038cb88e45ccf5beb3572dfa04d456b2aafda2e2f65d613958df8daf4b79008.jpg",
 	"publisher": "RandomSpin Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/324b9bcd97669260a7fe8eabd5e0072ff3f43dd20f391dfddc072948e416bc64.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e65a73a6a3ae039857c8e9c5ba5ca82f4a3c296d4320dfc60ff9b36ebbaba47.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/73f74f380131a6b894fa535eb13571e32f34d30ad3ee9cf11193a22db27e4c6b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/babccbe3f145d6cde0785e65a7e98e42a365eacf601ffde1482a24cea016e700.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ee70350f2bb2240e503edba72c33adfe76665fbe8c0d7602f8edfbaad4fd285c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cdec13b0ebf6e7438dddb2eb2f66b9562d5fc1982e903dfe1797f96e99f67d72.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141340/324b9bcd97669260a7fe8eabd5e0072ff3f43dd20f391dfddc072948e416bc64.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141340/1e65a73a6a3ae039857c8e9c5ba5ca82f4a3c296d4320dfc60ff9b36ebbaba47.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141340/73f74f380131a6b894fa535eb13571e32f34d30ad3ee9cf11193a22db27e4c6b.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141340/cdec13b0ebf6e7438dddb2eb2f66b9562d5fc1982e903dfe1797f96e99f67d72.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG",
+		"Arcade",
+		"Simulation"
+	],
+	"intro": "The bandits came looking for an easy target. Every one you drop brings the boss a step closer, and the boss is not going to enjoy meeting you.",
+	"description": "Bandits run this field, and they pick on anyone who looks weak. Today that's you: a newcomer with the worst weapon around. They have no idea how quickly that's going to change.\n\nEvery fight leaves you a little stronger, and everything you earn goes straight back into getting stronger still. The bandits stay about the same. You don't.\n\nAbove the arena, the game is keeping count. Take down enough bandits and the boss shows up, bigger and meaner than anything you've faced so far. Bring him down, and the count starts all over again.\n\nYou're not the only one out here. Other fighters roam the field hunting bandits of their own, so the arena never feels empty. And between fights, there's always another reward waiting for you.\n\nThe bandits came here to take what isn't theirs. By the end of the day, they're the ones handing over their coins.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "104 MiB"
 }

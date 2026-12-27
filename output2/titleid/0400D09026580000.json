@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113697/00516ded4eb4aff6f93d9d5be38898f6bc1a47b4fdd32b1c9df1a502cfafe475.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/82fe2f3e557a4997814e2b41a472f5cd_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/00516ded4eb4aff6f93d9d5be38898f6bc1a47b4fdd32b1c9df1a502cfafe475.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e1ad09c95e8a9f3e92a676def740785acd32e823ac940be9c447ac4fc9438bfc.jpg",
 	"publisher": "Big Ant Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/74b5b34833e5570a89a2d1c908df9fbe8223696631140c4f5eebb028c491be3b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/592b6d78570beed38d3dfb5eb79ad7c57388aeb24b286989e60330bdf19681a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8dff132457978e284c9816dade3ce87c46b43a7cf6f33d74030c666247f2c846.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/54cef14cac479c3f8a6345feb100b151e4b9a93bfc31b575acf273b982aceae5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f94dba9619bec0525843f98708e00b8e2569772c81b49f057b21a7e9f2e3e7b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3de1d5f408d7b9560cb0115992820c86740d36f0eb5ca65952a710611c0fa125.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113697/74b5b34833e5570a89a2d1c908df9fbe8223696631140c4f5eebb028c491be3b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113697/592b6d78570beed38d3dfb5eb79ad7c57388aeb24b286989e60330bdf19681a3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113697/8dff132457978e284c9816dade3ce87c46b43a7cf6f33d74030c666247f2c846.jpg",
@@ -11,13 +17,19 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113697/3de1d5f408d7b9560cb0115992820c86740d36f0eb5ca65952a710611c0fa125.jpg"
 	],
 	"releaseDate": 20260407,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports"
+	],
+	"intro": "Get ready for the future of footy with AFL 26. Feel every hit, hear every roar, and live every moment with unmatched authenticity and intensity.",
+	"description": "FOOTY REDEFINED\n\nGet ready for the future of footy with AFL 26. Feel every hit, hear every roar, and live every moment with unmatched authenticity and intensity. From the first bounce to the final siren, the action is fast, fierce, and true to the game. With lifelike gameplay, roaring crowds, expert commentary, and all the drama of real AFL, you\u2019re not just watching the game \u2014 you\u2019re in it. This is footy, redefined.\n\nKey Features\n\nPLAYER CAREER\nStep into the boots of a future star in the all-new Player Career mode. Live the full journey \u2014 from draft day dreams to game-day glory. Train hard, rise through the ranks, overcome setbacks, and celebrate every milestone you achieve in the AFL or AFLW. This is your story. Your career. Your moment.\n\nMANAGEMENT CAREER\nWith updated gameplay mechanics, the challenge is now even greater, and the moments even more unforgettable as you take the reins as coach, shaping your team\u2019s destiny. Manage your list with precision, nurture young talent, and guide them through the ranks. On game day, every decision counts. The pressure is on \u2014 make the right moves, adjust your tactics, and push your team to premiership glory.\n\nEXCEPTIONAL FIDELITY\nEvery AFL and AFLW player has been recreated with an incredible level of detail, from their signature skills, to their physical features carefully scanned with the latest photogrammetry technology, players are brought to life like never before.\n\nMAKE YOUR MARK\nDesign and personalize your own club, players, and stadiums with the cutting-edge Academy Tools. Experience AFL 26 from your own unique perspective and showcase your creations to the world.",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "38.92 GiB"
 }

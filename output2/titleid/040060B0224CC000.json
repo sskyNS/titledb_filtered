@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131244/e1cee27abac1f6e16e9f7454fa1413fb2742e2dbe96f343ab2ed1b423ceccfb4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131244/e624e07ea416f251b83865aafb02b5fdadde9e93724c68b27d891896da0d2df3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e1cee27abac1f6e16e9f7454fa1413fb2742e2dbe96f343ab2ed1b423ceccfb4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fd6f0e376877dd1c72d3f932093884d47e29bf0da7c1d5d2601cd2ed48747066.jpg",
 	"publisher": "Aspyr",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e1de3f8f2a90a349a521af24c0b0603ab3997bae532982c26f6491fc224a209c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b254729878d61c248d1061a44b12626d3602bae1f09353240b858a06a6d446c2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/39674da4e54886a8d72a1a87dc6cbd900497bdb427aa27331f29408d30315bee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/82a595f65fcdca949ec594fe66ec4a5de5ea327c84099376ef0b4e0967354e81.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aec9c1884cdff77a0249b12b9709b7fb006dbf39d9bd38a9bccb11666032a0a9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8885a5bc18468a4fdcdc5120e26c355697cce2251da33f95e21d9de10fa97393.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131244/e1de3f8f2a90a349a521af24c0b0603ab3997bae532982c26f6491fc224a209c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131244/b254729878d61c248d1061a44b12626d3602bae1f09353240b858a06a6d446c2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131244/39674da4e54886a8d72a1a87dc6cbd900497bdb427aa27331f29408d30315bee.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131244/8885a5bc18468a4fdcdc5120e26c355697cce2251da33f95e21d9de10fa97393.jpg"
 	],
 	"releaseDate": 20260930,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "Winner of over 50 Awards including Game of the Year, Best Action Game and Most Innovative Game.\n\nRise, Ranger of the Black Gate, and avenge your people. For every foe you fell, know this: just as you seek vengeance, the enemy will not soon forget who slain their brethren.  For the first time, play the Nemesis System on Nintendo Switch\u2122 2 as you fight through orc armies to confront the Necromancer of Mordor, Sauron.\nMiddle-earth\u2122: Shadow of Mordor\u2122 Game of the Year Edition includes the base game and all Season Pass content.\n\nYou are Talion, a Ranger of the Black Gate, keeping watch over Mordor which has remained undisturbed for ages. In the blink of an eye, everything is taken from you - your friends, your family, and even your own life. Resurrected by a vengeful spirit, you must now embark on a relentless vendetta against those who have wronged you. Fight through Mordor and uncover the truth of the spirit that compels you, discover the origins of the Rings of Power, build your legend and ultimately confront the evil of Sauron in this new chronicle in Middle-earth.\n\n\u2022 Unleash the Power of the Wraith - Harness the Spirit of vengeance to inflict brutal combos while mastering powerful new skills and weaponry.\n\n\u2022 Bend Mordor to Your Will - Exploit the individual fears, weaknesses, and memories of your enemies as you dismantle Sauron's forces from within.\n\n\u2022 An Epic Tale of Revenge and Redemption - Become the most feared force in Mordor in a new chronicle set before the events of The Lord of the Rings.\n\nSeason Pass Content includes:\n\u2022 Guardians of the Flaming Eye Exclusive Warband Mission: Face Sauron\u2019s elite Defenders before the Black Gate and earn the Wolf's Head rune.\n\n\u2022 Lord of the Hunt Story Mission: Dive deeper into Mordor\u2019s living world and hunt the wild beasts of Mordor to earn unique runes.\n\n\u2022 The Bright Lord Story Mission: Battle against Sauron as Celebrimbor, the great Elven Lord of the Second Age, to unlock powerful runes and the ability to wield the One Ring.\n\n\u2022 Additional Warband Missions, Runes, & Skins: Enhance your weapons with powerful Runes and customize Talion\u2019s appearance with unique skins.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence"
+	],
 	"dlcs": [],
 	"size": "42.06 GiB"
 }

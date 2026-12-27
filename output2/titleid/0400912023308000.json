@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115431/1171df0de51d4a7e559b1da78597a26d118dcc63ce1237646b4241d0de0826a5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115431/1fd7d3a0c2ff8c4af7c77ef87171799bb7d431e73c00565b9a60ae32abb96dc1",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1171df0de51d4a7e559b1da78597a26d118dcc63ce1237646b4241d0de0826a5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3a96775b4edc7afa38de8f298346bbfc61d1d820712bef30716f2b02511076ff.jpg",
 	"publisher": "Coffee Stain",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8c540b7b466fd75b445c13ef10be9c5b6312d8565a294c3d98723a0db233b890.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8c2b41eed0e71604a5317dc9261da1fce010aa73ba925e9935e592668d5b29fd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/088add099e61e4e2efac3c34c5fbcb3e6bc0d084787a483d2ab6b394393aafe5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/61a8665c3c5c3e8cba1e4cd02952c30d81c0583208e5ed10f61927bc82f3e72d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8d8fb66448b3a3835e8a1fa3406a619e427dab4f8dc4a9c0a1ebf0ceb1b165b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/19bcdea3daeaa4f04b195e5c22bd195bc6a557226dadab87a5ef4cacdd2642d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115431/8c540b7b466fd75b445c13ef10be9c5b6312d8565a294c3d98723a0db233b890.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115431/8c2b41eed0e71604a5317dc9261da1fce010aa73ba925e9935e592668d5b29fd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115431/088add099e61e4e2efac3c34c5fbcb3e6bc0d084787a483d2ab6b394393aafe5.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115431/19bcdea3daeaa4f04b195e5c22bd195bc6a557226dadab87a5ef4cacdd2642d3.jpg"
 	],
 	"releaseDate": 20260401,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Simulation",
+		"Adventure",
+		"Action"
+	],
+	"intro": "Take life by the horns in Goat Simulator 3! A sandbox game with one main goal: cause as much chaos as possible as a goat.",
+	"description": "Venture forth into Goat Simulator 3, the baa-rilliant sequel to 2014's Goat Simulator that puts you back into the hooves of Pilgor the Goat.\n\nBegin your whirlwind adventure on the sandbox island of San Angora. Lick, headbutt, and crash your way through an open world full of quests to solve, secrets to uncover, and NPCs to terrorise. We won\u2019t tell you how to play (except in the tutorial), but provide the means to be the goat of your dreams.\n\nIf your dreams contain more than one goat, then we have good news! In Goat Simulator 3 on Nintendo Switch\u2122 2, you can invite a friend in local or online co-op to explore the island as a duo, create carnage, and compete in mini-games. And don\u2019t worry, there are plenty of customisation options to make sure you don\u2019t wear clashing outfits.\n\nGoat Simulator 3 first launched in November 2022, and since then has added a host of seasonal content, which is all included on Nintendo Switch\u2122 2!\n\nKEY FEATURES:\n\n- You can be a goat\n- You can be a goat\u2026 on Nintendo Switch\u2122 2!\n- One of your friends can be a goat too, and join you in local or online co-op\n- Customisation! If you want to be fancy you can wear the skins of tall goats, stripey goats, and many more. There\u2019s a goat for everyone!\n- Dress up your goat in all kinds of nonsense, from toilet rolls and tea trays, to jetpacks and firework launchers\n- More events, collectibles, mini-games, easter eggs and secrets than you can shake a goat at",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Crude Humor",
+		"Language",
+		"Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "7.76 GiB"
 }

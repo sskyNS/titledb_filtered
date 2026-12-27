@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142695/8f85ec0de399da815871cb869b6d8faa1f7967307114238460bae6020de81334.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142695/e4a17e601a91be403c510d4d34448f9581bae33f616151458d99117564805636",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8f85ec0de399da815871cb869b6d8faa1f7967307114238460bae6020de81334.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/84e6b34c63f2347162d12c54a726691fafc9d7f0e2919408b0d8eba38cddba9d.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bc44858cdd4180833e47076433aea3ce8085aeed9d42de848b1bf47a2f31825f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6725f30a372a2743979cb128afd5a17b7ef4ed86a6bb7bf2b5687db9fa0ef71.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed29a012c441eb7db4a6197a9d4d7eabe239bea50edfb6fc2b30edeffcf138dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ee45f62167a5f80a1b72999847b90640a8e18522dd45395114c6043ebcd69810.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b3d529e727752f44dbb05eb2d77b9cb3f54ec6e9d65b01b315de76369698a92.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5ccef5b29ec147e906c6d890b56366c13c7e8ee08c4bc6208e0f7fb0409f06d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142695/bc44858cdd4180833e47076433aea3ce8085aeed9d42de848b1bf47a2f31825f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142695/f6725f30a372a2743979cb128afd5a17b7ef4ed86a6bb7bf2b5687db9fa0ef71.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142695/ed29a012c441eb7db4a6197a9d4d7eabe239bea50edfb6fc2b30edeffcf138dc.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142695/5ccef5b29ec147e906c6d890b56366c13c7e8ee08c4bc6208e0f7fb0409f06d3.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Board Game"
+	],
+	"intro": "Match tiles to bring back a manor lost to a curse.",
+	"description": "Enjoy spooky mahjong with haunting charm.\n\nClear classic layouts pair by pair, earn resources, and rebuild the manor piece by piece.\nPlay relaxed or against the clock. Ghosts, bats, and black cats haunt every tile, and an eerie twilight mood hangs over every board.\nStuck on a tricky layout? Shuffle, hint, and undo keep every game moving.\n\nTwilight Mahjong Manor is classic mahjong solitaire the way you love it: find matching pairs of free tiles and clear the board.\nThe custom tile set is filled with bones, mummies, witch hats, and bubbling cauldrons. Optional free-tile highlighting shows your moves at a glance.\nEvery level brings the manor closer to its former glory. Prefer a quiet evening? Switch the timer off. Want a challenge? Turn it on and chase your best times.\nFive minutes or a whole evening - there is always another board waiting and another piece of the manor to restore.\n\nSettle in and break the curse.\n\nFeatures\n- 100 levels of classic mahjong solitaire\n- Custom spooky tile set with ghosts, bats, and black cats\n- Rebuild a cursed manor piece by piece\n- Play relaxed or chase your best times with the timer on\n- Shuffle, hint, undo, and free-tile highlighting\n- Haunting, atmospheric soundtrack",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "172 MiB"
 }

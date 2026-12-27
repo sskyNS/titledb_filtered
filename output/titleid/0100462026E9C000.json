@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000116860/3b2bbee48557f7948dab9f015255007dda209411e12f46ca38c6c2775979a917.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000116860/f27eefd6e193d7e1070cfcc6ca44e6c7e2a9f07471a7f1057af149c3892536e1",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3b2bbee48557f7948dab9f015255007dda209411e12f46ca38c6c2775979a917.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9cd08a4a19e3469d8929ac3db4cc3e7959cf9f40fd496488560fcbf6f28ad31a.jpg",
 	"publisher": "CAPCOM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f61354e48e21578aed6ceb40c7d7a39aaddd469ecdbab877c4e021604493616c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/709db2bce6e4a8cc56f892206d9fd50e8aad5ea9a170cec25b514caa06096da3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f19b73d348e7f0325b10de4c19e05e4911a0fdc9174fd180bbae15318aa048d2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd98fdeca825f1a7765abf09ca25fc83ba9be58ea2854c4478eb2264ff8847d9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d60dbe5f2ef2f17bb88f1100e997d2b4f2a0b28b4ebb3093b5d35edfb9a99ba0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cfd2942954a55a41b6a9f6698179f1dec3b42fd952abaf39ad92823bb2edfc4c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116860/f61354e48e21578aed6ceb40c7d7a39aaddd469ecdbab877c4e021604493616c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116860/709db2bce6e4a8cc56f892206d9fd50e8aad5ea9a170cec25b514caa06096da3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116860/f19b73d348e7f0325b10de4c19e05e4911a0fdc9174fd180bbae15318aa048d2.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116860/cfd2942954a55a41b6a9f6698179f1dec3b42fd952abaf39ad92823bb2edfc4c.jpg"
 	],
 	"releaseDate": 20270423,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Two heroes, two unique fighting styles!",
+	"description": "Mega Man and Proto Man each utilize their own combat style to restore peace to the city!\nTranscend your limits with \"Override\" and take on powerful foes!\n\nUse Custom Chips to create your own strategies as you tackle exciting stages in this new Mega Man experience!\n\nPlayer Characters:\nIt's not just Mega Man this time, Proto Man joins the fight as well!\nMega Man is balanced for both short and long-range combat, whereas Proto Man is built to prioritize close-range attacks.\n\nOverride System:\nThis system allows robots to intentionally override their own limiters, to gain an exceptional amount of strength for a short period of time.\nHowever, once the override expires, the robot will operate with reduced capabilities for a while, so strategic use is a must.\n\nSpecial Weapons:\nWeapons that are developed by analyzing the special powers of the robots Mega Man defeats.\nEach weapon has its own unique offensive characteristics.\nContrary to the Mega Buster, Special Weapons require weapon energy to use.\n\nShield Actions:\nProto Man can implement new features on his Proto Shield by analyzing the combat data of the robots he defeats.\nA variety of actions are available using command inputs.\nBe careful though, if Proto Man uses too many Shield Actions in a row, he'll overheat!\n\nCustom Chip System:\nA new system that Mega Man and Proto Man can make use of.\nCustom Chips change and improve a robot's capabilities, so try to find a combination that works best for you!\n\nBosses:\nA colorful cast of boss characters await Mega Man and Proto Man.\nSome of them are even returning from previous games!\n\nAgreement to the End User License Agreement is required to play this title. (https://manual.capcom.com/eula/game/)",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "6.52 GiB"
 }

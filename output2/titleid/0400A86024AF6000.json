@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102810/1d68783222fad3bd998e33562d955185590b900e745a0703a2d481550de02381.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000102810/7bf24fdea84fecccf15090153832777832e739a33660f0e8dd00f53639d27f43",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1d68783222fad3bd998e33562d955185590b900e745a0703a2d481550de02381.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5c9857c798f1973fc095c49fc411d4809967e993caccbe4fefabe52ae2aa9235.jpg",
 	"publisher": "Milestone",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/81d2cc2fd8a191e60a87646f53a53c1012a995e30bac99b5ee89f1728ad1fa44.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2d020af059f6fd0f971d98cc55119983a1f418bc7beb585bf76c61fd836923a2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9abef531b30f305f850467c246c0f8072831b0567bea5c27d9b4cdc256492cab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/79dc56e692743fba24a4ca62c384ae938a62de8e2dc067751dc810b6f043251e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/faba2ab95921bf2ccf84a9e5f71fbc5f2ffe4063f26be4bd0e733a155d4ace2b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f86228a53ed4f12db209966733d790e83905bda3e278500b358657a8faa375c8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102810/81d2cc2fd8a191e60a87646f53a53c1012a995e30bac99b5ee89f1728ad1fa44.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102810/2d020af059f6fd0f971d98cc55119983a1f418bc7beb585bf76c61fd836923a2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102810/9abef531b30f305f850467c246c0f8072831b0567bea5c27d9b4cdc256492cab.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000102810/f86228a53ed4f12db209966733d790e83905bda3e278500b358657a8faa375c8.jpg"
 	],
 	"releaseDate": 20260429,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Racing",
+		"Sports",
+		"Simulation"
+	],
+	"intro": null,
+	"description": "The Official 2026 Championship\nExperience the full intensity of the 2026 MotoGP\u2122 Championship with all the official riders, teams, bikes and tracks in a more authentic way: for the first time, the real-world results dynamically update Riders Ratings, directly influencing in-game performance throughout the season. Step into the spotlight and track your journey with dazzling Collectible Cards celebrating your progress.\n\nRenewed Physics for Total Control\nJump straight into action with the Arcade Experience or dive into pure simulation with the Pro Experience, both supported by tutorials, adaptive difficulty and Neural Aids. Enjoy a renewed physics system built around a new rider-based handling model: your body movement on the bike matters more than ever, delivering greater control and a more authentic riding feel.\n\nA Deeper Career\nBuild your legacy from Rookie to Legend with a custom rider or relive and reshape the career of an official MotoGP\u2122 star. Your journey evolves season after season through contract negotiations, rider market dynamics and press conferences that shape your future. Your words to the media influence upcoming challenges, while your collaboration with teams drives bike development. Every decision becomes part of your story.\n\nTrain and Experiment\nStep away from the paddock and explore new ways to ride. Train with the Motard, Flat Track and Minibike disciplines, or hit the circuit with Production Bikes, models featured in single-brand events with dedicated physics.\n\nRace Online\nCustomize your look with advanced graphics editors and share your helmets, numbers and butt patch creations!* Prove you have what it takes to be a champion by competing with other players online* or challenging your friends in person with the Split Screen feature.\n\n*available only with other Nintendo Switch\u2122 2 players",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "20.45 GiB"
 }

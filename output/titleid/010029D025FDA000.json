@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000111215/913042105d4a963c27ac889f0633d6a693d52763d9546187789e21affff0fa5d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000111215/7703ed99c0258d97d674210a90cb33522b0fd22da8eb96e51f50b754fc9a9b4d",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/913042105d4a963c27ac889f0633d6a693d52763d9546187789e21affff0fa5d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a9d02071818a4ca9c5db0210e6c7b64f7c9682dabcabcde9dd96f8add2da9083.jpg",
 	"publisher": "syn Sophia",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f594dedd268a7d81a137fba6d83b6f7a4092b306c333b6d477133c29c827ce61.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f32f426fcb47b65a125e4cd13361bd515bce6dc3d28c014610d1658b8875a3f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/153fbe715441cf141892c7f755a988d251eb97fffb5d37431f0cf621ba4fa1d7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ccdb474720892736ded2dc29737d30ba208a943a35cd9a6117138a3a60deaf9d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d3f9aa452ab3e2406224e366b0a3c6954662f2459cbd163412c5b0dc5a2750be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2455bc35f00710d01c26702059efb41684eb95daba2372ce9e3d317beac4b8e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000111215/f594dedd268a7d81a137fba6d83b6f7a4092b306c333b6d477133c29c827ce61.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000111215/0f32f426fcb47b65a125e4cd13361bd515bce6dc3d28c014610d1658b8875a3f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000111215/153fbe715441cf141892c7f755a988d251eb97fffb5d37431f0cf621ba4fa1d7.jpg",
@@ -11,13 +17,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000111215/c2455bc35f00710d01c26702059efb41684eb95daba2372ce9e3d317beac4b8e.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Punch Meow Balls and watch them roll!\nBump, merge, and make them bigger!",
+	"description": "A fun physics puzzle game where you roll cute Meow Balls!\n\n\u25cfPunch the balls with a cat paw!\nUse cat punches to send the balls flying, then merge matching balls to make them bigger.\nThe bigger the balls you make, the less space you have on the board. Keep playing without letting the balls fall!\n\n\u25cfMeow Balls and cats!\nThe balls are cute, cat-shaped Meow Balls.\nCollect Meow Balls and cats, then play with your favorites.\nThere's even a mode where cats jump in and cause some mischief!\n\n\u25cfGo for high scores and best times!\nChallenge yourself to get high scores and beat your best times.\nOnline Rankings let you compete with players from around the world.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "131 MiB"
 }

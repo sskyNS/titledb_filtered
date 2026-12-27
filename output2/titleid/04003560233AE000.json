@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000136813/5bbbedab2854149b508a98f480e7155239e7464ebadd9c3e2888378ce90a0bd7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3a959d35b5b3478fb26ed2a75166efb2_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5bbbedab2854149b508a98f480e7155239e7464ebadd9c3e2888378ce90a0bd7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b25c082f8f966f6e2f639ace957e7b023a518c9cef1ba5e016a259f6de5ecc57.jpg",
 	"publisher": "LEVEL5",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4c3a970359daaebb19324070ad3e4852acda99c6128524110bcd4d702574767b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e4df6846707ad32b75d0c6f328588bd321d69085fea1fad533ea0df93213123.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18fc80c2c79a7222382c0d98ffdb9f40ae3340378d150f8bb8b2f15933957de1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0763486497d8235893f05eba8da3418a9eb3fe866406e1890d310e539c6e763b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2add53c8d0ce85b29843a9f20ac2112a88cd4f79cc6c0d0863229e73e1cde1d6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/018f16966955a515782b7bed9263b50bd9ef3451aefac2c34a83b744a2dc8b73.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136813/4c3a970359daaebb19324070ad3e4852acda99c6128524110bcd4d702574767b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136813/8e4df6846707ad32b75d0c6f328588bd321d69085fea1fad533ea0df93213123.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136813/18fc80c2c79a7222382c0d98ffdb9f40ae3340378d150f8bb8b2f15933957de1.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136813/018f16966955a515782b7bed9263b50bd9ef3451aefac2c34a83b744a2dc8b73.jpg"
 	],
 	"releaseDate": 20261209,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Layton and Luke set out on a new adventure in a world of steam.",
+	"description": "A new story in Professor Layton, the puzzle-filled fantasy adventure series that has sold over 20 million copies worldwide.\n\nSet in America after the end of the Wild West era, this new adventure takes place in Steam Bison, a remarkable town of invention transformed by rapid advances in steam technology. But as something mysterious is taking place there, Professor Layton and Luke find themselves drawn into a new adventure.\n\n\u25a0 Features the Most Puzzles in the Series, Designed by QuizKnock\nQuizKnock, the intellectual entertainment group led by quiz champion Takushi Izawa, is behind the puzzles in this latest adventure. Take on more puzzles than ever before as you progress through the story and uncover the truth.\n\n\u25a0 Theme Song by Joe Hisaishi & Lilas\nThe game's theme song features a special collaboration between Joe Hisaishi, who composed the music, and Lilas, who wrote the lyrics and performed the song. Together, these two world-renowned artists bring this new story to life.\n\n\u25a0 An Intuitive, Hands-On Puzzle-Solving Experience\nUse the touchscreen to interact directly with the game. Solve puzzles with intuitive, hands-on controls, or tap around town to explore your surroundings. Nintendo Switch\u2122 2 also supports mouse controls with Joy-Con\u2122 2.\n\n\u25a0 Solve Puzzles Together\nWhether you prefer to take your time solving puzzles on your own or gather around a big screen with family and friends to work them out together, that's all part of the fun of the Layton series.\n\n\u25a0 A Completely Revamped Exploration System\nEnjoy a smoother exploration experience with new features unique to this title, including fast travel and Coindar, a robot that can detect hidden hint coins. Of course, you can also take your time exploring the streets of Steam Bison, uncover hidden puzzles, and chat with the townspeople along the way.\n\n\u25a0 Puzzles Meet Town Development\nAs you progress through the story, you'll encounter puzzles that contribute to Steam Bison's development. Solve them to upgrade the town's facilities and watch the town flourish.\n\n\u25a0 A Cast of Familiar and New Voices\nLayton and Luke return alongside a colorful cast of new characters. Both familiar and new voice actors lend their talents to this new adventure.\n\n\u25a0 Daily Puzzles: A New Puzzle Every Day\nNew puzzles will be added daily for over a year following launch, letting you enjoy the game long after you've completed the story.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "96 MiB"
 }

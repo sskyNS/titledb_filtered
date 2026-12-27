@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000104247/9b7acba2c73cba30b8e188e1ab670a8123f420b6ef8b1491978c99ba6a2ba933.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/dc75c460b40542cdb6d1d9821d0d9158_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9b7acba2c73cba30b8e188e1ab670a8123f420b6ef8b1491978c99ba6a2ba933.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/87988eb0424888ce191ada1fc364435fa660796f6e62400da12dad91a5e1ca68.jpg",
 	"publisher": "Prophecy Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4478cd2661f2d98f9d78dc2eeb4066aff5bf6494fbafb37a65679cb6000da124.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dc6f8b7ff2ffa6bb590bb34b997ef9bcdc362672070a34691a909a604ec89705.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6c38e1e8a059ecf31eb503a96691847d781044bf8a071bf25f6f05180d634f87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0e42bd7036ebf14a31f176089ef8b3dbfbb556345ab3f1ed9fba3d0b94c33e30.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d19111f693e323c33f7f3454ade0d2462088954df562db91f404fc4198c950a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c625cd2dfe7167e968d71ccf9dcb92d270006e9772676bb8fd07582ffd1141e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104247/4478cd2661f2d98f9d78dc2eeb4066aff5bf6494fbafb37a65679cb6000da124.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104247/dc6f8b7ff2ffa6bb590bb34b997ef9bcdc362672070a34691a909a604ec89705.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104247/6c38e1e8a059ecf31eb503a96691847d781044bf8a071bf25f6f05180d634f87.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000104247/1c625cd2dfe7167e968d71ccf9dcb92d270006e9772676bb8fd07582ffd1141e.jpg"
 	],
 	"releaseDate": 20260317,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Multiplayer",
+		"Action",
+		"Shooter"
+	],
+	"intro": "Deadzone: Rogue is a roguelite FPS set in space. Blast through hostile machines, forge your build with augments and elements, and grow stronger each run \u2014 solo or in co-op.",
+	"description": "Solo or Co-Op Carnage\nAdventure on your own, or conquer the ship in a co-op squad of up to 3 players. Mark enemies for focused fire, synchronize grenade strikes, and storm enemies with overwhelming force. Adjust difficulty levels for each mission to match your mood, from a more laid-back adventure experience all the way to nightmare mode.\n\nFace Powerful Enemies\nFight against massive, biomechanical bosses that demand steady aim and quick reflexes. Annihilate waves of hunter-drones, robotic spiders, the mindless, and dozens of other enemies to survive each run. Battle through each ship sector \u2014 from the engine rooms to the brig.\n\nLoot & Shoot\nMaster over 30 powerful weapons, each modifiable with elemental affixes and upgrades. Turn a shotgun into a void-spreading crowd crusher, or a submachine gun into a room clearing hail of ice. From plasma cannons to sniper rifles, your arsenal adapts to any combat scenario.\n\nUnleash Elemental Fury\nIncinerate drones with fire, freeze swarms with ice, chain lightning enemies with shock, or send them to the void with a well-timed headshot.\n\nRoguelite Gameplay\nTransform your combat approach through dozens of augments, perks, and items. Dominate from afar, strike from the shadows with stealth, or get close with enhanced melee. Your choices offer a unique experience against the mechanical onslaught.\n\nGrow Stronger In Death\nUse permanent upgrades to reshape yourself into a killing machine. Boost your shields, amplify elemental chaos, and tear bots apart with satisfying fury. Forge a path that matches your playstyle.\n\nUnravel The Mystery\nExplore a spaceship overrun by biomechanical creatures, enjoy an original music soundtrack and art, and discover your true mission and origin.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "9.31 GiB"
 }

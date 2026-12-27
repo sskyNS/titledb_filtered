@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123543/6ed9e7396b9cc7540957b4c23343477ea70fdfcac1f677cdf1384e0972db319d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123543/9b67012840a4bbcd135f1fda7ad9734ef82c66b652e49e28c4cbc53d84936561",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6ed9e7396b9cc7540957b4c23343477ea70fdfcac1f677cdf1384e0972db319d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/80f3c3ab9d81d15a29c09121a4393c887d74cc555cc9b8f4b60ea500de9d3f2b.jpg",
 	"publisher": "Individual",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/aacc387d22a925307fee6379bb26b4ed478a8cedfb1dc8193be4b85cc6fc29cb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/25f78a920de80fdb0556846dcb61f91a24bd0df66909855464a9378ffa1eb24e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7b9d6919b64fb48ef1a88b68f5385def691c275e7888e17e90c8bccafbcfee8a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8f5e128eca8604f2e4392e04897a3601e28c58b05366d81fc4bee1326fd7c377.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bb1c292f047fb2ca68103d462d3d4aaad68c98bca7a205d73031383d2412d292.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8d499175af8eed9d46202edd97398a2b10479845844444cf592f6c20107a9de1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123543/aacc387d22a925307fee6379bb26b4ed478a8cedfb1dc8193be4b85cc6fc29cb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123543/25f78a920de80fdb0556846dcb61f91a24bd0df66909855464a9378ffa1eb24e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123543/7b9d6919b64fb48ef1a88b68f5385def691c275e7888e17e90c8bccafbcfee8a.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123543/8d499175af8eed9d46202edd97398a2b10479845844444cf592f6c20107a9de1.jpg"
 	],
 	"releaseDate": 20261127,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Adventure",
+		"Lifestyle"
+	],
+	"intro": "Build Your Dream Farm!\nGrow, Harvest, and Prosper!\nBecome the Ultimate Farmer!",
+	"description": "Experience the joys of country living in Farm Life: Farmer Simulator, a relaxing and engaging farming adventure where you can build, manage, and expand your very own farm!\nStart with a small piece of land and transform it into a thriving agricultural paradise. Plant and harvest a variety of crops, raise and care for farm animals, collect valuable resources, and sell your products to earn money. Invest your profits in better equipment, new buildings, and exciting upgrades to make your farm bigger and more productive.\nComplete rewarding tasks, unlock new opportunities, and discover the satisfaction of running a successful farming business. Every harvest brings you one step closer to creating the farm of your dreams!\n\nKey Features:\n* Grow Your Crops: Plant, cultivate, and harvest a variety of crops to keep your farm productive.\n* Raise Farm Animals: Take care of your animals and collect valuable farm products.\n* Build and Expand: Construct new buildings, unlock additional land, and develop your farming empire.\n* Sell and Earn: Trade your harvested goods and farm products to generate income.\n* Upgrade Your Farm: Invest in improved equipment and upgrades to increase efficiency.\n* Complete Missions: Take on exciting farming tasks and unlock new opportunities as you progress.\n\nFrom your first harvest to managing a flourishing farm, every day brings new possibilities. Build your dream farm, grow your business, and enjoy the rewarding life of a farmer!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "391 MiB"
 }

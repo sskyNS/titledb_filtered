@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133926/8a360dabbb1747c613585c8d542a63cbb2d0acf9f263b8150ba9342aa2222ed6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/fded4f2b47fe494dac7fc9a1e1768839_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8a360dabbb1747c613585c8d542a63cbb2d0acf9f263b8150ba9342aa2222ed6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a1a9276d2174eb12d54cc448ef02f8175b85f887cecf53489681f70c144d85d0.jpg",
 	"publisher": "Clear River Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/91a06e56513d88e685be69a8d673e6ead6f2d9f43ffe53c503041f456f9fec76.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8521bd854e51d9497e258b5139ba9a3bf7ea5fa9afede42bf4cafba8016c6740.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74f98bc04c66fa64dc873282aec65090f9212854c997d1d519062645443f3f4c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/af5aafaddae9b2db3feb8dd49e7b6de6c92a03c5ddf0f8cf3e32cd0bb0406f4f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8ca44f6683a833002e64c6399411033c2f263b08e20de09b6d9f2da1e8099710.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eaea314f0d5fc34b468fcee7a5538b401b5162f1f2cc6e2d053b349dbf5338e7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133926/91a06e56513d88e685be69a8d673e6ead6f2d9f43ffe53c503041f456f9fec76.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133926/8521bd854e51d9497e258b5139ba9a3bf7ea5fa9afede42bf4cafba8016c6740.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133926/74f98bc04c66fa64dc873282aec65090f9212854c997d1d519062645443f3f4c.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133926/eaea314f0d5fc34b468fcee7a5538b401b5162f1f2cc6e2d053b349dbf5338e7.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Arcade",
+		"Action"
+	],
+	"intro": "The Willow candy is rebelling! Help the witch Cotton defeat these murderous sweets for good!",
+	"description": "THE SEQUEL TO THE REBOOT\nCotton Reboot! High Tension! is the latest game in the long-running Cotton series. These classic cute \u2019em ups have existed ever since 1991, when the first game was released in the Japanese arcades. Then as now, you play as the young witch Cotton and her faithful (?!) fairy friend Silk. The original game has a modern remake called Cotton Reboot!, and Cotton Reboot! High Tension! is the natural sequel and evolution of that very remake. Magical!\n\nA HORIZONTAL ACTION FEST\nThere are two schools of shoot \u2019em ups: either they scroll vertically or they scroll horizontally. Cotton Reboot! High Tension! is an example of the latter. You control the witch Cotton as she flies on her broom, firing forward or using bomb attacks on ground targets. The enemies you face are as tough as they are numerous, but Cotton\u2019s firepower is nothing to scoff at. Fight hard and you will prevail.\n\nCRYSTAL POWER\nWhen you defeat enemies in Cotton Reboot! High Tension!, they drop yellow crystals. If you shoot the crystals before picking them up, they will change color. Colored crystals help you level up your different elemental spells. But that's not all! By shooting your shots straight through the crystals and into enemies, you'll fill up a special bar and can eventually activate a mode called Willow Fever.\n\nOVER TENSION!\nWhere does the game\u2019s subtitle High Tension come from, you wonder? Well, it\u2019s tied to the game\u2019s signature mechanic! When you\u2019re in Willow Fever mode, collect Willow candy to enter Over Tension. When Over Tension is active, enemy attacks become more extreme, but in return you can use powerful hidden magic to boost your score. If you want the highest possible points, it\u2019s important to learn how to use Over Tension correctly. Good luck!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "2.67 GiB"
 }

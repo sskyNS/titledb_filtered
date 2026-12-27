@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000136988/298988fe2558f86f17a1e025e766ed16df2b9491754dd89339923997d090f1aa.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000136988/6d702966675cd4eb2a59a8571ad22dfbe18caecab5f8676740d648a2b6a53ae6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/298988fe2558f86f17a1e025e766ed16df2b9491754dd89339923997d090f1aa.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4624bde0ebf27e7bf7be36d8b3665693676a8d0d356d222d08ca0be62adf1c97.jpg",
 	"publisher": "Ripstone Publishing",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/71026eafb1183cee72186128b699b6313406c32b6cbc33aef2965fa37ee4f68c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e7f40a3c38a4fc6f413d052299010b6fa95c743293c25398e6e2d1f347bb45f0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/583425e88fec043e5f165eb2efaea5458c88a257ef57f0bb62963172d7350c8f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5f8933cca8907520ee74264973198bc7e4a766e53fd821ef3b8c4e9fd7aa52f4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ca480e2eb5aff41844d62f9d23ef5f1601164beb7bd7b6e6c37b52bfcb004ca2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4ee9eb21a792136004712edc9ff7e483ed8a8045a80046213587917509040fcb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136988/71026eafb1183cee72186128b699b6313406c32b6cbc33aef2965fa37ee4f68c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136988/e7f40a3c38a4fc6f413d052299010b6fa95c743293c25398e6e2d1f347bb45f0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136988/583425e88fec043e5f165eb2efaea5458c88a257ef57f0bb62963172d7350c8f.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000136988/4ee9eb21a792136004712edc9ff7e483ed8a8045a80046213587917509040fcb.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Adventure",
+		"Strategy"
+	],
+	"intro": "Solve the impossible. Expose the truth.\nUncover the secrets of The Penrose Hotel in this atmospheric first person puzzle thriller.",
+	"description": "Welcome to The Penrose. Service is impeccable and the rooms are immaculate. You\u2019re its most valued guest, but you can\u2019t remember checking in.\n\nThe Spectrum Retreat: Redux is a first-person puzzle thriller created by Dan Smith, Winner of the 2016 BAFTA Young Game Designer Award.\n\nYou are Alex. You awaken inside The Penrose, an unsettling art-deco hotel cut off from the outside world. Its corridors are quiet, its staff endlessly attentive, and each day follows a familiar routine. Guided by the voice of a mysterious stranger, you begin searching for the truth about why you are here.\n\nYour escape hinges on solving The Spectrum Retreat\u2019s series of intricate logic and spatial challenges. Absorb and swap colors to slip through security barriers, redirect energy, manipulate your surroundings and rethink the rules of each space. But every puzzle solved brings you closer to something The Penrose would rather keep hidden.\n\nBeneath the hotel\u2019s facade lies a story of memory and grief. You\u2019ll need to decide whether some realities are better left undisturbed.\n\nThe Spectrum Retreat: Redux rebuilds the award-winning original for Nintendo Switch\u2122 2, with:\n- Entirely rebuilt lighting and reflections\n- Increased fidelity with HDR support\n- Nintendo Switch 2\u2122 features: HD Rumble 2 and mouse controls\n- Enhanced 5.1 surround sound\n- Quality-of-life additions: chapter selection, plus performance and gameplay optimizations",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language"
+	],
 	"dlcs": [],
 	"size": "9.12 GiB"
 }

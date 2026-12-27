@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126320/605b09a9d7d5483a8121fb6d928367ca92beafaa6d9f6d47abf018dd098ec22a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126320/da1d0bdfaa12f4e97e7de251a789dc37a298cf67fdc12596c9c78c67c7530798",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/605b09a9d7d5483a8121fb6d928367ca92beafaa6d9f6d47abf018dd098ec22a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a91b0af647b7877a82d0a7c116e1571a24a5de21583d8a764f2a3bbd646e6bd4.jpg",
 	"publisher": "PLAYISM",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fb2c6e68666c98596735f17258d555354d79b861fc5b46366d330eeafda9a4e2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f28a1bbd0b4c2aefd71fdb6975becdc16c6e78436e2f2bba33a37d0158a4e584.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/63cfae0b3fc67d697ac12e5de5edef8eb051ef32730d39b23c7cbd668bc6255e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e7f5b24a8faf21c3f50847145d0d2ff83b67cbe8ee9c9eb899d490ac84f27bef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abd0641e6ef93343d21758c8efe0c422d87f9c7f3eb2930a09ba57b6ade20240.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4020062f51265ff70a332726c7970ac67655c35af59c6dc05663e434b577f4ab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126320/fb2c6e68666c98596735f17258d555354d79b861fc5b46366d330eeafda9a4e2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126320/f28a1bbd0b4c2aefd71fdb6975becdc16c6e78436e2f2bba33a37d0158a4e584.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126320/63cfae0b3fc67d697ac12e5de5edef8eb051ef32730d39b23c7cbd668bc6255e.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126320/4020062f51265ff70a332726c7970ac67655c35af59c6dc05663e434b577f4ab.jpg"
 	],
 	"releaseDate": 20260827,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Explore the Mind Ocean to solve a strange mystery",
+	"description": "You are a Mind Diver.\n\nUsing experimental technology, you explore Lina's Mind Ocean, fixing her memories to solve an unprecedented missing persons case. Lina's subconscious hides many secrets, critical to unraveling the dark case.\n\nLearn about her missing boyfriend, his secrets, and a party hiding something deeply ominous. Listen to conversations from the past and use your own deduction to piece together the course of events.\n\n\u25c6Investigate Fragmented Memories\n\nEvery memory you investigate is missing a key detail. Anything could be the solution. Fill out the correct detail to reveal more of the past.\n\nEvery solution is logical, but not obvious. You'll need the right clues to deduce the truth. Listen to private conversations. Inspect small details. Slow down and engage your mind to make the right connections.\n\nSometimes you can\u2019t see true beauty until it becomes a memory.\n\n\u25c6A Tragic Love Story\nA couple deeply in love have both broken down. Lina is losing her memories and Sebastian has gone missing. A disturbing party seems to cover up something else. And a dark tragedy is buried deep in Lina's mind\u2014in the part named Guilt.\n\nThe unique art style of this game is created with 3D scans of real actors and locations from Denmark, where the developers are based. All character dialogue is fully voiced in English, allowing players to explore memories firsthand and experience an immersive journey as though they were truly there.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "6.04 GiB"
 }

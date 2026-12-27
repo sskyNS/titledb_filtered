@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130479/41541fd0ebcabc9708d12be17c22ec01c772fe031e17623037772ae775a2edc1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/673fcb8ee01248ccbe8110421f5ba4df_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/41541fd0ebcabc9708d12be17c22ec01c772fe031e17623037772ae775a2edc1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9cf7d2895c343f30c851b18bde39b9954e67b0f3be33394a46ad18e0dd880262.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7af60966441b1f7233544e35ff4f053e7bbf7c18234f35f0f2f72b1594fa8f2d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2a6f456716aad6f521acf28bd5e0e6480b5a59a1cadc1cd3f45bb896d14b8ff6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2a9ab7aaccc199c8f9c0e61a086a008566cf37e743c3c4003ca0a9434e1881af.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d00701b6e5766a887224421b6a04f7da10b3936ac5a80c5b493d4307946efea.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/46d5b7ddbe015e125262ad49572227dfc30fba49866d412d69fe664872d85f00.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/66741348093416fd4a6cb26d9f4ba8fc79f3d9d5b68b3258e13539263e00c2d0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130479/7af60966441b1f7233544e35ff4f053e7bbf7c18234f35f0f2f72b1594fa8f2d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130479/2a6f456716aad6f521acf28bd5e0e6480b5a59a1cadc1cd3f45bb896d14b8ff6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130479/2a9ab7aaccc199c8f9c0e61a086a008566cf37e743c3c4003ca0a9434e1881af.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130479/66741348093416fd4a6cb26d9f4ba8fc79f3d9d5b68b3258e13539263e00c2d0.jpg"
 	],
 	"releaseDate": 20261001,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "A thrilling balloon ride that\u2019s not just hot air!",
+	"description": "\"CRAZY BALLOON\" is an action game released by TAITO in 1980.\nGuide a swaying balloon through a thorny maze and attempt to reach the goal while avoiding traps such as moving thorns, scrolling mazes and more.\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "99 MiB"
 }

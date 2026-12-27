@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129990/aa93d1df35f3de690adc1d87fae18a747cbfbba550913fa205c2456acc0131d4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d4956887b24349e1a18c6d745c0b0df0_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/aa93d1df35f3de690adc1d87fae18a747cbfbba550913fa205c2456acc0131d4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7cb94baa1314ee5064da6ef52f72b41bc70fc0a85f65b26a8676690b1f5ba0ad.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a279fde2d11274c7dd00cd3f2c9cdacc4cafd46044d4698f711688b3b6ef92d7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8d9e9ddc1e7367059eec5c348b8d54f48990bc49e1c5e5657bfd2eebb7f8a0ae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cc1a1f6464b35132de4b8b3f723af5f1ecaee28949fb26859a621ff34ebcc5b2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bf68a9fda725a3c3beb91722744084d8fb2f1937c0534b226dbf112d9e72e812.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/952198f2a2eb9eb69ce1dae5bef9f86f975008ba6193fca1db814439fc9dde6b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7b2680e7619db2ce9417349f982605a1302c31008d02c176b83d2169bc56342c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129990/a279fde2d11274c7dd00cd3f2c9cdacc4cafd46044d4698f711688b3b6ef92d7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129990/8d9e9ddc1e7367059eec5c348b8d54f48990bc49e1c5e5657bfd2eebb7f8a0ae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129990/cc1a1f6464b35132de4b8b3f723af5f1ecaee28949fb26859a621ff34ebcc5b2.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129990/7b2680e7619db2ce9417349f982605a1302c31008d02c176b83d2169bc56342c.jpg"
 	],
 	"releaseDate": 20260924,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "A Next-Generation XEVIOUS, Ready for Liftoff!",
+	"description": "\"XEVIOUS 3D/G\" is a shooting game released by NAMCO LIMITED (current Bandai Namco Entertainment Inc.) in 1996.\nThe classic masterpiece \"XEVIOUS\" is reborn in polygons! Everything is rendered in 3D with diverse screen angles and camera work, plus new weapons and enemy characters have been added.\nConquer all 7 areas, including the desert with the geoglyph and the space fortress!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "302 MiB"
 }

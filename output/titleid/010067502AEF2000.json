@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141940/caa47708e1b51f8381ec09be8720e05ff55e6616dc18a73cb0e20482d7c8f6f2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cc5dcbd579d3487b8ad50c58e3096a16_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/caa47708e1b51f8381ec09be8720e05ff55e6616dc18a73cb0e20482d7c8f6f2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b8381404ce99eae63c20445ec725b50051829ab2c710c3d2931a305368c99cfd.jpg",
 	"publisher": "Upscale Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b13ec8f74d2db2a13a38d66331e1edf2098309d5c20aef9a05c5b8405485658a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c46567d7d3822d221839a63725a68dfcedf0c6098af6a7469828edeec9192aad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/57d672293c8ed074d365e6764752a420210c5ad29e0cbb76fa43a1d2c8429c04.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a5a6a800181d8e567d7df2a91b7b68bd01a035d1ab1b1024f1fa93169f6577ed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fcda3d0be4acefba9f8d56fd3d1719747134885141f1121bacd867295e17f6d3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4369623285c126f551d94e70c4fb17eafc489e8e597b0d000bc39bce736b41d6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141940/b13ec8f74d2db2a13a38d66331e1edf2098309d5c20aef9a05c5b8405485658a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141940/c46567d7d3822d221839a63725a68dfcedf0c6098af6a7469828edeec9192aad.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141940/57d672293c8ed074d365e6764752a420210c5ad29e0cbb76fa43a1d2c8429c04.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141940/4369623285c126f551d94e70c4fb17eafc489e8e597b0d000bc39bce736b41d6.jpg"
 	],
 	"releaseDate": 20261127,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Action",
+		"Arcade",
+		"Adventure"
+	],
+	"intro": "Tiny Invaders! Massive mayhem.",
+	"description": "In Gnome From Hell, the lawn ornaments come to life. Take command of a crew of mischievous gnomes who are determined to transform a peaceful home into a chaotic playground. Your target is the grumpy grandfather living inside, and your mission is simple: Drive him absolutely insane without getting caught!\n\nSneak into the house and complete a series of outrageous tasks to earn chaos points. Nothing is safe from you \u2013 smash expensive vases, flush valuables down the toilet, eat food from the fridge, and wreck the furniture. The more destruction you cause, the closer you get to victory. However, you are not alone; you are managing a squad of tiny troublemakers. If one gnome is caught, the rest must continue the legacy of mayhem to complete the job.\n\nBut be warned: Grandpa is on the hunt. He patrols the hallways, listens for noise, and sets traps for intruders. If he catches you, you'll be in big trouble \u2013 you might be thrown out the window or flushed away for good. If you lose too many crew members, your prank operation will fall apart. Use stealth, speed, and strategy to outsmart the angry homeowner and prove that size doesn't matter when it comes to causing trouble.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "224 MiB"
 }

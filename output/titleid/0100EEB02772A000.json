@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000120553/0e34a921aab40d9b655823f9e8971f61982171ce85e476babb1e124530b2ead1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9af78c48e1ac4007a61c17d73de9a19c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0e34a921aab40d9b655823f9e8971f61982171ce85e476babb1e124530b2ead1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7af99ef2d5c807e5a853464a09652dbf9aa732f9f82e169cc01a2b04ab7a4ff6.jpg",
 	"publisher": "Ratalaika Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f296af68a0575e5c0137b8fe54ee73da8efccc78c9fe116c2edf87890606e83a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/754560668735b5615f00a55d149f31114c2f6a7ed00be0ab1954ef5a6f97e773.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/56877cb45d294a28a4c1a93f55e9afcfd91ee7aad226527750367a0c68a44708.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4bda4c84bf7cd746ff966d90253efe898417633e0dba54378b00be1650bc119a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b34fb18119d00f44a92374efae6f3b751eb0fb7ecc2a6296c3355abcdfd9aef2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c1c6fc1e354d630c685d694891b4de019f12d189e827306363c2220cf6183f4b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120553/f296af68a0575e5c0137b8fe54ee73da8efccc78c9fe116c2edf87890606e83a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120553/754560668735b5615f00a55d149f31114c2f6a7ed00be0ab1954ef5a6f97e773.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120553/56877cb45d294a28a4c1a93f55e9afcfd91ee7aad226527750367a0c68a44708.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120553/c1c6fc1e354d630c685d694891b4de019f12d189e827306363c2220cf6183f4b.jpg"
 	],
 	"releaseDate": 20261009,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation"
+	],
+	"intro": "A love story between a young man and a demon girl",
+	"description": "Taiki is your average guy. He\u2019s nineteen years old, in his first year of university, and he\u2019s just starting to learn what it means to be an adult.\n\nDuring the summer vacation, Taiki goes to the countryside to stay with his grandparents alongside his siblings: the haughty, fashionable Chiharu; the tomboyish troublemaker Nene; and the sweet, shy Reza.\n\nTaiki wants to have a relaxing summer, but his hopes are dashed when Nene breaks into their grandfather\u2019s study, which is strictly out of bounds. Inside his study, Nene finds a treasure trove of dusty old books, including a tome full of instructions on how to summon demons.\n\nNene sets about this demonic summoning ritual at once, and calls upon a fearsome figure from the deepest, darkest depths of Hell\u2026\n\nWho just so happens to be a cute girl with pink hair and an impressive bust?!\n\nNow Taiki\u2019s in a real pinch. Not only does he have to look after his siblings, but he also has his demonic guest, Elisabeth, to worry about \u2013 and she\u2019s completely besotted with him! What in the world is Taiki going to do now?!\n\n\nFeatures:\n* 80K words of text (approx 4-6 hours of reading)\n* A kinetic story with no choices or branches\n* Detailed character artwork\n* A lot of pretty backgrounds of the Japanese countryside\n* A soothing OST\n* A very cute demon girl\n* A light, sweet, fluffy romance story!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
-	"size": "409 MiB"
+	"size": "442 MiB"
 }

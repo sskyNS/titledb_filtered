@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113865/1d64f4ba11f085404d1b255a1686683fa65a26117bee7b0d4d60d31985d25f2c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113865/f5aa971b97f9465be8e2771239ae636dbfc359bd789904c4e176e1b3d7d1d66a",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1d64f4ba11f085404d1b255a1686683fa65a26117bee7b0d4d60d31985d25f2c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f3965d8ce348061d2de718722d5414515f82f674f19f75fc6e8ff52ab5fc6ccf.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f01b2cba3374ca974481a41b7fbe59c9a0d4aa02a99a31e7a27cff5d30b2802d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a40864e2a40d42b3e63015e693d8ea303ac99c8bc892e6c03c1c1b21c7c20c54.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fe6b3d6b4095d45067322715d142be35cf6ea910fdd4787c74d308f6f7855de6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3175da14b170c48e6a4092c5140de3f2af1f14221e89ba0185a544358456db0f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42a2d52b281f815c76c253501d16834dd1723cee88f8e77b2ae387a0cdb37812.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bff60055c21193b4dc751518ac692058a9683bdd2cd9f06a932fd6cf2754ffa1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113865/f01b2cba3374ca974481a41b7fbe59c9a0d4aa02a99a31e7a27cff5d30b2802d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113865/a40864e2a40d42b3e63015e693d8ea303ac99c8bc892e6c03c1c1b21c7c20c54.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113865/fe6b3d6b4095d45067322715d142be35cf6ea910fdd4787c74d308f6f7855de6.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113865/bff60055c21193b4dc751518ac692058a9683bdd2cd9f06a932fd6cf2754ffa1.jpg"
 	],
 	"releaseDate": 20260723,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "FINAL FANTASY X/X-2 HD Remaster brings the timeless classics forward to the current generation of fans, old and new alike.",
+	"description": "Experience your favorite classics on your Nintendo Switch\u2122 2!\n\nFINAL FANTASY X/X-2 HD Remaster brings the timeless classics forward to the current generation of fans, old and new alike.\n\nFINAL FANTASY X tells the story of a star blitzball player, Tidus, who journeys with a young and beautiful summoner named Yuna on her quest to save the world of Spira from an endless cycle of destruction wrought by the colossal menace Sin.\n\nFINAL FANTASY X-2 returns to the world of Spira two years after the beginning of the Eternal Calm. Having been shown a mysterious but familiar image in a sphere, Yuna becomes a Sphere Hunter and along with her companions Rikku and Paine, embarks on a quest around the world to find the answers to the mystery within.\n\nFully immerse yourself in the World of Spira as you enjoy over 100 combined hours of gameplay across the two classic titles on the Nintendo Switch\u2122 2.\n\n\u30fbCharacter, monster, and background graphics have all been remade in full HD and boast huge improvements to resolution.\n\u30fbFeaturing fully remastered and arranged music.\n\u30fbAdditional elements from the FINAL FANTASY X / FINAL FANTASY X-2 International Version have been fully recreated.\n\u30fbHigh-speed mode, no random encounters, and other new quality of life features have been added.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Blood",
+		"Mild Language",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "27.41 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131375/6dfebbf94e4f9ea6bb02537a569668f03b352ed15f09a05a78bc947d18937926.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/94da6164ed2d4fd8a7b8201fec4329ff_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6dfebbf94e4f9ea6bb02537a569668f03b352ed15f09a05a78bc947d18937926.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7e78b28b8f5c9032f3d325ffa0a54f45099d4009ede5e84181759c846c0d69c8.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/06470e0c82d73114ffcbbec33fa38c3f9319b9953dadf8ddee69044ed66477d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6953420ea6e56dd4d4bcc50ab68545b61336f953d80e9375b610c7372f88c388.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7c3e24ae105858f211768058cfe99d72f7fa630e9cd056e5efd83a215fd2a2a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c9f61691fe05469c4db9c0c739e8e95362c11e56dec1f7d141a3fbb00c23a902.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/926fc4759c8085558276c93bb7fcea3ba25a4a785d67c8360bbd68154e7aaa55.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5478a9a846a959c8ddc1ccba005417f087dde3546cc0e4afae5084f7ff3d2ac2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131375/06470e0c82d73114ffcbbec33fa38c3f9319b9953dadf8ddee69044ed66477d1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131375/6953420ea6e56dd4d4bcc50ab68545b61336f953d80e9375b610c7372f88c388.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131375/7c3e24ae105858f211768058cfe99d72f7fa630e9cd056e5efd83a215fd2a2a3.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131375/5478a9a846a959c8ddc1ccba005417f087dde3546cc0e4afae5084f7ff3d2ac2.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Arcade",
+		"Lifestyle",
+		"Adventure"
+	],
+	"intro": "In the story-driven flight exploration game Aery \u2013 Four Seasons you play as a tiny bird-shaped spirit drifting through a world that slowly turns from spring to winter and back again.",
+	"description": "Aery \u2013 Four Seasons is a relaxing, story-driven flight exploration game that carries you through a living world as it turns slowly from one season into the next. You play as a tiny bird-shaped spirit, drifting endlessly forward as the land beneath you blossoms, ripens, fades, and freezes \u2014 a full year unfolding one wingbeat at a time.\n\nBegin in the first breath of spring, gliding over orchards heavy with pink and white blossom as meltwater trickles down from the last patches of snow and everything reaches greedily for the light. Drift into the long golden afternoons of summer, where wildflower meadows ripple in the warm air, still lakes mirror the sky, and fireflies begin to glow as the day softens toward dusk. Soar through the amber and crimson forests of autumn, leaves spiraling loose around you and mist gathering in the valleys as great flocks gather to move on. And finally, settle into the deep hush of winter \u2014 frozen lakes, bare silver trees, and a night sky rippling with quiet color over the snow.\n\nEach season is its own self-contained world: a unique color palette, atmosphere, and mood that tells a different piece of a larger, quietly unfolding story. Hidden across every landscape are glowing memory fragments \u2014 scattered clues to the life this world holds through its endless turning. Collect enough of them and the season shifts, carrying you gently into the next.\n\nAery \u2013 Four Seasons is designed above all else to feel good. The flying is smooth and freeing, the world is warm and beautiful, and the story unfolds gently without ever demanding anything of you. Whether you play to explore, to collect, or simply to get lost somewhere peaceful, there is always something new waiting just beyond the changing horizon",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "4.84 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139793/fa2d1f59c0b83bec1692868989fa9990aa256c69fc65e0339a2543caec702c38.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139793/d7df5deaaeac6565571897576101cbcf7a28a669923614f307c2fc43604ebb25",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fa2d1f59c0b83bec1692868989fa9990aa256c69fc65e0339a2543caec702c38.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0914d63bb3e3664016d8365c5ecbd1c47e8f6e129bfd14d417ce2eed2146ce69.jpg",
 	"publisher": "ALCEDO GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/403a63b6f4ebd95b75aea0d8c485356c3b32d015b666241664f971fefd1a9261.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6fc586f4a24778002e7019b6abfe2b357f350a0282da249fb6327fb43663c306.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ab3496b63514567d5bc85972c89728511c0b88228d136c9e1d15b630477b135a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e98e27cef69ff5ecbcbe25b04694a47a30286664081cce0b863ae42dc6306e9c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3115a493551aa4970d9c23583b1c9d8ea1044aa01ac0ff0143c22d1af581a775.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42ee95d502aa4bddfa0e52b602f0465ff2b682ba9c3dbc194523c603a8d63b2f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139793/403a63b6f4ebd95b75aea0d8c485356c3b32d015b666241664f971fefd1a9261.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139793/6fc586f4a24778002e7019b6abfe2b357f350a0282da249fb6327fb43663c306.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139793/ab3496b63514567d5bc85972c89728511c0b88228d136c9e1d15b630477b135a.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139793/42ee95d502aa4bddfa0e52b602f0465ff2b682ba9c3dbc194523c603a8d63b2f.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Puzzle"
+	],
+	"intro": "Replace the misplaced products and step back into the Old Market universe and take control of the mess before the doors open.",
+	"description": "A satisfying market-cleanup game where every item belongs somewhere. Search the market for misplaced products, return them to their correct crates, shelves, and stands. Earn reputation by placing products correctly and spend your reputation to unlock helpful skills and upgrades that make restoring your market faster and easier.\n\nYour market has been left in complete disarray by an employee whose wages you could not afford to pay. Now it is up to you to bring the market back to its former glory. Look carefully for products hidden beneath stands, behind counters, stuck on the stairs, or scattered anywhere throughout the market. Pick them up, figure out where they belong, and gradually transform the market from a total mess into a clean, organized, ready-to-open business.\n\nSearch every corner, organize every shelf, and clean up every last misplaced item.\n\nNo pressure of running a market, just the pure, deeply satisfying joy of turning an absolute disaster into a flawless market that is ready to welcome customers.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol Reference"
+	],
 	"dlcs": [],
 	"size": "1.03 GiB"
 }

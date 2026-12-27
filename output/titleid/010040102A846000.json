@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139130/d5ab4cbe8cb0a63d40873b40db7f774c1d93407f6e7f61219f0b1685f4833942.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139130/aadeca10745e3429a198407eb122eaae4c24ae8ea637e9509d294422e207d856",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d5ab4cbe8cb0a63d40873b40db7f774c1d93407f6e7f61219f0b1685f4833942.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4a696b721b117ee657e9082f3353a1a26ea14bdd7518ed68619d6e8e476e1b6f.jpg",
 	"publisher": "TROOOZE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3b2e2ae92885196f626238e61c25e7fef98d007aa87c52a710d44badeb33fdba.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3651ab0ad37ef354567095f5f1301420f570e99cf62e046316b49d7352458900.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/020176d829e721b0c38353672d082ce928f21bdd444b8d04d0c9f9e5f55b4d36.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/982f7c1bbd5b0c65974dd712f5561ce543b1eae1b1b66975105eaf7b75cfb6c5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/04a8d3f4e730a50eb43081e4865565a4d3cdb479b4cff2b9a78614e125a138b3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dbca4594d557ca3a7c97067074cf7ca290b92b518022d0697ce3267b3e1bb3c0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139130/3b2e2ae92885196f626238e61c25e7fef98d007aa87c52a710d44badeb33fdba.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139130/3651ab0ad37ef354567095f5f1301420f570e99cf62e046316b49d7352458900.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139130/020176d829e721b0c38353672d082ce928f21bdd444b8d04d0c9f9e5f55b4d36.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139130/dbca4594d557ca3a7c97067074cf7ca290b92b518022d0697ce3267b3e1bb3c0.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation",
+		"Arcade",
+		"Puzzle"
+	],
+	"intro": "A soothing hidden object game, presented through the hand drawn watercolor illustrations of Puuung, an illustrator loved all over the world!",
+	"description": "Take your time with each beautiful watercolor painting and search for the small things hidden inside. Every scene hides small objects, hearts, numbers and letters, and every discovery spreads warm color through the sketch until the whole picture comes alive in vivid color and the story turns to the next page. Around 300 heartwarming watercolor illustrations! Original illustrations Puuung drew for this version, and original minigames made for this version! And please enjoy over an hour of story animation, like a film! A story that unfolds as two people laugh, travel and draw closer to each other, little by little. Every episode begins with an adorable animation clip, and the story is always woven warmly, calm at times and comical at others. Finished illustrations are gathered in the Gallery, where you can look back at them whenever you like, and your favorite episodes remain in Memories. The gentle soundtrack of piano and acoustic guitar is waiting for you in Music, ready to listen to at any time. At the end of a busy day, a short and lovely moment of healing is waiting for you.\n\n\u30fbAround 300 hand drawn watercolor illustrations by Puuung, the illustrator loved around the world, all in one collection!\n\u30fbA moving and heartwarming story, calm at times, wistful at times, and at times bringing a smile to your face!\n\u30fbA beautiful new experience through our very own coloring engine, where watercolor spreads across the sketch!\n\u30fbThe joy of searching for the small things hidden in every illustration!\n\u30fbTouching coloring, as color spreads through the sketch with everything you find!\n\u30fbOver an hour of moving story animation with no dialogue at all, told through gestures and expressions that people all over the world can understand!\n\u30fbTwo brand new minigames, only in this version!\n\u30fbOriginal illustrations drawn exclusively for this version!\n\u30fbUnplugged music, with sweet melodies played on piano and acoustic guitar!\n\u30fbTime with the two of them that continues whenever you wish, in Gallery, Memories and Music!\n\u30fbCollect the many items you earn as the story progresses, and aim for a complete collection!\n\nWhether it is five minutes to spare or a slow evening with time to unwind, small moments of love are always waiting for you here. If you love beautiful illustrations, a gentle game you can enjoy at your own pace, and a love story told in a whisper rather than with fireworks, why not come and find the love that was hidden in small things?\n\nSearch for the small things hidden in the picture.\nWith everything you find, their world fills with color.\nFrom a single picture, the story of two people unfolds.\nIn the Gallery, the memories come back once more.\nYour favorite music, slowly and gently.\nA little love, for the most ordinary of days.\nTender, precious, and that is why\nLOVE IS IN SMALL THINGS\n\nPrologue\nShe loves quiet libraries and long train journeys. He draws funny faces on coffee cups, just to make her laugh.\nBetween the two of them, small moments build up, day after day.\nA shared umbrella on a rainy day. One earbud each on the way home. A dance that began for no other reason than a favorite song playing.\nNo grand adventure brought the two of them together, and nothing grand is needed to keep them together.\nTheir story is written in small things, and it begins the moment you find the very first one.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "4.34 GiB"
 }

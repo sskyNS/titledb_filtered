@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129429/a837a488aec30799b7082f847ae694576cdf7ce34175d74fd16a10d8ba5e9274.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0e5bf4032f174ccbb11135c3a9c06b7c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a837a488aec30799b7082f847ae694576cdf7ce34175d74fd16a10d8ba5e9274.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9006769cf15059ac63ef314a3fa4a0d2ee0fffcd02d395bd06b21f83cc0c3446.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3b4706d948d2673a0b9209ca2f0225e1d3a0bbd8162e5d02d348cc7281d333e6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/37fb8d40837282c3e3dda591a4c3d2be97a5071ba05505de2fba3972ca243925.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2544ca715cd6169dde917d6f71941d63e9213d02e8a916e7d2271c5f1ab2b951.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f9a8c4b63e8a4ef96f514b939f83a3931b12700897239734ade469e10acaf2d3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/40f475554500285cd90efe7bbf0d5f750e9a99737118f9ca8396b1a2685c2600.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1414e743a0f066483c604f6a5565023626dc1722582ca12500abd661a33d1c66.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129429/3b4706d948d2673a0b9209ca2f0225e1d3a0bbd8162e5d02d348cc7281d333e6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129429/37fb8d40837282c3e3dda591a4c3d2be97a5071ba05505de2fba3972ca243925.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129429/2544ca715cd6169dde917d6f71941d63e9213d02e8a916e7d2271c5f1ab2b951.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129429/1414e743a0f066483c604f6a5565023626dc1722582ca12500abd661a33d1c66.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Action",
+		"Arcade"
+	],
+	"intro": "Shoot, dodge, kill, upgrade, unlock... do not let a single emoji escape!",
+	"description": "You awake in a mysterious casino where evil poker emojis have awakened \u2014 and they\u2019re not happy to see you.\n\nThis rogue-like first-person shooter throws you into a wild casino environments, fast-paced combat against gambling addicted emojis wearing funny hats and wielding powers.\n\nBefore each run, customize your experience with crazy modifiers: make enemies bounce, wear funny hats, or unleash maximum casino power for maximum challenge.\n\nArmed with just a pistol, you\u2019ll face wave after wave of emojis that rush, leap, explode, or even summon others to fight. Defeat them to collect glowing orbs, level up, and unlock upgrades or powerful new weapons. Each decision shapes your survival \u2014 will you go for raw power, faster reloads, or explosive mayhem?\n\nSurvive long enough, and you\u2019ll uncover new arenas, more upgrades, and deeper chaos for your next run.\n\nCan you conquer the casino before the emojis claim you?",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "3.55 GiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139412/5223725c1d2048c973fef4e72546de7464f37f78e59c5a1f25d31aed0e57694c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139412/3a7117b27a3782ad20dc61d0dcac9b3d2f8b8df927ae290ee07adbcfc5534f70",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5223725c1d2048c973fef4e72546de7464f37f78e59c5a1f25d31aed0e57694c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/929d9bb3bd5ed40d7ac81d6b31e5161c7bedcb305dba1d118116dd8c22f8a461.jpg",
 	"publisher": "DEV 666",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ff1526c146f4e8fc78c6dd212b5b266b5835f213d5ef88a71d1f1530642991d8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9a1e153d8900254b43eb09d66cd252288ebd6fbffef57a1d6fe1ab2610237ed3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ec8914128cfa4949349b2eca7cb6dbff9f5cbe138e467ab5bb880f82f483310a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0a06cd62314312838591ce26e4a14628dd3029cce3dfd8a11f4eaf0c4628458.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3231c03df5f305f576d800d886be1bed4791c2bab3a7aaee8c2c908f5994e58c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139412/ff1526c146f4e8fc78c6dd212b5b266b5835f213d5ef88a71d1f1530642991d8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139412/9a1e153d8900254b43eb09d66cd252288ebd6fbffef57a1d6fe1ab2610237ed3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139412/ec8914128cfa4949349b2eca7cb6dbff9f5cbe138e467ab5bb880f82f483310a.jpg",
@@ -10,13 +15,19 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139412/3231c03df5f305f576d800d886be1bed4791c2bab3a7aaee8c2c908f5994e58c.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Something has changed. Find the anomaly before it finds you.",
+	"description": "You are trapped in a place that looks familiar\u2014but something is wrong.\n\nWalk through a series of mysterious corridors and search for anomalies hidden in the environment. A painting may change. A door may appear where it shouldn't. A light may behave strangely. Something that was there before may suddenly be gone.\n\nPay attention to every detail.\n\nIf you spot an anomaly, turn back. If everything looks normal, keep moving forward. One wrong decision could send you deeper into the loop.\n\nNo Exit 9 features nine challenging levels, each filled with subtle changes, unsettling details, and unexpected events. The deeper you go, the harder it becomes to tell what is real and what has changed.\n\nThere is no map. No guide. No second chance to ignore what you see.\n\nObserve your surroundings, remember what was there before, and trust your instincts.\n\nCan you identify every anomaly and find your way out?\n\n**Nine levels. Countless changes. One way out.**\n\nWelcome to No Exit 9.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "1.40 GiB"
 }

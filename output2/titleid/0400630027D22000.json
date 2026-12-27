@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122963/9c107de275db77dedf2db69e5692098a7e9704a61a05f580e88cb7ab625adf31.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/638b1194235a43cda1176114e43c3551_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9c107de275db77dedf2db69e5692098a7e9704a61a05f580e88cb7ab625adf31.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1e62254d7ee654f5cc7d6894357483a4821c2b0d49a1bd5e898c8308ba1b4be0.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6d32627b31d549d215fabf93ba8172efc93eae9fc40cf7ce8834354cf3c70def.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2822e0625efc3aeca81ab06f6562982a59138ae7dd6026039d2feb030e715467.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da4994963c65d40accc47cab13c40fd9115e4ffbe6dd085e777a7693fb0e8c07.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a72f36329c16229144e8a91a3a18e501e4f3dcea9fc81088a0bf3b0a547493ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/79108d0d7cbe8d5f961ee5720cddc7c6dd87791a5962f343497a035b82f85b4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2f138b335451b35cdc5189670321e3fd0df5f24908b9c782d6c61fcfc5ac116d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122963/6d32627b31d549d215fabf93ba8172efc93eae9fc40cf7ce8834354cf3c70def.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122963/2822e0625efc3aeca81ab06f6562982a59138ae7dd6026039d2feb030e715467.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122963/da4994963c65d40accc47cab13c40fd9115e4ffbe6dd085e777a7693fb0e8c07.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122963/2f138b335451b35cdc5189670321e3fd0df5f24908b9c782d6c61fcfc5ac116d.jpg"
 	],
 	"releaseDate": 20260820,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "Love is all I really want.\nTime to see the big, wide-open world.",
+	"description": "\"Rhapsody II: Ballad of the Little Princess\" was released by Nippon Ichi Software in 1999 for a 32-bit home console.\nSet 12 years after \u201cRhapsody: A Musical Adventure\u201d, this musical RPG follows Kururu\u2014the daughter born to Cornet and Prince Ferdinand\u2014as she sets off on a journey to find her ideal prince.\nEnjoy the world of the Marl Kingdom brought to life by richly expressive characters and a newly revamped battle system that adds deeper tactical depth.\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Comic Mischief",
+		"Mild Fantasy Violence",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "687 MiB"
 }

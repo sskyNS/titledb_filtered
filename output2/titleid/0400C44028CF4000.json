@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129306/a63994d30fc1d1ddeeafae77cc2061790c33c3943db2df3e421b956d835b1b86.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/66e0fa4ae258480dbd25b95d15bca06d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a63994d30fc1d1ddeeafae77cc2061790c33c3943db2df3e421b956d835b1b86.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c342a127782b19005389f4a02a421f3391969739f1b4484a657413761ceb3541.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b82e7b45fc262c597ad2ac80ec293d2e5086f70bc1ffdfdb5a97c44e9554baf8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4d307e97ab90e16304b6a23e8ff9f5a1cc4c2f53bacb3a4f05ee80c9d81910b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0f13b101d8a05710e30fbaaeadd7c0876504c991316f92ca2b9d99381cad4ce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2651a296cf2d0b430b3f84de08f3ec1c1884e775881762d000759ddeca37ebac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c631a644c9c37890b33a7977fe569791fe939c0a0334c92cc616f3671152838f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d26470502415af465fc774b1e1e21f38ffa34e347d9e4bcef8cf513bb9263697.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129306/b82e7b45fc262c597ad2ac80ec293d2e5086f70bc1ffdfdb5a97c44e9554baf8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129306/a4d307e97ab90e16304b6a23e8ff9f5a1cc4c2f53bacb3a4f05ee80c9d81910b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129306/d0f13b101d8a05710e30fbaaeadd7c0876504c991316f92ca2b9d99381cad4ce.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129306/d26470502415af465fc774b1e1e21f38ffa34e347d9e4bcef8cf513bb9263697.jpg"
 	],
 	"releaseDate": 20260813,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Video game pinball with four separate tables!",
+	"description": "\"PINBALL ACTION\" is a pinball game released by TEHKAN (KOEI TECMO GAMES) in 1985.\nTry to clear all the features on all four tables, switching between them over the game!\nUse tricks to shake the tables, control the ball, and seize any chance at a win!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*This game uses the Japanese ROM for the main part of the game.\nThe options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "171 MiB"
 }

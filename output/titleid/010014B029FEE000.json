@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136318/f4656d98d7a20420756e3b975c82b6af9035b5b669e85e7ceef28dcba96f8f39.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136318/40e401c2728c49cd4ee00c6beafbea7da2dcf74f1461e33bfa31e3477fd8c7c5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f4656d98d7a20420756e3b975c82b6af9035b5b669e85e7ceef28dcba96f8f39.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/75943e36bb89ce4ddb5591e79ed302fa5a2d51fa4f79c41dc0a46cb05bc40a17.jpg",
 	"publisher": "Thomas K Young",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0f311fa915294e4516817bc27d43f99d138a554f252c078e166495bc291c879b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/068cf6630aa696ba2855b5d8b02dc36404517b58b2b2463f6f622dd502f4a2e6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7db8d9011f4a6511886b44277437e3baa9f1a3bcaa5da9ea876a834f1f92040d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b3ec9f71c36fce57bedbea683987cd0f6d8d50dfee2725f1c168eaab8deeba0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/009a684b842b61f3f00aa8de7d0c65f86c2fc2e32d07f77bb435e117077d9de3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136318/0f311fa915294e4516817bc27d43f99d138a554f252c078e166495bc291c879b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136318/068cf6630aa696ba2855b5d8b02dc36404517b58b2b2463f6f622dd502f4a2e6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136318/7db8d9011f4a6511886b44277437e3baa9f1a3bcaa5da9ea876a834f1f92040d.jpg",
@@ -10,13 +15,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136318/009a684b842b61f3f00aa8de7d0c65f86c2fc2e32d07f77bb435e117077d9de3.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Action",
+		"Arcade",
+		"Adventure"
+	],
+	"intro": "Create your own adventure and share it with the world!",
+	"description": "Everyone's favorite radish dad is back, but this time the story is up to you! DIY Dadish gives players the ability to design any Dadish level they can imagine, while remaining easy and simple to use for younger players. Share your creations with the world, or check out other levels from around the world. The adventure never ends!\n\n\u2022 Craft your own action packed platforming adventure\n\u2022 Deploy exploding soda cans, hostile hamburgers, spikes, saws, cannons and a whole lot more!\n\u2022 Create your own funny dialogue between Dadish and his kids\n\u2022 Share your creations with your friends and the world\n\u2022 Over 100 placeable game objects\n\u2022 15 different level themes\n\u2022 12 playable characters\n\u2022 Fun for new players and long time Dadish fans\n\u2022 Easy to use for younger players\n\u2022 Some levels will be amazing! Others will be terrible!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "221 MiB"
 }

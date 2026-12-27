@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107421/ccb2d70f7ad6878b78d366898a0f0baf94a2d3350b76725c88b591453a797502.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107421/3e3442e12f905ca139f79e4a8f2f4fd6549943948a33db05d22074b91c6a6c28",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/36e6e9e2e3ffd0ecbaaf2ad9c2eef47b4ff812453ecb41376ae60c42027a8591.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7f7dbaf5285f4508ffb69e9ab56aed3f2e435e9aefb560260f3bfbe02207e3c7.jpg",
 	"publisher": "Nintendo",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2045c3f67f865d333b1995562ad6b2894473b8a869e4c8efa01572539ec86019.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ba24cf48fef976afa00230c5005f526c0dc5acaac260c99d378bd7d4d806e68f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3265e8eea231c87a7c9ff87890c235d25f7f21079fab68f3761dbd0bba922b04.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6c8214bd886f2c4c04e511a30a6627c7dc2f4934398707bfd497f61c51d5559c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5ceb12f1763cc8525f4a9092b4e0736287adbf65431934140ba579dbfec26c44.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ccd630dbe73fa9c7c5c1ed471c4e81eda6f4ee4515d3f1a2f88514635941a8b2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107421/2045c3f67f865d333b1995562ad6b2894473b8a869e4c8efa01572539ec86019.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107421/ba24cf48fef976afa00230c5005f526c0dc5acaac260c99d378bd7d4d806e68f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107421/3265e8eea231c87a7c9ff87890c235d25f7f21079fab68f3761dbd0bba922b04.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107421/ccd630dbe73fa9c7c5c1ed471c4e81eda6f4ee4515d3f1a2f88514635941a8b2.jpg"
 	],
 	"releaseDate": 20260305,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Shape the world and build a cozy life with Pok\u00e9mon",
+	"description": "Play as a Ditto that has transformed to look like a human! Find and befriend your fellow Pok\u00e9mon, carve out a life for yourself, and work together with Professor Tangrowth to build a town for everyone to live in. Learn the moves of your fellow Pok\u00e9mon to change the land, such as Bulbasaur\u2019s Leafage to make the wild grass grow. You can also use abilities to transform and navigate the world around you, such as crossing water with Lapras\u2019s Surf.\n\nAs you work to help nature flourish, more Pok\u00e9mon will appear for you to meet and learn from. You might even encounter a Legendary Pok\u00e9mon!\n\nCreate habitats, cultivate crops, and more in a world with varied weather and real-time day and nights\n\nGather materials to create items and furniture, till the fields to grow crops and cook them into delicious meals, create habitats for the Pok\u00e9mon you meet, take photos of fun moments, customize your hairstyle and clothing\u2026there\u2019s so much to do here! No need to rush, though\u2014go at your own pace and enjoy the journey. With a real-time day and night cycle, varying weather, and other surprises, just taking a nap in your bed and letting time pass can be pretty relaxing.\n\nAs your town develops, your fellow Pok\u00e9mon may also come to you with requests you can fulfill to solve their problems or make the town a more comfortable place to live in. Eventually, you\u2019ll be able to build a nice big home of your own and invite Pok\u00e9mon to visit. You can also invite up to three other players, via local wireless* or online**, to visit and hang out together\u2014and each of them can bring a Pok\u00e9mon along.\n\nYou can even invite a friend who doesn\u2019t have the game\u2014whether they are on the Nintendo Switch\u2122 2 system or Nintendo Switch\u2014by using GameShare***!\n\nLearn the move Dive and build underwater in a free software update\n\nSwim and expand your towns underwater after learning the move Dive! In order to learn Dive, you will need to complete the request \u201cRaise the environment level!\u201d in Bleak Beach. You will also need the ability to jump and to know the move Surf.\n\nBe on the lookout for scheduled in-game events\n\nMix up your routine by taking part in regularly held in-game events****! Fulfill event requirements to befriend Pok\u00e9mon who visit your town, obtain event-themed furniture and other items, and more.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "6.85 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128160/d7df6a6083c4ba28eb3cff495163fe3d77eeb03ce2f6256ad92c324f46af71f2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7816dbed15194018bf2e91d1cfe1acad_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d7df6a6083c4ba28eb3cff495163fe3d77eeb03ce2f6256ad92c324f46af71f2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9382b189c143c50fcfbc1fe9f681eae37fff15a2d4a5c05a9c5b6c3d86e4f924.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/133359a6af3b8698af57db2db8fe4c093d927b51b9ff84f22c000a9cd5539f1e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/21c834f6b951b6e95e3f906548dce1c7789e4f4700afd344338f75007bbf9051.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2856137952ff5f79b4a86ec853a8c23241e1797be01519af875540bd9245c825.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0797ff336f82e1a994c60cfdb164e1b8ff0bd770274417fcd4d09ebd03eff0f3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/170e2b24c7e398a8528ebed63f02b9e85dcff2a122f687463893dfb4a77c3898.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6e05d7726105972b42ef4ab7309a7786d7c72529c6e6b4bc9255ca9c6f3dd1ad.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128160/133359a6af3b8698af57db2db8fe4c093d927b51b9ff84f22c000a9cd5539f1e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128160/21c834f6b951b6e95e3f906548dce1c7789e4f4700afd344338f75007bbf9051.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128160/2856137952ff5f79b4a86ec853a8c23241e1797be01519af875540bd9245c825.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128160/6e05d7726105972b42ef4ab7309a7786d7c72529c6e6b4bc9255ca9c6f3dd1ad.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Board Game"
+	],
+	"intro": "Let's play MARL JONG!!\nCollect them, form them, and be filled with smiles!",
+	"description": "*The game includes only the Japanese version. Please note that all in-game text is in Japanese only.\n\n\"MARL JONG\" was released by Nippon Ichi Software in 2003 for a 32-bit home console.\nThis is a game in which you go on an adventure while competing in \"MARL JONG\" matches with the people of Marl Kingdom.\nWith simple controls, gameplay progresses smoothly! Furthermore, you can enjoy heated battles using character-specific \"Special Moves\" and comeback-enabling \u201cCheat Techniques\u201d.\n\nUnrevealed episodes of Marl that were not told in the main story will also be disclosed...\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Use of Tobacco"
+	],
 	"dlcs": [],
 	"size": "391 MiB"
 }

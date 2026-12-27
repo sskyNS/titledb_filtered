@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135011/01ddf2ccfa108fcd6742013ee0223e19051f3bfad275cb18ebf214a5ae84e1ba.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135011/50a5f60f3fb7042714d3b87e8c50874f2fcdc28daf48823eeb9cb76a45bdd8ac",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/01ddf2ccfa108fcd6742013ee0223e19051f3bfad275cb18ebf214a5ae84e1ba.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a2e6baeba98338111094b1b0a5bef331adeb79266b1e3b83d2c69d99e7e1091f.jpg",
 	"publisher": "Walk The Frog",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ea34705efe23835707b6dcc79fbdecf4799dadf20df1f28264466b086c88d5bb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d030ed105256f69e2322cce0217fc7c134728aad4c5788c9dcc49c6a319198eb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d19aa292903edc01eaa5bb8ffe1c7276e641d32fb5a0b6145d160cbd8efb5217.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5682b02d9932ea7e281644652417eeec725e6a8478abb471f60a864732e6a071.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c08f33426e2c9d0c55afcdbf2ec730ecc8e4d7d14389d8c55d6d12fb93733480.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/53141e384c18b45c6a34173766b012c74298292cf484921ce534c949fe06ff17.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135011/ea34705efe23835707b6dcc79fbdecf4799dadf20df1f28264466b086c88d5bb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135011/d030ed105256f69e2322cce0217fc7c134728aad4c5788c9dcc49c6a319198eb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135011/d19aa292903edc01eaa5bb8ffe1c7276e641d32fb5a0b6145d160cbd8efb5217.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135011/53141e384c18b45c6a34173766b012c74298292cf484921ce534c949fe06ff17.jpg"
 	],
 	"releaseDate": 20261014,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Help Froggo solve cozy sticky note puzzles and find his best friend Buddy!",
+	"description": "Walk The Frog is a cozy, heartwarming point-and-click adventure with simple, unique drag-and-drop puzzle mechanics. Your task is to correctly assemble Froggo\u2019s world on sticky notes. You can solve the puzzles at your own pace and enjoy a gentle narrative journey with no stress or pressure.\n\nHead home for the Froggapalooza festival\nFroggo only wants one thing: to be back home at his pond so he can celebrate the start of spring with his friend Buddy. But along his path, he will encounter a lot of funny, sassy, and quirky characters who want his time and attention. Maybe they\u2019ll help him, too? Will he make it to the festival on time?\n\nSort the world out\nEach level consists of an assortment of hand-drawn sticky notes. Your task is to piece them together correctly to create a path so Froggo can continue his journey and set his world to rights.\nEvery puzzle you solve is like a little moment of clarity; the mechanics are intuitive and accessible.\n\nGet cozy\nThe lovingly hand-drawn 2D style and ambient soundtrack create a heartwarming world where you can immerse yourself and relax.\n\nFriendship and hope\nSnuggle up in your coziest blanket, brew a cup of your favorite tea, and get to know Froggo and his quirky new friends. Talk to each other, help one another, and work together to overcome an array of obstacles.\nWalk The Frog invites you into a hopeful, emotional story of homecoming, friendship, and connection.\n\nNo timer, no stress\nYou can take your time solving the puzzles on Froggo\u2019s journey home. Some encounters are optional, and some dialogues change nuances of the story.\n\nA narrative game that helps you unwind\nTake a break from your day-to-day and immerse yourself in a cozy puzzle adventure that doesn\u2019t push you; it gently takes you along on a journey.\n\nFroggo is here to cheer you up when things get tough.\n\nFEATURES:\n- Enjoy a touching story and humorous dialogue.\n- Assemble a world out of sticky notes and create the right path for Froggo and his friends.\n- Unique, hand-drawn 2D visual style.\n- A story for young and old alike; the whole family can play together.\n- Join Froggo as he meets funny, quirky friends, and work together to overcome obstacles.\n- Finally, a fun use for sticky notes! No more boring to-do lists.\n- Three different chapters: 1. The Forest, 2. The Insect City, 3. Fields and Meadows.\n- A total of 18 levels made up of lots of lovingly illustrated sticky notes.\n- Intuitive drag-and-drop and point-and-click controls.",
+	"languages": [
+		"en",
+		"es",
+		"de"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 3,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "1.30 GiB"
 }

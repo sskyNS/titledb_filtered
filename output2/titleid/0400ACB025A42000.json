@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107334/1494b8346c924fe7c87f98a8b79f9308886913f3034ef40158798a4cfdf334b7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a836be2ced3443da94d13419a0e11511_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1494b8346c924fe7c87f98a8b79f9308886913f3034ef40158798a4cfdf334b7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8142c38f0a797e069138404939661741a1af2ddf0a1cda8a61c702a9eb79726d.jpg",
 	"publisher": "Pikii",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e9509508c42fdbe0934fb37bac63e22568639a34102e8257824223d71559cae4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b382eedf6b1a3e073f3d3946f7fc0c173140aa00e8ff441c361713ec49234dec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d6f72c1a69773bd0ee27950823eaf29bb4cbc33eba45947033eb0172403e49fb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b32c1a4691ea9e41815820e87586692c66f70dc29ab7df1fd2788d1599577e02.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7918c1289ba1db2f90f88176e9c2b298a2d70779361e5f1848e3a38dc7d160d2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a947ca7e6a9b5268acf5d21cf4252e2350a20cd8a3ddd9a528008f9202cd5bb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107334/e9509508c42fdbe0934fb37bac63e22568639a34102e8257824223d71559cae4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107334/b382eedf6b1a3e073f3d3946f7fc0c173140aa00e8ff441c361713ec49234dec.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107334/d6f72c1a69773bd0ee27950823eaf29bb4cbc33eba45947033eb0172403e49fb.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107334/8a947ca7e6a9b5268acf5d21cf4252e2350a20cd8a3ddd9a528008f9202cd5bb.jpg"
 	],
 	"releaseDate": 20260730,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Shooter"
+	],
+	"intro": "Pierce Through Chaos with the Arrow",
+	"description": "\u25a0 A One-of-a-Kind Experience: Bow \u00d7 Bullet Hell \u00d7 Roguelike\n\nIra fuses roguelike action with bullet-hell shooting in a way never seen before. Players take on the role of Yeon, a young girl guided by fate to wield the power of Ira\u2014 a Protection Stone born from the prayers of a lost god\u2014as she battles to save a world consumed by chaos.\n\nAcross 4 areas and 7 stages set in a hauntingly beautiful yet perilous world, players must master both normal shots and charged attacks, read enemy patterns, weave through dense bullet curtains, and strike with precision. Thanks to the roguelike structure, map layouts, item drops, and upgrade paths change with every run.\n\nWith over 160 bows, 150+ items, and 43+ synergies, no two runs feel the same\u2014delivering massive replayability for action game fans.\n\n\n\u25a0 Story\n\nLong ago, the world was engulfed in Chaos\u2014ruled by violence and fear.\n\nBorn from humanity\u2019s prayers, the God of Order shared divine power with apostles and drove back the darkness, bringing peace to the world. But foreseeing both its own demise and the return of Chaos, the God used its last strength to create a single Protection Stone. That stone ascended to the heavens and came to be known as \u201cIra\u201d\u2014a symbol of order, passed down through generations.\n\nNow, as Chaos creeps back into the world, a young woman named Yeon is drawn by a bond stretching across the ages. Chosen to inherit the power of Ira, she sets forth to determine the fate of the world.\n\n\n\u25a0 Key Features\n\n\u2022 Deep Build Variety: Choose a \"Blessing\" from multiple options each time you level up to craft your strategy. Over 160 bows, 150+ items, and 43+ synergies mean your playstyle transforms dramatically depending on your build.\n\u2022 Apostle Support System: Apostles\u2014once servants of the God of Order\u2014join you in battle. Unleash devastating ultimate skills and passive effects that can turn the tide of combat.\n\u2022 Just-Dodge Bullet Time: Perfectly timed dodges trigger Bullet Time, slowing the world around you and giving you the edge in split-second survival.\n\u2022 4K / 60 FPS on Nintendo Switch\u2122 2: Leveraging the power of Nintendo Switch 2, IRA delivers 4K resolution at 60 frames per second\u2014making every bullet pattern crystal clear and visually stunning.",
+	"languages": [
+		"ja",
+		"en",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "1.81 GiB"
 }

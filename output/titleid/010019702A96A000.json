@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139538/9e65c7e415fe83436447ebeb4001344a4fc15a6b0ebbc85ba104583a8cf60776.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139538/8874bd41d4730d7ddea5d9b011d2e134325686474a3ea676b375addc45487fe3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9e65c7e415fe83436447ebeb4001344a4fc15a6b0ebbc85ba104583a8cf60776.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7b49e627120dda8399271d7d13ee30882c92f857c133083c184e80d392c6a159.jpg",
 	"publisher": "Butterfly",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f457c256732ac5364591d647cde6420ee7499f3647319f7002b18c316b23758e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a5b8dc723e92c9140760ba806cb272817119efc2e889b05b4e6be1bf79bb10b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6da1c31a66712f34381d6bf987fbc60f97bdcbbcc11c00c41b5b2100d9870d82.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/532d47a81b0786a1cac76034746e980ec63ab604ba2995ecc64a7d41e38074e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dc50b04c46428e9f42760c8423ca9d65d909f4ea28db88571cea6e8482ba0ff2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e1f4bffb18bc1c4a96b6bb96cf9de5a447fbcb8f0a85bac175c121ccffb5b448.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139538/f457c256732ac5364591d647cde6420ee7499f3647319f7002b18c316b23758e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139538/5a5b8dc723e92c9140760ba806cb272817119efc2e889b05b4e6be1bf79bb10b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139538/6da1c31a66712f34381d6bf987fbc60f97bdcbbcc11c00c41b5b2100d9870d82.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139538/e1f4bffb18bc1c4a96b6bb96cf9de5a447fbcb8f0a85bac175c121ccffb5b448.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Shooter",
+		"Other"
+	],
+	"intro": "I'm not good at taglines. Check out this little shooter game my dad made!",
+	"description": "Hi, my name is Hana! I'm releasing my father's untitled game software. Although it looks unfinished, it is playable and still contains all the features.\n\n- 7 different Styles (costumes) that affect gameplay.\n- 7 different Filters (screen colors) to choose from.\n- 14 Badges (achievements) to collect.\n- An old video of my father ranting about his job <3\n- A variant of the game is unlocked once all Badges are collected.\n\nI also want to thank the publisher for not changing or fixing anything other than including the edited footage of my father in the \"Video File\". It was important to me that the software was intact where my father left off.\n\nThank you!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Drug Reference",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "255 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141018/dea29a268899f5e9f80ef4f5fa3d422fa67afbc8aa3ee93be8d7bce58af0f48d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141018/3dc78fb57d60c97272fee73011c87012540d6cd848a52339a37d6681d1db6966",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dea29a268899f5e9f80ef4f5fa3d422fa67afbc8aa3ee93be8d7bce58af0f48d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f916cfc322d469d1dda6c7e1f14b927ab4003e76b5acd27866ed62ba48c96bff.jpg",
 	"publisher": "DEV 666",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d2f378e1ae5ac19f22c14fb40563367b2ade9e4c5eda27d556d49bb39e4992c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f772ddbc2483280619fe7f2b13e9c0094e52c0a2052f4b3c5c08631ea6199fe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d64737789bb3d19710fd5add2cc3638cf9efb1025292adb4cc427a09df6b88d6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6743300f884d6b4c3d0bc22d343074edf91232b4bf25ba32d6f180e097f8f3bd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e6fd94fa3a11e6ffe675879791939ca68b9835e6baf40cfa262308a173530876.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7169589eea64120b4d8fb1ab1047cff3b72d00a46afb8d2645fc0c1f14dab9dc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141018/d2f378e1ae5ac19f22c14fb40563367b2ade9e4c5eda27d556d49bb39e4992c7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141018/0f772ddbc2483280619fe7f2b13e9c0094e52c0a2052f4b3c5c08631ea6199fe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141018/d64737789bb3d19710fd5add2cc3638cf9efb1025292adb4cc427a09df6b88d6.jpg",
@@ -11,13 +17,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141018/7169589eea64120b4d8fb1ab1047cff3b72d00a46afb8d2645fc0c1f14dab9dc.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Puzzle"
+	],
+	"intro": "Pull the straws. Sell the hay.\nHire a crew, grab a rake.\nFind the needle in the haystack!",
+	"description": "Somewhere in this haystack there is a needle. Your job is to find it, one straw at a time.\n\nNeedle In A Haystack 2026 is a relaxing first-person idle game set in a huge factory hall. Grab straws from the pile, drop them on the conveyor belt and watch the money roll in. Every straw you sell brings you closer to the needle hidden deep inside the stack.\n\nStart small with your bare hands and the little Backyard Stack. Spend your earnings in the Workshop to carry more straws at once, get a better price for every straw and hire workers who dig through the hay while you search for the needle. When you are ready, take on The Great Haystack - a towering dome of more than 26,000 straws.\n\nUPGRADE YOUR TOOLS\n- Bigger hands: carry more straws on every trip\n- Better buyer: earn more money for every straw\n- Rake: sweep up a whole bunch of straws with one stroke\n- Vacuum cleaner: suck straws straight out of the pile\n- Metal detector: scan through the hay and listen for the needle. At the top level, an arrow points the way\n\nBUILD YOUR CREW\nHire up to 12 workers, each with their own name and look, and train them to work faster. They pick straws from the pile and carry them to the conveyor belt on their own, so your income keeps growing while you hunt for the needle.\n\nHIDDEN TREASURES\nThe haystack is full of surprises. Dig up a rubber duck, a lost sock, a gold coin, a pocket watch, a wedding ring and more. Every find pays extra, but only the needle completes the stack.\n\nFEATURES\n- A huge haystack built from thousands of individual straws that you remove one by one\n- A satisfying conveyor belt that turns hay into cash\n- A Workshop with 7 upgrade lines, from bigger hands to a vacuum cleaner\n- Up to 12 workers who dig for you\n- A metal detector that tells the needle apart from other metal junk by sound\n- 9 hidden items in every stack, including the needle\n- Two haystacks: the Backyard Stack and The Great Haystack\n- Progress is saved automatically",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "122 MiB"
 }

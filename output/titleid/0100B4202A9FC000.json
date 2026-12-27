@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139908/1e13acfa36b143f0a0d53e483af4c75e058d2d103df7857aa03d10f906a11caf.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/94d557bd6868457fadd400e066c285c1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1e13acfa36b143f0a0d53e483af4c75e058d2d103df7857aa03d10f906a11caf.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5ebf6818bfd5011ff154fd5d7e71071f8db576135d1a6dcfe14c3320be5fa894.jpg",
 	"publisher": "McPeppergames",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2ed83244bc5a146c6c89a0bfcc87503da199c78cb41add420405dfc8009464fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4e276ab069d89de55cb6acca0dd8f0f1a6918ad39cb4cfd5cceb7b670b6c81c2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/049e0c165d355b9207f448bb1d49e1c1d49858c41a39dcd58390e95655c85b27.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/526c2b4f26a53acfb0eb0b0c5435486e523e1e8fff73205f953c408766059df4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/58e529464e719f08273e4d71f9e5a24715d009c4a7cab7fa289750adfaf48aca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/848081d23f531a4a555af955609a63e4411f1d1755c01694ce084d58e9476e7c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139908/2ed83244bc5a146c6c89a0bfcc87503da199c78cb41add420405dfc8009464fa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139908/4e276ab069d89de55cb6acca0dd8f0f1a6918ad39cb4cfd5cceb7b670b6c81c2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139908/049e0c165d355b9207f448bb1d49e1c1d49858c41a39dcd58390e95655c85b27.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139908/848081d23f531a4a555af955609a63e4411f1d1755c01694ce084d58e9476e7c.jpg"
 	],
 	"releaseDate": 20261016,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Education",
+		"Puzzle",
+		"Study",
+		"Simulation"
+	],
+	"intro": "Kids explore early math in this Halloween counting game for preschoolers. Hear numbers 1\u201320 in 14 languages, play memory and solve a farm peg puzzle.",
+	"description": "Make learning numbers a little spooky and a lot of fun!\n\nDiscover numbers from 1 to 20 in a colorful Halloween world filled with cheerful illustrations, playful challenges and friendly surprises. This educational game invites young children to explore counting, numbers and early math through a variety of interactive activities.\n\nA Halloween adventure for little learners\n\nChildren often love returning to the characters, pictures and themes that capture their imagination. With its playful Halloween artwork and themed memory cards, this collection brings the excitement of Halloween into everyday learning. It gives little Halloween fans a familiar and enjoyable setting in which to practice their favorite activities throughout the year.\n\nLearn numbers in 14 languages\n\nChildren can listen to spoken numbers in 14 selectable languages, recognize them on screen and repeat them aloud. Switching languages also offers families a playful way to discover how numbers sound in different parts of the world.\n\nPlay, count and discover\n\nPop the correct balloons in a colorful counting game, roll the dice, match number cards and count animals and objects. In the farm peg puzzle, children follow moving pieces along a conveyor belt and fit them into the correct shapes.\n\nEach activity offers a different way to explore numbers, recognize patterns and practice essential preschool skills.\n\nHalloween memory games\n\nTurn over cards featuring charming Halloween illustrations and discover matching pairs. Can you remember where you saw the matching picture?\n\nIn the number memory game, children can also compete against a funny animal opponent whose playing ability automatically adapts to their performance.\n\nA little extra puzzle adventure\n\nThe zoo sliding puzzle invites children to look closely, plan their next move and rearrange the pieces to complete the picture. It offers a different kind of challenge that encourages concentration, patience and logical thinking.\n\nGrowing with your child\n\nAdjustable difficulty levels allow children to explore the activities at their own pace. Younger players can begin with simpler challenges, while preschoolers and early elementary school children can gradually try more demanding tasks.\n\nFeatures:\n\n\u2022 Learn numbers from 1 to 20\n\u2022 Listen to spoken numbers in 14 selectable languages\n\u2022 Explore counting and early math through interactive games\n\u2022 Discover cheerful Halloween illustrations and themed memory cards\n\u2022 Pop balloons and recognize numbers\n\u2022 Complete a farm conveyor-belt peg puzzle\n\u2022 Roll dice and count animals and objects\n\u2022 Match pictures and number cards\n\u2022 Play against an adaptive animal opponent\n\u2022 Solve a zoo sliding puzzle\n\u2022 Choose from different difficulty levels\n\u2022 Practice memory, concentration and hand-eye coordination\n\nDesigned for toddlers, preschoolers, kindergarten children and young elementary school learners who enjoy numbers, puzzles and the playful side of Halloween.\n\nThanks to the touchscreen controls of Nintendo Switch\u2122, children can interact directly with the activities using their fingers.\n\nHappy Halloween and happy counting!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "364 MiB"
 }

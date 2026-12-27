@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000143697/24f0dce0d77c3b160c034895b1ec7c218d42ab6861c7a85719f7fbf406e80c2d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8954e2e20ce54b09bcc8601065806eb2_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/24f0dce0d77c3b160c034895b1ec7c218d42ab6861c7a85719f7fbf406e80c2d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a5685df8f057e02e7cfe34e5c14082cc26a4bac2f67f44902728ae6db01b791f.jpg",
 	"publisher": "Upscale Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/626b33f13b0fa20982d41fe55d97b5540597101bc3c5b4d17b0957f67df2be3e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0016240295db1100c3932ece4518e5e0766dd103fa164a0e61f6b9c26e9e9465.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d2e63c648d886ff80515896ec237ccb4b898a37a92b0def880b2c2b2b3afd8c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d3e872e743e61ad593873e77359c2fd94af92dbdfda0db65d721cb24e84d18b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c2081eae0543b4f087f6a4c97ad2c4589bf929152ba2bd3ddd70e4b884216b8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/87036a9fc23e7861ed5464ed4857e1855d4a4cefd8ee52f465c73d15173977bc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143697/626b33f13b0fa20982d41fe55d97b5540597101bc3c5b4d17b0957f67df2be3e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143697/0016240295db1100c3932ece4518e5e0766dd103fa164a0e61f6b9c26e9e9465.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143697/6d2e63c648d886ff80515896ec237ccb4b898a37a92b0def880b2c2b2b3afd8c.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143697/87036a9fc23e7861ed5464ed4857e1855d4a4cefd8ee52f465c73d15173977bc.jpg"
 	],
 	"releaseDate": 20261211,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Arcade"
+	],
+	"intro": "Big cheeks deliver real flavor!",
+	"description": "Funny Hamster Cafe is a cozy cooking and restaurant management game where you run a tiny diner for cute hamsters! Cook yummy food, serve hungry hamster guests, and earn coins. Grow your small shop into the best diner in town!\n\nTake orders and cook fast. Make seed platters, veggie bowls, and berry pies. Serve food quickly to keep guests happy and get bigger tips. This is easy to learn, fun time-management action. Use your coins to buy new ovens and coffee machines. Add more tables and make your diner bigger. Hire fluffy hamster helpers for busy days. Then decorate with cute furniture, bright floors, and cozy wallpaper.\n\nKey Features:\n\u2605 Run Your Own Diner: Seat guests, take orders, and serve food fast.\n\u2605 Cook Cute Food: Make seed platters, veggie bowls, and tiny berry pies.\n\u2605 Upgrade and Expand: Buy better ovens, add tables, and grow your diner.\n\u2605 Hire Hamster Helpers: Build a fluffy team to cook, clean, and serve.\n\u2605 Cozy Decorating: Pick furniture, wallpaper, and floors to match your style.",
+	"languages": [
+		"ja",
+		"en",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "218 MiB"
 }

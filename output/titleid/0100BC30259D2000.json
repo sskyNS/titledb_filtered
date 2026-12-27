@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000107196/f8e0c5a6af720031ef5f4b5cb315fbde9bab94849eff0d04e87b5b7fcd182be9.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e33e3b7a60dc4b64a0561fc47d126ea4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f8e0c5a6af720031ef5f4b5cb315fbde9bab94849eff0d04e87b5b7fcd182be9.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8382283428cbb6469ca4cf9287ffc47551067378e360324b9aff8bb133583b82.jpg",
 	"publisher": "Brain Seal Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8ebc877791cbf29e7216697ae9f95987b82b69aedd41f8d93dc2c34c80499d16.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/562fe15d6ea11cfa8894b0a4d28691fc4f14f14b7db25a3dc421f7847ffa3502.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/81b300a9f159375bc091f30623004c7800b35159d110f01fdcc986f6b5970e5f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/369e121e328d5ad849846bb81a5a3abb6510582e509a9a8257a16ea97c49a6e0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/87ae80be546eb898471c7512774a0c034b3f6fb1fadc6f5032875bb417404cbe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/79c58bc4bd9c75851fc47a102f5978094707b65931c7e7684a53b049957deb19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107196/8ebc877791cbf29e7216697ae9f95987b82b69aedd41f8d93dc2c34c80499d16.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107196/562fe15d6ea11cfa8894b0a4d28691fc4f14f14b7db25a3dc421f7847ffa3502.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107196/81b300a9f159375bc091f30623004c7800b35159d110f01fdcc986f6b5970e5f.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000107196/79c58bc4bd9c75851fc47a102f5978094707b65931c7e7684a53b049957deb19.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Strategy"
+	],
+	"intro": "Build your Ludus. Forge champions. Fight for glory.",
+	"description": "**Rome thirsts for blood.**\n\nRise as a Dominus and lead your own gladiator school through a grand tournament. Recruit, train and equip gladiators, build your Ludus, and make life-or-death decisions as you compete against five rival Domini for glory in the arenas of Rome.\n\n**Features:**\n\n- **Recruit Gladiators:** Discover fighters with different strengths and weaknesses, and forge them into champions.\n- **Build Your Ludus:** Expand your school, train gladiators and manage morale, fatigue and injuries.\n- **Brutal Arena Combat:** Watch savage 1v1 duels and team battles unfold in tactical auto-battler combat.\n- **Weapons & Armor:** Equip your gladiators with deadly weapons and protective gear suited to their fighting styles.\n- **Rival Domini:** Choose your Dominus and overcome five rivals on the road to the final championship.\n- **Win the Crowd:** Earn the crowd's favor and turn their support into an advantage.\n\n**Build your Ludus. Forge champions. Fight for glory.**",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Crude Humor",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "1.37 GiB"
+	"size": "1.39 GiB"
 }

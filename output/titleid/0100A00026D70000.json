@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000116343/ae95e0f4075c88c6926d2730f58ba5bede755463375f65a95020857735d3af12.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000116343/378e4d4abf185d3d738bd03c63b68b74045ef8cec6200017eec7ab16c078581d",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ae95e0f4075c88c6926d2730f58ba5bede755463375f65a95020857735d3af12.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b3c9a5efa3742bf4ab2b8c92aa8a147157735354071c3f24c4a6edaeaa7a2832.jpg",
 	"publisher": "Atari",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4d51127acf537d2b3a1bde4702225aeaf41abe0831a2180ed057c68dbc68af33.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/affa392d747738277f36d47b3c04f89af660c655c2dfca44be1f4fdf01a18c06.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a826e8289ccfde5853df8b83a241bf0676e5ba9094676bfaf39e4a4dae36057.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9271537d257691271cc1fe94c4663d325a15a814def1c91f5b313a812d58ad1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f8cd83ca85e47dc847595df6ec8bacd9f92ecd12d6b0df44128df77d3cb3771.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/34dbdd18c643b7e8384237b63c1c095d285c1d4b33d254b0654e7e59448ba25f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116343/4d51127acf537d2b3a1bde4702225aeaf41abe0831a2180ed057c68dbc68af33.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116343/affa392d747738277f36d47b3c04f89af660c655c2dfca44be1f4fdf01a18c06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116343/5a826e8289ccfde5853df8b83a241bf0676e5ba9094676bfaf39e4a4dae36057.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116343/34dbdd18c643b7e8384237b63c1c095d285c1d4b33d254b0654e7e59448ba25f.jpg"
 	],
 	"releaseDate": 20261103,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Fighting",
+		"Party",
+		"Multiplayer"
+	],
+	"intro": "The ultimate kaiju arena brawler is back, completely remastered.",
+	"description": "The ultimate kaiju arena brawler is back, completely remastered. From Atari  and original developer, Pipeworks, Godzilla: Destroy All Monsters Melee Remastered updates the 2002 fighter with enhanced visuals and quality of life improvements. Choose your monster and battle it out with a range of brutal attacks through 8 locations, each with day and night variations. Battle through real-world cities, Monster Island, and the alien Mothership. Face off against your friends in local co-op or new online multiplayer.\n\nMaster your skills in cinematic kaiju vs. kaiju battles through familiar cities. Every monster has a distinctive moveset that makes each brawl unique, from vicious melee attacks to ranged energy blasts to special Rage Mode strikes. Tired of throwing punches? Why not throw a skyscraper, instead? The arenas are not just passive locations, and instead allow you to use the environment strategically in combat and even weaponize buildings and other landmarks.\n\nThe visuals throughout the game have been remastered from the ground up to enhance the cinematic experience of the original. Godzilla: Destroy All Monsters Melee Remastered also features gameplay updates, as well as an improved unlock system, so you can unlock monsters, locations, and gallery items in any order you choose.\n\nFEATURES\n\n- The original 2002 Godzilla arena fighter, remastered.\n\n- 12 Kaiju to choose from, each with a uniquely vicious moveset.\n\n- 8 locations, including recreated real-world cities, Monster Island, and the Alien Mothership.\n\n- Gallery items to unlock.\n\n- Play with friends in local co-op and all-new online multiplayer.\n\n- Remastered graphics enhance the cinematic experience of the original.\n\n- Improved unlock system gives you the choice to unlock monsters, locations, and gallery items in any order.\n\n- Also includes additional single-player campaigns for each kaiju.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "4.18 GiB"
 }

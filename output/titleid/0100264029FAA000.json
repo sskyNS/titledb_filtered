@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136179/b8e92736461cbf2c73f1951e217c0cb58369d785815e80e9c32f4fa6ea4ec6e0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136179/fa5585254482ed04b766850f1bb1b5f399900855f317e2e29e61f44e07163300",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b8e92736461cbf2c73f1951e217c0cb58369d785815e80e9c32f4fa6ea4ec6e0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/46dfffe5963216e946fd75bd3e4c41703b6e9655efc432cdfaba0107ac83ba30.jpg",
 	"publisher": "Nerd Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6f60dbe8794e130b7dd20ad6f683fb3e0ae9c363607ba6834e08a9f57a5c298f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4a1880ec581fada162be272c54c267a524deb0139345ce2ec2b59c938eca302b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8bc355aa5d84ec67e1700fef47def5ff379c53a59f62c36a5b26a400d6ebbbcc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/797c0cce3fae1946f5586949aaff62a39b3fa3e18618d5ab8afb79c5d968c32f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42c9519d1e1f211d67ec4f541723aef7243e342443926888575d296400203ad3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/03a3d458d87917189c296f4883f2852838ff62762cab710a13f24305a9a1bf6f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136179/6f60dbe8794e130b7dd20ad6f683fb3e0ae9c363607ba6834e08a9f57a5c298f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136179/4a1880ec581fada162be272c54c267a524deb0139345ce2ec2b59c938eca302b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136179/8bc355aa5d84ec67e1700fef47def5ff379c53a59f62c36a5b26a400d6ebbbcc.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136179/03a3d458d87917189c296f4883f2852838ff62762cab710a13f24305a9a1bf6f.jpg"
 	],
 	"releaseDate": 20261003,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Action",
+		"Arcade",
+		"Other"
+	],
+	"intro": "The bodyguard has only a few seconds to save Mr President. Does he have what it takes?",
+	"description": "Suit up, put on your sunglasses and get ready for the most stressful job on the planet! In Save The President, you are a bodyguard tasked with protecting the President from imminent threats during public speeches and official events.\n\nBut be careful: react too soon and you could cause a national scandal. Hesitate for even a second and the consequences could be fatal!\n\nWhen a gunman\u2019s laser sight appears in the crowd, the clock starts ticking. You\u2019ll have only seconds to make the right move: leap heroically towards the podium, neutralise the gunman hiding in the crowd or put yourself directly in the line of fire and take the bullet to save the President.\n\nThe future of the nation depends on your reflexes.\n\nSave the President at any cost!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "826 MiB"
 }

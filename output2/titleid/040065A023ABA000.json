@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098657/1a14a7458b6e17ae707f093acc9b1d6f63b949e8ff018d107e2017b1086c7c93.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/01a9cc48dd08447bbe8671f9b1775df8_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1a14a7458b6e17ae707f093acc9b1d6f63b949e8ff018d107e2017b1086c7c93.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/21e97312954f36723f77e63f8f7a2a226d45493b7c8c87ebe676046b9b1b5552.jpg",
 	"publisher": "PM Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/093aed86ac39f536569fb33936e561e75def0198f6ed59c67a345fc7fe8041e7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/302a9f73c8844eac4f451b56463ea2204441b036b920587d1dcc989fea80014f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dc0c174a3b043f562ba8fbbbf0368ad9be8b2703e0d4493a0abd1ea1edb65e8d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9eaf9280903d6df97d502ff578be3da9b983555801f8f83788885ff462e13d2e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/075f91abe36968d880ae4a7584f5c0897ebc66e181a7b1fe4131ccd28f75cd2f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4c053ce3c86815f028867a2dbc97533f3fa11552cd587e36ddc2026a3ad615af.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098657/093aed86ac39f536569fb33936e561e75def0198f6ed59c67a345fc7fe8041e7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098657/302a9f73c8844eac4f451b56463ea2204441b036b920587d1dcc989fea80014f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098657/dc0c174a3b043f562ba8fbbbf0368ad9be8b2703e0d4493a0abd1ea1edb65e8d.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098657/4c053ce3c86815f028867a2dbc97533f3fa11552cd587e36ddc2026a3ad615af.jpg"
 	],
 	"releaseDate": 20260212,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Strategy",
+		"Puzzle"
+	],
+	"intro": "Paint. Magnets. Puzzles. Friends. Redemption. Multiverse. Oh, and... portals.",
+	"description": "Welcome to ChromaTec, the universe\u2019s leading producer of the ChromaGun (patent pending)! Here at ChromaTec, colors are magnets! Well, not exactly. Magnetoid Chromatism\u2014a physical property of the pandimensional realm\u2014is a bit more complex than that. In layperson\u2019s terms: Walls attract objects of the same color. All kinds of objects! Like large boxes. Or small boxes. Or medium boxes! Or super-safe, friendly, decidedly non-murderous WorkerDroids*. (List not exhaustive)\n\nUse your refined painting and color-mixing skills to voluntarily solve intricate puzzles on the ChromaTec Testing Track for ChromaGun Research Purposes, Mark II \u2014 aka ChromaGun 2.\n\nPlease note the following are not valid reasons for non-participation:\n- Not having participated in the Testing Track Mark I\n    (aka ChromaGun 1; no prior knowledge necessary)\n- Color-blindness\n    (A color-blind accessibility mode is available at no extra charge)\n- Fear of birds**\n- Fear of magnets (They\u2019re colors, not magnets)\n- Fear of being involuntarily forced to perform tests on an experimental color-based firearm (this will never happen)\n\nChromaTec would like to remind you of the following important disclaimer:\nNot solving tests as instructed is not advised.\nBreaking the ChromaGun is not advised.\nActivating a portal to a parallALTERNATEel uniREALITYverse is not ADVISEDadvised...\n\nChromaLABS would like to remind you of the following disclaimer:\nChromaLabs is the universe\u2019s foremost\u2014and only\u2014manufacturer of the patented ChromaGun. Our world-class engineers are all [redacted] free [redacted] and [redacted] motivated [redacted] to [redacted] ensure that our testing grounds meet the following criteria:\n- Unbreakable tests: No constant restarting of test chambers necessary\n- Removable paint: Painting and mixing is fine, but undoing it is even better\n- Advanced puzzles: Physics challengPUZZLes, clever paintPAINT mechanics, and even [redACTED] oh TWO i [REDacted] UNIVERSES have a CANNOT EXIST bad IN feeling THE SAME about REALITY this.\n\nWe hope you enjoy your brief, pleasant, VOLUNTARY participation in the ChromaLabs CHROMATEC Testing TRACK.\n\n* WorkerDroids may be less non-murderous than implied.\n** Except chickens",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "9.91 GiB"
 }

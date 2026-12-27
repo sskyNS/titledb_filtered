@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000108193/cee03b93867e02ac00f45aedacff8b229ccdac9bc002e684fbc4463185bdd511.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/613fd030c8e04bca832c865a90672c12_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cee03b93867e02ac00f45aedacff8b229ccdac9bc002e684fbc4463185bdd511.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/96e4d0c1b7966cbfefd460c7137729266eee1363c63402a9152dce1058e42283.jpg",
 	"publisher": "Aspyr",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a059e932c70470ec542c664bca07e64ebb995cf84f57b6de323f8d86f11a3897.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/26b76978b0bdde7677595f503efe9d36786f4fc09da4e39c1ba7888f8d82ffcc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/943c8ba5aef74f2fcea83ea645fe3b0a5caaa08b2b94fabb06b1f558001a458c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ae586307b94793bf9b8534d703c846aeab4bb5cbfc52efef0b81345c9430664f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dbe013a24d62e18268ced74ac03630956127fc6197b969756952c33265f159b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a1e86ecaea4189685779a04ec690265690e362b6460d90158d4c5459b5e1132.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108193/a059e932c70470ec542c664bca07e64ebb995cf84f57b6de323f8d86f11a3897.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108193/26b76978b0bdde7677595f503efe9d36786f4fc09da4e39c1ba7888f8d82ffcc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108193/943c8ba5aef74f2fcea83ea645fe3b0a5caaa08b2b94fabb06b1f558001a458c.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000108193/8a1e86ecaea4189685779a04ec690265690e362b6460d90158d4c5459b5e1132.jpg"
 	],
 	"releaseDate": 20251118,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Puzzle",
+		"Multiplayer"
+	],
+	"intro": "The Definitive Edition of the critically acclaimed action-adventure, now available on Nintendo Switch\u2122 & Nintendo Switch\u2122 2!",
+	"description": "The cinematic action-adventure that forced Lara Croft to grow from an inexperienced young woman into a hardened survivor has been re-built for next-gen consoles, featuring an obsessively detailed Lara and a stunningly lifelike world. Lara must endure high-octane combat, customize her weapons and gear, and overcome grueling environments to survive her first adventure and uncover the island\u2019s deadly secret.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Drug Reference",
+		"Intense Violence",
+		"Strong Language"
+	],
 	"dlcs": [],
-	"size": "18.11 GiB"
+	"size": "29.30 GiB"
 }

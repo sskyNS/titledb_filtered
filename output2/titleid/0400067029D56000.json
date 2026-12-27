@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000135169/8468fcbd1f36c8b88615fb87a6b84fd4b4860a6d6d28b1b2a8098c3a69cc6423.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/77fde7a016c8406bbd8769f63c476220_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8468fcbd1f36c8b88615fb87a6b84fd4b4860a6d6d28b1b2a8098c3a69cc6423.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d4ad5352e90f10735bf803f8600fb78cbe095bdd4ed95529178e4378dcee6a4f.jpg",
 	"publisher": "Luckshot Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/dba0dae1f22eada096dcf0ee146b8954069b660b864af5758b6c74c88808d8b1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/21fb5ce9d25e9d92efa6ddc73188fde89d7bdfbbee7a8e8a261cc8bf0525e5ca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2773bf87dcf447c7e75fe8a04adcba5ee8e33f27cec7ebad1d91426050dbdb09.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cb35058256df94105437e3277ee415bcf3141dcd3bc812340d619d324fcc1f34.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/82a4de4fc9ed1d39bb0e39b8030215a24e72c517730d65ce006d3f43059171dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a9f737be0a92c7424a75f75b91af4465a94b483775e03bcd5c1364fcc293125b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000135169/dba0dae1f22eada096dcf0ee146b8954069b660b864af5758b6c74c88808d8b1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000135169/21fb5ce9d25e9d92efa6ddc73188fde89d7bdfbbee7a8e8a261cc8bf0525e5ca.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000135169/2773bf87dcf447c7e75fe8a04adcba5ee8e33f27cec7ebad1d91426050dbdb09.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000135169/a9f737be0a92c7424a75f75b91af4465a94b483775e03bcd5c1364fcc293125b.jpg"
 	],
 	"releaseDate": 20261224,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Adventure",
+		"Action",
+		"Multiplayer"
+	],
+	"intro": "A new kind of 3D platformer",
+	"description": "BIG HOPS is a 3D platformer, action-adventure with deep movement, fresh frog-tongue gameplay, where you can grow veggies to build paths forward! Now with 8 player online co-op.\n\nYou'll play as Hop, a young frog who's been kidnapped from home by a trickster spirit called Diss. He has a mysterious, important mission and needs your help, but you just want to get back to your family... After a bit of searching, a wiry old Raccoon offers to build you a way home if you can find a few Airship Parts.",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"ru",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Crude Humor",
+		"Mild Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
-	"size": "3.53 GiB"
+	"size": "3.91 GiB"
 }

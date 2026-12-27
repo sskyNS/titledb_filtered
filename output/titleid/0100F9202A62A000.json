@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138380/27509be8bc4a13e13ed080c364f8d5198c28f81f5f47da0202a2123ed6aa10a2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138380/cf400cab3a8b226dfc8075230166e33fd025d805258cef86914215bcdcf1f189",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/27509be8bc4a13e13ed080c364f8d5198c28f81f5f47da0202a2123ed6aa10a2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ae561a8a80abe53bdf43e491ce36f46d54e4ee136653baf69e7b87b7665a4a33.jpg",
 	"publisher": "Alawar Premium",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9e6aceb638f5c973588e263e0b111ed9641fa010fe594f43fa22186f9e021d61.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dce2fde62007870f0e7a8f83dbc117c0f3bd6aa212d4f3fa811bf427b731ec97.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d162be8a696e7fbd76d999085ee789528e944880615c12f66c522820a0400220.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1bac03914cf1f8ee3681863c5778bb0b60b29f9193fc69b6bf2353995118e206.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5dd7d5a18ccf5f9f07e251bb41061b61a229512f4e1ae9b6035355963049cb77.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/269556e454f32f372921c58f9ec2d558d84c6b29cbe20ea3a23a8085ff5b83c6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138380/9e6aceb638f5c973588e263e0b111ed9641fa010fe594f43fa22186f9e021d61.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138380/dce2fde62007870f0e7a8f83dbc117c0f3bd6aa212d4f3fa811bf427b731ec97.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138380/d162be8a696e7fbd76d999085ee789528e944880615c12f66c522820a0400220.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138380/269556e454f32f372921c58f9ec2d558d84c6b29cbe20ea3a23a8085ff5b83c6.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Adventure"
+	],
+	"intro": "You're a security officer deep within Area 51.",
+	"description": "A \"SIMPLE\" JOB\nSecurity 51 is an atmospheric security guard simulator filled with mystery, paranoia, and unsettling anomalies. You're on duty in the underground bunker of Area 51, where the most dangerous part begins at the elevator: the shaft descends for miles down to unknown levels. Whether it's laboratories, anomalies, inhumane experiments, or something alien\u2014you're not supposed to know. Your task is simple: let in those who have access and stop those who don't... even if everything looks \"right\" on the surface.\n\nSECURE, CONTAIN, PROTECT\nEveryone who passes through your checkpoint carries papers and passes. Your job is to check names, positions, clearance levels, and time, ensuring the number of people entering and leaving matches, and pay attention to any oddities. As time passes you'll catch yourself thinking that something's wrong more and more, and the only thing to rely on will be the protocols. But even they can be wrong.\n\nTOTAL CONTROL\nWith experience, you'll gain increasingly more accurate methods of identity verification, such as blood testing. Did that janitor simply open the wrong door, or are they a spy for an enemy government? Or are they not even human? When in doubt, quarantine the suspect. Sometimes you'll make mistakes and lock up an ordinary employee, and sometimes you'll find a titanium cell ripped open from the inside. Some decisions will have immediate consequences, others only after several shifts.\n\nCONTAIN THE THREAT\nThe consequences of every mistake go far beyond issues in the workplace. Let the wrong person out, and the infection will ravage the city. Isolate suspicious employees, investigate anomalies, and launch new operations to contain the threat before it's too late.\n\nRemember, it's not just about who you let in, but who or what you let out into the world.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"pl",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Partial Nudity",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "249 MiB"
 }

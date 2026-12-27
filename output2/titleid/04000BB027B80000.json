@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122293/38239fcddc3a89641e3e3b47b4382da5d5b034e23a54e46fa5b69fa06816be1f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122293/36031a86572a3ce28ba262fa06565629f3869b6845303e4df0878f688aa2dfdf",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/38239fcddc3a89641e3e3b47b4382da5d5b034e23a54e46fa5b69fa06816be1f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/85aae2d4fb3f5dce382b6b47bd0d8ebc12b60e609222b8fafc38dc16f5417111.jpg",
 	"publisher": "Atari",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/156535a99378ac72369a2f92fc7dd55d986f07106ba2a03c2f28c10630daf7be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c7accd06ddc68803b19dd6558a278adefa5704ee72cf91d391cd7822581231f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7007e7ab0488c063a6d2a92f3f9c75b1c0cba3c8a9308dbf9e6975aa171c3a1e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15caf15acad2fc79e67fc35f066eac40c7af4cfae31d2c98742992968817285c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/08745c2a99557f3bc7013ec0177191fbd918d41a89ce975992950c43c9c5763f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1ced349c627a035d855653ed26532c0ae12218b070a4a9fe49058df2704c9bf3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122293/156535a99378ac72369a2f92fc7dd55d986f07106ba2a03c2f28c10630daf7be.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122293/1c7accd06ddc68803b19dd6558a278adefa5704ee72cf91d391cd7822581231f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122293/7007e7ab0488c063a6d2a92f3f9c75b1c0cba3c8a9308dbf9e6975aa171c3a1e.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122293/1ced349c627a035d855653ed26532c0ae12218b070a4a9fe49058df2704c9bf3.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Racing",
+		"Sports",
+		"Lifestyle"
+	],
+	"intro": "Decorate the DreamHouse\u2122 through the decades, while playing classic Barbie games",
+	"description": "Decorate the DreamHouse\u2122 through the decades, while playing classic Barbie games in this cozy and creative game. Barbie\u2122 Rewind pulls you back in time through iconic eras of Barbie with stunning pixel art and retro style. Your bestie, Barbie, invites you into her world and entrusts you to update her DreamHouse with your unique style, using items from 65+ years of Barbie history.\n\nChoose from three retro DreamHouse designs for your exterior facade, walls, and floors. You can even mix-and-match them from room to room. Style each room with a fabulous collection of furniture, decor, and accessories, inspired by real Barbie playsets throughout the decades. From a classic pink vanity to a \u201890s inflatable chair, make the DreamHouse unique to your style and creativity.\n\nBarbie has also left you her game collection of 16 Barbie video games from 1991 through 2007. Titles include Barbie\u2122Pet Rescue, Barbie\u2122 Horse Adventures\u2122: Blue Ribbon Race\u2122, and the never-before-released game, Barbie: Vacation Adventure.  Play through the collection to complete additional quests and unlock more items.\n\nPlenty of familiar friends (Ken, Teresa, and Christie!) pop in to get your help with designs for them, too. You can also flip through the pages of Barbie history in the beautiful digital Lookbook.\n\nFEATURES\n\n- Decorate the DreamHouse! Help Barbie decorate with furniture, decor, and accessories inspired by Barbie playsets throughout the years.\n\n- Express Yourself. With 250+ pieces of furniture, decor, and accessories to unlock, the possibilities are endless.\n\n- Play 16 classic Barbie video games.\n\n- Barbie is calling! She leads you through the game and calls you with regular updates and new quests to complete.\n\n- Exclusive digital Lookbook. Flip through the pages of Barbie history, featuring the stories behind some of her most iconic DreamHouses and playsets.",
+	"languages": [
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "7.38 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121956/051ed3ec2a1c6a6a0328e470dd90bee67fc823b51369617d75022d86529dcdc1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/459744910d974420ac9f37b4f842ac0f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/051ed3ec2a1c6a6a0328e470dd90bee67fc823b51369617d75022d86529dcdc1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6a7973e68f428f6eca2a9c545620b449670dfbf55a521b884ec1adef7a52fc5d.jpg",
 	"publisher": "Outright Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0b6906c6f3729246b8bc6361077856ae9c100010388460f26320b1da339f8572.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/42ea4e5e5ad4235971dc81c207d9c426d346bdacab43d42e6e549d9ceb1ba22a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a0326871bb7044e7c70497f5c9f1b906c8a3346f2738a07f6ff4e8eefb6cf3ef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b905bbaa65a115d09187afd1c8f8fcc35f3ec3ebf035464583a8ca6c60386eaa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/619bd0a2d5a400ca52e7c16c5915042fb02b26f73f44212257efad0768e14e00.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3b5e284becd68d2f1492b34fea0db3bcfef77c9c8b1dc7bbc7c88a4c231df4c4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121956/0b6906c6f3729246b8bc6361077856ae9c100010388460f26320b1da339f8572.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121956/42ea4e5e5ad4235971dc81c207d9c426d346bdacab43d42e6e549d9ceb1ba22a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121956/a0326871bb7044e7c70497f5c9f1b906c8a3346f2738a07f6ff4e8eefb6cf3ef.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121956/3b5e284becd68d2f1492b34fea0db3bcfef77c9c8b1dc7bbc7c88a4c231df4c4.jpg"
 	],
 	"releaseDate": 20261106,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Board Game",
+		"Multiplayer",
+		"Party"
+	],
+	"intro": "Play Monopoly Jr., Clue Jr., and The Game of Life Jr. Customize your avatar, unlock rewards, and enjoy local multiplayer fun for up to 4 players.",
+	"description": "Get ready for a big, colorful game night full of laughs, surprises, and \u201cjust one more turn!\u201d moments! This collection brings 3 classic junior board games to life in one exciting video game made for kids and families.\n\nRace around the board in Monopoly Jr., where every dice roll can help you grab cool places, collect money, and become the last player standing. Put on your detective hat in Clue Jr. as you search for clues, cross off suspects, and solve the case before anyone else! Then jump into The Game of Life Jr., spin the spinner, drive your car along the path, and collect stars as you go.\n\nPlay on your own or in local multiplayer for up to 4 players on one console. Create your own adorable avatar and make it truly yours with fun customization options and unlock new looks and cosmetic rewards just by playing matches.\n\nEasy to learn and packed with exciting moments every round, it\u2019s perfect for family game nights, friendly competition, and big smiles from start to finish!\n\n3 CLASSIC GAMES IN ONE: Play Monopoly Jr., Clue Jr., and The Game of Life Jr.\n\nFUN FOR EVERYONE: Kid-friendly rules that are easy to learn and play fast.\n\nLOCAL MULTIPLAYER PARTY: Play together with up to 4 players on one console.\n\nCUSTOMIZE YOUR AVATAR: Unlock fun new looks and cosmetic rewards as you play.",
+	"languages": [
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors"
+	],
 	"dlcs": [],
 	"size": "1.23 GiB"
 }

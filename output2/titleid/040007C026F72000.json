@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118474/528b28b892e11782cf4e72e6a392961fc4bc8f76753cd2de156c4312726839cb.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/26fd2afebdc04ab78738351d0e868e40_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/528b28b892e11782cf4e72e6a392961fc4bc8f76753cd2de156c4312726839cb.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/aa16994dd7154399b167db97226bd2849b4ad34e0288562b24ffea9ec335c463.jpg",
 	"publisher": "AMATA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/84cc2555097a4217fbf224a93cad5094592708b1fb145269842d86ad9815a6fc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5b7d54b1846a0f271ab130cfc08a5752d713e1b5940d7509d72888cf68ae3aad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/829b9715ace268cfde836c08ba8db12ac121714109034785dd1192a9f701af94.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/97275127cebd1574c9d787f3d930f418ba3fdadd7b691720bb7a9f99e44adbd9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1dbc82f5ca918ef57eaa52af162c4fa859305cc86981c22552cfe75cdbfa4b83.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/41d61ea00a8892101981767c2840f04469b55886a1978bfa92d6a383909011c8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118474/84cc2555097a4217fbf224a93cad5094592708b1fb145269842d86ad9815a6fc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118474/5b7d54b1846a0f271ab130cfc08a5752d713e1b5940d7509d72888cf68ae3aad.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118474/829b9715ace268cfde836c08ba8db12ac121714109034785dd1192a9f701af94.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118474/41d61ea00a8892101981767c2840f04469b55886a1978bfa92d6a383909011c8.jpg"
 	],
 	"releaseDate": 20260826,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Adventure",
+		"Other"
+	],
+	"intro": "- Two fluctuations at journey's end -\nBeautiful countryside novel and walking simulator",
+	"description": "NOSTALGIC TRAIN is a mystical and melancholic first-person adventure/walking simulator set in the Japanese countryside, where you solve not only the mystery of the missing people of Natsugiri, but also that of \"yourself\".\nIt contains both a story mode, \"Two fluctuations at journey's end\", and a free mode, where you can explore the world of Natsugiri at your own pace.\nRelax and immerse yourself in a fantastical world full of tragic stories and beautiful nostalgic scenery, created by the Japanese indie game developer, Tatamibeya.\n\n*Recommended by the 22nd Japan Media Arts Screening Committee*\n\n\u3010Story\u3011\nI was so dazzled that I could barely open my eyes. The singing of the cicadas and the humid air surrounded me. The air is filled with the faint smell of the sea breeze.\nI'm sitting on a wooden bench in an old station building.\nWhere is this place? And... what am I doing here?\n\nA nostalgic countryside.\nA station marked \"Natsugiri\".\nA single-track railroad.\nAs if stepping out of the purest of white light, I woke up here, my memories gone.\nI could not find anyone in this strange place...\n\n\u3010About the Nintendo Switch\u2122 2 \u3011\nThe Nintendo Switch 2 offers the following enhancements over the Nintendo Switch\u2122 version.\n\nResolution:\n3840p (2160p)\n\nMaximum frame rate:\nUp to 60FPS\n\nMouse controls:\nSupported when using Joy-Con\u2122 2\n\n\u3010Please Note\u3011\nThis title can only be played on Nintendo Switch\u2122 2. A separate title, \"NOSTALGIC TRAIN,\" was released for Nintendo Switch\u2122.\nSave data is not compatible between this title and that one. Please be careful to avoid duplicate or mistaken purchases.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Violent References"
+	],
 	"dlcs": [],
 	"size": "822 MiB"
 }

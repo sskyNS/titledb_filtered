@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136719/21cdb9c3ae3768307074cbcfe522498f18fc42074add013d0279cda02bb3ce37.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/bb59e604c09f4f299084b3ac432dea75_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/21cdb9c3ae3768307074cbcfe522498f18fc42074add013d0279cda02bb3ce37.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7e86b43befe477dd42b5d1ef99a5252414325b8c7032cc822363cf24579ddf6a.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5bbb283c4ede50aaf26bc77be3d41b68b0b3d1ce6a017e2168806cddb4d5283d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/183fa8c147c53b78868eb3ef1e7e29256159ddc3e37addddb9b0de75f3dae4b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4bed282993b0fb9f68da7006cb5bc37e725001731b16485f69d6ee824653eed1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/740b7bda48f76ccaf80b9f7d83d01a22c372a4351f360d64682cf7b9f5f9ca2d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e2f3f08afb40e9a76e2d2710211cbfe66947cfd095ae1a1439a586bf6e475700.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/50bd80bab8c0f343bed1fca2b7aae7b3b525f09836b0bf362f26593fa1262c54.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136719/5bbb283c4ede50aaf26bc77be3d41b68b0b3d1ce6a017e2168806cddb4d5283d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136719/183fa8c147c53b78868eb3ef1e7e29256159ddc3e37addddb9b0de75f3dae4b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136719/4bed282993b0fb9f68da7006cb5bc37e725001731b16485f69d6ee824653eed1.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136719/50bd80bab8c0f343bed1fca2b7aae7b3b525f09836b0bf362f26593fa1262c54.jpg"
 	],
 	"releaseDate": 20261224,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation",
+		"Racing",
+		"Other"
+	],
+	"intro": "Life of Fly 3 features 10 short stories each revolving around the lives and weird thoughts of different flies. It's a reflection on human society and our daily life.",
+	"description": "Life of Fly 3 features 10 short stories each revolving around the life and thoughts of another fly.\nIt is an interesting yet relaxing narrative flight game like no other.\n\nYou jump into the role of a little fly which is collecting its thought while exploring its own living environment.\nEach fly talks about its life, about some things that happened to them, and about some almost philosophical thoughts they had.\n\nBe prepared to experience some very unusual content, some interesting thoughts that go way beyond the normal life of a fly, and some entertaining short stories with a twist.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "3.10 GiB"
 }

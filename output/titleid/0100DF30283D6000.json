@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000125361/6337bbeb4c8ae2f4dec400d770c2e266221cea8aa94ebaf1f0d8e46952499152.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000125361/6baf6a7f0c9986d99a60711bd30eafe51f9ad762a792607ce9511e086419c936",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6337bbeb4c8ae2f4dec400d770c2e266221cea8aa94ebaf1f0d8e46952499152.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ef994b72bcf3e03bfe656a48c315c9997ad1662e43ab5a04e221e0792f739251.jpg",
 	"publisher": "Merge Conflict Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1ea7280c1210123327a395e414964360af000b67a16413dfc8ca134201d4f8ab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b577b1415804ce8debb33b9edebccc9e0f1bb194bee405bb593516675ab6f6d7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/00e54234174e51279d139274e59540552b536086ca0dadf65ebb60e67d48f7b9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c7359f2805b7c60e54d6f4ade6d0127a5599fe58c79586998ac8cd380b1075b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5ef461d83eab1c3747e45cb40422ba14ddb3e49b0d9d63b3c83679ea21461b22.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0d460a97add21cda820880d1fcb323269e277ef6a89ad68cf4c4f85f7d2c006e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125361/1ea7280c1210123327a395e414964360af000b67a16413dfc8ca134201d4f8ab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125361/b577b1415804ce8debb33b9edebccc9e0f1bb194bee405bb593516675ab6f6d7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125361/00e54234174e51279d139274e59540552b536086ca0dadf65ebb60e67d48f7b9.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125361/0d460a97add21cda820880d1fcb323269e277ef6a89ad68cf4c4f85f7d2c006e.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Mine, refine, and sell gemstones in Gemporium, a cute, fast-paced shop management game.",
+	"description": "Grow your small gem business in this short, casual simulation miner, Gemporium! Manage your time wisely between mining gemstones, refining them for more profit, and selling them to awaiting customers. After your Grandmole goes on vacation, you\u2019re in charge of running her shop, and you quickly learn it also comes with a price of massive debt. Now, on top of building your business, you must appease the Loan Shark without going broke!\n\nGemporium features a timed day cycle where you have to balance completing tasks and running the gem store. Each day consists of:\n\nMining\nExplore deeper and deeper in the local mines to stock up on gems of different rarities. Utilize various mining tools to prevent cracks and maintain the highest quality product for your shop!\n\nRefining\nPolish and prepare your recent finds in the mine to convert those lumps of rock into something collectors adore! Unrefined gemstones sell for way less than their refined counterparts, so make sure to visit the refinement table before you set up shop.\n\nSelling\nSell your stockpile of gems to eagerly awaiting customers, but make sure to keep their tastes in mind to maximize your profit and increase your shop's reputation! The shop is only open for a limited amount of time each day, so don't be late!\n\nUpgrading\nUpgrade your tools, shop, and home to progress from being an anxious little mole to a master market manipulator.\n\nCozy Features\nFor fans of a more relaxed experience, there are multiple options that modify how much you have to rush to meet objectives! Activate Cozy Mode to turn off the daily timer entirely and play at your own pace. Worried about paying your inherited loan off in time? Use the Reduced Debt Repayment option to pay the Loan Shark less often.\n\nCosmetics!\nTrade gems for hats and furniture in the Bazaar! Some cosmetics have particular prices so make sure to utilize gem modifiers to produce the perfect trade.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "703 MiB"
 }

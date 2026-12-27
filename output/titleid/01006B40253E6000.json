@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000105716/fc7bcf91311e164e8d3cbaeac3103fd5ef830e61806bc8c81beca0426f69f65c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000105716/3100c1230cedd31fba1dbf4774fbff3c1e59a6722478d0c2897f04c1796762f6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fc7bcf91311e164e8d3cbaeac3103fd5ef830e61806bc8c81beca0426f69f65c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/46018437c1e044208960f2aac150081c56c1a77be252fd2315f27a1064dfff69.jpg",
 	"publisher": "Kooapps",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9d243a356551dec0b81bb3927ea07eb6bb430e9ebd489c3bbed6f636d3580ce3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b610aba1cc3b931150d76cc33095201c036cfdaaa27db670b22ab388c80a0a79.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e98beae1b08e33706d995d939bd703c9c891632695c4d50b1e0f4a5d0d4182d5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ca04e1e7e81025184af4caf3cc89abff76b2efef92eb67d5172a6f6f10bd2a4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/674ed9ad51511671bf8bf67a1db5bad8d69f0290d6bb4eeb1de48f1bda907ef9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9389db577cc0fa01d959169d7cb313f644c777c9837524a2ab0e5296d32a8765.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000105716/9d243a356551dec0b81bb3927ea07eb6bb430e9ebd489c3bbed6f636d3580ce3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000105716/b610aba1cc3b931150d76cc33095201c036cfdaaa27db670b22ab388c80a0a79.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000105716/e98beae1b08e33706d995d939bd703c9c891632695c4d50b1e0f4a5d0d4182d5.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000105716/9389db577cc0fa01d959169d7cb313f644c777c9837524a2ab0e5296d32a8765.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Music",
+		"Action",
+		"Arcade"
+	],
+	"intro": "Tap to the Music Rhythm Beat",
+	"description": "The original all-time classic piano game Piano Tiles 2\u2122 just got fine-tuned for Nintendo Switch\u2122!\n\nTap to play your favorite tunes, together with over 1 billion players around the world!\n\nDon't tap the white tiles! Tap the black tiles in sync with the melody and make sure not to miss any tiles! Focus and concentrate to maximize your score with your fast reactions!\n\nGame Features:\n* Enjoy smoother gameplay, with cool graphics and easy to play mechanics that are accessible to everyone! Let\u2019s play the piano everybody!\n* Enjoy continuous piano games with no ads and no interruptions.\n* More albums and music unlocked!\n* Challenge your finger coordination speed with an abundance of different songs! Breathtaking rhythm tiles have no limits!\n* Feel the risk and excitement when you play our Top Challenge mode! Thriller in the beat!\n* Updates with numerous popular song styles: classical, ragtime, waltz, lullaby, opera, dance and many more to satisfy different tastes.\n* Share your record with your friends and compete worldwide with players on the ranking list!\n* Experience the feeling of a concert with high quality music in Piano Tiles 2.\n* More challenges, more bonuses, and more satisfaction!\n\nWe'd love to hear your suggestions and comments! Please send us any feedback at support@kooapps.com, or you can go to the in-game settings to contact us. We will address your issues as soon as possible.\n\nThank you so much to all our Piano Tiles fans. Making games for you all is a dream come true!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "198 MiB"
 }

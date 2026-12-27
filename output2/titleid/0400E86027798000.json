@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000120811/1c9a57c54ca702272ece53780fb4093c0ba0e70dcad0b1434fb05b95ce2d207f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000120811/654e5f1f0e75816442ca9212b846e79d79ddad56c4af99cfe0152290e7de3196",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1c9a57c54ca702272ece53780fb4093c0ba0e70dcad0b1434fb05b95ce2d207f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bace99d21f686b622d73ce9866b5361e94dbd2b1320d068075c4a4d95aae15de.jpg",
 	"publisher": "Polyarc",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cf2944d4d4ccc6a97507d920a7ba40e56855d8ab76a86bd1f2f22ea82795d90c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/124d8a24e9911f42fc8f5cd8ed974570a6c2f66e994a4eadb8c1396ecd2d8f6b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/419d68f0c8e1d6d787ecfa1dde4c8e6e06b3ea63ed78b7a1035efec5bbf14506.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/27163f2d96d92133c74b41ff5ea435ff49ad38d5b1954f84c6cd9d4f1a654dd0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3301bbf37dec922ae13d234a44b24e015fb8eeebbfbf18261ea9f5713ca0bb99.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6621651a2833c09228d2367aa5478423e5f740a2a195e31eaa3eb2686925528.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120811/cf2944d4d4ccc6a97507d920a7ba40e56855d8ab76a86bd1f2f22ea82795d90c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120811/124d8a24e9911f42fc8f5cd8ed974570a6c2f66e994a4eadb8c1396ecd2d8f6b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120811/419d68f0c8e1d6d787ecfa1dde4c8e6e06b3ea63ed78b7a1035efec5bbf14506.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000120811/f6621651a2833c09228d2367aa5478423e5f740a2a195e31eaa3eb2686925528.jpg"
 	],
 	"releaseDate": 20260716,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Platformer",
+		"Puzzle",
+		"Action"
+	],
+	"intro": "Journey through the pages of a living fable.",
+	"description": "Explore a Fallen Kingdom\n\u2022 Venture through a mythic land marked by the ruins of a ancient realm slowly being reclaimed by an enduring and untamed nature.\n\nGuide an Unlikely Hero\u00a0\n\u2022 Form a powerful bond with Quill, a small and courageous mouse who looks to you for guidance, protection, and trust at every step of her journey.\n\nEmbark on a Timeless Tale\n\u2022 Uncover hidden secrets, navigate puzzling places, and confront arcane forces in an intimate yet epic fable inspired by classic fantasy adventures.\u00a0\n\nOptional Local Co-Op\nPlay together as Quill and the Reader, each using a separate controller\n\nAdditional Features\n\u2022 Explore a fallen kingdom slowly reclaimed by nature\n\u2022 Guide a tiny hero through mysterious places and towering dangers\n\u2022 Solve handcrafted, diorama-like environmental puzzles\n\u2022 Discover hidden secrets and surprises off the beaten path\n\u2022 Face arcane threats with optional \u201cskip combat\u201d accessibility\n\u2022 Uncover an epic and heartfelt tale of a hero who needs you\n\u2022 Thoughtfully designed and lovingly crafted by a small team\n\u2022 Critically acclaimed with over 160 awards and nominations\u00a0\n\u2022 Orchestral soundtrack by acclaimed composer Jason Graves\n\nMoss: The Forgotten Relic brings Moss: Book I and Moss: Book II together as one complete, enhanced experience debuting and beautifully reimagined for Nintendo Switch\u2122 2.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "10.27 GiB"
 }

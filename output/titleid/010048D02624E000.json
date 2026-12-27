@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000112331/d74d2f8c4a5ee08420175cdbc828f8f9d6fa5f0b261670dd9c7add0ad2d874b2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000112331/9e8d6a9c9190a6ed6a8e64c50fa58b434ca1ab4168f2c6c43d3806c64f707380",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d74d2f8c4a5ee08420175cdbc828f8f9d6fa5f0b261670dd9c7add0ad2d874b2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e54f879ed6fe96373759709cd986285186d7464aa81b5d4de2a569337c47d657.jpg",
 	"publisher": "Shanghai QuanYu Network Technology",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3f96a4ffd074aaae7ec75adb9141ee1212ff8ea2ac8985825d988c0cbadfa2d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ed6d6936e1be954d4dc69d0d071278712c3cfbd53c115d77920da68918c20944.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e85e2ed82cc2fc6760f70adecba922716ac7a34c981b638b50d82d130dc83733.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/851e8f4cc80e0b81e9c50ba1bed73ca3a389dae2b771b9fb2712f311accede7f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b35f0486627677abbc8ff81df24e2f9d6fc5f1fe872d25b0389dd77ae41273a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bea14c9510f08502143fbd7de4b766b7836135cade1b515efc1c465159c0fd8c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000112331/3f96a4ffd074aaae7ec75adb9141ee1212ff8ea2ac8985825d988c0cbadfa2d1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000112331/ed6d6936e1be954d4dc69d0d071278712c3cfbd53c115d77920da68918c20944.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000112331/e85e2ed82cc2fc6760f70adecba922716ac7a34c981b638b50d82d130dc83733.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000112331/bea14c9510f08502143fbd7de4b766b7836135cade1b515efc1c465159c0fd8c.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Adventure"
+	],
+	"intro": "A classic first-person dungeon RPG returns, fully remade. Explore dungeons, solve puzzles, battle monsters and uncover forgotten secrets.",
+	"description": "Dungeon Of Dragon Knight Remake is a first-person dungeon-crawling RPG inspired by classic role-playing adventures.\n\nCreate your own party and venture deep into dangerous dungeons filled with monsters, traps, puzzles and hidden secrets. Carefully explore your surroundings, discover concealed passages and mechanisms, collect weapons, armor and useful items, and strengthen your party through battle.\n\nThe game combines grid-based movement with real-time combat, character development, equipment management and dungeon puzzles. Each character has different abilities and traits, so choosing the right party formation and equipment is essential to surviving the dangers ahead.\n\nThe remake retains the core gameplay of the original while improving the visuals, controls and overall gameplay experience.\n\nGather your party, enter the dungeon once again, and discover what lies hidden in the depths of Dungeon Of Dragon Knight.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "1.05 GiB"
 }

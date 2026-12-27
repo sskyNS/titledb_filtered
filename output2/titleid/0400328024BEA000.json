@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103278/18270d614f00f709b4f16eeaf5816c06c1837213ecdea14fe24cb8bddeb93890.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000103278/a2d43029ebbd9cd0364eb382adf25f60886765c03974309de88b382709ea49c0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/18270d614f00f709b4f16eeaf5816c06c1837213ecdea14fe24cb8bddeb93890.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/435909e82c7da72d82441ac8a8a500a94039dad21ee18f37dfe775f693671fd2.jpg",
 	"publisher": "Devolver Digital",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4c6cda71f339b965879b1f52bec251440874779c7f41c30d01ae74d5f4befd9a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bfec43641e3c4821e53b98b86974e17b1be75dcb628a83d918356f3b8fa5e93f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b3fd8a80b0114cd484662b27f3120521c54255d0ac043852751bd244044b90b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15b732941537355018303e5a1c44ab2089a9867a00d13975722a54d77b246178.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a3a8da5b8adff85fd5d647cc17f14844640e051b8bfcee79e923f1f3e33d774d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0d9bdf2e3ab340b1c1f78b40b1111eed7de203dbdd7dfe3b6884a8d5e712a7c2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103278/4c6cda71f339b965879b1f52bec251440874779c7f41c30d01ae74d5f4befd9a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103278/bfec43641e3c4821e53b98b86974e17b1be75dcb628a83d918356f3b8fa5e93f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103278/b3fd8a80b0114cd484662b27f3120521c54255d0ac043852751bd244044b90b0.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000103278/0d9bdf2e3ab340b1c1f78b40b1111eed7de203dbdd7dfe3b6884a8d5e712a7c2.jpg"
 	],
 	"releaseDate": 20260611,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Multiplayer"
+	],
+	"intro": "Explore strange new worlds as a member of the ESS Starseeker crew.",
+	"description": "STARSEEKER: Astroneer Expeditions is a new multiplayer game set within the Astroneer universe with a focus on discovery, online cooperative play, and camaraderie. Exploring deep space on the ESS Starseeker, players will need to work together with the crew of the space station to complete objectives that will take them further into the unknown Regions of each planet. Plan and deploy on timed Expeditions to gather resources, complete missions, and further the goals of you, your Squad, and the entire station.\n\nExplore handcrafted and evolving worlds\nThe ESS Starseeker orbits unknown planets in the hopes of discovering the mysteries within. The Starseeker crew works together to venture deeper, unlocking new Landing Sites in a collective effort that will take players to new Regions, unique biomes with their own specific gameplay. Planet Tephra is the first stop, a world of sprawling wetlands, dense jungles, and vast oceans, covered in the wreckage of an ill-fated EXO Dynamics voyage.\n\nLead Expeditions to challenging alien worlds filled with life\nEvery planet is filled with a variety of encounters! Interesting and dangerous creatures, hazardous flora, and mysterious forces await the crew. Work together with your squad to complete missions that can be solved in a variety of ways but always requiring you to think on your feet. Then take the spoils back up to the station to craft more advanced gear to take on even more dangerous missions.\n\nUnlock gear and customize your loadout\nPlayers will have an advanced set of tools at their disposal to tackle Expeditions while they face off with the unknown perils of space. Complete missions assigned by the station's leadership and other members of the crew to unlock new blueprints and tailor your own custom loadout. You'll need it if you plan on braving the planet's toughest challenges.\n\nCollaborate with station NPCs to unravel an evolving narrative\nThe ESS Starseeker is the heart of the crew, an ever-evolving space station where players get together to plan Expeditions, upgrade their gear, and hang out with other players. Complete missions given by the Fronteer Force, the cast of elite Explorers who command the ESS Starseeker. Get to know the characters, learn about the lore, and unravel the mystery of what's really going on out here in deep space...\n\nThe adventure does not stop at launch!\nWe are excited to once again embark on a campaign to develop this game alongside our community! Now that the first version of the game is out, we want to focus on adding more regions, gear, enemies, and balance based on feedback we get from players. To keep up with progress or share feedback, join us on our website!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Language",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "4.13 GiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131862/98e411517c156505cecf766f84dbe4d7ac1954f8adf75e342e457957366598ad.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131862/bc94ea432ac05f11adf4f3f47704508507c890e0deebca3f2198908303d108f7",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/98e411517c156505cecf766f84dbe4d7ac1954f8adf75e342e457957366598ad.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0f9a25b075ef9cc4303da8f92e827879fcc3c8f68dc32b3288dd4145aa3340a4.jpg",
 	"publisher": "Acclaim",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/22e9b178db6afd04a0609990275d4e77532ae88ef5eebfa6b0383f97d7ea1073.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/28c774d3bc157e643a6a0d3bccc0e283848db39cf6d26100aa86ac2474d97fc1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/96573ee540c2ee6a88f9b3ed35472f7dcfc8ced17f3a6be71c50fde7cfa01dfc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6c300cfdfcdf70e7c3bc53f2951a00696012b01a61fc29cc7d9c7bde2bc0fe16.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0dd36a9a04bd67da3982b25aa1ae4aed2dc1b07b54bd7b60d53b21ba174530df.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131862/22e9b178db6afd04a0609990275d4e77532ae88ef5eebfa6b0383f97d7ea1073.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131862/28c774d3bc157e643a6a0d3bccc0e283848db39cf6d26100aa86ac2474d97fc1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131862/96573ee540c2ee6a88f9b3ed35472f7dcfc8ced17f3a6be71c50fde7cfa01dfc.jpg",
@@ -10,13 +15,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131862/0dd36a9a04bd67da3982b25aa1ae4aed2dc1b07b54bd7b60d53b21ba174530df.jpg"
 	],
 	"releaseDate": 20260820,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Other"
+	],
+	"intro": "GET YOUR FREAK ON",
+	"description": "Forget surviving the apocalypse. You\u2019re here to dominate it.\n\nGround Zero Hero drops you into a radioactive wasteland overrun with mutated creatures. Every enemy you destroy becomes fuel for your evolution. Absorb their remains, stack mutations, and build increasingly powerful and unpredictable combinations until you become an unstoppable force.\n\nEach run is a new experiment. Each build is a new monster.\n\nFast, chaotic, and endlessly replayable, Ground Zero Hero blends bullet hell combat, roguelite progression, and survival mechanics into one addictive loop where every decision shapes your path to power.\n\nABSORB. MUTATE. EVOLVE.\nEvery enemy you defeat drops the raw material for your next transformation.\nStack mutations, combine abilities, and create wildly different builds every run.\nNo two playthroughs are ever the same.\n\nSURVIVE OVERWHELMING HORDES\nFace massive, screen-filling waves of mutated enemies attacking from all directions.\nEach wave escalates. Each night gets deadlier.\n\nDodge, adapt, and push your build to its limits in pure bullet hell chaos.\n\nLOOT, UPGRADE, DOMINATE\nCollect resources from fallen enemies and crack safes under pressure to grow stronger.\nUnlock and upgrade across multiple progression paths, each offering powerful bonuses that shape your playstyle.\nBuild smart. Survive longer. Become unstoppable.\n\nFEATURES\nAction roguelite gameplay with deep replayability\nBullet hell combat with massive enemy hordes\nMutation system with countless build combinations\n80+ upgrades across multiple progression paths\n60+ unique enemies and evolving threats\nMultiple biomes with dynamic environmental challenges\nEndless Mode for high-skill players\n60 challenges to complete and master\nFast-paced runs designed for repeat play\nUnique dark humor and chaotic tone throughout",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Use of Drugs",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "410 MiB"
 }

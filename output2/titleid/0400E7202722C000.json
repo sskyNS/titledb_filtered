@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118234/10e051ad4e98ca3e0bdb79da3463a21ca4cf434b33c1d57152ec7d0a357aac71.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8eba5118393d447eadc9168ed6f8ff56_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/10e051ad4e98ca3e0bdb79da3463a21ca4cf434b33c1d57152ec7d0a357aac71.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9b8e80824bf401fbcbb1e2bb288bce5a8240ad4318e1ca824682ccf4ac291edc.jpg",
 	"publisher": "Slow Bros.",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2d0e8b62bf8fb8fa0fc1fc1995358ca8e52b48207faca8e246062a9f0ee0704b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e03175172597e51d262b9479cb6b9a51cfc501b7ee0b520119e6847b699619a2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9556c209d46d54a6af16f39c48266cb610bb070aebd4997b5376857ae14e22b2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/03a681952134fe74ec307c388ab924c56cdb563619c6c7725825a0c5bd5b8d39.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aebaededc5878e153ffcda96309f6dae3c221940477886665d1d0bd68e9e2811.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bdcf6e1a59134a60560361c157eb6ff3c407351a06a5cf940c363384474eac19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118234/2d0e8b62bf8fb8fa0fc1fc1995358ca8e52b48207faca8e246062a9f0ee0704b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118234/e03175172597e51d262b9479cb6b9a51cfc501b7ee0b520119e6847b699619a2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118234/9556c209d46d54a6af16f39c48266cb610bb070aebd4997b5376857ae14e22b2.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118234/bdcf6e1a59134a60560361c157eb6ff3c407351a06a5cf940c363384474eac19.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Other"
+	],
+	"intro": "A story about friendship and life on a spaceship submerged in an alien ocean.",
+	"description": "Harold Halibut is a handmade narrative game about friendship and life on a city-sized spaceship submerged in an alien ocean.\n\nIt\u2019s been 250 years since your home - an ark-like spaceship - fled an Earth on the verge of cold war to find a habitable planet to preserve the human race.\n\nYou are Harold, a young lab assistant for the ship\u2019s lead scientist, Jeanne Mareaux. While most of the ship\u2019s inhabitants have reconciled themselves to a life lived aboard the sunken ship, Mareaux still works tirelessly to find a way for the ship to leave the planet and find a new, dryer home.\n\nBut the weird, wonderful and diverse people of the FEDORA I keep Harold busy too\u2026 Until one fateful encounter plunges Harold into a world no one could have imagined - and one that may hold the key to Mareaux\u2019s re-launch plans.\n\nJoin Harold as he explores a vibrant retro-future world in his quest to find the true meaning of \u2018home\u2019.\n\nFeatures:\n- Unique Stop-Motion Aesthetics: Every element in Harold Halibut is a tactile and meticulously hand-crafted using traditional sculpting and model-making techniques.\n- Full Voice Acting: All of the Fedoras' wonderful inhabitants come to life with full English voiceover, elevating the game's narrative to cinematic proportions.\n- An expansive Character Ensemble: Meet a variety of unique characters and get to know their personalities, quirks and stories through meaningful conversations.\n- A riveting cinematic storyline: Journey through a captivating narrative, underscored by a carefully orchestrated script that blends drama, humor, and suspense.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Fantasy Violence",
+		"Use of Tobacco"
+	],
 	"dlcs": [],
 	"size": "47.33 GiB"
 }

@@ -3,12 +3,12 @@
 	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c5175bdc649290b7569b12165a06dec58286c3872cab43d7b925ff66eba5bf95.jpg",
 	"publisher": "BBG Entertainment",
 	"screenshots": [
-		"https://img-eshop.cdn.nintendo.net/i/762bceeccfc4df88a3ce307b8f6a0d12a0eaddfec2be652d7a6874f92f0d4970.jpg",
-		"https://img-eshop.cdn.nintendo.net/i/c1c82ec49045da2e2a27a181a699e25ef58dc8b5023f9693f00df347beb5e0d2.jpg",
-		"https://img-eshop.cdn.nintendo.net/i/2c8f67b778b46d5e8ac90b3090afbf8e12609b04138a0fe3565a0c42e8ad4f44.jpg",
-		"https://img-eshop.cdn.nintendo.net/i/c6f5de37551ca25c6a939e3192af732e0fbc5e56456da7e1753a00aa675c2e1a.jpg",
-		"https://img-eshop.cdn.nintendo.net/i/eaca6f2b259fa4fc57e46dd181aa4f85895abbec721f100dd80fe12115671dd2.jpg",
-		"https://img-eshop.cdn.nintendo.net/i/93367c015e27496b28e19ad3f674b1c22ce5ad16b5f6da53d397773af54cb2ef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0309424622cc6b4f141ac18c65866e69eb57084241ddcc1ddf5fd311cf2d69a5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4911ef31d78805779392e82e2f89d32cb0c5099e41ed939c6fbbe4f62915efce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e62cda6ce1cfa17364be35bc532238959a5ba70768d01d8bcea0e1e514711705.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2e413a8de5af80d3781db3dad78f9b0fb4ead6560d31d1ff57ad0c908b81d169.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9eaf9c4af4cd90d4f407a1403c003f4989b9de5dec1b3c52ade07c3092a5ff56.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4ddb9f0b1a915744448ce591a25624981793ade6b80fc8dda7808a836762f0f5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131564/762bceeccfc4df88a3ce307b8f6a0d12a0eaddfec2be652d7a6874f92f0d4970.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131564/c1c82ec49045da2e2a27a181a699e25ef58dc8b5023f9693f00df347beb5e0d2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131564/2c8f67b778b46d5e8ac90b3090afbf8e12609b04138a0fe3565a0c42e8ad4f44.jpg",
@@ -16,7 +16,7 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131564/eaca6f2b259fa4fc57e46dd181aa4f85895abbec721f100dd80fe12115671dd2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131564/93367c015e27496b28e19ad3f674b1c22ce5ad16b5f6da53d397773af54cb2ef.jpg"
 	],
-	"releaseDate": 20261105,
+	"releaseDate": 20261126,
 	"category": [
 		"Platformer",
 		"Action",
@@ -33,7 +33,9 @@
 	],
 	"numberOfPlayers": 1,
 	"rating": 6,
-	"ratingContent": [],
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "410 MiB"
+	"size": "532 MiB"
 }

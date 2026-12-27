@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131036/de6baea5f87dc7d89fc098c5f05035543c1ef0d24a11b1ae92e8ba698537c457.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131036/f09d68412bd101c8cec906df05cdf29885a98d342f7a1a89df2572ff6cfdfc2b",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/de6baea5f87dc7d89fc098c5f05035543c1ef0d24a11b1ae92e8ba698537c457.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cb142148b72b7f549e53d5464caa0f11a32ff0f5760e51b79ace7f9d362d7c98.jpg",
 	"publisher": "HuneX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/34ff5aeaf1023c58cf3786407154b7252194a350c8daecede8d8fcb0a66e57b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd63c5f656fd2a21838915228b7007ea0ac5839373aeda8d4f62a7f9e5827862.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/04897e15045c92afa93293ec306ffb328b287f78a2ae4ab217c30195bb8a28e8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/647cfdda21457d672190d29d4484d337f29fd4fcaabbabc386d4350021656d33.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d3208c72f347ae59c05347c0a3d35fb55a89c2e14f75aa6244a03d4f1dc919c9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8ac8c244387a687f6f373bf51f8fe9934da3693c6537685a3d59d75fa344e4c1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131036/34ff5aeaf1023c58cf3786407154b7252194a350c8daecede8d8fcb0a66e57b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131036/bd63c5f656fd2a21838915228b7007ea0ac5839373aeda8d4f62a7f9e5827862.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131036/04897e15045c92afa93293ec306ffb328b287f78a2ae4ab217c30195bb8a28e8.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131036/8ac8c244387a687f6f373bf51f8fe9934da3693c6537685a3d59d75fa344e4c1.jpg"
 	],
 	"releaseDate": 20261224,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "The perverse love that comes from being betrayed by those you trust.",
+	"description": "Japan, 1955. Countless incidents and allegations unfold while the main characters are trapped on a deserted island in the distant seas.\nSet on a deserted fishing village in the distant seas during the Showa Era, nine criminals and one detective come together in the mystery horror.\n\n\n\u25a0Synopsis\nThe service for the second anniversary of an actress's death is due to be held on the remote island of Ooe, beyond Tokyo's Hachijo Island.\n\nOsaki, employed by a detective agency, has received an unusual request to attend as a client's representative.\n\nThere, he finds\u2014\n\nA host no one has ever seen.\nA boat captain who never shows up for their return trip.\nMourners who show fear and contempt toward each other.\n\nThe ten guests left behind on the ominous island unravel the mysteries surrounding the their shared pasts, and actress An Ooe's death.\n\n\n\u25a0Version Features\n\u25cePackage features brand-new exclusive artwork.\n\u25ceNew character voice implemented for Hinode (VA: Ayumu Murase)\n\u25ceNewly added side stories in Extra.\n\u25ceEnhanced system features(including a BGM listening mode, voice save feature, and more)\n\u25ceMulti-language (Japanese, English, Traditional Chinese, Simplified Chinese, Korean)\n*Voices are in Japanese only",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "4.55 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128692/da1a51c79e918768af5d1556e7416c0bc906665606fd273622ecbbd5cc8cfa26.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128692/5e2cfe5c38b7143530e3d70b3333da41159969a4580972956860081eb288a50d",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/da1a51c79e918768af5d1556e7416c0bc906665606fd273622ecbbd5cc8cfa26.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a162d13acaaac20461842872b511357eea18635c4b8f02c7716a629ac8898592.jpg",
 	"publisher": "CD PROJEKT RED",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/20af2c89e26c59101263b2be7593e222093394d8a8d2b7385134da5afceed392.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/36f62c80726232e89aa81474bb841355657ef5b8fbd401f612443099b4fecb30.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/248ef8e934776fe6ebd6b3cfaaab495b3f929a224fca243fe722b4f30a441772.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5c1a634e80d36afc5b81d35feabb07ea9e48fba8d8ffa07ecb5b8b5724c742d2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/610f1294bd9b94849e49391a33d127c94e6834e93ea5dcc91b8623a407ab9eb4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d5978ad48072549f1b6b258b23562c990921e4bdec9d3a8c94a1b2d56eed2a1c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128692/20af2c89e26c59101263b2be7593e222093394d8a8d2b7385134da5afceed392.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128692/36f62c80726232e89aa81474bb841355657ef5b8fbd401f612443099b4fecb30.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128692/248ef8e934776fe6ebd6b3cfaaab495b3f929a224fca243fe722b4f30a441772.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128692/d5978ad48072549f1b6b258b23562c990921e4bdec9d3a8c94a1b2d56eed2a1c.jpg"
 	],
 	"releaseDate": 20260929,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action",
+		"Adventure"
+	],
+	"intro": "This World Doesn\u2019t Need a Hero, It Needs a Professional.",
+	"description": "If you own The Witcher 3: Wild Hunt on Nintendo Switch\u2122, you\u2019ll be able to claim The Witcher 3: Wild Hunt \u2014 Remastered for free on Nintendo Switch 2 once released!\nPlease note that The Witcher 3: Wild Hunt \u2014 Remastered is a separate download on Nintendo Switch 2, and when downloaded will be visible as a separate icon on your Home menu.\n\nThe Witcher 3: Wild Hunt \u2014 Remastered modernizes the generation-defining RPG with a range of upgrades and enhancements to visuals, performance, gameplay, and more. Become monster slayer for hire Geralt of Rivia and journey across the war-torn Northern Kingdoms to find your adopted daughter, Ciri, before the spectral forces of the Wild Hunt take her incredible power for their own. Included in Remastered are two critically acclaimed expansions \u2014 Hearts of Stone and Blood and Wine \u2014 to expand the legendary story even further.\n\nExplore a Dark Fantasy World \u2014 Journey through the war-torn Northern Kingdoms and explore richly detailed regions, from bustling cities to forgotten ancient ruins and superstitious villages.\n\nExperience an Unforgettable Story \u2014 Traverse the Continent in search of Geralt\u2019s adopted daughter Ciri, the Child of Prophecy, who is being ruthlessly hunted by the spectral Wild Hunt.\n\nMaster a Witcher\u2019s Arsenal \u2014 Embody the White Wolf and show your foes what it means to be a witcher with a variety of swords, potions, bombs, combat magic, and more.\n\nModernized and Upgraded \u2014 Refined with an upgraded skill system, revamped combat, improved visuals, and more, Remastered is the definitive way to enjoy this acclaimed RPG.\n\nIncludes Two Acclaimed Expansions \u2014 Discover unforgettable adventures in both Hearts of Stone and Blood and Wine expansions. Travel across the wilds of the Continent and the noble realm of Toussaint as new stories, characters, and choices await.",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Nudity",
+		"Strong Language",
+		"Strong Sexual Content",
+		"Use of Alcohol",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "48.57 GiB"
 }

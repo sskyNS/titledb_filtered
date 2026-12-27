@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113087/5760d68948dc277517fd315fd5b152fc148af9737699b6105ffc548527d962aa.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113087/90314c945828f75092a6f99002d03e34bdfb7e430889470646f91b0b957a9f6a",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5760d68948dc277517fd315fd5b152fc148af9737699b6105ffc548527d962aa.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/87f6126bf514b7be13d057ffb6edb9c610a4d85b172c5ab605d4d64388c6c94c.jpg",
 	"publisher": "Beep",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/21edb9d76c22a7c23508b2331bd727734b1ac87aff65fb7e8c5d96f96d2fdba7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/22b0c599483fb8abf8a7b5ff438d9ec4f05778486a8b11504ed9282fcc21f7cc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7077583f44942565de0d9f937028d80166e79b34752c4c0e26ea4e9ecab3f859.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/71e3a24f0fc7594776f1c840012b9f080e75aa8f551127eb862cc1de2c59192d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c39d0d1f524a3e06fc18e64bfe0ddcf6ef5bcf7d2e086403b3ce789efe875770.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ec0932678477e419aa09a819a52235ed42f2a5efccb6fe385411f753bb04d30.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113087/21edb9d76c22a7c23508b2331bd727734b1ac87aff65fb7e8c5d96f96d2fdba7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113087/22b0c599483fb8abf8a7b5ff438d9ec4f05778486a8b11504ed9282fcc21f7cc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113087/7077583f44942565de0d9f937028d80166e79b34752c4c0e26ea4e9ecab3f859.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113087/7ec0932678477e419aa09a819a52235ed42f2a5efccb6fe385411f753bb04d30.jpg"
 	],
 	"releaseDate": 20260430,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Puzzle",
+		"RPG"
+	],
+	"intro": null,
+	"description": "inKONBINI: One Store. Many Stories is a cozy, narrative-driven slice-of-life game with light simulation elements, centered on human connection and everyday moments.\n\nPlay as Makoto Hayakawa, a college student spending her summer behind the counter of a small-town convenience store, in a colorful world inspired by early 1990s Japan.\n\nYour days are shaped by simple, tactile actions. You stock shelves, tidy displays, and prepare the store for customers, not to optimize numbers, but to settle into a comforting rhythm. Between tasks, you explore the store and its surroundings, notice tiny details, and connect with regulars whose lives gently intertwine with yours.\n\nThrough branching conversations and meaningful choices, your interactions shape relationships and reveal intimate stories of a close-knit neighborhood.\n\nKey Features\nA Cozy, Routine-Driven Store Experience\n\nEngage in light storekeeping activities like stocking items, organizing shelves, and ordering goods. These moments create a calming flow that supports exploration and storytelling rather than complex management.\n\nNarrative Focused Interactions\nExperience branching dialogue and meaningful choices as you learn about the lives, routines, and secrets of your customers.\n\nNostalgic Early 1990s Atmosphere\nImmerse yourself in a Japan-inspired setting with soft visuals, warm lighting, and lovingly crafted details that evoke comfort and familiarity.\n\nToy Capsule Surprises\nCollect and discover charming capsule toys from the store\u2019s gachapon machine. Each capsule holds a small surprise, adding moments of delight and curiosity to your daily routine and inviting you to uncover every little treasure inside.\n\nSoothing ASMR Inspired Soundscape\nEnjoy a peaceful ASMR-like soundscape filled with subtle everyday sounds that enhance relaxation and presence.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Mild Suggestive Themes"
+	],
 	"dlcs": [],
-	"size": "3.36 GiB"
+	"size": "3.32 GiB"
 }

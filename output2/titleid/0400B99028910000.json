@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000127393/766e81c699826c7a52191b830e1e9664de5cb25520a6108df22273a81c83d2ec.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000127393/c974058b588c04e2435629600a53e9fcc0a4a43d6b457f0eb57ab62f7b7d0258",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/766e81c699826c7a52191b830e1e9664de5cb25520a6108df22273a81c83d2ec.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/53871ee9160dbec258a2683683ba569119f5443e8c7bd33b74d4299a362cc28c.jpg",
 	"publisher": "Something We Made",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5ba799894ddca37cbb0588f8e4856ae012ccef6c882b5ed9ba84bdcac5ae9286.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/491d0878f7c4f381dd81e454d0cb42b65f74ad677686bf245743a9197335b7eb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6a61f127204ee720006c26649ab19781eacbc638c66066c744f993d61508775f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/827a0abce332d4689781dd9f6c3457e138ed51501c8a11349b3651599a406e99.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/04b49cebeb23b75860967f9e11c650ddab88eae21324325f6b4e021a462b21bd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9008abbd1b44d76da2b813cc2556907cb456a42a09bb8b716b457b930067ae6c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127393/5ba799894ddca37cbb0588f8e4856ae012ccef6c882b5ed9ba84bdcac5ae9286.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127393/491d0878f7c4f381dd81e454d0cb42b65f74ad677686bf245743a9197335b7eb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127393/6a61f127204ee720006c26649ab19781eacbc638c66066c744f993d61508775f.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127393/9008abbd1b44d76da2b813cc2556907cb456a42a09bb8b716b457b930067ae6c.jpg"
 	],
 	"releaseDate": 20260929,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Other"
+	],
+	"intro": "Ready your camera and set off on a new photo adventure in TOEM 2!",
+	"description": "Tie those sneakers and ready your camera, it\u2019s time to set off on a new photo adventure in TOEM 2! Head off on a relaxing journey, spurred on by your newly-awakened passion for discovering and photographing mysterious \u201cevents\u201d known as TOEMs. TOEM 2 was crafted to be welcoming for both returning fans of TOEM and those who want to jump in for the first time.\n\nExplore: Run, jump, and climb your way through all-new cozy environments, uncovering hidden paths, scenic viewpoints, and small details waiting to be discovered. The world is built to reward curiosity, so take your time and wander wherever your camera leads you.\n\nMeet: Encounter a cast of new quirky characters and adorable critters along your journey. Lend a hand to new faces, create lasting friendships, and catalogue your memories as you go along.\n\nSnap: Your camera has gotten an upgrade! Not only can you snap pictures to solve puzzles, uncover secrets, and document your discoveries, you can also use them in more unconventional ways, with new attachments letting you overcome various problems in each region.\n\nStamp: Fill your journal with stamps as you complete quests, document discoveries, and expand your critter compendium. Each stamp is not only a reminder of the little wonders you\u2019ve uncovered along the way \u2014 they\u2019re also your ticket to unlocking the next region.\n\nSet Your Pace: TOEM 2 is built to be experienced at your own pace with no time limits or tricky requirements for full completion. Listen to music on a bench, smell the flowers, admire the sights and enjoy.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Comic Mischief"
+	],
 	"dlcs": [],
 	"size": "601 MiB"
 }

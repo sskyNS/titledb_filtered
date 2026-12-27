@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000093503/c66077a7bba938fc73e7cb70ee2a0374bb0ff5459f5f66fdbc2832b9048c89c6.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e45a99e7d72246e69802971ed3874b7a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c66077a7bba938fc73e7cb70ee2a0374bb0ff5459f5f66fdbc2832b9048c89c6.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/db61022924654f5317303763950d091fc1e6e283620f152be08f5fb4c2405c75.jpg",
 	"publisher": "Viridian Software",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/9000e11c3ca921836c4ddab6891b0116d59ad7a93256f51f6377a1855376fbcb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/911ba00dbde9e7b0a92f0bc8b4b92ceebe1d5fea459c9e119c43d17a5a8f90f2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f2d139ea6a48be60641ff89961e6d904d9004c8c86bc87b272ff090c1dbbc60.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8fcec380c407227bae4eddc4dbc9027c012989d1abc237d783c09dcd25356007.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c73db8e10b68aea9738f2a208a96ee64e4f9b4c40f5c18a730753d324c9bb837.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2c95f70a5c76e8c95b48a55e627e3d883472c2f04aee5651e54f58e5e3de867e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000093503/9000e11c3ca921836c4ddab6891b0116d59ad7a93256f51f6377a1855376fbcb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000093503/911ba00dbde9e7b0a92f0bc8b4b92ceebe1d5fea459c9e119c43d17a5a8f90f2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000093503/9f2d139ea6a48be60641ff89961e6d904d9004c8c86bc87b272ff090c1dbbc60.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000093503/2c95f70a5c76e8c95b48a55e627e3d883472c2f04aee5651e54f58e5e3de867e.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "PETSITTER WANTED. A horror point-and-click adventure game. Water the plants, feed the pets, and DON'T turn off the lights.",
+	"description": "Water the plants, feed the pets, and DON'T turn off the lights.\n\na pet shop after dark is a horror point-and-click adventure game where you've taken on an odd job at a little pet shop. The owner tells you the job is easy - all you have to do is water the plants, feed the pets, and stay the night.\n\nThere's just one thing - do NOT, under any circumstances, turn off the lights.\n\nFeatures:\nA mysterious pet shop to explore\nInvisible pets to feed\nStrange plants to water\nPoint-and-click and puzzle elements\n\nNote:\nCrashes are intentional",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "352 MiB"
 }

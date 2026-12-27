@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000109969/5864b7ecf7a65a0812e3421b6d6807434475f13176e99f4ea95e4fd142d1e86b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000109969/665677fa85b61ec37eb5940951ca0f23ba0157b24886f7ae8705f7d00e3d21e1",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/94de7d6e5d4ce0c8be1f17a034a925ea62462461331efb564c94781254879d73.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3f2d0e3c5b75f15cf1fb63940ad81d75f271eaded4ac4aa9c45c65e1468e456b.jpg",
 	"publisher": "Panic",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/80216a96685ea010ce6d05934d65b2f13e9ba8e7cc1fc4eab20e64615839438f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/600da4ff774adcb634784bf93664f849280c6027a1fe5044268d924b98aec85d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/57cf22ce545e93f72b80a5415cd7acbd82e4fa9bed7830e2a8b0bc741f22c0b8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cb0756ee402f4266b7fc3f6f2f46acf452431b625abd7aab8614efb3c5850e86.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b01f3bf22502c0795d44d736c1a135fdb89c0f08bf8a451958dc7d1d2adde248.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/25ebb412ecc543128a242da0e0ed92c26c24a032c2458f055b9aa904e8f0bdfd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109969/80216a96685ea010ce6d05934d65b2f13e9ba8e7cc1fc4eab20e64615839438f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109969/600da4ff774adcb634784bf93664f849280c6027a1fe5044268d924b98aec85d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109969/57cf22ce545e93f72b80a5415cd7acbd82e4fa9bed7830e2a8b0bc741f22c0b8.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000109969/25ebb412ecc543128a242da0e0ed92c26c24a032c2458f055b9aa904e8f0bdfd.jpg"
 	],
 	"releaseDate": 20260804,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Hang out and get lost with close friends in a big world. A cooperative online walker-talker from the creators of Untitled Goose Game.",
+	"description": "Big Walk is a cooperative multiplayer adventure about teamwork and talking.\n\nSet out with your friends through a wide-open world full of challenges, puzzles, and discoveries. You\u2019ll need to work together to find your way around, stay in contact using an assortment of tools and toys, and figure out new ways to communicate when you suddenly find yourself speechless.\n\nAdventuring aside, there\u2019s plenty of time to just hang out. Sit and watch the sunset, or steal your friend\u2019s binoculars and kick them into the ocean. Spending time with friends is the best part of a big walk.\n\nFeatures:\nTalking!\nOur proximity voice chat system make voices fade across distances, echo down corridors, muffle through walls, and crackle through walkie-talkies\n\nWalking!\nFind your way around an open world together, at your own pace\n\nArms!!\nPoint, wave, and gesture (or just flail around wildly) to communicate in situations where talking isn\u2019t an option\n\nTools and toys\nWalkie-talkies, laser pointers, binoculars, megaphones, flares, whiteboards (?), cowbells (??), a big golden head (???) and more\n\nFlexible player count\nBig Walk can be played with as few as 2 players (i.e. a focused co-op experience) or as many as 12 (i.e. an absolute mess)\n\nCrossplay\nPlay online with friends on other platforms\n\nAn ending\nBig Walk is a hand-crafted cooperative adventure meant to be played start-to-finish with a group of friends",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "3.94 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000111915/1a2814923b0b2b45f1197f636c9a0b96d799bd2bd3fc6eab3d4031ef6a91011d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9a788559578f439eb416dd6ffad73961_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1a2814923b0b2b45f1197f636c9a0b96d799bd2bd3fc6eab3d4031ef6a91011d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cef2b0bef2b4d5af93c711f05b72c8b89842949a9af8b033867bf88953fb3ace.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3689955f6e2f0b8cb06912070d641725fff7800a171481734f0cf0c54d6b52b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/10af903fea623638d40c0557d5401aebdb24b74d7c31b3b31789541eb5036854.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ccfe02ceb6ffe13d801b7ccdb4c49d18fa0e6cd1986dac93004d38eee4939b6f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/61443c335a47adb2b98c25d86a74334bb7b8c19ab9b80283d719d61abd5583e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b2e829cff7f5125d57a053f47c83c225e61f815589819822c18bc7037861fe9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7f16bcdc3e92e456dd1da7a85bacced31ffcfb29545445fd4107947f75b280ce.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111915/3689955f6e2f0b8cb06912070d641725fff7800a171481734f0cf0c54d6b52b4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111915/10af903fea623638d40c0557d5401aebdb24b74d7c31b3b31789541eb5036854.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111915/ccfe02ceb6ffe13d801b7ccdb4c49d18fa0e6cd1986dac93004d38eee4939b6f.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000111915/7f16bcdc3e92e456dd1da7a85bacced31ffcfb29545445fd4107947f75b280ce.jpg"
 	],
 	"releaseDate": 20260723,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Aim to be top of THE CONVENI in town!!",
+	"description": "\"THE CONVENI\" was released by HUMAN in 1997 for a 32-bit home console.\nThis simulation game lets you experience the management of a convenience store, from assessing the actions of rival stores, local needs, and product demands, to managing the entire business and conducting sales activities such as in-store sales.\nLet's take a good look at your \"convenience store business sense\"!!\nEnjoy the experience of running your usual convenience store from a management perspective.\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol and Tobacco Reference"
+	],
 	"dlcs": [],
 	"size": "212 MiB"
 }

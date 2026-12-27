@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107220/624bf6d24ca57655a499f80d566683744892a5c28f8e37de333cba4a12054fb7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e7dc78d4205b4afd908a6f8bab4744af_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/624bf6d24ca57655a499f80d566683744892a5c28f8e37de333cba4a12054fb7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e9ff7722ea123e5fe6a13111413a14ae9d6c27298f101659df5f47dcee2bcf5a.jpg",
 	"publisher": "KONAMI",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e205a6db3cba51ddb98a25278b4e110eed702a81b17f563ea638cf20616a5b07.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/120739d4d836ff03109861571a2dfb52506d747d35da939438a3c508688ccd86.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9b77745f9bc183fcdeca431d0b6f3faf38cb48c5a376f028c1cdede3d53ff8e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/807627e546307cab7ae8421431ba2a9b24b4878fca4c21b971accb91c54f6a61.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3017cbf926ff5a27eb8563a9cc80d6c0d651538ce2584af549c8360095c9ceab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15857b8f96c565f5fda638819dca9198ea66f6754bdb85a6bbbc1c436008645c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107220/e205a6db3cba51ddb98a25278b4e110eed702a81b17f563ea638cf20616a5b07.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107220/120739d4d836ff03109861571a2dfb52506d747d35da939438a3c508688ccd86.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107220/9b77745f9bc183fcdeca431d0b6f3faf38cb48c5a376f028c1cdede3d53ff8e9.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107220/15857b8f96c565f5fda638819dca9198ea66f6754bdb85a6bbbc1c436008645c.jpg"
 	],
 	"releaseDate": 20260827,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Solid Snake's Final Mission",
+	"description": "The extreme tension of infiltrating without being detected.\nMetal Gear series, the pinnacle of \u201cstealth action\u201d Immerse yourself in the Metal Gear series, the pinnacle of \u201cstealth action\u201d where you can infiltrate and elude your enemies to complete missions.\n\nThe game takes place five years after the Big Shell incident in METAL GEAR SOLID 2: Sons of Liberty, in a world where war has become a business.\nTo stop Liquid Ocelot's uprising, Solid Snake throws himself into his final battle.\nThe battle against Liquid and the Patriots draws to a close, and the mysteries woven throughout the series are now revealed!\n\n\u3010STORY\u3011\nTHE TRANSFORMATION OF WAR INTO BUSINESS.\nIn an era where PMCs (private military companies) have risen to the top, war has become a business and the driving force behind the world economy.\n\nControlling the top five PMCs from behind the scenes is Liquid Ocelot, who fanning the flames of war even further, plans an insurrection with the goal of creating a world where warriors can lead fulfilling lives\u2014a goal shared by none other than Big Boss.\n\nUnder the theme of \u201cSense\u201d watch as the final battle of the man with Big Boss\u2019s genes, Solid Snake, unfolds.\n\n----------\nThe Screenplay Book containing in-game text from Metal Gear Solid 4: Guns of the Patriots and the Master Book detailing the story and characters are also included within the game.\n\n[Game]\nMetal Gear Solid 4: Guns of the Patriots\n*Versions for other regions can be downloaded separately from the store.\n\n[Digital Contents]\nMetal Gear Solid 4 Database\nMetal Gear Solid 4: Screenplay Book\nMetal Gear Solid 4: Master Book\n*Accessible via the in-game Start Menu.\n\n----------\n\u3010METAL GEAR SOLID: MASTER COLLECTION Vol.1 Save-Data Bonus\u3011\nIf you have save data from titles included in METAL GEAR SOLID MASTER COLLECTION Vol.1, you can receive in-game items usable in the game as a bonus.\n\n\u30fbMetal Gear Solid 4: Guns of the Patriots Bonus: Gold Camouflage\n\n*Bonus content can be obtained by playing this game respectively.\n*This requires that save data for titles included in METAL GEAR SOLID: MASTER COLLECTION Vol.1, created using the same account, be present on the console used to play this game.\n*Playing this game first, then starting to play titles included in METAL GEAR SOLID: MASTER COLLECTION Vol.1, still qualifies you for this bonus.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Crude Humor",
+		"Strong Language",
+		"Suggestive Themes",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "23.83 GiB"
 }

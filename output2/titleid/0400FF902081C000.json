@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100327/63a50760a32b879d5f7240c5cddbae1d87d3f196d821beea1a6d06e8faf44335.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100327/daa52fed28e4de36074db411b15a8f340428dfbe76abe71f3a96ad71d18f0372",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/63a50760a32b879d5f7240c5cddbae1d87d3f196d821beea1a6d06e8faf44335.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e217166b41953b8108580d04bdd52001f00d13b43fe3cd04ca8c9e4fe998345d.jpg",
 	"publisher": "Electronic Arts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4593718831745d1900a2e3013371154e9349bf2dc563e383fbb4165dceae3b03.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dad7776fe2420c89b4c738d4ef59be14b948eab13c6358fe13cef2a96293c794.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d10fe8f431323ea5a610be47d4d477277d345e1a59db544c4aa159e538641da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/70919a1ac2321c4c07d19627679406b5b3743bc8a3d19e016176f99108da1b16.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/333834ce705b535ef520fdf824893f3c8d79d0d016560c4057d5953df625f15b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100327/4593718831745d1900a2e3013371154e9349bf2dc563e383fbb4165dceae3b03.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100327/dad7776fe2420c89b4c738d4ef59be14b948eab13c6358fe13cef2a96293c794.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100327/6d10fe8f431323ea5a610be47d4d477277d345e1a59db544c4aa159e538641da.jpg",
@@ -10,13 +15,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100327/333834ce705b535ef520fdf824893f3c8d79d0d016560c4057d5953df625f15b.jpg"
 	],
 	"releaseDate": 20250805,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Multiplayer",
+		"Action"
+	],
+	"intro": "Welcome to the next evolution of Hero Shooter.",
+	"description": "Contains in-game purchases.\n\nConquer with character in Apex Legends, a free-to-play* Hero shooter where legendary characters with powerful abilities team up to battle for fame & fortune on the fringes of the Frontier.\n\nKEY FEATURES:\n\nA Roster of Legendary Characters - Master a growing roster of powerful Legends, each with their own unique personality, strengths, and abilities that are easy to pick up, but challenging to truly master\n\nBuild Your Crew - Choose your Legend and combine their unique skills together with other players to form the ultimate crew.\n\nStrategic Squad Play - Whether you're battling on a massive floating city in Battle Royale or dueling in limited time modes, you'll need to think fast. Master your Legend's unique abilities and coordinate with your teammates to discover new tactics and powerful combinations.\n\nInnovative Combat - Master an expanding assortment of powerful weapons and equipment. You'll need to move fast and learn the rhythms of each weapon to get the most of your arsenal. Plus change it up with a boatload of new content each season.\n\nEver-Expanding Universe - Apex Legends takes place in an immersive universe where the story continues to evolve, maps change, and new Legends keep joining the fight. Make your mark on the Apex Games with a multitude of distinctive outfits and join the adventure!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases (Includes Random Items)"
+	],
 	"dlcs": [],
-	"size": "75.00 GiB"
+	"size": "29.30 GiB"
 }

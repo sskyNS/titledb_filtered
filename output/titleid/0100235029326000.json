@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131487/05ccd7c8210013d67317fe30ddc623cb76e0a02ef36391ebf53492ccec17c1ba.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131487/db3499fd0bb3c7876460e2e3b040de30b4df6304787faf9899e5dd32cfd0d7d7",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/05ccd7c8210013d67317fe30ddc623cb76e0a02ef36391ebf53492ccec17c1ba.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/017e15c0bb4c68ff86f7d42afd09612fa17168781d8ac5f3c2ccfa3b4c4bb424.jpg",
 	"publisher": "Spoiled Cat",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/de006c04ec284710362b89305fa0ba10c1723c74f208da3889936e115cce85e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/917bf845b8b6f52cc36264050a569d5d62e2193a87f4358adbb0d7970a3a06ee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/32d1a34bffbece01db6d3cab637a5f5a9012b5555c143e5dbbb1a78afc44bc6a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ded6729d289ab36c7f1b7ee93437f33ddd05b13d5a12e243a5c56d0b0d49d1a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7d37d038eaaff6e177bee682cd1f5ff796ce08fa6e2705f926b9f9f61d2c00b7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3650f2333be2beddbf46a50e6c7868377c370f371adf16933c3711f8694b28d9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131487/de006c04ec284710362b89305fa0ba10c1723c74f208da3889936e115cce85e9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131487/917bf845b8b6f52cc36264050a569d5d62e2193a87f4358adbb0d7970a3a06ee.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131487/32d1a34bffbece01db6d3cab637a5f5a9012b5555c143e5dbbb1a78afc44bc6a.jpg",
@@ -11,13 +17,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131487/3650f2333be2beddbf46a50e6c7868377c370f371adf16933c3711f8694b28d9.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Platformer"
+	],
+	"intro": "Flirt with a cute boy and save the world!",
+	"description": "Run, jump, and stomp on ghostlike creatures from Japanese folklore lurking in the countryside and castles in this prequel to the award winning Kitsune Tails!\n\nCollect powerups that make Yumi grow in size, grant fireball abilities, and make her invincible for a short time. Defeat a sinister samurai gang to stop the clan's war of conquest. Heed the cries of the local onmyouji, a wizardly bureaucrat assigned to keep the peace, and end the magical pact that the samurai have with vengeful spirits. Only Yumi can break the alliance and restore peace... and maybe get to go on a date for her trouble. Gather the necessary ingredients to stop the dark pact's magic and the leader of the samurai clan once and for all. But beware, you may need to save a damsel, err, a dashing gentleman in distress!\n\nFeatures:\n\n- Play as a cute fox girl through twelve main story levels\n- Fully voice acted story\n- Explore twenty four bonus levels\n- Challenge yourself with the optional hard mode\n- Save your progress and resume playing from any level you've previously reached",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "179 MiB"
 }

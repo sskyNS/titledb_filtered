@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112369/705a6d0ca399ca7d23e1f773269cd198ebfe479751696df8bb313aa23eeee3af.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112369/6ccf31ee1859b39390825b1e880f83a140954769b2ca72876351a75950397cfb",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/705a6d0ca399ca7d23e1f773269cd198ebfe479751696df8bb313aa23eeee3af.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1c4e2e1b8566335cce8dea4b1079b00f64dcced8890b0eb24235a4ad63ee6eba.jpg",
 	"publisher": "Milestone",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5dc465cd8df6ce47547afdf09371eb8450120a98bd1d8a7746f1b109ad645075.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/db983c9e269539bb9780a7301fd4b6813fa3c6e54cc3702be59cc3400cdf33da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ece92e1b3268ad540477d58591ac6fb6bdb0a1aaa3e613e4aa3b6f82dbfcc603.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/348fe7c48d781ea430baad56b01df19c26881ab4964b296c0408f6a46014f53a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4e67fc9ffc7891435651284673fa54e91f59c828aaf15e00e134cb44bb8e3044.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/766d0ba5bbd7232646d08b8668e6b765ba81f539476f1a79ed1d42e61343178c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112369/5dc465cd8df6ce47547afdf09371eb8450120a98bd1d8a7746f1b109ad645075.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112369/db983c9e269539bb9780a7301fd4b6813fa3c6e54cc3702be59cc3400cdf33da.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112369/ece92e1b3268ad540477d58591ac6fb6bdb0a1aaa3e613e4aa3b6f82dbfcc603.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112369/766d0ba5bbd7232646d08b8668e6b765ba81f539476f1a79ed1d42e61343178c.jpg"
 	],
 	"releaseDate": 20260910,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Racing",
+		"Arcade",
+		"Multiplayer"
+	],
+	"intro": "Jump into a Hot Wheels\u2122-sized world with four islands packed with events, challenges and full-throttle mayhem!",
+	"description": "Race beyond the orange track and jump into a Hot Wheels\u2122-sized world with four islands to explore, each with its own vibe and challenges. Roam freely through a world full of adventures, smash obstacles, discover secret items, and take on epic activities.\n\nBECOME THE RUSH MASTER\nEach island is ruled by a Rush Master \u2013 the ultimate boss to defeat. Complete events to unlock their challenge, and beat them to claim their car and title. Once you've conquered all four, be crowned the one true Rush Master!\n\nPICK YOUR RIDE\nMaster four unique vehicle types: all-out Versatiles, massive Titans, agile Drifters, and lightning-fast Speeders. Each offers a different way to race. Choose your favorite rides, build your Rush Squad, and get ready for any challenge. And don't stop there: show off by customizing your car, right down to the wheels!\n\nA COLLECTION LIKE NO OTHER\nDiscover and collect 150+ vehicles through events, activities, and challenges. Unlock rare models, fill your garage, and hit the road with some of the most iconic Hot Wheels\u2122 out there.\n\nMAKE THE WORLD YOUR TRACK\nWith the new Track Builder, create next-level tracks using the world around you. Attach modules to the ground, build around buildings, or race above the city, weaving around towering skyscrapers.\n\nENDLESS FUN\nGet ready for a wide variety of game modes to play: single-player, split-screen with friends (up to four players) and online*. Climb the leaderboards, prove your worth, and unleash your thirst for fun!\n\n*Available only between Nintendo Switch\u2122 2 users",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "13.83 GiB"
 }

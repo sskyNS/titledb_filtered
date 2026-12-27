@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000101355/919c3a1a4ca6749e69490a220001cf53e88a8988a92df369e7af6234bda7281c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/408d5c238a994cf7827f5a3dfc949e62_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/919c3a1a4ca6749e69490a220001cf53e88a8988a92df369e7af6234bda7281c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4d90fa90301cef4c48e5b5b9747b0170ab185c90cda8f12b82d4dc0854f863aa.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fefbc57cb65a44036470c34c0dbdb85916e4b54a25f858d5e63bb64784f511c8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c56cdae60f2751152e4f0a6e01306086b061685385404889805af66adf23a1f3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c60c89b2d9e920435b2c5f9c967f5f418bba8023cb3059c4ba473346b83b249e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fa437a84eddf85ee9dc49a5eadec1cbf7e3a4dd211f23d8f76424caf5ad84660.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c3a488e15fa6ea739a4552364b17fba841c9e8a42e5f12f1b73d6ea2953c83bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3cda1e4a570f95c86bf7806c85bd2d542330de1517a7d2698c01b98f3601365c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101355/fefbc57cb65a44036470c34c0dbdb85916e4b54a25f858d5e63bb64784f511c8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101355/c56cdae60f2751152e4f0a6e01306086b061685385404889805af66adf23a1f3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101355/c60c89b2d9e920435b2c5f9c967f5f418bba8023cb3059c4ba473346b83b249e.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000101355/3cda1e4a570f95c86bf7806c85bd2d542330de1517a7d2698c01b98f3601365c.jpg"
 	],
 	"releaseDate": 20260319,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action"
+	],
+	"intro": "The Ultimate Action-Adventure Spectacle!",
+	"description": "\"Ninja-Kid II\" was released by UPL in 1988 for an 8-bit home console.\nIn this action game, you embark on an adventure across diverse fields\u2014including mountains, oceans, and caves\u2014to defeat your greatest and most powerful foe, Ashura.\nDespite its cute art style, the game offers hardcore ninja action, featuring wall-kicking and intense battles using a wide variety of weapons.\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "68 MiB"
 }

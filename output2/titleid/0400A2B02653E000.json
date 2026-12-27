@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113576/963dfdfcff3956e1d03d833665e0141f042bc8ea6ba92730dcb7bee34c99e7ee.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/86066cf71b6f4d2db338fe382aa6499c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/963dfdfcff3956e1d03d833665e0141f042bc8ea6ba92730dcb7bee34c99e7ee.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/97c142831851635ea9beb4fa9eee0e89b9c05574661c3861ab4e092f3c629223.jpg",
 	"publisher": "Dotemu",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/dcb68090c4b88506e9cf8f178b56b137ab1fbe4e016dbf864b6902ff37ab8d21.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0bd765cafd1b8f07f546b0cb3983ccae7c38a30956821fd3083dc98e159259d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/941527d27cdacbec328b550361ae9749374d0e277298676035375a1c9d9d88c6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2e35190217aae29728c1437be4cac257d2337709614f9bf62672d2d2dc2f74f5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ea8865b55780cb48e7d3797a6166c54f1c3a02fe789e7060cbc12a57bd818e6d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9d822084d270fa0f25b92e493dab43ed9ca9e28f54351c26c61b888f45a8c3af.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113576/dcb68090c4b88506e9cf8f178b56b137ab1fbe4e016dbf864b6902ff37ab8d21.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113576/d0bd765cafd1b8f07f546b0cb3983ccae7c38a30956821fd3083dc98e159259d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113576/941527d27cdacbec328b550361ae9749374d0e277298676035375a1c9d9d88c6.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113576/9d822084d270fa0f25b92e493dab43ed9ca9e28f54351c26c61b888f45a8c3af.jpg"
 	],
 	"releaseDate": 20260316,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Action",
+		"Shooter",
+		"Arcade"
+	],
+	"intro": "Join the Mobile Infantry in the most realistic depiction of war ever made!",
+	"description": "The United Citizen Federation is calling on YOU to join the fight for humanity.\n\nJoin General Johnny Rico and Major Samantha \u201cSammy\u201d Dietz, as they showcase the latest official game from FedDev, state-sponsored software developer of the United Citizen Federation. This is Starship Troopers: Ultimate Bug War!\n\nYou\u2019ll witness humanity\u2019s noble efforts to safeguard the galaxy first hand. Wield the diverse and unique Mobile Infantry arsenal to burn, dismember and cripple the Arachnid threat in first-person, high-action warfare through the eyes of Sammy.\n\nThe Arachnid menace has spread far from their home planet of Klendathu, invading human territory across the galaxy. Once inspiring colonies of human beauty, ingenuity and collaboration, now lie torn apart by the merciless and unprovoked Bug threat.\n\nSign up today and protect not just our world, but the future of the human race.\n\n\nA faithful Training Simulation\n\nRecruits like you are vital to the Federation. We expect the best, and we give the best! Our Games and Theory department have been working hard to develop an in-depth training course. Troopers on the path to Citizenship will find a unique experience within Starship Troopers: Ultimate Bug War!\n\nAuthentic retro FPS experience - lead your squads through epic battlefields in a solo campaign packed with missions, secrets and (of course) BUGS!\n\nDevastating anti-Bug arsenal - wield over 30 iconic weapons and items, from the classic Morita rifle to mechanical bipeds, tactical nukes and more\n\nSharply loyal story - experience a unique and original story honoring the Federation\u2019s commitment to save humanity from the Bugs\n\nVideo and audio starring General Johnny Rico himself - witness the legend return in full, high-quality FMV and meet new Federation hero, Major Samantha Dietz\n\n\nAre you doing your part? Enlist in the Mobile Infantry now in Starship Troopers: Ultimate Bug War!\n\nRemember - Service Guarantees Citizenship.",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "10.36 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137658/ef2864e02950ff940799fbe87b4642d9a477649c564375bdf50efbaa04a5c07c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2233b673b66445d6be8e7b7bdb677abf_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ef2864e02950ff940799fbe87b4642d9a477649c564375bdf50efbaa04a5c07c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f0024ef1d2f21128d9119fe377df3bf8bfc5b95b5550042d2f0f9367b162fdba.jpg",
 	"publisher": "Downmeadowstreet",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1e98796a9c38c745873f681e8d7fbed1ca1062170d897e215056e2de32b5500e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5d84fbde4c72bb338b61f28c8d555239a4b745b5ffc926a825afdbc59bb6cd0b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c72ebc2fe9a1ac9a5a6297a439053ed11a438c89017513a924c7433b87bbc4a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d57f9b9a3de356624a2e6d7c1d6c4750c21be52ee8ff1f911c5783ca34247dd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8b2a9522516d56b8a79fe54cd3670c1851f640cadad09c55080b9a195fbaf82d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18d57660a713e44eb7335f0c4695f373d9fc7abdfe94f36c5a047f73fabfaad7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137658/1e98796a9c38c745873f681e8d7fbed1ca1062170d897e215056e2de32b5500e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137658/5d84fbde4c72bb338b61f28c8d555239a4b745b5ffc926a825afdbc59bb6cd0b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137658/9c72ebc2fe9a1ac9a5a6297a439053ed11a438c89017513a924c7433b87bbc4a.jpg",
@@ -10,14 +16,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137658/8b2a9522516d56b8a79fe54cd3670c1851f640cadad09c55080b9a195fbaf82d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137658/18d57660a713e44eb7335f0c4695f373d9fc7abdfe94f36c5a047f73fabfaad7.jpg"
 	],
-	"releaseDate": 20261003,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261001,
+	"category": [
+		"\uc561\uc158",
+		"\uc544\ucf00\uc774\ub4dc",
+		"\uae30\ud0c0",
+		"\uc5b4\ub4dc\ubca4\ucc98"
+	],
+	"intro": "\ub9db\uc788\ub294!",
+	"description": "\ud30c\ucfe0\ub974 \uc624\ube44: \ud478\ub4dc \uc774\uc2a4\ucf00\uc774\ud504\ub294 \ub9db\uc788\ub294 \uc74c\uc2dd\uc73c\ub85c \uc774\ub8e8\uc5b4\uc9c4 \ub808\ubca8\ub4e4\uc744 \ubc30\uacbd\uc73c\ub85c \ud3bc\uccd0\uc9c0\ub294 \ubc15\uc9c4\uac10 \ub118\uce58\ub294 \uc7a5\uc560\ubb3c \ucf54\uc2a4 \uac8c\uc784\uc785\ub2c8\ub2e4. \uac70\ub300\ud55c \ud584\ubc84\uac70 \uc704\ub97c \ub6f0\uc5b4\ub118\uace0 \ud30c\ucfe0\ub974 \uae30\uc220\uc744 \uc120\ubcf4\uc774\uba70 \uacb0\uc2b9\uc120\uae4c\uc9c0 \uc9c8\uc8fc\ud558\uc138\uc694!\n\n\ud2b9\uc9d5:\n>\uc74c\uc2dd \ud14c\ub9c8\uc758 \ud30c\ucfe0\ub974 \ub808\ubca8\n>\uc9c4\ud589\uc744 \ub3c4\uc640\uc8fc\ub294 \uccb4\ud06c\ud3ec\uc778\ud2b8\n>\ubaa8\ub4e0 \uccb4\ud06c\ud3ec\uc778\ud2b8\uac00 \ube44\ud65c\uc131\ud654\ub41c \ud558\ub4dc\ucf54\uc5b4 \ubaa8\ub4dc\n>\ub3c4\uc804\uc801\uc778 \uc7a5\uc560\ubb3c\uacfc \ub808\ubca8",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 0,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "166 MiB"
 }

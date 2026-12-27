@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141962/c2c08277c9bcfb5b4305b303f77d02d215f8d349f148786f1c308a87344ee3df.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141962/af69103d15dc05cc025cc366ebe0e20033fbc717355e74dc20765cf1a7cb96ee",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c2c08277c9bcfb5b4305b303f77d02d215f8d349f148786f1c308a87344ee3df.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/baa735454d6b4ffaa1069447a1bf62ba06dd78cb258e85c3febf6d07af87fe83.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/572aef19a63d0b244155acddfef61c339e0e9b51b52dc44ea5a1e49df8a65e87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c1ef54cf3edf9d9ac65a4d62e1174a35938ea1c40c26ca84468def4eab1873b7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/573cca2625d9f15216a3110e2201517dac4ca9fe86ed96d37852c598d3800d9f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc3c18519185aa5dd74b993a02f2ae4c12032938855b635f9150651c5990fb09.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/06f995093aeab09f74b15964a40b0ceebd8f15cab1ae304a023897451b95f073.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4bc83ac44e3cb541fe9d6fb7cdec7d98f55560d9602a5cbc262646d40e46639d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/572aef19a63d0b244155acddfef61c339e0e9b51b52dc44ea5a1e49df8a65e87.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/c1ef54cf3edf9d9ac65a4d62e1174a35938ea1c40c26ca84468def4eab1873b7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/573cca2625d9f15216a3110e2201517dac4ca9fe86ed96d37852c598d3800d9f.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141962/4bc83ac44e3cb541fe9d6fb7cdec7d98f55560d9602a5cbc262646d40e46639d.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Enter the magical undersea world of Lagoona in this exotic adventure!",
+	"description": "Welcome to the magical undersea world of Lagoona, to the town of Coral Bay.\nNew Anemone Orphanage is in trouble of being shut down, and it\u2019s up to you to save it.\nExplore a host of breathtaking, underwater locations as you search for valuable items and sell your wares at the market so you can upgrade the orphanage.\nTest your skills with 160 mini-games and even accept quests from people around town. Help Islabelle the Mermaid save the orphans!\n\nYou\u2019ll meet a host of hilarious characters from Coral Bay including fish, sharks, turtles, mermaids, octopus, manta rays, and sea horses as you solve 160 mind-bending mini-games!\nPurchase upgrades for the orphanage and collect gems to unlock new rooms. Hidden objects are uniquely randomized so no scene is ever the same twice! Over 45 unique trophies to earn as you help Islabelle the Mermaid save the orphans!\n\nFeatures:\n- A beautiful underwater world to explore\n- 160 mini-games!\n- Innovative quest system\n- Hidden object locations change each time you play a scene!\n- Both Timed and Relaxed modes\n- Sell the items you find at the market in real-time\n- Expansive upgrade screen with dozens of choices to make\n- Earn over 45 unique trophies\n- Meet a full cast of hilarious characters",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "180 MiB"
 }

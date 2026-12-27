@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000107426/30fa6750193b26229569b4dcb47485bcee10fc5d77d28aa44ef312a07760a885.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a89f969faf584700af18e1532108f68e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/30fa6750193b26229569b4dcb47485bcee10fc5d77d28aa44ef312a07760a885.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fceede09b1419680dca34a4b67859312a9382d4afc47944c6a021bba0106cd75.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c9b60d260099e48723fd856f858152e4c87f0efce5c9de8d34ae8d0196f240c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9bff2a9b9b1a4c1b3494a921ab70dfbd385b94f37d7122f74f6568f688c1ded.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/46deb97eab3d11f9e2a3e5185a182b6d5d8c1c45620710f4f4d9163ed7869122.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cc3a11f715afe98af1655a8ccab21797b386d17ee0256c324422f251443555a8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e7b492791dccece14121232a95ca212c648121fffac6d3fdd84e14319fb1fed7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c788664d0cfc920cfb39538435e4b6d81b3697f3356661ff9fca3f0e3528650.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107426/c9b60d260099e48723fd856f858152e4c87f0efce5c9de8d34ae8d0196f240c7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107426/e9bff2a9b9b1a4c1b3494a921ab70dfbd385b94f37d7122f74f6568f688c1ded.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107426/46deb97eab3d11f9e2a3e5185a182b6d5d8c1c45620710f4f4d9163ed7869122.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000107426/9c788664d0cfc920cfb39538435e4b6d81b3697f3356661ff9fca3f0e3528650.jpg"
 	],
 	"releaseDate": 20251218,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Make use of various weapons to eliminate the enemy assassins",
+	"description": "\"THE OUTFOXIES\" is an action game released by NAMCO LIMITED (current Bandai Namco Entertainment Inc.) in 1995.\nYou select one of the world\u2019s top assassins as your protagonist, and under the orders  of a mysterious billionaire, your mission is to eliminate all the others.\nWhether for the reward, for pride, or simply for the thrill of combat\u2026\nA  no-rules showdown among the world\u2019s  most dangerous professionals is about to begin!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Partial Nudity",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "201 MiB"
 }

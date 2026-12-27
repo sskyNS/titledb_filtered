@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112254/1c1771cbb51b84e0bf68544d8e628acacd8994514d295d4962de5e22cc1a429f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112254/d077014216651a17e427f1f04fe364f6a4d5161ad05b6e90237c225a626b8a7c",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1c1771cbb51b84e0bf68544d8e628acacd8994514d295d4962de5e22cc1a429f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bdc71eb748649c871d5091cfbf46d48383ce7aa9ea8227a1c4b98b721f5847f1.jpg",
 	"publisher": "Cygames",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2ecb27e5a430150361987f75fc70643cc187122c5c378f0d5600d4ee1bb4d559.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cf77ec49d5f11b29b96a6b2cde195bfd3836826f438b6a4fc7778460998c288f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2f216f82a7f34a9957247bd4e99cbcda93288f2de7b4c8d077d1735da2cca0be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ec6769f335d5184982f9ef1d19f3e8e7841c730e4ab4d6256499ca359b8c2bc5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6bc74fba59ea12236a4255b45f9b3281ccbf411414e4c77e7eaaf59c17ac85d0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4eda2b1ae03531d46a062aec6068a6459295bb5e69ce8e38307fe6c66d36d6e4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112254/2ecb27e5a430150361987f75fc70643cc187122c5c378f0d5600d4ee1bb4d559.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112254/cf77ec49d5f11b29b96a6b2cde195bfd3836826f438b6a4fc7778460998c288f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112254/2f216f82a7f34a9957247bd4e99cbcda93288f2de7b4c8d077d1735da2cca0be.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112254/4eda2b1ae03531d46a062aec6068a6459295bb5e69ce8e38307fe6c66d36d6e4.jpg"
 	],
 	"releaseDate": 20260709,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG"
+	],
+	"intro": "Calling all skyfarers! The genre-redefining action RPG takes flight on the Nintendo Switch\u2122 2!",
+	"description": "The saga of Granblue Fantasy: Relink unfolds on the Nintendo Switch\u2122 2. Known for its dynamic combat, ensemble of versatile characters, and thrilling online co-op, this latest version of Relink features expanded solo and multiplayer content\u2014bringing endless adventure to skyfarers both new and old.\n\nGameplay Features\n\nBand together for exhilarating battles.\nForm a party of four and depart for battle in this epic action RPG. Each character sports distinct combat mechanics, allowing for a whole crewful of unique playstyles. Weave these playstyles together using satisfying party-based attacks\u2014like link attacks and chain bursts\u2014to really make combat soar. Even recruits fresh to action gaming can take advantage of Assist Mode to reach the story's heart-pounding conclusion.\n\nEmbark on an endless variety of co-op quests.\nA wide range of quests become available as the adventure unfolds. From unique boss fights to horde-survival missions, all quests are playable offline or online with up to four players. Whether it's casual questing or ultra-challenging end content, there's something for everyone to enjoy.\n\nDiscoveries Abound in Endless Ragnarok\n\nCall in the big guns.\nDuring their journey, players will unlock the ability to equip and call forth summons, adding a new dimension to battle strategy. Once channeled by Lyria, some summons can be directly controlled by the player. But, if certain conditions are met, others will make a spectacular entrance in a burst of glory\u2014specifically, the \"primal burst,\" a souped up version of the chain burst.\n\nMore to master, more to play\u2014the adventure doesn't end at the credits!\n\u2022 Take on co-op quest tiers and bosses of ever-increasing challenge.\n\u2022 Enter the Conflux, a solo mode where unpredictable obstacles and enigmatic powers lurk.\n\u2022 Unlock tons of playable characters, with master traits to push them beyond their limits.\n\u2022 Enjoy online crossplay, as well as local co-op exclusive to Nintendo Switch\u2122 2.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Mild Suggestive Themes",
+		"Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "38.75 GiB"
 }

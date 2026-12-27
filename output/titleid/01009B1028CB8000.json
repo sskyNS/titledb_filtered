@@ -1,8 +1,11 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129126/db278d92c51b26484b32a896e6f676c24cca41fd68279f0f0e3b0b74b777f1e8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129126/8ef903d7ff2f53dc303b1d61b5a7db46a6f1cd7f55d7d345876e3c54c040e704",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/db278d92c51b26484b32a896e6f676c24cca41fd68279f0f0e3b0b74b777f1e8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d9eb2669b25b611fb107791d4478457953e9fbf163e24165ca77be0edaca8b1b.jpg",
 	"publisher": "Black Lantern Collective",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8412a4793dec3b931fa0418c2e9f08600e8b420847b598df866ed84e026f703a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f96efd3b2d0ea41b7d68f17481ebf5028c9c92547f66cbf8d7fff55c95160986.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e49de03965352b800249769d8cca2959408c92000db54a38fda0f4882835c8be.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129126/451a12abe4d458e185e8b32433203b862afd6c6a91b77631b6d9e4b0e3339ce5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129126/8412a4793dec3b931fa0418c2e9f08600e8b420847b598df866ed84e026f703a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129126/272d8417049f67e0b41404e3a991fc7c622845c1f844f1c2c401fa6d0ab38c82.jpg",
@@ -11,13 +14,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129126/e49de03965352b800249769d8cca2959408c92000db54a38fda0f4882835c8be.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"\uc544\ucf00\uc774\ub4dc"
+	],
+	"intro": "Void Miner\ub294 \uc810\uc9c4\uc801 \ub85c\uadf8\ub77c\uc774\ud2b8 \ud0c4\ub9c9 \uac8c\uc784\uc73c\ub85c, \uc18c\ud589\uc131\uc744 \ucc44\uad74\ud558\uace0 \uc790\uc6d0\uc744 \uc218\uc9d1\ud558\uba70 \ud568\uc120\uc744 \uc5c5\uadf8\ub808\uc774\ub4dc\ud558\uc5ec \uc18c\ud589\uc131 \ubca8\ud2b8\uc758 \ubb3c\uacb0\uc744 \ub3cc\ud30c\ud558\ub294 \uac8c\uc784\uc785\ub2c8\ub2e4.",
+	"description": "\ud3ed\ud30c. \uc218\uc9d1. \uc5c5\uadf8\ub808\uc774\ub4dc. \ubc18\ubcf5. Void Miner\ub294 \ub808\ud2b8\ub85c \uc2a4\ud0c0\uc77c\uc758 \ub85c\uadf8\ub77c\uc774\ud2b8 \uc18c\ud589\uc131 \uc288\ud130: \uc6b0\uc8fc\uc120\uc744 \uc870\uc885\ud558\uace0 \uc790\ub3d9 \ud3ec\ud0d1\uc744 \uad00\ub9ac\ud558\uc5ec \ub05d\uc5c6\ub294 \uc18c\ud589\uc131 \uc9c0\ub300\ub97c \ud30c\uad34. \ud53c\ud558\uace0, \uc3d8\uace0, \uc218\uc9d1\ud558\uba70 \ube60\ub978 \ub8e8\ud504 \uc9c4\ud589.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 0,
+	"ratingContent": [
+		"\ud3ed\ub825\uc131"
+	],
 	"dlcs": [],
 	"size": "220 MiB"
 }

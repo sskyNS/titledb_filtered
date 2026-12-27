@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140826/fb7a71c45ca9483138aef699b865913e6ba4c9287c15f86fa8594a3b8e6b086c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/538c0f8631ef469ba932ef7d3d2ecdc4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fb7a71c45ca9483138aef699b865913e6ba4c9287c15f86fa8594a3b8e6b086c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/10ecd1fde74e8c990b37f7bceda8e6ce27147695c22956b1c5725033f53637ec.jpg",
 	"publisher": "Upscale Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e0164acff2942845903c93b374f1aaec8a9dd91952c08289897f9a8475ffa453.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8f73635cc39ccf116e52f1da7d9091754ab225482953b8847b72dd3d9b3cad46.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/addd598affd76d628ce51701e1a90be96fd12b11329aff2566104ab0d23d78d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/921b82c4a53d7048704d5ce1842210bd015547de6d02ec9fcb207fc07fd7abfc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a9bcd571f28faaab68c9a7c494bb7d0b6474cf55a8b3c1109f3153a88acb304a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4ad9862a83f2be0ae258184b47ed2e997a16b756a15e4926e6b644255a8f930c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140826/e0164acff2942845903c93b374f1aaec8a9dd91952c08289897f9a8475ffa453.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140826/8f73635cc39ccf116e52f1da7d9091754ab225482953b8847b72dd3d9b3cad46.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140826/addd598affd76d628ce51701e1a90be96fd12b11329aff2566104ab0d23d78d1.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140826/4ad9862a83f2be0ae258184b47ed2e997a16b756a15e4926e6b644255a8f930c.jpg"
 	],
 	"releaseDate": 20261113,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Puzzle"
+	],
+	"intro": "Fill the shelves with every model in its spot!",
+	"description": "Clean up a messy room and make it perfect in this relaxing 3D puzzle game! Organize thousands of scattered toy cars and line them up neatly on shelves for a satisfying, stress-free experience.\n\nImagine walking into a messy toy store filled with piles of miniature cars. Your goal is to clean up the chaos by picking up the cars and putting them where they belong on the shelves. You'll group emergency vehicles together, organize race cars by color, and find rare vintage collectibles. You can take your time and enjoy the satisfying feeling of turning a disaster into a perfectly organized display.\n\nKey Features:\n\u2022 Satisfying 3D Sorting: Have fun organizing tiny cars! Pick up and place miniature vehicles onto wooden shelves in a rewarding, hands-on way.\n\u2022 Thousands of Cars: Collect and sort a huge variety of vehicles, from fire trucks and police cars to classic coupes and fast supercars.\n\u2022 Organize Your Way: Arrange your collection however you like - sort them by type, job, or color to create the perfect display.\n\u2022 Unlock Cool Upgrades: As you clean up the shop, you'll earn rewards like faster movement, tools to grab multiple cars at once, and more shelf space.\n\u2022 Relaxing Experience: This is a stress-free game. There are no timers, no penalties, and no way to lose - just relax and organize at your own pace.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Simulated Gambling"
+	],
 	"dlcs": [],
 	"size": "173 MiB"
 }

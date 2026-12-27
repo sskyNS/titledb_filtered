@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119975/0e7f934c570abe08336a82c08bee58e9fb50e1bd4e6a8dda54c0a9e42bba1085.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2f423405c25748eb801038937d33770a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0e7f934c570abe08336a82c08bee58e9fb50e1bd4e6a8dda54c0a9e42bba1085.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3d6f78a16eb2d04f8d96d9b2c0f667d59b2eaff1701684c198429560af6e9d0d.jpg",
 	"publisher": "Kimmo Factor",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/423d93398a8f0d8408512b308e6f34682c7e8388db82b180645f02e621c4e9d3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6991cac454f9c937fa13d07aa2996ccfb6a2f1b1cf5e302578ee6ca6fda95c7c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7b2a929467f065e5c98f069880e7993f5cbc1c67b0c32450a2022b7351842226.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/09c7cb630c38c70df440f28b2e3faf5b6b65f07b1b9a9c5277158c1d852407a0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2c10562bd7e6cab4f1032e6111db5221b72a0190e2400311f60a0d07db3fb018.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/04fc9d6e0d6382e56bab3c0a2beeea9c6e04756e6dd55cb886c32b67c3a5c3ed.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119975/423d93398a8f0d8408512b308e6f34682c7e8388db82b180645f02e621c4e9d3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119975/6991cac454f9c937fa13d07aa2996ccfb6a2f1b1cf5e302578ee6ca6fda95c7c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119975/7b2a929467f065e5c98f069880e7993f5cbc1c67b0c32450a2022b7351842226.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119975/04fc9d6e0d6382e56bab3c0a2beeea9c6e04756e6dd55cb886c32b67c3a5c3ed.jpg"
 	],
 	"releaseDate": 20260514,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Arcade"
+	],
+	"intro": "High-Adrenaline Action",
+	"description": "Sektori is an intense, fast paced twin-stick shooter infused with hard hitting techno music. Choose your upgrades carefully and create powerful builds to take on the relentless enemies and epic bosses on a constantly evolving battlefield. Sektori is a game that requires your complete focus, a game where the high-adrenaline visuals, music, and gameplay come together to transport you into another state of consciousness.\n\nSimple, pure gameplay. Quick runs. Lots of challenge and replayability.\n\nFEATURES\n\n- A five world campaign mode with dynamically changing levels and tons of enemy variation - including epic evolving bosses\n- Alternate ships and configurable upgrade decks to mold your run with\n- Three difficulty modes suited for all players, including a \"Revolution\" campaign mode for maximal challenge\n- Six alternate game modes, like Classic, Gates and Assault\n- Varied selection of challenges and medals to reach for",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "2.83 GiB"
 }

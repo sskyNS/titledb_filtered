@@ -1,21 +1,29 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139745/d11cb37ce1249d9bd448e69a678f5e00851872cd8e89c40e6b73c8cd6adea674.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/f4aee999e9cb43fd8cc9d580268dd60a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d11cb37ce1249d9bd448e69a678f5e00851872cd8e89c40e6b73c8cd6adea674.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/87393a85fbd8237747cc1ad5d18921ebf6b474fb21fb55a3ac4f29d3a3c37f0d.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bd9a0f43a5555bd82ce0d2ba7a76efd8c54253e8c7ab8e4dc26ae0a1ccb84a12.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d7f7717a14aaffcb03bfd8c4c715c524f1d108bc6284df2fc9af079dbc53ef6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6b840a96f15eeac506a198f180e173b7db204dce50c03fd8e51297c6056feabe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e7a5dc425421e8b27a02c8b598e6e65c4c1a13fad43c175288778b256e19955.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139745/bd9a0f43a5555bd82ce0d2ba7a76efd8c54253e8c7ab8e4dc26ae0a1ccb84a12.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139745/1d7f7717a14aaffcb03bfd8c4c715c524f1d108bc6284df2fc9af079dbc53ef6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139745/6b840a96f15eeac506a198f180e173b7db204dce50c03fd8e51297c6056feabe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139745/1e7a5dc425421e8b27a02c8b598e6e65c4c1a13fad43c175288778b256e19955.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Unscrew, rotate, and rearrange mechanical parts to solve increasingly tricky puzzles.",
+	"description": "Unscrew, rotate, and rearrange mechanical parts in a satisfying puzzle experience built around screws, bolts, gears, and precision.\n\nEach level presents a new mechanical challenge. Study how the pieces are connected, identify which screws need to be removed, and work out the correct order of actions to free or reposition each component. A single move can change the entire mechanism, so careful observation and logical thinking are essential.\n\nAs the puzzles become more complex, you\u2019ll need to plan several steps ahead and experiment with different solutions. Rotate parts, remove obstacles, and manipulate tightly connected structures until everything falls into place.\n\nWith simple controls and increasingly intricate mechanisms, the game offers a relaxing but rewarding challenge for players who enjoy logic puzzles and hands-on mechanical problem solving.\n\nFeatures:\n\nMechanical puzzle gameplay based on screws, bolts, and moving parts.\nUnscrew and rearrange components to solve each challenge.\nRotate and manipulate pieces to uncover the correct solution.\nIncreasingly complex puzzles that require planning and observation.\nSatisfying mechanical interactions and clear visual feedback.\nSimple controls that are easy to learn.\nRelaxing gameplay focused on logic and precision.\nTest your problem-solving skills across a variety of mechanical layouts.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "85 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000114922/0e3104344b465d02e1a189951d3657155b4c1a85c90f39e9a525f74111f515e3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0148e273067446cebab864f177aafa2f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0e3104344b465d02e1a189951d3657155b4c1a85c90f39e9a525f74111f515e3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/41b4941871a4e1382c206fe69c52c2f4e8e3bccd156578967042d2e4e5a1a1aa.jpg",
 	"publisher": "IzanagiGames",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d86db75a2137e9ed7ee1997e40d1b4f880e0d13d2ab4f6311287a5bd5701a327.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a109f47d1357f4d8c96bc006bb85487c527314c1b53ba607f4fda23a1182827d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0eef85de31065563fcd187c6cf413231f9cb172a6bf6e1469d9abfe37238e633.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1168b5188e90a32db16020c6cf6c16ca42391b5a9fead1df48f842ec6ece7828.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/69a7b97c7535487eb76c2e5d2504af5698e2c61f899d6ce9d9226f5d93ba2c14.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7039655f1be164ab71aff4295e0fd25cf6cab6dfefae0b4c9a293f039806382a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114922/d86db75a2137e9ed7ee1997e40d1b4f880e0d13d2ab4f6311287a5bd5701a327.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114922/a109f47d1357f4d8c96bc006bb85487c527314c1b53ba607f4fda23a1182827d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114922/0eef85de31065563fcd187c6cf413231f9cb172a6bf6e1469d9abfe37238e633.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114922/7039655f1be164ab71aff4295e0fd25cf6cab6dfefae0b4c9a293f039806382a.jpg"
 	],
 	"releaseDate": 20260916,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "A live-action multi-perspective suspense game of fate and choice in Akihabara",
+	"description": "A new frontier in live-action suspense games, combining a multi-perspective visual novel where you switch between characters, high-quality live-action cinematics, and immersive 360\u00b0 camera direction.\n\nStory\nThirteen years ago, six girls mysteriously disappeared in Akihabara \u2014 a series of unsolved cases known as \"The Akiba Vanishing\".\n\nAt the annual Tokyo Game Expo, Daiki Shinjo (played by Hiromitsu Kitayama), once hailed as a \"genius creator,\" boldly announces the development of a new game inspired by this very incident: AKIBA LOST.\nBut soon thereafter, the strange disappearances begin again.\n\nThe cast of the game includes his sister Aoi Shinjo, who works at a maid cafe, underground idol Kokone Nagato, food writer Moe Kurosu, shrine maiden Chihiro Jimbo, cosplayer Wakana Yusa, and game streamer Yukimi Kurahashi \u2014 each a colorful icon of Akihabara\u2019s vibrant subculture.\n\nThe story they were supposed to perform soon begins to bleed into reality.\nIt all starts with a threatening phone call \u2014 and the sudden disappearance of Aoi.\n\n\"Stop developing the game now. Or else...the tragedy will repeat again.\"\n\nCan Shinjo finish developing the game? Can he protect everyone? Who is behind it all? And what really happened 13 years ago?\nThe choices determining how the story ends are now in your hands.\n\n\nGame features:\nMultiple Protagonists \u2013 Character Switching System\nFreely switch between characters to experience the same timeline from multiple perspectives.\nA single choice made by one character may change another\u2019s fate.\n\nChoose-Your-Own-Adventure System\nThe story branches according to your decisions.\nA single choice can ripple across characters \u2014 and alter the ending.\n\n360\u00b0 View \u2013 Immersive Camera System\nStep into each character\u2019s point of view.\nLook around freely through their eyes for a deeply immersive, cinematic experience.\n\nFREEZE & ACTIVATE\nUnlock frozen story paths through other characters.\nWhen one story reaches a dead end, another character's story may hold the key to moving forward.\n\nBuddy Characters\nMeet colorful partner characters who accompany you throughout the story.\n\nCast:\nHiromitsu Kitayama / Game Creator: Daiki Shinjo\nSayuri Matsumura / Maid: Aoi Shinjo\nMomoko Tanabe / Game Streamer: Yukimi Kurahashi\nMisato Ugaki / Food Writer: Moe Kurosu\nYui Oguri (AKB48) / Underground Idol: Kokone Nagato\nAzusa Ohara / Shrine Maiden: Chihiro Jimbo\nMINA (East Of Eden) / Cosplayer: Wakana Yusa",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "19.93 GiB"
 }

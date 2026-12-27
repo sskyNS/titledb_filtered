@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000122893/e2fb932064f8d852116fffa895a3c0d90087dcab1eb806687a5692cb7ce7a17e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ed6d7e16e1ea422d9779303a0529f8f4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e2fb932064f8d852116fffa895a3c0d90087dcab1eb806687a5692cb7ce7a17e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ccfecbb9011aca3c92402acab54d054378041d22f5e87b7d5b54b6d817135db0.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3446b92b469c6e5906c934bfc1172e0be794c9e2f7064420ac9b2e18463903c2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/253d7bb686e2c2dcdac43dfd897b08337ed6b08077099cdde543543dec8f673f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b506c1d4a3d6adbd69dd856c326d3eed5e77b1069d883a586b6f7b888db6a377.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4f7dc2138d2cf6ac7285f859d96ef51ccc4444695ed98da3ec54dfde6d9481a1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e2ab856190b57fcfb059652b775c6c74a189cddd6e6bd7f07df668ff30ea306.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2254fedeee8c6acde6b3c9d3ed578c10977f9046d6c6acd9bed5243448d5aaf2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122893/3446b92b469c6e5906c934bfc1172e0be794c9e2f7064420ac9b2e18463903c2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122893/253d7bb686e2c2dcdac43dfd897b08337ed6b08077099cdde543543dec8f673f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122893/b506c1d4a3d6adbd69dd856c326d3eed5e77b1069d883a586b6f7b888db6a377.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122893/2254fedeee8c6acde6b3c9d3ed578c10977f9046d6c6acd9bed5243448d5aaf2.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Simulation"
+	],
+	"intro": "A slow-burn horror game about noticing what shouldn't exist.",
+	"description": "Hospitals are supposed to heal people. This one never let them go.\n\nIn Distorted \u2013 The Last Patient, you are dispatched to investigate a long-shuttered hospital with a history no one will speak about openly. Your assignment sounds routine: return each day, walk the wards, and determine whether the disturbances being reported are genuinely supernatural.\nThe building greets you with cold fluorescent silence. Sterile. Orderly. Wrong in a way you can't yet name.\nBut something shifts. A wheelchair positioned where none stood before. A curtain drawn around an empty bed. A shape at the far end of a corridor that disappears the moment you look directly at it.\n\nEach day follows the same procedure: Move through the hospital, observe what has changed, and trust what you remember. If something unnatural has occurred, you must burn a purification seal in the hospital's old incinerator before leaving. If the day seems undisturbed, you return home and come back tomorrow.\nBut judgment matters. Burn a seal on a quiet day, or leave without burning one when something was truly there \u2014 and the investigation begins to unravel.\nScattered across the building are patient files, staff journals, and handwritten notes from people who worked here and people who were kept here. Piece by piece, they reveal what happened inside these walls \u2014 and what has never quite left.\n\nThe hospital does not behave the same way twice. Layouts shift. Rooms disappear. The things that watch you grow bolder.\nIt remembers every visit. It is waiting for you to make a mistake.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.23 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119584/f1fd00f46065399fcf4db686726fb42d4a547b438c79551a1803d8fbf4bf93cd.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b28496facebb48beb714e092fb9ecb17_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f1fd00f46065399fcf4db686726fb42d4a547b438c79551a1803d8fbf4bf93cd.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7d881f801977ac48d893498536ca385e81cd12029b8f258250a1f7b5f3bf7d5c.jpg",
 	"publisher": "DreadXP",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4c81369f98ce789044d3ee69a72a11cfc62f61ec05de10b4892f5ca9e5421dde.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fb57862c1785dbc658fbf103a5db22741d8da7d7836e1928bd64e315aebf7adf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/357e0c7c09f2bcdad6e2b068408d10f8f47ae2ee521174d3ab2c7e6b9a53f765.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e4bcb0b0961e2a0ef478f3c3feb5d884581b8a0483f30d6f39e72a5e4277a92b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5e31836f968ac742e1429f5fe731b27bb1dad4cad475b82f85638612d2432a62.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fc03e0d961f8fa7c1495cc2bb2140c786b927bc254a34c1d6a7301e98c53b9b9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119584/4c81369f98ce789044d3ee69a72a11cfc62f61ec05de10b4892f5ca9e5421dde.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119584/fb57862c1785dbc658fbf103a5db22741d8da7d7836e1928bd64e315aebf7adf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119584/357e0c7c09f2bcdad6e2b068408d10f8f47ae2ee521174d3ab2c7e6b9a53f765.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119584/fc03e0d961f8fa7c1495cc2bb2140c786b927bc254a34c1d6a7301e98c53b9b9.jpg"
 	],
 	"releaseDate": 20260528,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Other"
+	],
+	"intro": "Get ready for one last adventure!",
+	"description": "In Amanda the Adventurer 3, continue Riley Park\u2019s journey, immediately following the events of the previous game, as they discover the truth behind the ongoing mysteries surrounding Amanda and Hameln.\n\nAfter being left a mysterious tape by their Aunt Kate that set into motion a series of events surrounding the children\u2019s show Amanda the Adventurer, Riley Park survived their Aunt\u2019s attic only to find more mysteries and danger awaiting at the Kensdale Public Library. With the help of a mysterious masked woman, Riley barely escaped the library with their life, and now must explore the abandoned Hameln facilities.\n\nIn the final game, play through a return to form taking the best elements of both previous games to create an experience that is bound to thrill both returning and new players alike.\n\nFEATURES\n\n- Challenging, escape room style puzzles using clues hidden within the tapes\n- Interact with Amanda, and friends in an all new series of 90\u2019s style CGI adventures!\n- New Area: You\u2019re not at the Kensdale Public Library anymore! Explore an abandoned Hameln Facility with decades of secrets to uncover.\n- Bring closure to the story of Amanda, Riley, Aunt Kate, and everyone affected by the sinister production of Amanda the Adventurer and the Hameln Corporation\u2019s mysterious motivations.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "7.81 GiB"
 }

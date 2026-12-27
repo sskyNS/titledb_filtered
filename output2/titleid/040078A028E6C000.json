@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129780/630f57042083c8b533a1c8b7564b447a06075a7b7a26b5b8ef83e7fb038d8956.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/57c90ef0f07545078428924bde846544_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/630f57042083c8b533a1c8b7564b447a06075a7b7a26b5b8ef83e7fb038d8956.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/026f41eb12514e22f2a02bd0409a9c492534c14abb46fe193ffb7255c9f9eca3.jpg",
 	"publisher": "Suncrest Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fd0cafa087ca34601f9fa1be80d39caf23df2636776be83cd73c177222782672.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d9e5ff3579159c59c0dd4a5bfa446385165feff6f2f19687a7eda4043c0a18e0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ca812af9f3d4c7e04fcfa47db08d281a9754aa6a749a30469cb05467d2191ab0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2535158138ef2dc3a8186cb39daca64f12a63ef0e4331148f7f1f23ad55b47b8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fa2ad0a8bd20f6acac5535f3ffa1035673bda9f318fb58c333c64dd2ba4e462d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d9402ab8111eaac4604ccb9052799c57c745d53661b59aff0d1d05df1ffdcc1f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129780/fd0cafa087ca34601f9fa1be80d39caf23df2636776be83cd73c177222782672.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129780/d9e5ff3579159c59c0dd4a5bfa446385165feff6f2f19687a7eda4043c0a18e0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129780/ca812af9f3d4c7e04fcfa47db08d281a9754aa6a749a30469cb05467d2191ab0.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129780/d9402ab8111eaac4604ccb9052799c57c745d53661b59aff0d1d05df1ffdcc1f.jpg"
 	],
 	"releaseDate": 20260917,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Music",
+		"Education",
+		"Simulation",
+		"Arcade"
+	],
+	"intro": "Grab your Joy-Con\u21222 and throw real Maestro moves",
+	"description": "Maestro is an easy-to-learn hard-to-master rhythm game that turns you into an orchestra conductor. With precise Joy-Con\u21222 motion controls, every gesture matters. You don\u2019t just play the music: you conduct it.\n\nExplore a curated repertoire spanning movies and gaming soundtracks, classical and jazz music bringing together the most iconic works in music History. Conduct scores from Star Wars, Game of Thrones, The Lord of the Rings, Harry Potter, and Attack on Titan and the timeless masterpieces of Beethoven, Mozart, Wagner, Vivaldi, and Duke Ellington.\n\nStep into the Parisian artistic society and discover music, culture and gastronomy where real orchestra conducting meets griping rhythm gameplay. Set the tempo, cue the instruments, guide the crescendos, and lead every performance in real time.\n\nAre you ready to become a true Maestro?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol and Tobacco Reference",
+		"Mild Language"
+	],
 	"dlcs": [],
 	"size": "3.86 GiB"
 }

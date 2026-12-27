@@ -1,20 +1,31 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131689/bba3d8a845094c85d4d0af234d6f8e08e305208a879b97d5eea91fba28c1818c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/6aaa86d993f340e586cb58a283bc684c_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bba3d8a845094c85d4d0af234d6f8e08e305208a879b97d5eea91fba28c1818c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0931daa28cc784c0cde36abc6a18f13dceaf09a546719347927a8cdc31e1557b.jpg",
 	"publisher": "ASI GAMES TECHNOLOGIES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/68c4651555e331843fb5d88030531aa07750485d6a8ba03de639787b87b1082d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/656f57e8b0991e894ffb44f9a1089dc856c42e2a96ea8191d8eda70ad6c45848.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/62a2ac09a3cebbb62239edad73053d747b52f166e064313f8423980c2df41e30.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/68c4651555e331843fb5d88030531aa07750485d6a8ba03de639787b87b1082d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/656f57e8b0991e894ffb44f9a1089dc856c42e2a96ea8191d8eda70ad6c45848.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131689/62a2ac09a3cebbb62239edad73053d747b52f166e064313f8423980c2df41e30.jpg"
 	],
-	"releaseDate": 20261007,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261003,
+	"category": [
+		"Action",
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Welcome to Scary Shawarma: Kiosk \u2014 the strangest place to get shawarma... seasoned with fear!",
+	"description": "You\u2019re the night-shift worker at a run-down kiosk. Prepare shawarma, serve creepy customers, and try not to lose your mind. Each night is scarier than the last: shadows shift, ingredients vanish, and what lies outside the window is far worse than mere darkness.\n\nCan you survive the shift and earn enough for upgrades? Or will you become the next item on the menu?\n\nMake shawarma\nWork through the fear\nUnlock new recipes\nSurvive until dawn",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Threat"
+	],
 	"dlcs": [],
 	"size": "116 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000094520/0a4e9e10450abbcaa06602235b2acfa47cf0c15cc6d8af8fcd476aff027a0474.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000094520/a02fe1b7dcd75927e88b8b0722357808a2b461bc65e060468ce221a53de36fc9",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0a4e9e10450abbcaa06602235b2acfa47cf0c15cc6d8af8fcd476aff027a0474.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0000da8e8106ba4d5190cfbe73f319cdfdde13d0fad87dc0166566c4da76b30e.jpg",
 	"publisher": "NineZyme",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b5a2b5932dfc412a314e818c954e976c5abb19059d7798a83fa7a773a52cf088.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e158228b379f1f4fcaa3ed21a7f6f6d472d63d0be8680decb9fed5db1e16015f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6b4c78f199ff5bafb90d0aefc7a1b2452be9531c0431037b8544a196a2d11ce8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd4c20194957964a1d64ce64fb78bedc582b5dd1f2589a31b35e1f9affb2af4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c6c9a6acd89d2319b6270a77deffa04d5c92eabe3765176fd22c18a096185bd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/908bb767ff3d286b0fc119ea37ce80fd61025efeec44da58e032d3aebfd7608e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000094520/b5a2b5932dfc412a314e818c954e976c5abb19059d7798a83fa7a773a52cf088.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000094520/e158228b379f1f4fcaa3ed21a7f6f6d472d63d0be8680decb9fed5db1e16015f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000094520/6b4c78f199ff5bafb90d0aefc7a1b2452be9531c0431037b8544a196a2d11ce8.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000094520/908bb767ff3d286b0fc119ea37ce80fd61025efeec44da58e032d3aebfd7608e.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Adventure"
+	],
+	"intro": "Slide tiles, dodge trouble, and hunt for treasure!",
+	"description": "Arrr, matey! Get ready for a puzzle adventure packed with pirate mischief, treasure hunting, and tile-sliding chaos!\n\nHelp one hopelessly treasure-obsessed pirate find his way across a remote island paradise. Solve 60 uniquely handcrafted puzzles across 6 charming chapters, each with its own lush environment to explore. Along the way, he\u2019ll meet quirky characters, dodge dangerous foes, brave tricky traps, and stumble through more trouble than any pirate deserves.\n\nMay your sails be taut and your coffers be full, matey!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "483 MiB"
 }

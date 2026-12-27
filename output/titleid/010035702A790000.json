@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138902/1dc12f15c41261e15fe8359a3a8742286326976c1c52a85dec7c16d3bbd75029.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138902/6b1b2f01a70cc461f4011da69071a5510f33aa8385dc781884d3b8232cf04ac6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1dc12f15c41261e15fe8359a3a8742286326976c1c52a85dec7c16d3bbd75029.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fee2c9385a9ca53b23f589c2f56a2a599941cd635d71cbe3d7531b5aa646adf7.jpg",
 	"publisher": "eastasiasoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/46c47bd945644651ba5a0ae184e9ac5977818e378808bb4a9827bb1a9cafffa8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7f48a95e38609bc6b298f88f33d5aae00e321a357e1ffda6aaccacdbe8691a80.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eca7e6a638d5add7c586d5ed7ab30534fa88fa1266aa05497279c61560ebc8a6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/481e307281fcafbcf643fcfb1045dfc9e59d9d9b9a873ad44f3e3e4873b338f5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/438218befb65da554da883afaef106b806fff2c168945659e2abc6890c511226.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9fbe840df0d047e2c586c0127f1aec510f653d8197d7d8cd289ebeb2a7168b7a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138902/46c47bd945644651ba5a0ae184e9ac5977818e378808bb4a9827bb1a9cafffa8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138902/7f48a95e38609bc6b298f88f33d5aae00e321a357e1ffda6aaccacdbe8691a80.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138902/eca7e6a638d5add7c586d5ed7ab30534fa88fa1266aa05497279c61560ebc8a6.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138902/9fbe840df0d047e2c586c0127f1aec510f653d8197d7d8cd289ebeb2a7168b7a.jpg"
 	],
 	"releaseDate": 20261118,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Puzzle",
+		"Action",
+		"Arcade"
+	],
+	"intro": "Taxi passengers across a cyberpunk cityscape with speed and precision!",
+	"description": "Soar through neon-lit skies delivering passengers to their destinations as you pilot a taxi ship with speed and precision! Skygrid Courier is a physics-based action puzzler that requires you to manage the momentum of your craft to avoid obstacles and safely reach targets around single-screen cityscapes. Pick up passengers one at a time and fly to the landing pad of their color-coded destinations including clinics, clubs, hotels and labs.\n\nPlan your route with quick-thinking strategy so you don\u2019t run out of power for your ship and watch your shields! If you collide with objects or fly through hazards, a rough landing could cut your trip short! Choose from the task-based Mission mode to earn rewards, Arcade mode to race against the clock or Versus mode to compete in local multiplayer. Check your Hangar for unlockables as you progress, including alternate ships. Can you master the busy skyways of a neon-lit future, or will you crash and burn?\n\n\u2022 Deliver passengers across a neon cityscape!\n\u2022 Use momentum to your advantage but be careful not to crash.\n\u2022 Earn rewards for completing tasks and unlock new playable ships!\n\u2022 Test your skills across multiple game modes.\n\u2022 Enjoy physics-based puzzle gameplay in HD 2D style!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "259 MiB"
 }

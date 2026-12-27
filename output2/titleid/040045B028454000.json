@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000125540/fad7128177fa8d43130d2e568f5ec5454bc947b25510d0cdcf6518b000612be1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5b0f5d257e8e490aabebec02840b9db3_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fad7128177fa8d43130d2e568f5ec5454bc947b25510d0cdcf6518b000612be1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d048d0d2818fba7402bca686de666d37c93e778f2c90e80fa486a0b89d4a4666.jpg",
 	"publisher": "Waku Waku Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/08068b28d1b2f2b2805ce27a2ec5d5067e886fa5493f242552d46d34917fe91c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/425803967564184b7e8b7c04fd4a8ef56083ab7cb46f622844e61a44d9ec09ce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c57bd629a9c913574966d0dc884f30b4549304694179e9d94b7a4960e030f52e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b72d87f8dfd038bbf89f8b865a3db6f7755d13b039e237cbd7197d589e1be3d3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6b235e9b347aca4d479d1d13825d0e4b89db000a31faa5b796f35f2d950896e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1134e81f34df0ef861b4900cf0945422ddab14bd6747a6b67c2b7ad223143d69.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125540/08068b28d1b2f2b2805ce27a2ec5d5067e886fa5493f242552d46d34917fe91c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125540/425803967564184b7e8b7c04fd4a8ef56083ab7cb46f622844e61a44d9ec09ce.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125540/c57bd629a9c913574966d0dc884f30b4549304694179e9d94b7a4960e030f52e.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000125540/1134e81f34df0ef861b4900cf0945422ddab14bd6747a6b67c2b7ad223143d69.jpg"
 	],
 	"releaseDate": 20261028,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "Join the protagonist in a pixel art wasteland to face off with the strongest of enemies and see what story awaits.",
+	"description": "One Turn Kill is a PvE card game where card drawing and deck control are the keys to victory. Engage in battles limited to a single turn for an exhilarating, suspenseful experience.\n\nJoin the protagonist in a pixel art wasteland to face off with the strongest of enemies and see what story awaits.\n\nDraw from the deck each time you use a card in this unique system, allowing for a variety of combos and deep strategic control over your deck. Complete your very own, one-of-a-kind deck to face off with impending threats.\n\n- Game Features\nUnique system where draws cost:\nDrawing cards from the deck costs card uses. Enjoy highly reproducible combos with abundant draws while also strategizing to avoid running out of cards.\n\nSynergistic deck building:\nCards and skills differ in their compatibility. By skillfully combining them, you can achieve more powerful effects than when using them alone. Players can unleash a wide range of strategies using a deck limited to 20 cards. How you build your deck will determine whether or not you are victorious.\n\nSpeedy and suspenseful one-turn battles:\nIf you cannot defeat the enemy on the first turn, the enemy's counterattack will soon determine who wins. This condition allows you to enjoy tough battles requiring quick and precise action.\n\nVisuals and Background Music:\nUsing cards allows characters to move in sync with one another with rich animation. Enjoy catchy background music that matches the game's quick pace and lingers in your ears, creating an even more immersive gaming experience.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.04 GiB"
 }

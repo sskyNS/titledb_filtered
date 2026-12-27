@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131400/5aadc9e5acbedc957e280210514b09af2d658472672c2c08b98959ec6f596cb7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131400/21c71914f007da5468c69649faea550933ecd346f5ad34d283181166df6091d8",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5aadc9e5acbedc957e280210514b09af2d658472672c2c08b98959ec6f596cb7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/63b757022e5c7d01f2d1ce027938feeeb8551ba054d3cc24b82edddea88ecf18.jpg",
 	"publisher": "Marvelous (XSEED)",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8ecf93087a98721af0028345306c8cdb09e8ea2790dea2060b5642cc21476584.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2c253534cec8ef3d489b984d0c163c6bc23b9b717217981a1b78a52758dcf34.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7a0afa312e1495dcb7a7cbad1dc1e1c6aac845a1d78ff8df11cef4c86e38bdef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/33a4d4ea6ab3110bb37da33a65828f3e51cda17e921da7884ab96430b46cfc7a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f7d2763a38dc310c54bb5cabc860123bf966637f1f489daf748d79d7eb717071.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0af246a0395772050d8c52f28b9d3b427fb7feedff6710dee64cdeaa4018ae2e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131400/8ecf93087a98721af0028345306c8cdb09e8ea2790dea2060b5642cc21476584.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131400/c2c253534cec8ef3d489b984d0c163c6bc23b9b717217981a1b78a52758dcf34.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131400/7a0afa312e1495dcb7a7cbad1dc1e1c6aac845a1d78ff8df11cef4c86e38bdef.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131400/0af246a0395772050d8c52f28b9d3b427fb7feedff6710dee64cdeaa4018ae2e.jpg"
 	],
 	"releaseDate": 20270128,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "The first true RPG in the Fate series is reborn!",
+	"description": "Experience a thrilling story with spectacular visuals and a strategic battle system, a record of a destructive war in which the magi of the modern age put their lives on the line to attain their heart's desire.\nThe original Fate series RPG returns!\n\n\u25a0The Moon Holy Grail War... A Story of Self-Discovery\nFight for survival in the Holy Grail War, where Masters and their Servants clash over the Holy Grail, an omnipotent artifact said to grant any wish. Set within SE.RA.PH, a vast digital world hidden on the moon, 128 Master-Servant pairs battle in a deadly contest fueled by their bonds and deepest desires. In the end, whose wish will the Holy Grail grant?\n\n\u25a0Wage an Information War: Explore Dungeons and Uncover Your Enemies' True Names\nTake on the role of a Master and explore dungeons within the digital world to strengthen your Servant. Along the way, you'll encounter rival Masters and their Servants, leading to unexpected clashes. Gather intelligence on your opponents to uncover their True Names and gain a decisive advantage in the final battle on the last day.\n\n\u25a0Action-Packed, Strategic Command Battles\nBuild your deck and charge into highly strategic command battles. Fast-paced action and spectacular skill animations make every victory over powerful foes deeply satisfying. Each Servant you contract possesses unique appearances and abilities, making your deck-building strategy the key to winning the Holy Grail War.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood and Gore",
+		"Fantasy Violence",
+		"Language",
+		"Suggestive Themes",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "10.59 GiB"
 }

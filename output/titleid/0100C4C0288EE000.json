@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000127356/05c5614a5d4cf4621fb4012f084330b11f984932d57d0d438feebf7c0cb5866b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d461fb4bf31245318b02008defbfd676_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/05c5614a5d4cf4621fb4012f084330b11f984932d57d0d438feebf7c0cb5866b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/21904e3faae110e7414b5a8b3ecb5430d4a62f8739e890ca5d2c52cbf7724495.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2fa0e59c078b7e2e2abc647629ded3b9fcb479af2d1da35826873fc605078a1f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8f923b8f9ecd48f435edf1fd798cd94fb38c03158259e36a461b68802d0d2b56.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/279e9efbac7204e2b51d86c8f6b5dea8bcd7487415e1bfe8b480519e29cef8e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d491ed828291658f4c7b0e34210520a151a20c11f610964a7f510797b7ff56b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/35b1f78b7b844b9c29a1586eac5e9671433452e7cfe263db87fb916efa6a780c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fb3f35560d9397a7ccd3365d3e3469066a0413364cde9a24d8b0279adff26efe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127356/2fa0e59c078b7e2e2abc647629ded3b9fcb479af2d1da35826873fc605078a1f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127356/8f923b8f9ecd48f435edf1fd798cd94fb38c03158259e36a461b68802d0d2b56.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127356/279e9efbac7204e2b51d86c8f6b5dea8bcd7487415e1bfe8b480519e29cef8e3.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127356/fb3f35560d9397a7ccd3365d3e3469066a0413364cde9a24d8b0279adff26efe.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Training",
+		"Lifestyle",
+		"Sports",
+		"Simulation"
+	],
+	"intro": "Train with pro trainers, push your limits, and get stronger with every session!",
+	"description": "Turn fitness into a fun, motivating, and interactive experience.\n\nChoose your personal trainer, select your level, and begin your custom fitness journey through structured workouts that keep you challenged and inspired.\n\nEach session combines 7 different exercises, performed for 1 minute 30 seconds with short 30-second breaks \u2014 repeated twice for a full 28-minute workout plus warm-up. With over 100 exercises, there are endless variations to keep every session fresh.\n\nBuild your personal training schedule across weeks or months, earn rewards for staying consistent, and watch your strength and endurance grow. Each trainer brings unique energy, voice, and encouragement to help you stay motivated.\n\nVibrant visuals, dynamic environments, and pumping music transform every workout into a fitness adventure. Whether you\u2019re just starting out or chasing peak performance.\n\nThis game will help you to stay active, healthy, and motivated long-term.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "4.62 GiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130830/5401795418bb024d0c82a6cf5dbe97c3b9dfb5477ad1ca7ff1dcf883c5d7792a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130830/6a08104314beaf513651120bf2e032cbff4ba7c1ec3c0c753a5f716dceec1997",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5401795418bb024d0c82a6cf5dbe97c3b9dfb5477ad1ca7ff1dcf883c5d7792a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/709f7ca8506fd678c2956400540773a27ed089be209299e055eb60f6ecb4bd62.jpg",
 	"publisher": "Engine Software",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fdeac55d92aa29b5a53906eaed4bd11eb3caa02b06d400779810da79d178ae03.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4de86ae92b14adb9e9ee0976d599525192fcf746d5c2277884e68857699eb9d9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4f5402e21bc20939670fdb950a37f69085e22ca276245b01a786c88b6a5cc6b2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/262f4d4bdb0dbdf19be2401c3c5e1368ad11355af8463cc495b4da55f2ba6d77.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3673193484880c4f3279f0d7c38eb7d0f1ebf49f892e2b284d7b979b3c21c040.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130830/fdeac55d92aa29b5a53906eaed4bd11eb3caa02b06d400779810da79d178ae03.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130830/4de86ae92b14adb9e9ee0976d599525192fcf746d5c2277884e68857699eb9d9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130830/4f5402e21bc20939670fdb950a37f69085e22ca276245b01a786c88b6a5cc6b2.jpg",
@@ -10,13 +15,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130830/3673193484880c4f3279f0d7c38eb7d0f1ebf49f892e2b284d7b979b3c21c040.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Strategy"
+	],
+	"intro": null,
+	"description": "\u2018Station to Station\u2019 is a minimalist and relaxing game about building railway connections and bringing a voxel-world to life through the magic of trains. Build your network, watch your surroundings flourish, and enjoy a peaceful journey.\n\nCONNECT THE WORLD\nIn Station to Station, your world starts small with a handful of rural structures. Place stations and create connections to foster growth and expansion. As you build more connections, your area will grow, transforming into a vibrant, lush environment full of life and color! To keep you on your toes, the game also features engaging puzzle elements, challenging you to optimize routes and solve logistical conundrums.\n\nADMIRE VOXEL-ART VIEWS\nHop on board and steam through colorful biomes. Breathe life into the dry desert sands, and transform the untamed mountain terrain. Build and watch your tranquil world come to life with an ever-widening tapestry of flora and fauna!\n\nGO FURTHER\nFor those eager to put their management and planning skills to the test, each level offers optional challenges, stack bonuses, and unique mechanics tied to every biome! Creative Mode also gives you the freedom to build, create, and experiment, letting you shape your own railway worlds. Whether you seek relaxation or mental stimulation, 'Station to Station' has something for everyone!\n\nStation to Station features:\n\u2022\t54 handcrafted levels across 7 unique regions\n\u2022\tBeautifully animated voxel-art worlds\n\u2022\tA relaxing world to explore at your own pace\n\u2022\tOptional strategic gameplay to earn high scores\n\u2022\tCreative mode to build, create and experiment",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "2.97 GiB"
 }

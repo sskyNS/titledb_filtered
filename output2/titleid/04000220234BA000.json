@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000100027/5f41256bfab7fb0ae2c42ede8e477e2d51a0e6bd018803d102ec359b89f05af1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0e68efbc6e8d40d68d926c0f4d40caa7_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5f41256bfab7fb0ae2c42ede8e477e2d51a0e6bd018803d102ec359b89f05af1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a4bcea9ee34c21c659d8425cdc28e18a688e6db607aabfd5c1cefcb26218f00c.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3fa085f8979ce7c0edea43c1c38239a0acaf327e74fe144e38a89972b8e2e094.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/24e9a4ca8948f52f0095d7967309677cdcecd87c136d20b438f7ca6b76f433ac.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aadfb680e90190cb296ecf91a70763fca84f51292c600affa8b635a5c6c22d8d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0cfc5867a80dbacd918ff837e8b58b75feaa24e446691330626a0e5381b0aafc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/265ceab8d4a82b06b5fea3e302d144e9b73adac4d5e2d30a05cb92e17303b754.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100027/3fa085f8979ce7c0edea43c1c38239a0acaf327e74fe144e38a89972b8e2e094.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100027/24e9a4ca8948f52f0095d7967309677cdcecd87c136d20b438f7ca6b76f433ac.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100027/aadfb680e90190cb296ecf91a70763fca84f51292c600affa8b635a5c6c22d8d.jpg",
@@ -10,13 +15,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000100027/265ceab8d4a82b06b5fea3e302d144e9b73adac4d5e2d30a05cb92e17303b754.jpg"
 	],
 	"releaseDate": 20251030,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "The Legacy Begins",
+	"description": "- This game can only be played on the Nintendo Switch\u2122 2. It is not compatible with the Nintendo Switch\u2122\n\nDRAGON QUEST I & II HD-2D Remake is a stunning reimagining of the first two legendary adventures in the Erdrick trilogy, brought together in one package.\n\n(Players can play either DRAGON QUEST I or II whenever they want by selecting their preferred title on the game's start screen.)\n\nDRAGON QUEST I Story:\nThanks to the heroic efforts of the legendary Erdrick, the Lord of the Underworld was defeated and peace returned to the land of Alefgard. Yet this peace was not to last, as the diabolical Dragonlord has risen and unleashed hordes of monsters on the realm once more. Now, descendant of Erdrick, it is your destiny to defeat this new evil and rescue the world from its plight!\n\nThe Setting:\nThis tale takes place in the land of Alefgard, a realm given shape by a goddess known as Rubiss. The hero travels the land hoping to slay the mighty Dragonlord once and for all. Along the way he meets plenty of charming characters and faces numerous fearsome foes.\n\nDRAGON QUEST II Story:\nMany years have passed since Alefgard was saved at the hero's hand, earning him the same title as his storied forebear. The descendants of this Erdrick and his scions founded three kingdoms that thrived in peacetime. Yet, darkness stirs once more and a sudden invasion of malicious monsters plunges the world into shadow again. All that stands between the forces of evil and their wicked ambitions is a band of young princes and princesses of Erdrick's lineage. The time has come for them to venture forth and honor their ancestor's legacy!\n\nThe Setting:\nExplore a world filled with locales visited by the legendary hero as well as a host of new towns, castles, caves, and dungeons.\nAs the story progresses, you'll obtain a ship, which will allow you to traverse the seas and rivers, and broaden your horizons ever further.\n\nThe Party:\nThe Prince of Midenhall, the game's protagonist, is joined on his quest by his cousins the Prince of Cannock, the Princess of Moonbrooke and, entirely new to this version of the game, the Princess of Cannock. These four descendants of the legendary hero, Erdrick, band together to protect the world from evil forces.\n\nTurn-based Battles:\nEnjoy the traditional turn-based battles the series is known for. Attack with an assembly of weapons and let loose all kinds of spells and abilities to slay the many menacing monsters.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood",
+		"Mild Language",
+		"Mild Suggestive Themes",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "16.34 GiB"
 }

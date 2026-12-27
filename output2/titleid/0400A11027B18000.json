@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122118/513268deb263d37fb2c9f8ea660820b51af3953c1f2b2737ca61defcf2cb7d9e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122118/0d4419e461be46aa660a250e3dae6562c9443c65b82670077ce5c6aabe786220",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/513268deb263d37fb2c9f8ea660820b51af3953c1f2b2737ca61defcf2cb7d9e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7895261ec09b8bfc39e0f4b1c6d95b6aa897fefbac080d1020549e42392430f9.jpg",
 	"publisher": "Secret Mode",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a7bf8e11883359231cb576c663ea653b07af7e759094473bb5d74739049f1ac0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4e071d0d036ac7c2f7ef796e98fc592c80e183fa02b1f594856cbd9edd4583ea.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/67a39eeff9ac57ff2ce937540260b4ef3b277c2197682e9ff62e280dbdd8230b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c3c5926c8dda772ba982210921f3b458e7c0abfe0e842a5dc8e6a6bc6fa0311.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7716d70a82328e8492e08097ad61d77ebfa8fcd34ec2fb9ae6c207d2aa024c9d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8c55c47381ee8df7fb958fbb405353e83405c90e4fa4f9247d0dae06870ce3cd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122118/a7bf8e11883359231cb576c663ea653b07af7e759094473bb5d74739049f1ac0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122118/4e071d0d036ac7c2f7ef796e98fc592c80e183fa02b1f594856cbd9edd4583ea.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122118/67a39eeff9ac57ff2ce937540260b4ef3b277c2197682e9ff62e280dbdd8230b.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122118/8c55c47381ee8df7fb958fbb405353e83405c90e4fa4f9247d0dae06870ce3cd.jpg"
 	],
 	"releaseDate": 20261026,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Board Game",
+		"Strategy"
+	],
+	"intro": "Sink your teeth into Fangtopia, a cozy and relaxing tile-laying puzzle game!",
+	"description": "Build magical landscapes, raise spooktacular landmarks, and craft a monsterrific paradise for friendly beasties. Design a carefree, scare-free world of spooky delights.\u00a0\n\nBuild the most beautiful worlds you can or try to construct the highest-scoring kingdoms. It\u2019s entirely up to you!\u00a0\n\nA MODE FOR EVERY MOOD\u00a0\n\nFangtopia Mode - Jump right in and craft delightfully spooky worlds in short, restful sessions\u00a0\nGhoulish Mode - Settle in and build bigger, bolder worlds with a wider spread of tile types\u00a0\u00a0\u00a0\nIsland Mode - Connect an ocean of archipelagos by laying down railway track tiles for the Ghost Train\nCreative Mode - No goals, just ghouls! Build a world without limitations using unlocked landscape tiles\n\n\nHOW TO PLAY\n\nMATCH TILES\nPlace land tiles from a stack, connecting terrain of the same type to score points and expand your kingdom. Watch as your world grows into a hauntingly beautiful landscape filled with misty mountains, dark woods, ghostly railways, snaking rivers, charming towns, and more!\u00a0\n\nBUILD LANDMARKS\nMeet score goals to\u00a0acquire\u00a0a wide array of weird and wonderful landmarks, then complete their special\u00a0objectives\u00a0to unlock more tiles and expand your world. What new and devious discoveries will you make as your kingdom expands?\u00a0\u00a0\n\nDISCOVER MONSTERS\nComplete portal\u00a0objectives\u00a0to draw friendly monsters into your world, then place their habitats! Where does the werewolf's forest belong? Which mountain cluster is\u00a0just right\u00a0for the yeti? All manner of quirky creatures\u00a0are\u00a0out there, just waiting to find their perfect home!\u00a0\n\n\nALL TREATS, NO TRICKS\n\n-100% scare-free: Fangtopia\u2019s fiends are friendly, not frightening!\u00a0\n-No time pressure: Relax and build your world at your own pace\u00a0\n-Collect them all: Unlock over 100 unique titles for your kingdom\u00a0\n-Global & Friends leaderboards: Compete for the crown of Fangtopia\u00a0\n-Interactive sticker book: Fulfil special goals to grow your cozy collection\u00a0\n-ASMR Audio Mode: Relax your senses and switch on ASMR settings for added comfort",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "1.85 GiB"
 }

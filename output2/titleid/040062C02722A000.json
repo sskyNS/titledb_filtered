@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118233/cede6044feaac50e56f3b8f70eee2c9376d215f39d405bedf696aeb108e2fb4d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e4be42d96e9a4bfeaf48be6dc2cdba48_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cede6044feaac50e56f3b8f70eee2c9376d215f39d405bedf696aeb108e2fb4d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ed48ffd4326b99d8fa2009d57c9e8e721f667a9cb300bb9f366956a38cab0c37.jpg",
 	"publisher": "Headup Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/25f57c4922c4654cf1753bf8314ea2680be39df5e366b10c0f4f9d05b5e01ace.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/132384e76112d0645a0994080c195260e4ef9695ebaa2c4df9a07fefcb7fee16.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bfd4f0d492919ed48c7b68127846f6456f4a97a9e3aeb96ea56023ba699e90e4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/355165f0a203ec760b032278971361f01419bd026d2f5061d78023fffab06190.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/462e1bfdf39dd1c5f791e564dc89987c9bbe0cea06c1984440002ebed8a1a25c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118233/25f57c4922c4654cf1753bf8314ea2680be39df5e366b10c0f4f9d05b5e01ace.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118233/132384e76112d0645a0994080c195260e4ef9695ebaa2c4df9a07fefcb7fee16.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118233/bfd4f0d492919ed48c7b68127846f6456f4a97a9e3aeb96ea56023ba699e90e4.jpg",
@@ -10,13 +15,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118233/462e1bfdf39dd1c5f791e564dc89987c9bbe0cea06c1984440002ebed8a1a25c.jpg"
 	],
 	"releaseDate": 20260331,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Platformer",
+		"Arcade"
+	],
+	"intro": "The infamous, tough-as-nails platformer \u2013 now in 3D!",
+	"description": "Super Meat Boy 3D is a tough as nails platformer where you play as an animated cube of meat who's trying to save his girlfriend (who happens to be made of bandages) from an evil fetus in a jar wearing a tux \u2013 IN 3D! Our meaty hero will leap from walls, over seas of buzz saws, through crumbling caves and pools of old trash sacrificing his own well-being to save his damsel in distress \u2013 IN 3D. Super Meat Boy 3D brings the old school difficulty of classic retro titles we all know and love and streamlines them down to the essential no bull straight forward twitch reflex platforming. Ramping up in difficulty from hard to soul crushing Meat Boy will brave lush (but also on fire) forests, vast dumps filled with the waste of mankind, and high-tech forges producing the very traps that will inevitably kill Meat Boy over and over and over - IN 3D! And if a bunch of levels weren't enough, we also have epic boss fights and tons of unlockable secrets \u2013 IN 3D!\n\nFeatures:\n\u2022\tTough-as-nails precision platforming action\n\u2022\tBrutal, but fair levels designed to break you.\n\u2022\tBoss. Fights.\n\u2022\tDark World levels so tough, you'll scream in the rain at a bus stop.\n\u2022\tA soundtrack that was once described by a Guitar Center employee as \u201chey, either buy the guitars or get out. We\u2019re seriously going to call the cops.\u201d\n\u2022\t3D",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood and Gore",
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "4.62 GiB"
 }

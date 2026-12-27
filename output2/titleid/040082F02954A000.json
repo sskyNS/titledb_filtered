@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000132274/23c7593019b44b1bf0864a1a0debef8e620db59218289664ad57bd2ff6f236c0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4958bfa20f2b49f7a178dd525a2484ea_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/23c7593019b44b1bf0864a1a0debef8e620db59218289664ad57bd2ff6f236c0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9becddf8a3aa25908f7630e5b7a3678b9ad98159f6e09831d22b254c35846576.jpg",
 	"publisher": "Kwalee",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bf27e83af8f7f7cbff3736e9e2c8c0bc02ec29bb60627f597a23b5dafcc6e0f3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6569f02d8f9920e872413f6ad992ad12edb76f04c79f541d2a44b34b9ef32c9f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3ffb5e10e0ae4772ffa49708214739ef225569a1406f3ee2f51ef8b7c929a38e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8247dda687f85b16f782111c12eca878bc77e111f8305300e3b3046a328cba68.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f978a32d3be3ba71682663e005175c290365abdf6132e92f26fa90363329c370.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7743ad247997fa84484e3f12c259fc3d66be775e0bb335eae5739b4bd6ccdd40.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132274/bf27e83af8f7f7cbff3736e9e2c8c0bc02ec29bb60627f597a23b5dafcc6e0f3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132274/6569f02d8f9920e872413f6ad992ad12edb76f04c79f541d2a44b34b9ef32c9f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132274/3ffb5e10e0ae4772ffa49708214739ef225569a1406f3ee2f51ef8b7c929a38e.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000132274/7743ad247997fa84484e3f12c259fc3d66be775e0bb335eae5739b4bd6ccdd40.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG",
+		"Other"
+	],
+	"intro": "Become the stealer of forms in GRIME II, a surreal action-adventure metroidvania.",
+	"description": "Become a stealer of forms in GRIME II, the sequel to 2021's acclaimed action-adventure metroidvania. You are a Formless - an art mimic, absorbing creatures and summoning molds in their shape.\n\nVenture into a new and mysterious land in the GRIME universe, where danger and wonder await around every corner. Use your surroundings in tandem with your summoned molds to overcome deadly enemies and epic bosses, all the while exploring a deep world full of diverse cultures and characters.\n\nCreate your own playstyle by choosing from a variety of abilities, weapons, and mold summons. Learn the makings of your enemies as you summon their form to both aid you in combat, as well as in exploring the various secrets paths of the world.\n\nFEATURES:\n\nMolds- Absorb defeated enemies, shaping them into molds which can then be used for special attacks.\nUse molds to throw enemies, fire projectiles, stun, and even turn into summons.\n\nEnvironmental Combat - Wherever you go, the environment provides ample opportunities to damage enemies nearby or from a distance. Be wary, for they can do the same to you!\n\nParry and Grasp - Send hand-tendrils to either parry enemy attacks or grasp and absorb them, drawing you closer to learning their shape.\n\nA Lived-in World - Discover incredible locations made of painted nails and giant vases, each with its own unique civilization, culture, and deep characters to converse with.\n\nCustomise your playstyle with over 30 weapons, 20 armours and over 40 abilities.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Animated Blood",
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
-	"size": "6.87 GiB"
+	"size": "7.81 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123092/2a9cd18c68161a7f8b6c08a7488e1d6899bc45efb0b0dc341b9c56944bf56ed2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9d580f35d05a40b6b7e5cd7ec595003e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2a9cd18c68161a7f8b6c08a7488e1d6899bc45efb0b0dc341b9c56944bf56ed2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1cffb2acb27f30f9828af627862c844bc6cae054a0e765437b00059528d4f258.jpg",
 	"publisher": "D4 Enterprise",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bcac473a7c5ddf353962bb1361279445023511fc33897d662f1cf620cf948390.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ea1bdcf3acc7f4705159f0501dcac276d5dab31260385f25ba5e52651d8fa334.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/96e902ad21ed8fbf475ad32980e284893327a5f7c3c8a5ff3d0a1a8f4b79495f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/07ac1d43f037c5107ab521082f828ff31ed59e498dd4b7a0476b2f21c7164cba.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e71c4a747709eb65cc1fdfa9c28bce6654ec1cd9eb7f3c3ecdf4f9fcbf7bbc9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01b4b79900de78da8aae9744053ef9caef136e4f177658adb6dfd25cc424cfed.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123092/bcac473a7c5ddf353962bb1361279445023511fc33897d662f1cf620cf948390.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123092/ea1bdcf3acc7f4705159f0501dcac276d5dab31260385f25ba5e52651d8fa334.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123092/96e902ad21ed8fbf475ad32980e284893327a5f7c3c8a5ff3d0a1a8f4b79495f.jpg",
@@ -10,14 +16,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123092/1e71c4a747709eb65cc1fdfa9c28bce6654ec1cd9eb7f3c3ecdf4f9fcbf7bbc9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123092/01b4b79900de78da8aae9744053ef9caef136e4f177658adb6dfd25cc424cfed.jpg"
 	],
-	"releaseDate": 20261001,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261002,
+	"category": [
+		"Action",
+		"Puzzle"
+	],
+	"intro": "Pop your way to the goal in this adorable action-puzzler!\nGuide your kitten through 40 challenging rounds\u2014can you conquer them all?",
+	"description": "This action-puzzle gem originally debuted in 1990 as part of COMPILE\u2019s Disc Station DX #3. The rules are deceptively simple: choose your favorite from eight adorable kittens and jump into the action. Your mission? Pop every balloon on the map and make your way to the goal (which looks suspiciously like a trash can!).\n\nWhile it may look easy at first glance, the true heart of the game lies in its meticulously crafted puzzles. One miscalculated jump could leave you stranded, and you'll often find yourself leaving balloons intact to use as vital platforms. A clever, multi-layered challenge awaits every player.\n\nWith no time limits or sudden \"Game Overs,\" you\u2019re free to retry as many times as you like. It\u2019s the perfect experience for those who love to sit back, relax, and think through a challenge. If you\u2019re a fan of brain-teasers, we challenge you to conquer all 40 rounds!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 0,
+	"ratingContent": [
+		"General"
+	],
 	"dlcs": [],
 	"size": "39 MiB"
 }

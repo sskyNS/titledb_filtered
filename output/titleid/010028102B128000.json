@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142909/29bf0a0eaab2798a511d3abdbbfe102a45527be0d0674ac47429b1c285ea7d41.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142909/c476896dc9250b0aeeb288a0dacf22c4c735376da7d1b37b619f5bbcc8058f44",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/29bf0a0eaab2798a511d3abdbbfe102a45527be0d0674ac47429b1c285ea7d41.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dd52428ca21067c65403a01dc8d2e38d6ace18b847b4c5a7f85396c333c1d7df.jpg",
 	"publisher": "Aldora Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/29ffb34a60eb0d1759638c738deca1815625839c1ab5fb576f134f0857e618d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/69a8b4a7ee98358593204bf050e28ac8ad75f15ab642cc59912a05693b27debd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3dfa76fed9b858081442637e4ce5b6034b17a47fa30f47dd13a61d644dcbc64f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c070efcbecfdceb04cb3b58afc843e3383f7fc2f0ac88a1358237115b9415457.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8860cdcaefaed664f859ddd8a6d99f22b72539b43e4a67451a74b19b60bb6449.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f203da75df4435a40468dd288e85c0ce6df3407ca205238d2756eafaba767280.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142909/29ffb34a60eb0d1759638c738deca1815625839c1ab5fb576f134f0857e618d4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142909/69a8b4a7ee98358593204bf050e28ac8ad75f15ab642cc59912a05693b27debd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142909/3dfa76fed9b858081442637e4ce5b6034b17a47fa30f47dd13a61d644dcbc64f.jpg",
@@ -11,13 +17,18 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142909/f203da75df4435a40468dd288e85c0ce6df3407ca205238d2756eafaba767280.jpg"
 	],
 	"releaseDate": 20261117,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Music",
+		"Party"
+	],
+	"intro": "Grab a Joy-Con\u2122 in each hand and dance with 20 crazy animals! 20 new karaoke songs to sing along, plus 64 bonus songs from the first Karaoke Party!",
+	"description": "The animal party is back, and it's bigger than ever! Twenty funny animals have a song of their own, and they want you to sing and dance with them.\n\n20 NEW ANIMAL KARAOKE SONGS\n\u2022 Frog, chicken, cow, hippo, sloth, whale, tiger, kangaroo, flamingo, octopus and many more.\n\u2022 Every song is danced by the animal it's about.\n\u2022 The lyrics light up word by word, so it's easy to sing along.\n\nDANCE LIKE THE ANIMALS\n\u2022 Hold a Joy-Con\u2122 in each hand and copy the animal's dance pose.\n\u2022 Strike the pose and press the button on screen (A, B, X or Y). In handheld mode, just tap the screen.\n\u2022 Fill up to 3 stars in every song and win its sticker.\n\nCOLLECT AND LISTEN\n\u2022 Sticker Album: find all 20 animal stickers.\n\u2022 Music Gallery: play your favorite songs whenever you like.\n\u2022 Bonus Songs: 64 songs from the first Karaoke Party, all unlocked from the start.\n\n84 songs in total, made for the whole family. Let's sing and dance!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "549 MiB"
 }

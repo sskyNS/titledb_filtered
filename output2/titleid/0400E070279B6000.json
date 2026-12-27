@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121559/b8819307659eef098406afe44afa999350989e92309035e5f50fbede4d7063b0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121559/b044855d75c5e59d73471ecea7740eb33bc883690a51d9ba80d4a71f435f4160",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b8819307659eef098406afe44afa999350989e92309035e5f50fbede4d7063b0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e7cdd3efe69c721bbb39497f873c2186cce527ce91414fdbac5f5c002f82a7a1.jpg",
 	"publisher": "Abylight",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6c11c535607d75776748053d5288ccac0d33c0500539bf281843931ca81290c1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c43146fb731885b4b4f822a890fe892ff31f842bfd2ec165468d8558fe7ac35e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2246c45f5d185985dae61bc1d03e02dfdf43ef046850766577e283893a6660ce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c43d08dc527eca2d6eedd6ff42d6a1a3c2aa45308dd030c45098dfa68505b3c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/303481bce3d2d95170a691f133795a6f5058960a511854fee3e5e78c65736f37.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/214e6c6fa69facb60b8a95918ee3e0d87c18653a0f44d7b33ad76a849a648924.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121559/6c11c535607d75776748053d5288ccac0d33c0500539bf281843931ca81290c1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121559/c43146fb731885b4b4f822a890fe892ff31f842bfd2ec165468d8558fe7ac35e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121559/2246c45f5d185985dae61bc1d03e02dfdf43ef046850766577e283893a6660ce.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121559/214e6c6fa69facb60b8a95918ee3e0d87c18653a0f44d7b33ad76a849a648924.jpg"
 	],
 	"releaseDate": 20260430,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Fear is your enemy; stay calm to not succumb to an illness threatening you and your loved one in this acclaimed first person horror adventure.",
+	"description": "\"You can\u2019t let out a breath. You can\u2019t let out a thought. If they hear you, if they see you\u2026 you\u2019re done.\u201d\n\nThe horror masterpiece Amnesia: Rebirth arrives on Nintendo Switch\u2122 2 in its most immersive form yet. In this Frictional Games' dark adventure, you wake deep in the Algerian desert, haunted by gaps in your memory and the whispers of a shattered past. To survive the pitiless hunger threatening to devour you, you must retrace your steps through a desolate landscape of personal terror, pain, and bitter regret.\n\nA New Standard for Portable Horror\nBrought to the new hardware by Abylight Studios, this version of Amnesia: Rebirth has been specifically engineered to harness the increased power of Nintendo Switch 2. Players can expect enhanced visual fidelity, atmospheric lighting, and seamless performance that heightens every pulse-pounding encounter with the horrific creatures stalking the shadows.\n\n\u2022 First-person narrative horror experience\n\u2022 Explore environments and uncover their histories.\n\u2022 Overcome puzzles that stand in your way.\n\u2022 Carefully manage your limited resources, both physical and mental.\n\u2022 Encounter horrific creatures and use your wits and understanding of the world to escape them.\n\u2022 Optimized for Nintendo Switch 2.\n\nTime is against you. Don't lose your grip.",
+	"languages": [
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Nudity",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "19.92 GiB"
 }

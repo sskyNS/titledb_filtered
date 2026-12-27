@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000127698/915f08db3a61a054db9d614842409b8fcfa2db9062dd1c96cbadb1ce919cf2b3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000127698/fb48acbf7ea776b0a599c486dad9589c5288a5262b8e14dbaf25b5b6accf3df2",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/915f08db3a61a054db9d614842409b8fcfa2db9062dd1c96cbadb1ce919cf2b3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/aa37a5f107be4d690ff8e301c9fb7942fbea8a04643e5eddfd1de16cbefa0a84.jpg",
 	"publisher": "SHUEISHA GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2270043c4c3e4cb525a7ac6881a4645fb3dbc6dd288e92e534dc1aceb433b4df.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/14c46428f00d2a8b35ba63b2d4a9ae3ff0e075dfe539ccd0c051bd238e443107.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/572579a1ad836d82f8c815cfc8339251f253af1e7505fd42cc868e88432bd0c5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/54cb200897515ac473d892942560f20fcdd6d137dc229797fc050af3c3cc0929.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/05ae8ba9b33328204910e3cd57d6fee193019c2f8577c94fab9f19f52b544a77.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2e33bfd7bd5e303928bb1574d89f9a78b02681bcf05e15bcaece59b73adb58e7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127698/2270043c4c3e4cb525a7ac6881a4645fb3dbc6dd288e92e534dc1aceb433b4df.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127698/14c46428f00d2a8b35ba63b2d4a9ae3ff0e075dfe539ccd0c051bd238e443107.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127698/572579a1ad836d82f8c815cfc8339251f253af1e7505fd42cc868e88432bd0c5.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127698/2e33bfd7bd5e303928bb1574d89f9a78b02681bcf05e15bcaece59b73adb58e7.jpg"
 	],
 	"releaseDate": 20261028,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Other"
+	],
+	"intro": "Schr\u00f6dinger\u2019s Call is a visual novel that lets you experience the pain and salvation of human connection, as if you were turning the pages of a picture book.",
+	"description": "When the world is coming to an end, who would you want to speak to one last time?\nIn that final moment, if you could accompany souls wandering between life and death, what words would you choose to share with them?\n\nSchr\u00f6dinger\u2019s Call gently unfolds a picture-book-like world.\nIt speaks softly to your heart, helping you notice what truly matters, once more.\nThrough the lingering regrets of others, we hope this story quietly shines a light on you too.\n\n\nStory Overview\n\nTwenty-one nanoseconds separate life from death.\nThe moon is about to fall, and only a moment remains before everything ends.\n\nMary wakes up in a strange room, her memories gone.\nGuided by a mysterious cat named Hamlet, she becomes the \u201cWorld\u2019s Last Confidant.\u201d\n\nWith a single phone by her side, Mary listens to the voices on the other end.\nTo the lives they lived, and the moments they left behind, just before the moon fell.\n\nPhone calls left unfinished by the falling moon. Voices of those still trapped between life and death, waiting for someone to pick up the phone again.\n\nWords left unsaid, feelings never realized, and the people they wished they could see one last time.\nAs Mary notes down these lingering regrets, chapter by chapter, she walks alongside the voices on the other end\u2014and perhaps, you begin to see what truly matters as well.\n\nHow will Mary listen to the words of souls still wandering between life and death?\nHow will she walk alongside them?\n\nAnd with only twenty-one nanoseconds left before the world ends, what words would you choose to share with them?\n\nFeatures of the Nintendo Switch\u2122 2 version\n\n\u30fbThe resolution during gameplay has been increased to Full HD (1920\u00d71080).\n\u3000Note: This does not apply to in-game videos.\n\u30fbThe frame rate has been increased from 30 fps to 60 fps.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "3.48 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122422/6a9b2fb64cf12b5041fda1b343589c2504f7b1c570b0ed35fee42f240432a9f7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4fd83018b04e4ac1986ae97c013c3780_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6a9b2fb64cf12b5041fda1b343589c2504f7b1c570b0ed35fee42f240432a9f7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1cc04f3819b1347ddad083c8f7aab2e70382daadd27cfab4086e1a2773339808.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5fdcfe9bdb3c575e53f909e16d4d198859abd47a2565209b33f3f88dcd2c2cec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/309ba6f2acb997f510f7796290775561f8dbfd300dcdad46dc86d3926ecd321a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/089ccb917f5ed12c678fdea0ee9e659d9c09254ab221e5921c7bb01675edb886.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/63b233aa58a033defc350a9a8c3f0f573c348884cbdccd3cad3b6eca2601f963.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6479ab9c5f3baf4044ebecfdff4bd00f154ab02f418a539676340f5835d8e4bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fceb5048c1015bc4103b396555391962c975c8a2c09defe1768dfe789128fc8e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122422/5fdcfe9bdb3c575e53f909e16d4d198859abd47a2565209b33f3f88dcd2c2cec.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122422/309ba6f2acb997f510f7796290775561f8dbfd300dcdad46dc86d3926ecd321a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122422/089ccb917f5ed12c678fdea0ee9e659d9c09254ab221e5921c7bb01675edb886.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122422/fceb5048c1015bc4103b396555391962c975c8a2c09defe1768dfe789128fc8e.jpg"
 	],
 	"releaseDate": 20260702,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "They Chose To Fight out Rather than Give Up",
+	"description": "\"T.R.A.G.: Tactical Rescue Assault Group - Mission of Mercy\" was released by SUNSOFT in 1998 for a 32-bit home console.\nThis action game puts you in the role of a special commando unit member, tasked with rescuing scientists held captive in the Togusa Building, which has been occupied by an armed group.\nYour only resources are your own physical strength and honed skills.\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "1.51 GiB"
 }

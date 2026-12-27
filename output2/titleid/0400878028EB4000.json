@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000129932/fc9bec4aca849171818c3a28b67251fbfb0f49e0cf05f708133c413837ae2d52.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/ac332888bf604e5e93ae8179704fd4ec_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/fc9bec4aca849171818c3a28b67251fbfb0f49e0cf05f708133c413837ae2d52.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b845be79f53b2edada4d9a932d0e5ab8ae7f165900c79458c17c4d4cd762f6f4.jpg",
 	"publisher": "Future Friends Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1656534ce4dc7df8af004b3cd5a3a9bb475188c9eaf1a01da2048530f3b6815e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4deb9af79756ca7c6d4171844ab33f0ccaf72241b71780a0ea7a51fc5bb897d5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1437521462b38a5501aa4b750ee98fd789f1762bf2e50ffcfed49cc4891a6167.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/24286f8703c596a80a861653e9729a9c6132c4e64fc5a8c0b85a3fe5dacdd442.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/acf6cc0491a4a00a992e00c9d3ed451f6cd4fdcc55af1e817ac9127ecc238fc6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c12d40749287c0d7631e1fd7ec2c600400996506a0650cee90b719e962a781b3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129932/1656534ce4dc7df8af004b3cd5a3a9bb475188c9eaf1a01da2048530f3b6815e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129932/4deb9af79756ca7c6d4171844ab33f0ccaf72241b71780a0ea7a51fc5bb897d5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129932/1437521462b38a5501aa4b750ee98fd789f1762bf2e50ffcfed49cc4891a6167.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000129932/c12d40749287c0d7631e1fd7ec2c600400996506a0650cee90b719e962a781b3.jpg"
 	],
 	"releaseDate": 20261030,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Adventure"
+	],
+	"intro": null,
+	"description": "Queen\u2019s Domain is a retro-fantasy action RPG. Washed up on the shores of the Isle of Neasied, you set out to find your father and uncover the dark heart of this mysterious isle.\u00a0\n\nWield the Legendary Holy Sword Endu to take flight from platform to platform, and discover an interconnected, labyrinthine world where secrets and dangers lurk around every corner.\u00a0\n\nFight action-oriented battles with a classic stamina meter, powerful charge attacks, weapon specific special attacks, and secondary throwing weapons. Level up, accessorize, and choose from a huge catalogue of melee weapons on your quest to fight your way through the hordes of monsters and powerful bosses awaiting you in the darkest depths of the isle.\u00a0\n\nFeatures:\n\nExplore an interconnected island filled with hidden secrets\n\nLovingly crafted retro-fantasy aesthetic\u00a0\n\nAction-combat with a stamina meter, special attacks, throwing weapons & more\n\nFly across gaps with your Holy Sword \u2013 use upgrades to fly further!\n\nDozens of hours of adventuring and exploration\n\n50+ melee weapons to discover, equip, and upgrade\n\nUse XP to level up, and eat delicious food to further increase your stats\n\n20+ types of secondary throwing weapons allow for varied strategies in combat\n\nOver 100 enemies, mini bosses, and bosses to defeat",
+	"languages": [
+		"ja",
+		"pt",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"pl",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Sexual Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.78 GiB"
 }

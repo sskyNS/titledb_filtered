@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129102/39c06134cd12653df6ada78b8317b685160f4c10d7e993dc01e1c2df668df240.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cd2e9a71d14e4f48bdb7780e95aea38f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/39c06134cd12653df6ada78b8317b685160f4c10d7e993dc01e1c2df668df240.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/edc16be406c86c0ac76af1d5913e8c5a7ae39e19819d875118c3724ae71f0d78.jpg",
 	"publisher": "Raw Fury",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e786a5746ee6881faefe3391d50a170805edf679887981bc7f3320d17fe46ba9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e5fc9357ea8f18ddb0806b21a94ab7da894cffaf624ff14c864b0dcf45740e89.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/09406e08345bc2e1b877477b93cd7e0bd07da130fd842ec7eb3fdb53c5570dd9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9a7f82d99956d44c90a628791cccc49deff97113b7a3eb9cf39cd8cbb8bacce3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f6101b7da99100b6535b09cf330ab1277bc55005d1eb2f27807effa793a9b6cb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129102/e786a5746ee6881faefe3391d50a170805edf679887981bc7f3320d17fe46ba9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129102/e5fc9357ea8f18ddb0806b21a94ab7da894cffaf624ff14c864b0dcf45740e89.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129102/09406e08345bc2e1b877477b93cd7e0bd07da130fd842ec7eb3fdb53c5570dd9.jpg",
@@ -10,13 +15,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129102/f6101b7da99100b6535b09cf330ab1277bc55005d1eb2f27807effa793a9b6cb.jpg"
 	],
 	"releaseDate": 20261110,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Board Game"
+	],
+	"intro": "A disappearance in a secluded community. A mountain hiding its secrets. A detective running out of time.",
+	"description": "Only the foolish and the desperate attempt to wander the mazelike trails of Hillthorn. Even those who know their way may still stumble upon dangerous wildlife or a local villager\u2019s piercing gaze. But a child has gone missing, time is in short supply, and you\u2019re the one being tasked with unraveling the mountain\u2019s secrets. Welcome to Hillthorn, a dark investigation game unlike any other, where the mystery unfolds without a single word spoken.\n\nA World in Cards\nEvery eerie and unsettling detail of Hillthorn's story is revealed entirely through Clue cards, which can be Investigated, Explored or in some instances Talked to in your search to get closer to truth behind the disappearance.\n\nYou Are an Outsider\nYou've been tasked to find a missing person, though it\u2019ll take some finesse to draw information from the locals, who seem reluctant to share details with someone outside their flock.\n\nTime is in Short Supply\nThe clock is ticking. There are too many threads to follow and too little time. Something seems keen on letting you revisit untrodden paths, but at what cost?\n\nFeatures\n\u2022\tDiscover a strange mountain and uncover its secrets.\n\u2022\tCard-based investigation with no dialogue.\n\u2022\tThe clock ticks with every action.\n\u2022\tMultiple endings to discover\n\u2022\tKnowledge as progression.\n\u2022\tNo Generative AI",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Use of Drugs and Alcohol",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "420 MiB"
+	"size": "421 MiB"
 }

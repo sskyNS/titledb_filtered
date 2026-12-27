@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000106069/d1e20ee87abd5996a4870cea29589f5e36d4d3cb0e9e5be4824ac70957e6a4fd.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/aa330fdefede4346a0f45d058c546bf9_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d1e20ee87abd5996a4870cea29589f5e36d4d3cb0e9e5be4824ac70957e6a4fd.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/50c58614a67b89e8ffc93248190b171b7c255a41c0c61d7b57c2daab47663729.jpg",
 	"publisher": "YOX-Project",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b372323eee38e4bf282d5e90bed65f9e4218f447274da8da31e5888682f5be4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/41fc8c4d243b452cd358178443f78f94d627bc0827f8e08e6e49397d26b15b9f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/37fb33f1bd1cabe903e6e5c8e2634e37146bd26db44703cbac04ca6b097da244.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/acd6e5ee0705d80d2ede53a59390d4b404558a2bde4c200d64788db4d2002ca0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/60f0e0880dd46caaf4759bf6d18eabf7facbb529793844b63f1e1f56f1ddf64f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f57b6121563c094d13adac56202f488e8a123038584e150413cf0b26cbc4064d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000106069/b372323eee38e4bf282d5e90bed65f9e4218f447274da8da31e5888682f5be4e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000106069/41fc8c4d243b452cd358178443f78f94d627bc0827f8e08e6e49397d26b15b9f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000106069/37fb33f1bd1cabe903e6e5c8e2634e37146bd26db44703cbac04ca6b097da244.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000106069/f57b6121563c094d13adac56202f488e8a123038584e150413cf0b26cbc4064d.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Other"
+	],
+	"intro": "Make mysteries kneel before you in Himegimi Detective!",
+	"description": "[Story]\nSayla Limehult, First Princess to the Kingdom of Ratania, shall set off for the far-away land of Japan to learn about the wider world and her role within it.\nAs both a princess, and a world-class detective!\n\nSuch lessons are not easily learned, of course, and it isn't long before Sayla finds herself embroiled in a string of misadventures.\nA baffling suicide, a locked room mystery, a letter from a master thief...\n\nWith your trusty assistant at your side, take initiative to unravel the mysteries and unveil the truth!\n\n[Features]\nEnjoy intuitive, choice-based gameplay and keep track of which endings you have unlocked with the ending list.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "1.10 GiB"
+	"size": "1.14 GiB"
 }

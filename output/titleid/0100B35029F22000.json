@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw955e57c3/products/D70010000135918/heroBanner/d8586d817e20828a37f8b1a6529e0141c5d0ac30fde0ebd772bec5460453458a.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw0b9c5d4b/products/D70010000135918/squareHeroBanner/9c8a495a8a8a2a5927476e00e90913f49222fa3a927f9a1a28cf868e5f2b7b02.jpg",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/89658a99ef40d7e43b6180836281024bfd42bbdde1a545b5ca0f4383767e56aa.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0241d67fef58576e62f01ede64276cc3a036f1854a4e15017cde4f28aba8493b.jpg",
 	"publisher": "moesoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b2f0fb1bc4acb0bbfc69c89ac2e8fbad9ab0de706c7a658ab6b6a508b35a17af.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/90e8dd411f2ee5881ee5df5a68890f5d3ab08a67a888a8e5f15ffe36adbd9e7c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/842e4b7fc7edd8b1ced50089cd0481f610e6c651223424e46e91a5a045b4949b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d76402525ac692d1db4a6434789c38b5ff65824dc406d869c7489c319732cf36.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e6847d5d3ed67858abb1875247599b1ecd3c1c99a2343956306f23862aa32513.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/47235897e67d03a4d145cb9543efe296fc042811ba0319a8c07f71c79621c01f.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw5729893e/products/D70010000135918/screenShot/72436063d2a69d9c7040af01a738d5e8bf3c9659168c232c3c35e9fe50c637bb.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw4775fd2f/products/D70010000135918/screenShot/78262f8188404944a5667048a7b67c376bd0d3ae2537582bb8f7f55b016b6288.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw41cc9bd7/products/D70010000135918/screenShot/edf09f860fb1ff2c4099d39484dcf28d7393e9c24b81f1cd3de8be97797aedb1.jpg",
@@ -10,14 +16,29 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw9d05362f/products/D70010000135918/screenShot/b319f23856879675a456167fff56c8c5ef44a6b490a295f9a1f6d923091d5aaf.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw0a20d765/products/D70010000135918/screenShot/08f8bd8826a1c8b09fb9a53db7a4cadea3d2fc55a49ced21015b9067b349fae2.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261231,
+	"category": [
+		"Adventure",
+		"Simulation",
+		"Other"
+	],
+	"intro": "A dream from which there is no awakening.",
+	"description": "\u2014\u2014Let the chapter of destiny resound.\n\nShoichi Sakikawa is an ordinary second-year high school student.\n\nOne day, on his way to school, he is nearly hit by a car but is saved by a girl wearing the uniform of his high school.\n\nThe girl turns out to be a transfer student who has just joined Shoichi's class. Her name is Yuki Yashiro.\n\nMeanwhile, a mysterious series of incidents has begun occurring in the town where Shoichi lives.\n\nPeople suddenly fall into a sleep from which they never awaken, eventually passing away as though lost in blissful dreams. This strange illness is known as \"Dreambliss Syndrome.\"\n\nYuki Yashiro reveals that she possesses supernatural abilities and is known as a \"Depositor.\" Through an unexpected turn of events, Shoichi finds himself investigating these mysterious incidents alongside Yuki\u2014\u2014\n\nPlanning & Original Art\nYuuno Satuki\n\nScenario\nKietsunagomu\n\nOriginal Story\nYu Sumimoto\n\nIncludes Japanese voice acting.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "Unknown"
+	"size": "1.82 GiB"
 }

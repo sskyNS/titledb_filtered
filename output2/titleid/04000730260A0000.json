@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123993/06a36a75cab383a93171ac5798da8961044ef8b7cf56c0da85d1a24496375175.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123993/8fda86f7f9792b35ec688cd359147e9435d3bf54521da595f723360de3eeb37d",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/06a36a75cab383a93171ac5798da8961044ef8b7cf56c0da85d1a24496375175.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9b62d6ac1c2bdbf5fd0b5f448e2a99311eace2ffdd5247ce3f10c6b5f66a4718.jpg",
 	"publisher": "Grindstone",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b1e9da02892a629aa2a2b5ec2bfcdd5882bbd6471c2829939e095f06699c358c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a36716366b02fafc4747dba55baba7b2acb6eb1ad443c72173451e2a388b5ec0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30658f54f8b3fe7876a64ec31450f77eeac8b68f98cd62071d732ed7f0339986.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/242be9cea1aadc03b16dece78aa2b9303384c91c3a4472f53232e1d4bc2afe50.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9ce77bc36d5b55712e8b53a082c293acd71bff9ff4f4b79b913f0a3c32faee3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/186978fb0cb8eee8528f5ea9a5737934e10a84810f6254d56537826336e77a8b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123993/b1e9da02892a629aa2a2b5ec2bfcdd5882bbd6471c2829939e095f06699c358c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123993/a36716366b02fafc4747dba55baba7b2acb6eb1ad443c72173451e2a388b5ec0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123993/30658f54f8b3fe7876a64ec31450f77eeac8b68f98cd62071d732ed7f0339986.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123993/186978fb0cb8eee8528f5ea9a5737934e10a84810f6254d56537826336e77a8b.jpg"
 	],
 	"releaseDate": 20260730,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"RPG",
+		"Action"
+	],
+	"intro": "Jotunnslayer: Hordes of Hel is a gripping roguelike horde-survivor game set in the dark realms of Norse Mythology",
+	"description": "Jotunnslayer: Hordes of Hel is a gripping roguelike horde arena survival game with top tier graphics. Choose one of the damned heroes and attempt to pass the gods' test by fighting your way through waves of mythical adversaries.\n\nIf you succeed in all the trials, you will become the chosen Jotunnslayer.\n\nFAST-PACED BATTLES AGAINST HORDES OF ENEMIES\nEngage in adrenaline-fueled battles, fighting off endless waves of enemies as you strive to survive. Complete varied objectives, defeat the final boss, and earn the ultimate prizes.\n\nTAKE ON IN-RUN MISSIONS FOR ADDED CHALLENGES\nTake on challenging missions during each run to test your skills and enrich your journey through the Nine Worlds.These quests may involve completing specific objectives or overcoming additional obstacles as you battle relentless enemies on your way to the final challenge.\n\nEXPERIENCE META-PROGRESSION WITH UNLOCKABLE PERKS\nImprove your abilities with meta-progression systems that offer unlockable perks, in-game skills, or upgrades. As you progress further, you'll gain access to new abilities, weapons, and bonuses that allow you to customize your playstyle and improve your chances of survival.\n\nENDLESS COMBOS WITH DIVERSE CHARACTERS\nSelect from a roster of diverse characters, each equipped with unique skills, abilities, and weapons. Mix and match combinations to refine your builds and overcome the many challenges posed by the Hordes of Hel.\n\nFACE ESCALATING BOSS THREATS\nFace a variety of increasingly challenging Boss enemies as you progress through the game. Outmaneuver and defeat these formidable foes using the environment, your skills, and abilities to gain the advantage and achieve victory.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "4.42 GiB"
 }

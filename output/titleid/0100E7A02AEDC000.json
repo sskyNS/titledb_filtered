@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141902/50c7ea1fb73df2c29b8dd8c66e554d75761491f8159c89f250b7a73326c31871.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141902/cb650a11c0c7e211e86aab72d1085404519fb0b184a78dc207f5aba81b042d09",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/50c7ea1fb73df2c29b8dd8c66e554d75761491f8159c89f250b7a73326c31871.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f1ac99fa872646a2b6bb624f77210ec7a9b6386a54cf4d19612cd7e8fa64060e.jpg",
 	"publisher": "isTom Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4105ff48818f673d21c2a4cbc952c84cafb2325a22b8cfa474eec1739b70c438.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/800592cfa3d4ca6491778101971b185ddb50b699cce717cafb34b957338d22da.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fa3f2aa354acb022f39e6ed42ec6720f754b9a032ec3e332e88f8081fa7abc73.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c8bd0d3395e56a8de1562bd5582ddd810ae8709950a6ba441266a67fa5ece305.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/791247cdf3c522cde7220a33cd8c928645e67ca18217d3c3eedd36fd00b5e934.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/725ab995dacb1cea8f4ca81aa78447d6cd95e212b7307555b10700c5e6e413ba.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141902/4105ff48818f673d21c2a4cbc952c84cafb2325a22b8cfa474eec1739b70c438.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141902/800592cfa3d4ca6491778101971b185ddb50b699cce717cafb34b957338d22da.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141902/fa3f2aa354acb022f39e6ed42ec6720f754b9a032ec3e332e88f8081fa7abc73.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141902/725ab995dacb1cea8f4ca81aa78447d6cd95e212b7307555b10700c5e6e413ba.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Adventure",
+		"Action",
+		"Platformer"
+	],
+	"intro": "Explore Ancient Ruins and Mysterious Temples!\nDodge Deadly Traps and Discover Legendary Treasures!\nGrab the Loot. Escape Alive!",
+	"description": "Ancient secrets. Deadly traps. Priceless treasures.\n\nTHE TREASURE IS WAITING. WILL YOU MAKE IT OUT ALIVE?\n\nDeep within forgotten jungles, ancient towers and mysterious temples, unimaginable treasures are waiting to be discovered.\n\nBut there's a catch.\n\nThese ruins weren't built to welcome visitors. They were built to keep their secrets buried forever.\nWelcome to Relic Looter, a thrilling adventure where every step could lead to a priceless discovery... or a deadly mistake.\n\nEXPLORE. LOOT. SURVIVE.\n\nVenture into mysterious towers, forgotten temples and ancient manors, searching for legendary relics and valuable treasures.\nNavigate dangerous passages, leap across deadly gaps and overcome increasingly challenging obstacles as you make your way deeper into the unknown.\n\nBut stay alert!\n\nSwinging axes, razor-sharp spikes, dripping acid, giant spiders and terrifying bats are just some of the dangers standing between you and your fortune.\nOne wrong move could end your adventure!\n\nTIMING IS EVERYTHING\n\nSuccess isn't just about moving fast. It's about knowing when to move.\nStudy the traps, learn their patterns and carefully time your actions to survive even the most dangerous situations.\nSometimes patience is your greatest weapon. Other times, hesitation can be your downfall.\nEvery challenge is a test of your reflexes, observation and determination.\n\nFORTUNE FAVORS THE BRAVE\n\nCollect incredible treasures, discover mythical relics and push your skills to the limit.\nThe deeper you venture, the greater the challenge.\nDo you have what it takes to overcome the ancient defenses and escape with your precious loot?\n\nKEY FEATURES\n\n- Explore mysterious temples, ancient towers and forgotten ruins.\n- Discover valuable treasures and legendary relics.\n- Survive deadly traps, dangerous creatures and challenging obstacles.\n- Master precise movement and carefully timed jumps.\n- Learn enemy behaviors and trap patterns.\n- Enjoy colorful environments and atmospheric audiovisuals.\n- Experience accessible controls designed for Nintendo Switch\u2122.\n- Easy to learn, challenging to master.\n\nTHE RUINS ARE CALLING.\n\nEvery treasure has a price.\n\nEvery trap has a pattern.\n\nAnd every adventure needs someone brave enough to take the first step.\n\nRELIC LOOTER \u2014 ENTER THE RUINS. CLAIM THE TREASURE. ESCAPE ALIVE.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "352 MiB"
 }

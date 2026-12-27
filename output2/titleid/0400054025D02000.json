@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110034/41fc9cc25c286b191d54dac68c43f6460b1789cb204aba5e904cc28e1a24a62a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/fe93997b92dc41fd9bd9fd15803088d5_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/41fc9cc25c286b191d54dac68c43f6460b1789cb204aba5e904cc28e1a24a62a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c095cf00f4bced1224a930d798c4aed31ac6822479c1e332a4cfb10dfb9867c9.jpg",
 	"publisher": "Clear River Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/34748d5e1d41d743f53df652db1c23ff98b8899542d4948352e76dab7348b89e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/722f7a97903430cba413d33bcaec9c137c6a3db8adb875035fd7d357daf7b3b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18270f4e71a11f042f94cd8e212902d2d9255be5387afdaa71cec5fb929b697a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8b598a55284d29aa823f003e49140cd76095724dd8522e45c2e8958867f80f26.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f7315982d0ff8eacd05694de9e75cd17f6d7ebed8bb7b0ce6155d626f37259df.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e69fcac870f34b8ec5b9e96b9e4ff3b57e242f47a6aec1474171a8278c5f7a3e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110034/34748d5e1d41d743f53df652db1c23ff98b8899542d4948352e76dab7348b89e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110034/722f7a97903430cba413d33bcaec9c137c6a3db8adb875035fd7d357daf7b3b5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110034/18270f4e71a11f042f94cd8e212902d2d9255be5387afdaa71cec5fb929b697a.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110034/e69fcac870f34b8ec5b9e96b9e4ff3b57e242f47a6aec1474171a8278c5f7a3e.jpg"
 	],
 	"releaseDate": 20260319,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Multiplayer"
+	],
+	"intro": "A classic franchise is reborn for modern consoles! Whether you're a newcomer or a veteran, playing solo or with a friend, this game will make you feel the rush!",
+	"description": "RIVAL TURF OR RUSHING BEAT?\nIt's quite possible that you played one or more of the Rushing Beat games in the '90s without even realizing it! This classic 16-bit trilogy was originally released in the West as Rival Turf!, Brawl Brothers, and The Peace Keepers. However, in Japan, the games have always been known as Rushing Beat, Rushing Beat Ran: Fukusei Toshi, and Rushing Beat Shura. Rushing Beat X: Return of Brawl Brothers is the long-awaited fourth entry in the series.\n\nSTAGES AND SIDE MISSIONS\nRushing Beat X: Return of Brawl Brothers consists of nine thrilling stages. You'll brawl through shopping malls, slums, subways, and laboratories, each packed with enemies eager to take you down. But that's not all; the adventure is also packed with exciting side missions to keep you on your toes. As you progress through the story, unlock more playable characters to master. Plus, Rushing Beat X supports epic two-player co-op, so grab a friend and double the fun!\nAre you taking on the challenge solo or teaming up with a partner to clean up the streets? Either way, get ready for the fight of your life!\n\nSTRATEGIC BRAWLING\nWith easy-to-control auto combos, even beginners can enjoy the exhilarating action! Create your own combos with counterattacks, follow-up attacks, and attacks using weapons you have picked up along the way. Dashing or jumping will cancel most actions, adding a layer of strategy to your brawls. Depending on the directional input, you can also perform different throws, and by throwing enemies at each other you'll knock them out of the way. Furthermore, if you throw them into the background, you can destroy objects that are normally out of reach. It's a great chance to obtain items!\n\nTHE RAGE GAUGE\nThe classic Rage Gauge rises as you land attacks or endure them. When the gauge reaches MAX, the player enters Rage Burst. In addition to increased offensive and defensive abilities, the decisive move 'Beat Rush' can also be activated. It's a power rush like nothing else. Use your righteous anger to defeat evil!\n\nFOOD\nAt the Tuff E Nuff food truck, which also serves as a checkpoint during stages, you can combine various food items. Creating combo meals with three types of food increases healing potential and may even grant special effects. Whether you're attacking or eating, combos are the way to go! You don\u2019t need to eat the food right away either. You can take it with you so you\u2019ll always have a nourishing meal in your back pocket, ready to give you an extra energy boost when you need it.\n\nA NEW BEGINNING\nThe previous English localizations from the 90s did not follow the story from the original Japanese trilogy. This time, Rushing Beat Ran: Fukusei Toshi and Rushing Beat Shura are woven together into a single coherent tale. Return of Brawl Brothers sees six playable characters \u2013 including veterans Rick Norton and Douglas Bild \u2013 take to the mean streets of Neo-Cisco as they battle to uncover the secrets of the odious Zeekus virus. Can they discover the true mastermind behind it all? The answer awaits you in Rushing Beat X: Return of Brawl Brothers!",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Mild Blood",
+		"Mild Language",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "3.50 GiB"
 }

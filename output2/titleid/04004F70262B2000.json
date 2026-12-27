@@ -1,20 +1,28 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112457/a86154f58ef3fa45d73dacead6713eefc3ff7820547f570d3beb1272389eb0af.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4508561880e04689bfaf609d1ba9b252_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a86154f58ef3fa45d73dacead6713eefc3ff7820547f570d3beb1272389eb0af.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6105e757d30a1b276ad8c8b64fda4f2e641810ba2a3d943961e17bb20961b7c9.jpg",
 	"publisher": "Takahiro Miyazawa",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7bb08cafe9f90cca1ecf164b6b6dbce91eab0ec02ed067fc8172c094d58c809f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/be935d27fd988c445fb1de66dbd0d19c0ed2f14fa6fa558ba4238eb6a3e75163.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ee82b94bc2bda87095677b8f593da9cdf9542c296bc635f9f44a6047693857cd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112457/7bb08cafe9f90cca1ecf164b6b6dbce91eab0ec02ed067fc8172c094d58c809f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112457/be935d27fd988c445fb1de66dbd0d19c0ed2f14fa6fa558ba4238eb6a3e75163.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112457/ee82b94bc2bda87095677b8f593da9cdf9542c296bc635f9f44a6047693857cd.jpg"
 	],
 	"releaseDate": 20260205,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Party"
+	],
+	"intro": "AI Rates Your Drawing! Will You Get a High Score?!",
+	"description": "Draw the prompt using the Joy-Con\u2122 2 mouse!\nYour artwork will be graded by your AI teacher!\n\nFrom everyday items to famous landmarks...\nTake on a wide variety of drawing challenges!\n\n\u2605 No internet connection required during gameplay\n\nThe AI is fully built into the software,\nso you can enjoy the game without connecting to the internet!",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "2.37 GiB"
 }

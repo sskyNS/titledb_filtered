@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133413/ea6470278034ee53334891ac51d2c58b92bde1bb348de11aafd2a5e562753b32.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/798280041e04492fb415b31802faa272_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ea6470278034ee53334891ac51d2c58b92bde1bb348de11aafd2a5e562753b32.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/843ecacf05340873d67031becd22443653bb701f11f3846f0b533571239e3fce.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/53c4701eeff788cb9b250860dc872fa7321c2f711d2e920c7e9c14ce80858119.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0ed32becb14b4d1e15843952135409bac46674cb46a70d371fb0687eb46b99d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aa5ff538713c058f7389f2d7b01236781237d5087b68039b998412c349f86e4e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/44dd645068ac04eb9f8444f7015e6734a6ffe0e275ab650e1dc659cad20b6993.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9298ed1a4cb52896c1100d68ec46eff70c25a89e4ff279a0d68b0217d21e5eed.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c3409ebe5181a71a106442263f82c1262e00ad3bc731a36f753cba6b7b6f3cf3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133413/53c4701eeff788cb9b250860dc872fa7321c2f711d2e920c7e9c14ce80858119.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133413/0ed32becb14b4d1e15843952135409bac46674cb46a70d371fb0687eb46b99d1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133413/aa5ff538713c058f7389f2d7b01236781237d5087b68039b998412c349f86e4e.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133413/c3409ebe5181a71a106442263f82c1262e00ad3bc731a36f753cba6b7b6f3cf3.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Puzzle",
+		"Board Game",
+		"Adventure"
+	],
+	"intro": "Four guys. One locked room.\nOnly one will survive.\nWill it be you?",
+	"description": "You wake up locked in a single room with three other guys, complete strangers, forced to play a killing game none of you agreed to.\n\nSearch every corner, solve twisted puzzles, and win every macabre challenge you come across, because in this game, only one of you walks out alive.\n\nEvery guy beside you is hiding something, and figuring out who you can trust matters just as much as any puzzle.\n\nAre you good enough to be the one who survives?\n\n\nFEATURES:\n\n\u25cf A ROOM FULL OF TWISTED PUZZLES: Every corner hides a new macabre challenge you must beat to survive.\n\n\u25cf HE'S ALWAYS WATCHING: The man behind this killing game controls every rule, and he's never far.\n\n\u25cf FOUR GUYS, FOUR SECRETS: Tense conversations between challenges reveal who you can trust, and who's lying.\n\n\u25cf EVERY CHALLENGE COUNTS: Losing isn't an option. Every challenge you beat keeps you in the game.\n\n\u25cf MULTIPLE ENDINGS: Only one guy makes it out alive. Your choices decide who it is.\n\n\nFour guys. One locked room. Only one will survive.\nDo you have what it takes to be him?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "743 MiB"
 }

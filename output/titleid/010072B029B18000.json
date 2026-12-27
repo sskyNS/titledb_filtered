@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000134411/3ee29c0096f87aca90604068f7e8b09e577647b7b26380f152fa5b5360d97bd3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/de058fac170b4a5dba46239561fdfaa6_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/3ee29c0096f87aca90604068f7e8b09e577647b7b26380f152fa5b5360d97bd3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7518d0c4901c2085059729c1f4cd7427b1d7e2cf7223f15d6b1810324ec7d99a.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3426d0dc353a32d57125c896fa9f98832d614e7de5db1223ee02245cebc1dec3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aa485699a217ec5b13d39064381b26b22f6228db8cfa8b0cbd862f96ab6b7380.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7aca8190f8bf5ab11c8a3c521f5aefc22e9c0a0ae9a046126868807de0d84c36.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/46603229b7baad59e1c13fba20f7afd9ccaac5479198159c4ab83a0f3947ce91.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c8a91aa31286ddae0e074ddfe413621902631df516787aeb46984b7be00877c7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5fdade7611b35e66a26b009cf2768db6f16c81908df0c32a1b2ee016ba6f3f2c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134411/3426d0dc353a32d57125c896fa9f98832d614e7de5db1223ee02245cebc1dec3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134411/aa485699a217ec5b13d39064381b26b22f6228db8cfa8b0cbd862f96ab6b7380.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134411/7aca8190f8bf5ab11c8a3c521f5aefc22e9c0a0ae9a046126868807de0d84c36.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134411/5fdade7611b35e66a26b009cf2768db6f16c81908df0c32a1b2ee016ba6f3f2c.jpg"
 	],
 	"releaseDate": 20261224,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Arcade",
+		"Board Game"
+	],
+	"intro": "Combine tiles and battle the goddesses of Olympus in a realm of divine power!",
+	"description": "2048 Battles \u2013 Olympus Rising puts a mythic spin on the classic 2048 puzzle formula! Slide tiles to combine matching numbers and launch devastating attacks against a pantheon of divine foes. Fight your way through cunning sorceresses, storm-wielding goddesses, and mighty queens of Olympus\u2014each wielding legendary power and a flair for the dramatic.\n\nStrategically smash high-value tiles into your foes to deal damage and disrupt their divine magic. Each enemy brings unique abilities to the battle: some petrify your tiles, others drain your power, and a few can twist the grid with the chaos of the heavens. With five difficulty levels, the challenge adapts to your skill.\n\nOnce you've conquered Olympus, take on Infinite Mode for a pure puzzle experience. Combine tiles, stack up high numbers, and see how long you can ascend the endless mountain. Will you master the divine and become the ultimate puzzle champion?",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "417 MiB"
 }

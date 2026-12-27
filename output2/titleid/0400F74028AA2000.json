@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000128166/0cd29ff2232f54db0654eaed79922bc23e395d24545b75d7f47b010cadeed792.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/0722f503d0f245918bb55e606901d278_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0cd29ff2232f54db0654eaed79922bc23e395d24545b75d7f47b010cadeed792.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6bb6ecf4bd479cbdbb82fce88d21da50c4af1a7409f84ac21ac7b7ec9fd2398f.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/204113d7c8b3c687bb2e6e7dbacdb798ce7c7b93849e0183437f134835e03e19.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3591af16588075a86d6af76bb43aa6031c89483cedd3882f2d2e314d42756c67.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/443b2e57f4ad1960ca585f6206db5142f9c038ac340d55b35788cfc59f349ee8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/21a308442b8f9b69265c619e4098f8a41d32765f74793516314f1c49ad17674a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/09928aa212a9bad67667aa89b214e9ef450171dafb38cf5c9228e6ad8470575b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/beff7b67f4950388f61da20b23b847d6c1fce5265b79fad5b4c0572f3b75dff8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128166/204113d7c8b3c687bb2e6e7dbacdb798ce7c7b93849e0183437f134835e03e19.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128166/3591af16588075a86d6af76bb43aa6031c89483cedd3882f2d2e314d42756c67.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128166/443b2e57f4ad1960ca585f6206db5142f9c038ac340d55b35788cfc59f349ee8.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000128166/beff7b67f4950388f61da20b23b847d6c1fce5265b79fad5b4c0572f3b75dff8.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Who is Emperor Groaker?\nAnd what is the true ending?",
+	"description": "*The game includes only the Japanese version. Please note that all in-game text is in Japanese only.\n\n\"Ripple Island\" was released by SUNSOFT in 1988 for an 8 -bit home console.\nThis is an adventure game in which the player takes on the role of the protagonist Kyle and goes on an adventure while operating 9 types of commands. Whether you can rescue Princess Nasareru, who was kidnapped by a monster calling himself Emperor Groaker, bring peace back to Ripple Island, and be united with the heroine depends on your judgment and actions.\n\nThe \"Console Archives\" series is developed with the concept of faithfully reproducing masterpieces released on various home game consoles, allowing players to easily enjoy them on the latest hardware.\nThe series is packed with convenient features, including customizable button layouts and screen settings, as well as the ability to save and load at any point.\nWhether you played them back in the day or are experiencing them for the first time, please enjoy the masterpieces that shaped the history of console gaming!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "85 MiB"
 }

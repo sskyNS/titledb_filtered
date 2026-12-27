@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136271/4071682bee8743a99c8c753b0170f1a7ec452219b02be44ff80df39ff0742371.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000136271/918052f7b6c2685cf1dca9b44a4f64499709862e60de74fb0a9a8c050d32b442",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4071682bee8743a99c8c753b0170f1a7ec452219b02be44ff80df39ff0742371.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5ec08b36d2f619adcab967250b25c270a8dc2c2475e674251afed8508087bc93.jpg",
 	"publisher": "CobraTekku Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/03dc16db2a717431540096558264d8dea0ed2b0308949a18f7203781fc1840cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4ad29106e0d8b7cc048992bf055916598a1942ef6dc03ac4a43b8766c123ddf8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cd91dfe3eb7e0da0e41f16ec8df2dc7249d0def4fc97660c99252eb33aa947aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4acc63a02ed01411c91cd79dc44704b96810ff4f1f081f259c744532d3266826.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/94f6b8a71ba478be22a1c8e0cc30ccba2877a61526593db1ffb2d3c6e270c29d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6666447e69a234a171b0ee7032d71060e0d3c40db800c216f58a800dbc1e54c3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136271/03dc16db2a717431540096558264d8dea0ed2b0308949a18f7203781fc1840cf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136271/4ad29106e0d8b7cc048992bf055916598a1942ef6dc03ac4a43b8766c123ddf8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136271/cd91dfe3eb7e0da0e41f16ec8df2dc7249d0def4fc97660c99252eb33aa947aa.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000136271/6666447e69a234a171b0ee7032d71060e0d3c40db800c216f58a800dbc1e54c3.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Other"
+	],
+	"intro": "Captain a giant drill-city in this roguelite citybuilder. Dig deep into an infested planet, collect resources, expand your city under the dome, upgrade your drill and paw-some cat crew.",
+	"description": "MEOWDAY, MEOWDAY! REMOTE OPERATORS, WE NEED YOU!\nCitadrill is recruiting ambitious self-starters to become remote operators! Tired of your office job? Boss got you punching the wall? Then come, shepherd a giant drill in an exciting and dynamic workplace called the abyss. Drill for resources, build weapons, and decide how to allocate materials. Every decision will count as you manage your cat-izens, explore hazardous environments, and fight off monsters. Don't fret if one expedition ends in disaster - we can always just send you out on another.\nBUILD AND IMPROVE YOUR CITY WHILE MINING DEEPER AND DEEPER.\nYou'll be in charge of building what your workers need and acquiring what's necessary for the drill's survival. Plop buildings down in your moving settlement, assign workers to stations, and create a flourishing, efficient Citadrill with lots of happy productive workers and big guns. And while you're at it, collect new blueprints along the way to make the most of your build.\nEXPLORE AND WEAR LOTS OF HATS\nBrave the unknown for resources while keeping your drill intact and crew alive. Adjust your course and strategy in different biomes, each with its own set of challenges and rewards. Standout candidates are those with experience being stretched, squished, on fire, frozen or gassy. Bonus points for working well under pressure.\nSURVIVE\u2026 AND TRAUMA BOND WITH CAT COWORKERS!\nMany underground monsters are\u2026unfriendly, to put it lightly. But! We believe the right remote operator can tackle the challenge of going toe-to-toe with colossal citapedes, refusing to back down when faced with endless hordes of deep denizens, or hazardous environments. And you won't be alone! C.A.T. is a dependable Drill O.S. (and supervisor) who will accompany you through any number of horrors daily tasks and trials.\n\nSALARY AND BENEFITS ARE NON-TRANSFERABLE UPON EMPLOYEE TERMINATION, INCINERATION, FUMIGATION, OR COMPRESSION. ONLY THE UTTERLY UNQUALIFIED SHOULD APPLY.",
+	"languages": [
+		"en",
+		"pt",
+		"ru",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
 	"size": "755 MiB"
 }

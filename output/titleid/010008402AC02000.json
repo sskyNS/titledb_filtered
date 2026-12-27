@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140752/113fef2271ce5e293512fbae6acc394a9c29d7ff4a43664a68d0ccc714f86a24.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140752/d27af18152799ea6ff369f26666c12f3d119b1054eed9213255e55738cc32ed4",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/113fef2271ce5e293512fbae6acc394a9c29d7ff4a43664a68d0ccc714f86a24.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d4b5f2ac50808116d2bd1452507415e20015d80c6c68c4841004ce7030af65e4.jpg",
 	"publisher": "GZOE",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/13f1448f48bf215539e8a90c31221af47cc8fe1e02e12610331dcadd6320da38.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/015b2e2a19a7f0f84e56cc545d5dd5d6ecf3ab4f1d61401f4f4dd07199b0aaee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c4d65678ed04da0c9cc69af8e959df85ddfcd77dbcbdef6b905689a07dacf45d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c0a52cbd583a1b618e8868d9b13d4d28b5ff9b2f7a9640a20dcc5211d8e9a100.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/88e7464a03a5b98d013f0fea60e7922712cbd59a0bbce4254c0796a46d1207c1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4788e2a2ddbb8a8dbd71ddc5f45d2f865dd90093b1049d729546a57a40ea557c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140752/13f1448f48bf215539e8a90c31221af47cc8fe1e02e12610331dcadd6320da38.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140752/015b2e2a19a7f0f84e56cc545d5dd5d6ecf3ab4f1d61401f4f4dd07199b0aaee.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140752/c4d65678ed04da0c9cc69af8e959df85ddfcd77dbcbdef6b905689a07dacf45d.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140752/4788e2a2ddbb8a8dbd71ddc5f45d2f865dd90093b1049d729546a57a40ea557c.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Shooter",
+		"Action"
+	],
+	"intro": "Set in a sci-fi world, this top-down shooter challenges you to complete missions and earn the title of \u201cARES,\u201d the strongest pilot.",
+	"description": "More than a century after humanity first ventured into space\u2026\nThreats to human peace\u2014such as the rampant activities of space pirates and encounters with aliens\u2014had become serious challenges.\nHowever, given the expanding scope of human territory, the shortage of military power, particularly human resources, was critical, and no solution was in sight.\nTo resolve these issues at once, the Earth Federation Government launched \u201cProject ARES\u201d\u2014a program to train the ultimate elite soldiers, the <Advanced Reinforced Elite Soldier - A.R.E.S.>, who, like the war god Ares, could single-handedly annihilate hundreds or even thousands of enemies.\nTo earn the title of \u201cARES\u201d\u2014a pilot capable of taking on a thousand enemies alone\u2014the doors to the training facility are now opening.\n\n\u201cSTEEL VANGUARD: Project ARES\u201d is a top-down arena-style roguelike shooter set in a sci-fi world.\nPilot three distinct mechs\u2014the versatile Variant, the hit-and-run Assault, and the high-firepower, heavily armored Bastion\u2014to defeat the hordes of enemies closing in on you.\nEnemies employ a wide variety of attacks, ranging from simple ones that simply track you to high-speed chargers, laser-firing foes, and enemies that self-destruct to scatter bullets.\nYou can strengthen your mech through upgrades and further enhance it in various ways by acquiring modules that appear after clearing each wave.\nModules present three random upgrade options, and you can choose your favorite to enhance your craft.\nWhile you can customize your upgrades to some extent, the available options change with each playthrough, allowing you to enjoy the game with a fresh experience every time.\nFurthermore, upgrading modules not only enhances your ship but also adds additional attacks\u2014such as lightning strikes and gravity fields\u2014as well as drones that attack automatically, allowing you to enjoy exhilarating combat that combines high-octane action with spectacular destructive power.\nUse your upgraded ship to obliterate enemies like a war god and earn the title of \u201cARES,\u201d the strongest pilot.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "715 MiB"
+	"size": "1.12 GiB"
 }

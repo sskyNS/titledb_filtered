@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113916/f9a46934a3bf9b37ff29c9c63a5ba30f237d32277263a29e59fdef471d8cbe23.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000113916/067770c287b6d5cde23d251681fd2898b54fff12b9297c5eee818fd921d66587",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2a6c67f6f9a5f46dca8b1d523c23cf93e7386f2584a4235b25a8d3b211a825d5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b5e46b013c2f41a71a7354a4baf159e806b83ca3802f712c405508fc251ffb76.jpg",
 	"publisher": "Annapurna Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/83ff273c2d375ea73073b00ad2be2bf9d8ebe3a907ab7ccf44e2513fc3c96fdd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3cd8f4188c609d5bc3a547f4b7980e26ef0ca2ce4d56faf33d3c75f0c5b1ad29.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3a5c7c36f92d7f72cdffe8f4aabf8b4f600615492421b41f1f863f8282823445.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2e8f79cb9bfb3349bab131f6990e208bdb666aa5ea7479c48d5df20fdd7044b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/363361118c58ab05613ffa28437ffa084bdd87472513b7f14b75ff8c77f56426.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/66da0969623a7c614e5798621d05e86356baf227f38bc4ad4f48e2521efce168.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113916/83ff273c2d375ea73073b00ad2be2bf9d8ebe3a907ab7ccf44e2513fc3c96fdd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113916/3cd8f4188c609d5bc3a547f4b7980e26ef0ca2ce4d56faf33d3c75f0c5b1ad29.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113916/3a5c7c36f92d7f72cdffe8f4aabf8b4f600615492421b41f1f863f8282823445.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000113916/66da0969623a7c614e5798621d05e86356baf227f38bc4ad4f48e2521efce168.jpg"
 	],
 	"releaseDate": 20260507,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Music",
+		"Other"
+	],
+	"intro": "Mixtape - Nothing but the hits.",
+	"description": "On their last night together, three friends embark on one final adventure. Play through a mixtape of memories, set to the soundtrack of a generation.\n\nEn route to their final party together, a perfectly curated playlist draws three friends into dreamlike reenactments of their formative memories. Experience a variety of narrative vignettes exploring the pivotal moments that shaped them. Players will immerse themselves in the teenage wasteland by playing through a mixtape of joyful gameplay, from skateboarding and flying to taking photos after hours at an abandoned theme park, hitting baseballs, and putting on a fireworks show from the backseat of a car. It's the greatest hits of the teenage experience, from the first kiss to the last dance.\n\nFrom Beethoven & Dinosaur, developers of BAFTA award-winning game The Artful Escape, Mixtape draws inspiration from classic coming-of-age movies, bringing together nostalgic aimlessness, mischief, music, the highs and lows of adolescence, and the bittersweet feelings brought about by growth, transformation, and moving on.\n\nFeaturing music from DEVO, Roxy Music, Lush, The Smashing Pumpkins, Iggy Pop, Siouxsie and the Banshees, Joy Division, the Cure and many more.\n\nSkate. Party. Avoid the law.\n\nHang out. Sneak out. Make out.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Sexual Themes",
+		"Strong Language",
+		"Use of Drugs and Alcohol"
+	],
 	"dlcs": [],
 	"size": "11.12 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131052/e74e090cf906ec232444dab0ce782fca3fb79ef43284b37c036c3a314518b830.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000131052/698807d07b0d225325d78dc1540f081189d48970614a236f2cf4f763e400961f",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e74e090cf906ec232444dab0ce782fca3fb79ef43284b37c036c3a314518b830.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ab6d4a39c9fa7fef23708f4770253543baddf37713ec1a13cda08f297622144a.jpg",
 	"publisher": "Flynns Arcade",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e1437bb600c2fa05f0a2340388f635f41ba606957141b3debe7092183280e542.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/921ffc13adc4b4615c43b1d105d417d03710e199de87f35908574c988592149f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/20a1e407c543a72773c71ac1cd26e1440559cfff8218b43e3c187386a123c470.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d6cfa4b1894d1d592e9b6cea4b220bbac171c859ff492b436ed602e650f8f8b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b19f75b2dd3b6fd99d272e451540190cf2ec235c5574e884ff41b4c4ba95103c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9ef63796687a3318fada10a3c0f80ad77539aec6a300ea24541e556fd0157c2f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131052/e1437bb600c2fa05f0a2340388f635f41ba606957141b3debe7092183280e542.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131052/921ffc13adc4b4615c43b1d105d417d03710e199de87f35908574c988592149f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131052/20a1e407c543a72773c71ac1cd26e1440559cfff8218b43e3c187386a123c470.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000131052/9ef63796687a3318fada10a3c0f80ad77539aec6a300ea24541e556fd0157c2f.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Fighting",
+		"Racing",
+		"Strategy"
+	],
+	"intro": "The most adorable way to lose friends. Roombattle is a party battler for up to 6 players where you and your friends become customizable vacuum cleaners.",
+	"description": "Ready to put your friendships to the test? Roombattle is a vacuum-themed party battler playable solo or with up to six friends, featuring both online and local multiplayer! Your goal? Pop all your rivals' balloons using your trusty weapon. Be the last vacuum standing and claim victory in chaotic battles across unique maps, minigames, and game modes!\n\nRoombattle is designed for all types of players and can be played using just two buttons and a joystick.\n\nGather your friends, customize your vacuum, and get ready for the ultimate party game experience!\nBattle your friends in detailed, diverse rooms filled with interactive elements\u2014hazards, traps, and obstacles that bring every arena to life. Knock over an aquarium, ram into office supplies, or smash a 240-million-year-old dinosaur skeleton\u2014all in the name of friendly competition!\n\nMaster the unique tricks of each map and become a chaos expert, using the environment to ensure you're the last vacuum standing.\nDance, score goals, take a dip in the pool, or do what a vacuum does best: actually clean the room.\n\nPlay minigames between battle rounds to earn power-ups, or switch from normal mode to Minigame Mode for a whole new layer of excitement!\nWant your vacuum to look like a pirate, a unicorn, or a kappa? How about a Viking with a magic wand? Choose your color, hat, eyes, and your favorite sharp object for popping everyone else's balloons.\n\nEvery match contributes to a comprehensive progression system that unlocks new gameplay elements and cosmetic rewards. With nearly 200,000 customization combinations, players can create their own unique cleaning machine\u2014and the more you play, the more you unlock!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 6,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "514 MiB"
 }

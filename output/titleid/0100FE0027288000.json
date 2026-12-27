@@ -14,14 +14,14 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118344/310a91277ebd559fe6083d9d4010c201345023be22d740db9578cd93406968ae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000118344/7fb3e0413d60b4dfcd4362eb9a8ef49d54fa9b5f20987bfa5b0d9c8bfb7e34f8.jpg"
 	],
-	"releaseDate": 20260214,
+	"releaseDate": 20261017,
 	"category": [
 		"Arcade",
 		"Simulation",
 		"Racing",
 		"Other"
 	],
-	"intro": "\nYour route, your rules, your delivery!",
+	"intro": "Your route, your rules, your delivery!",
 	"description": "Parcels don\u2019t deliver themselves, and the city won\u2019t make things easy for you. Take the wheel and face the intense daily grind of a delivery driver, navigating busy streets, tight shortcuts, and surprises at every corner. Collect orders, load the cargo, and plan the best route to arrive on time.\n\nUnlock achievements by completing special objectives, beating the clock without crashing your car, and maintaining delivery streaks with no delays. More challenges mean more reasons to improve with every run!\n\nThe goal is simple: deliver as much as possible, earn rewards, buy a variety of insane vehicles, and upgrade your operation to become a true reference in the city. Because here, every second counts and every delivery makes a difference!",
 	"languages": [
 		"ja",
@@ -32,11 +32,11 @@
 		"de",
 		"it",
 		"ru",
-		"zh"
+		"zh-Hans"
 	],
 	"numberOfPlayers": 1,
-	"rating": 3,
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "319 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139657/eb2d181e2ddb8cc52bb6e6fddeb5371dea85b0a20a7f4c5cb23cd14ed2173939.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/edfaaef60a19441cb7a20cbffe0f3743_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/eb2d181e2ddb8cc52bb6e6fddeb5371dea85b0a20a7f4c5cb23cd14ed2173939.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/340a11f2a9edde2a10b0745cf850ddfe2c6a626999fbc4b545a2a7fbfc72afba.jpg",
 	"publisher": "RandomSpin Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d35e1cbc284171398df961851fc2c0aa7c7ea32d2284cb2ea7671e94cf62740a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a6092f6522cdff269bf715523677015f5b2ccda9fdc9d96be579c937ab6b1f7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4dd79fbced8073841b2d6ca38ef3bd5dac2864a10ca1563cd2c831c68d4c0ec5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cfe53d4ace28afb5a3be827253830d36e6c428b8037c681e56cdd8c8fcdf2932.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d4c9036e6e55861ede35b6b767c12c04c02cef7b91509348b5f4f4ba21b631c5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f0237b8817084f285182007084d1a09d5ba3b37217df1d5ff16338535b905855.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139657/d35e1cbc284171398df961851fc2c0aa7c7ea32d2284cb2ea7671e94cf62740a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139657/8a6092f6522cdff269bf715523677015f5b2ccda9fdc9d96be579c937ab6b1f7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139657/4dd79fbced8073841b2d6ca38ef3bd5dac2864a10ca1563cd2c831c68d4c0ec5.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139657/f0237b8817084f285182007084d1a09d5ba3b37217df1d5ff16338535b905855.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Puzzle",
+		"First-Person Shooter",
+		"Multiplayer"
+	],
+	"intro": "1-4 player co-op horror\nPaint the unseen, flee the rest\nAnd never stare at the smile",
+	"description": "Backrooms Splatter is a co-op horror game for 1 to 4 players, solo or online with friends.\n\nYou're part of a survey crew sent into the Backrooms: endless, humming yellow corridors that appear on no map. Your only tool? A paint sprayer. Here, some floors, doors and handles are invisible, yet real enough to hold paint. Spray wherever the carpet looks off, and the path appears.\n\nBut this place isn't empty. Every level has its own residents, and they learn. One smiles at you from the darkness, and you must never stare back. Another hears every running step and every burst of paint. A third patrols with a flashlight gaze. Painting makes noise, so it's up to you to choose when to paint and when to hide. Duck into lockers or under tables, peek through the gaps and hold your breath.\n\nSix levels, each with its own monsters and puzzles:\n\u2022 Office Zero: the endless open-plan office where it all begins.\n\u2022 The Poolrooms: tiled halls, still water and whatever swims in it.\n\u2022 The Long Hall: machines, presses and a raft crossing.\n\u2022 The Elevator: a tower to climb floor by floor as the ink rises.\n\u2022 One Lamp: a pitch-black department store where the crew shares a single flashlight.\n\u2022 The Escape: a final side-view chase to outrun the Wall of Hands.\n\nBetween missions, the crew returns to base. Sell your finds and spend your credits at the supply counter on a bigger paint tank, a longer nozzle, quieter boots, a stronger lamp and much more. Pack smoke bombs, noise decoys, med kits and adrenaline for the next descent.\n\nTeammate down? They're locked in a revival cage, and it's up to the rest of the crew to break them out.\n\nFeatures:\n\u2022 1-4 player co-op horror, online or solo\n\u2022 Paint to reveal hidden paths, doors and puzzle pieces\n\u2022 Monsters that hear, see and remember your hiding spots\n\u2022 Six levels with unique threats and puzzles\n\u2022 Team base with upgrades, consumables and a shared economy\n\u2022 Revive teammates by freeing them from revival cages\n\u2022 A colorful, unsettling retro vibe with VHS grain",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ko",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "507 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123139/b81a65a37d66266f4f59b41af314f2dbf6dffe7cc7501f85f614275910e71af9.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2ccf6dd1a28a4c9c86ec319ffd910d04_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b81a65a37d66266f4f59b41af314f2dbf6dffe7cc7501f85f614275910e71af9.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a27ae2439e2009f39b902f50968e77118dba21b54fca90236b0ae0bf175df8e6.jpg",
 	"publisher": "Red Fables",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/5e2dda5ca31eec47c9431fe8e946e9ffc84851100546a604d0adc2eb9c30147d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d16cd140a89484a19ce58e5f13791ebd87cd6ec2bf85758cde4c720744e4630e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e72275e47dc519bafa88301b86a307530704a153fdee7dc210e330f1082f8348.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4f64e1ea4aba47368b78fd19fb72380656a70b03c434562dde912b7706e598d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd6ed2b905ff0222138d9a70d509893c65ab5f1368e77842988db17a3a34ff4b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ebd03a99d6debe1feae6f74bb0f5888ba78068f6743383ddcbf207eb25ccd700.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123139/5e2dda5ca31eec47c9431fe8e946e9ffc84851100546a604d0adc2eb9c30147d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123139/d16cd140a89484a19ce58e5f13791ebd87cd6ec2bf85758cde4c720744e4630e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123139/e72275e47dc519bafa88301b86a307530704a153fdee7dc210e330f1082f8348.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123139/ebd03a99d6debe1feae6f74bb0f5888ba78068f6743383ddcbf207eb25ccd700.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Lifestyle",
+		"Strategy",
+		"RPG"
+	],
+	"intro": "Your cat just turned into a girl. She's flirting with you.\nAnd the town is crawling with monster pets.",
+	"description": "Something weird happened in your quiet little Japanese town.\n\nOvernight, the pets changed. Most of them turned into aggressive monsters that now roam the streets. A lucky few turned into something else entirely: gorgeous animal girls with ears, tails, and plenty of attitude.\n\nIncluding yours. And she's very happy to see you.\n\nExplore the town, fight or run from corrupted pets, and track down the animal girls hiding in parks, back alleys, train stations, and convenience stores.\n\nAsk them out. Win them over.\n\nEvery heart you conquer heals you, gives you new powers, and unlocks illustrations for your gallery.\n\nThe stronger your bonds, the stronger you get. You'll need it, because the biggest and weirdest bosses in town are waiting.\n\n-A clingy cat girl who won't leave you alone.\n-A loyal dog girl who'd fight a monster for you.\n-A shy bunny girl who's way bolder than she looks.\n\nCan you save them all... and survive the dates?\n\n\nFEATURES:\n\n\u25cf A TOWN FULL OF MONSTER PETS: Streets, parks, and night alleys taken over by corrupted pets. Fight them or run.\n\n\u25cf DATE THE ANIMAL GIRLS: Cats, dogs, bunnies and more. Find them around town, ask them out, and win their hearts.\n\n\u25cf LOVE MAKES YOU STRONGER: Every heart you conquer restores your health and grants special powers.\n\n\u25cf NEW SKILLS & ATTACKS: Level up your moves and take on tougher enemies.\n\n\u25cf HUGE, WEIRD BOSSES: The strangest creatures in town are saving the best fights for you.\n\n\u25cf UNLOCK EXCLUSIVE ILLUSTRATIONS: Every relationship fills your gallery with anime art and special scenes.\n\n\nShe chose you.\nNow go save the rest.\nPlay now!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood",
+		"Suggestive Themes"
+	],
 	"dlcs": [],
 	"size": "1.03 GiB"
 }

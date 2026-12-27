@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116114/0cac10479041a325122fb2cc8cff22938f0af6006f27a4b53e3db4b5ad55f167.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/686cd702bfed433ca46c23dd02df073a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0cac10479041a325122fb2cc8cff22938f0af6006f27a4b53e3db4b5ad55f167.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fe7c3df8c79a8d47488a99a5affd4fa2325312aa061f0954dd49cdcf13cd060d.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/258d634036e06a515b5ed8740287353c0dcb023454f9624866a5f2caa4d35c91.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d501d3213218763b250e508da484b57ac9a7541f6ad503c42d708b1435586bce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bc8bdace02ce81f9e249505c80a4b270df4e8c11f7522585ad1970f5ed2d3083.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/772e6fc2f10ee303aa5814e815192648d49688f7e8827d92b8c4604d07d2eb5a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4add43e9aeadaddf49650a7c8b48fb6531bb26ebd66dfc63c71e6b8016e0dcd0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cbe7f219077806e94f78a12cbb150bc973ee83e7cf23286351019936d903dd05.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116114/258d634036e06a515b5ed8740287353c0dcb023454f9624866a5f2caa4d35c91.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116114/d501d3213218763b250e508da484b57ac9a7541f6ad503c42d708b1435586bce.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116114/bc8bdace02ce81f9e249505c80a4b270df4e8c11f7522585ad1970f5ed2d3083.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116114/cbe7f219077806e94f78a12cbb150bc973ee83e7cf23286351019936d903dd05.jpg"
 	],
 	"releaseDate": 20260305,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Action"
+	],
+	"intro": "Let's all work together as a family!",
+	"description": "\"PLUMP POP\" is an action game released by TAITO in 1987.\nThe protagonists are a family of PLUMP ANIMALS. The parents control a trampoline to launch their child into the air and defeat enemies above.\nWith two-player simultaneous play, it\u2019s a fun experience where two families work together to clear the stages!\n\nThe \u201cArcade Archives\u201dseries is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "100 MiB"
 }

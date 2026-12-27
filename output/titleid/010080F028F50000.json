@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130163/e167cbc5cae88aa21105a0189537fb159cc4697ae1da3000775fabf6f6e32d1a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2d60000e63214257999c3bd8ec78144d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/81ef5552e7956fc15b182a6f2b1e00e22ccb15abc09927fa80c3e8fe4c7cfd5f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bf96e85b93a0b7682ccca442820916a6917a8e9765657ead45904ae53937d6a3.jpg",
 	"publisher": "Clear River Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c1cd9ed41e3c44fbf4a32e79895ee3cde8ecc10b2431b8520431c1c315027a8f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ecbb8485e29df26f5ba705a9f14f13d18d64947c4db567a738fbcb53028cf44d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f609b2069e4e67822389164aa86fc7dcad7e95b9b4c77c1e419f42b277b1fd04.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/449115a5564dd38087566950518d811dfdd1fdc0c3a2f97e172eb6ceb8f3db07.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/87c7aec556415fe36301a80fd2cc584bb69f4c314a37f196f197cf2af5ca4a7e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/33659e28f37dc7b519e35fee7a662b3e623baef527b68085671a917514f0e3fa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130163/2c5b2483f22b5eba63443bf8827bfa6f7cc607b2782ecf268818ab56b27067f9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130163/155e470d33df1dd46666f698c81f3c1fc722156ae9fb9128a1056a00620c9440.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130163/366bf4672dab5b89c9d136bf8369ea0d8244a44bbc26c016cc4e0f1041ebf7f2.jpg",
@@ -10,14 +16,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130163/87c7aec556415fe36301a80fd2cc584bb69f4c314a37f196f197cf2af5ca4a7e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130163/33659e28f37dc7b519e35fee7a662b3e623baef527b68085671a917514f0e3fa.jpg"
 	],
-	"releaseDate": 20261001,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"releaseDate": 20261002,
+	"category": [
+		"Arcade",
+		"Shooter",
+		"Action"
+	],
+	"intro": "Twice the bullets! Double the excitement!",
+	"description": "MUCHI MUCHI PORK! & PINKSWEETS BOOSTED\nWith this collection, you\u2019re not just getting one fantastic shoot \u2019em up, but two! This Boosted re-release features a fully arranged soundtrack with brand new tracks from a fresh lineup of arrangers. (These differ from the 2011 console version.) In addition, you get several different game modes, including Arcade and Arrange, Online Rankings that let you compete with players worldwide, and Local Replay Support where you can save your best runs for review. A tasty deal indeed!\n\nMUCHI MUCHI PORK!\nThe 2007 game Muchi Muchi Pork! is the bizarre story of three females who have been transformed into pig girls. They must now fight back against the nasty alien General Pork Fillet using flying militarized exercise bikes. By collecting pigs descending with parachutes you fill up the special lard meter, and if you destroy enemies with your lard attack, they will drop medals shaped like a pig\u2019s head. Collecting medals is critical for scoring in this intense bullet hell cute 'em up. Bring home the bacon!\n\nPINKSWEETS\nThe 2006 game PinkSweets is the sequel to the 2005 game Ibara. It features bosses from Ibara as playable characters, which is a cool and interesting twist. What defines Pink Sweets the most, however, is its combat system. If you hold down the fire button you will continuously shoot, but if you release the button you will instead deploy a shield. You can then detonate this when you start shooting again. Oh, and the enemies in the game are named after food. Yum!",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 2,
+	"rating": 8,
+	"ratingContent": [
+		"Sexualised Imagery"
+	],
 	"dlcs": [],
-	"size": "847 MiB"
+	"size": "893 MiB"
 }

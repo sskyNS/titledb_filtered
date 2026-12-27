@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138771/40770de7a29b4a3af135ff7e86c58fe0f742ae7b1266366e2bd742b384e281eb.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138771/fab45a4c52bc0b74acc857b05978806a59e06c26e044806f71c25290f2cba8f3",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/40770de7a29b4a3af135ff7e86c58fe0f742ae7b1266366e2bd742b384e281eb.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d4f681b12eec0f3a89f0f7b3353e6adef34a75ca419f4f50fb881b15c6350d54.jpg",
 	"publisher": "Entity3",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cf4b286f26352ba39e1efca65ba91361c709d594e67bb47ac4764d35bac8d174.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ab41cddd0a146cd41844d25e894af38b8b28140c0eb70a65822e1eef61787517.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d2bb77d4ae57d498fff9e618ee4f39836bf1ccf24cdc7cf4c29ff0af9a14c471.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8ba9b7ced0f582903ea5ea0f515dbb878aac8a967ba0f526d80214195ac29864.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2ff98fe5c78460b5db2760eb49ed5b6d8d829a85a8a4c78268cf8aa9dd277284.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138771/cf4b286f26352ba39e1efca65ba91361c709d594e67bb47ac4764d35bac8d174.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138771/ab41cddd0a146cd41844d25e894af38b8b28140c0eb70a65822e1eef61787517.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138771/d2bb77d4ae57d498fff9e618ee4f39836bf1ccf24cdc7cf4c29ff0af9a14c471.jpg",
@@ -10,13 +15,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138771/2ff98fe5c78460b5db2760eb49ed5b6d8d829a85a8a4c78268cf8aa9dd277284.jpg"
 	],
 	"releaseDate": 20261114,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Shooter"
+	],
+	"intro": "Master The Boomerang",
+	"description": "Master the boomerang and slice your way through a colourful collection of fast-paced challenges!\n\nTake aim, line up the perfect throw and send your boomerang slicing through fruit. Watch it carve through everything in its path before returning to your hand, and use skill and timing to complete each challenge.\n\nEvery stage brings a new layout to conquer, with increasingly difficult shots that put your accuracy to the test. Find the perfect angle, make every throw count and clear each stage in style!\n\nEasy to pick up but challenging to master, get ready to throw, slice and become the ultimate boomerang master!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "235 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw2df7d1db/products/D70010000120973/heroBanner/c2b56ead1ad4a271d6dc0db495e85e1497d1dc4b4f32f9b6fe59e2d4cab69948.jpg",
-	"iconUrl": "https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw0acb9c83/products/D70010000120973/squareHeroBanner/628541f2c38e920362c79805caa7473af7b790a6ce8a2a627634874c29184d65.jpg",
-	"publisher": "\u30c7\u30a3\u30fc\u30b9\u30ea\u30fc\u30fb\u30d1\u30d6\u30ea\u30c3\u30b7\u30e3\u30fc",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0807e7f34aba04fb4f90abd32ee958880cf14d759dbdf4434f0be1b3878410dc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/af941980839add178daefca92e6850b4c9518f82888d8d9e2a0f44ebc6fa6495.jpg",
+	"publisher": "D3PUBLISHER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2585a3cb21255a70ce8f7c9848b093ecb63735c5b5c97c7c707043e40ff7592a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/caeba87eb7060f8aa6a9570de7b0b648e37a030bdac8a1a31074fb61ae3d5bef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9ae9b8ec84afeab350d9ba22275f747f712fa8f91a3cbd5a15a284d3e4c78fbf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a948405c518b1d7b7e073573d0d980cc1b2f5f859736b8410889660e48a935f7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d5706a35382e4632c1d656c7d5fa89568b68673ecfe588d6dc326c3d0105ec8d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/18539849590e76a3890bf6cd6fb8946604caf8d3011b3e1be46c5d0679d9c307.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw599fca14/products/D70010000120973/screenShot/2585a3cb21255a70ce8f7c9848b093ecb63735c5b5c97c7c707043e40ff7592a.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwc86bed3b/products/D70010000120973/screenShot/caeba87eb7060f8aa6a9570de7b0b648e37a030bdac8a1a31074fb61ae3d5bef.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw1bc31b90/products/D70010000120973/screenShot/9ae9b8ec84afeab350d9ba22275f747f712fa8f91a3cbd5a15a284d3e4c78fbf.jpg",
@@ -10,14 +16,30 @@
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw4e94a101/products/D70010000120973/screenShot/d5706a35382e4632c1d656c7d5fa89568b68673ecfe588d6dc326c3d0105ec8d.jpg",
 		"https://store-jp.nintendo.com/dw/image/v2/BFGJ_PRD/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dwd3b6ece2/products/D70010000120973/screenShot/18539849590e76a3890bf6cd6fb8946604caf8d3011b3e1be46c5d0679d9c307.jpg"
 	],
-	"releaseDate": 0,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"releaseDate": 20270128,
+	"category": [
+		"Shooter",
+		"Action",
+		"Strategy",
+		"Party"
+	],
+	"intro": "Live the future of despair.",
+	"description": "20XX AD. The sequel to \"\"EARTH DEFENSE FORCE 5\"\" depicts the battle between the EDF and alien life forms that have suddenly attacked the Earth. Players take on the role of an EDF soldier in this third-person shooter in which they must destroy a large of giant enemies.\n\n\u25c6Story\nThe year is 20XXAD. Mankind has won the long battle against the unknown invaders. The enemy Primers are now gone and peace has returned to Mother Earth. However, the population has shrunk to 10% and the world was on the verge of collapse. The survivors fought against the remaining threats while trying their best to continue their recovery. Three years passed in the year 2027. In a new world without hope, the time has come to once again resist the fate of the Earth.\n\n\u25c6Save the future of Earth in the new world.\nThe identity of the invader that has long tormented Earth is finally revealed. A chain of deep despair that strikes in a devastated world for the first time in the series...But your presence as a soldier of the EDF will lead humanity to the greatest joy. Now you must face it with courage and wisdom.\n\n\u25c6The largest volume in the history of the series. Supports online co-op play.\nThe largest of missions and weapons ever included. All missions support online co-op play for up to four players. Take control of four different soldier classes and fight alongside real EDF members from across the country.",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Blood and Gore",
+		"Language",
+		"Mild Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "Unknown"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130274/7b29c15c40c99f09bf8683846161107c76928cbc68e96d6fff5ea5b95c96409e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1179c16c1cfc4245bbc98b730ccbe60e_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7b29c15c40c99f09bf8683846161107c76928cbc68e96d6fff5ea5b95c96409e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/918c3e857370e0bc4c1866497af4bd1f37e818f69df41e4aaaf5a51c7179054f.jpg",
 	"publisher": "FURYU Corporation",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/514b85d28dae9e05a23ff5ecc006f037904da7f2b19e336690f136dfe8495b1d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6d6ad3cbb408dabb692ff275d5c343a8d5b8ef4eae0cc093753970aa522dd824.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a7e67302e7f8b5e045794361dbbd9db9f9b988980ca298c037d22e3b3f67cf2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/17503283154c877a971589645e813762502c3fc42a22b74e6065315df338a6df.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/86a249782ff345cc71f5b7fe81c23e761a4604741bb7b21fee4dd90b67f4af6d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5a20e562740390d777289f2eee4bcda0b393622d9358c3001f542d06a27be59d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130274/514b85d28dae9e05a23ff5ecc006f037904da7f2b19e336690f136dfe8495b1d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130274/6d6ad3cbb408dabb692ff275d5c343a8d5b8ef4eae0cc093753970aa522dd824.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130274/8a7e67302e7f8b5e045794361dbbd9db9f9b988980ca298c037d22e3b3f67cf2.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130274/5a20e562740390d777289f2eee4bcda0b393622d9358c3001f542d06a27be59d.jpg"
 	],
 	"releaseDate": 20260914,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"RPG"
+	],
+	"intro": "The power of three can defy destiny.The classic fantasy action RPG Trinity Trigger arrives on Nintendo Switch\u2122 2 in a definitive edition packed with DLC!",
+	"description": "This definitive edition includes Trinity Trigger along with a wide range of DLC, including extra episodes, weapon sets, and more.\n\n\u25a0 Included in the DX Edition\n\u30fbExtra Episode Set\nFeatures all-new episodes depicting events not shown in the main story.\n\n\u30fbWeapon Set\nStart your adventure with an additional set of weapons already available, giving you an edge on your journey.\n\n\u30fbAll-in-One Item Set\nIncludes a full assortment of shards, items, and materials useful for exploration and upgrades, making it easier to develop your equipment and skills from the start.\n\n\u30fbDad\u2019s Keepsakes (EXP-boosting item)\nA special item that increases EXP earned, making leveling up more efficient and your adventure even smoother.\n\n\u25a0 Story\nLong ago, the Gods of Order and the Gods of Chaos fought for supremacy over the world.\nCyan, a young man living peacefully in a small village, one day discovers that he is the Warrior of Chaos.\nTogether with Elise and Zantis, he sets out on a journey to defy fate.\n\n\u25a0 Game Features\n\u30fbFast-paced combat with eight weapon types\nUse the Weapon Wheel to switch between eight types of weapons, including swords and spears, and exploit enemy weaknesses in exhilarating action combat.\n\n\u30fbFields filled with discoveries\nEven places that appear to be dead ends may conceal hidden passages. Conversations with townsfolk can also provide valuable clues.\n\n\u30fbLocal co-op for up to three players\nAdventure together with up to three players as you control the party. Divide roles and join forces with your companions to take on powerful enemies.",
+	"languages": [
+		"ja",
+		"en"
+	],
+	"numberOfPlayers": 3,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Language",
+		"Mild Suggestive Themes",
+		"Use of Alcohol and Tobacco"
+	],
 	"dlcs": [],
 	"size": "4.04 GiB"
 }

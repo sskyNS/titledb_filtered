@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141521/2b7512a100c1783fd7c45bfffb98aa194f6710b5bb6460fe56308298de8c06c3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141521/295b5134fe7ed762841111892c15dcb519922f481b90a70608fe5a38d5c4761f",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/2b7512a100c1783fd7c45bfffb98aa194f6710b5bb6460fe56308298de8c06c3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dc855fe84ab8a49e8d1738680e36f248de7203a42422f515c6c4bf8c1c56c602.jpg",
 	"publisher": "RandomSpin Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a158148754209e5508b8b476b4fb325dbbac40b7c73083aa89ffa178a8d577a6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d524ed312311fce5e71da05c24e8704238f56926d8220670a8a51ef2361d15d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0ea5f60748035bb24e649bec84ec3125e0aac7f3d4065fdf86006012b70c215f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce3e32c75f1bbc9eb182107e829ab26d376b495ac3a615f66e7f94f71f25d487.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/968268d1780faee79d597a3b2f790c65f58574e1a93249d01222b17ff9c69215.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141521/a158148754209e5508b8b476b4fb325dbbac40b7c73083aa89ffa178a8d577a6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141521/1d524ed312311fce5e71da05c24e8704238f56926d8220670a8a51ef2361d15d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141521/0ea5f60748035bb24e649bec84ec3125e0aac7f3d4065fdf86006012b70c215f.jpg",
@@ -10,13 +15,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141521/968268d1780faee79d597a3b2f790c65f58574e1a93249d01222b17ff9c69215.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Action",
+		"Adventure",
+		"Strategy"
+	],
+	"intro": "Sorry, can't talk right now. There's a whole forest out there, and it isn't going to chop itself.",
+	"description": "Everyone has that one excuse for ignoring their messages. Yours is a forest. I Am Busy Chopping Trees hands you an axe, a quiet valley and nothing urgent to do except swing.\n\nWalk up to a pine, line up the blade and keep at it until the notch opens wide and the trunk gives way. Pine, birch, whatever is standing in front of you: if it has bark, it's a job, and every job ends with a crash and a pile of fresh logs at your feet.\n\nStack the logs onto your rail cart, roll down the tracks past the cliffs and the bushes, and honk the horn just because you can. At the sawmill the saw turns raw timber into cash, and the cash goes straight back into growing your little logging business, one shift at a time.\n\nA good lumberjack also gives back. Switch to planting mode, put new trees in the ground and let the valley fill up again for the next round. Between shifts there's a log cabin, a water cooler and a view of the mountains that makes it very hard to remember what you were supposed to be doing instead.\n\nThe rest of the world can wait. You're busy.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "315 MiB"
 }

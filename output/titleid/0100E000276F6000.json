@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000120812/84e05353295b0120368a8de086d2bee37630d302fc4f20daf2c4d6dd1adc00ef.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000120812/19734716cab9668cd7165faba8a97f7667a0b5da6581ee4a35c5806b980a9f21",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/84e05353295b0120368a8de086d2bee37630d302fc4f20daf2c4d6dd1adc00ef.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/223c1dea90cac728e8d873e3daa957d6baa267165d4b93d21430c03369b1ff06.jpg",
 	"publisher": "Telltale",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4b26830627e6e7ac37779a262a9580b5dc49d5c3603092053e7c65882b015018.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7a3c9ed965787565dc3afad5aa3abb20d75c5812a769fd33a7393bf95976175b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ffa798f0ebdae2715e7257cec21370abe7a52847555a177399e03b0cca64eb58.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0cf6621f9bab1638c5a0cc3ec6add529af1f5b58d4550cbf3252e432d0b3df68.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f1193b381cf5d75d6b98aed04983b0e03e66f3255127c9ae42ed704b0b61d89d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b0e331226b5dc6238e32f2f595ba4bb74a0ef6f776e972f796ad5b3d800b01d6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120812/4b26830627e6e7ac37779a262a9580b5dc49d5c3603092053e7c65882b015018.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120812/7a3c9ed965787565dc3afad5aa3abb20d75c5812a769fd33a7393bf95976175b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120812/ffa798f0ebdae2715e7257cec21370abe7a52847555a177399e03b0cca64eb58.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000120812/b0e331226b5dc6238e32f2f595ba4bb74a0ef6f776e972f796ad5b3d800b01d6.jpg"
 	],
 	"releaseDate": 20261129,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"RPG",
+		"Action"
+	],
+	"intro": "A dark detective thriller where folklore is real, violence is chilling, and every choice has consequences.",
+	"description": "Step back into Fabletown in The Wolf Among Us Remastered, the definitive edition of Telltale\u2019s acclaimed noir narrative thriller inspired by DC\u2019s award-winning Fables comic series.\n\nCritically acclaimed, The Wolf Among Us became one of the most celebrated story-driven adventures of its generation, praised for its unforgettable characters, sharp writing, and meaningful player choice.\n\nFully remastered with enhanced visuals and modern presentation, this definitive edition brings Bigby Wolf\u2019s first investigation to life with greater atmosphere, immersion, and detail than ever before, honoring the original experience while introducing Fabletown to a new generation of players.\n\nExperience the all-new Noir Mode, which lets you play the entire story in a striking black-and-white presentation inspired by classic noir cinema. Switch it on at any time to make every interrogation, back alley, and hard choice plays out like the detective film Fabletown always deserved.\n\nInvestigate brutal murders, interrogate suspects, explore crime scenes, and uncover a conspiracy hiding beneath the streets of Fabletown, where myths and legends live secretly among us.\nEvery choice carries consequences. In Fabletown, justice isn\u2019t clean, and sometimes the Big Bad Wolf is the only one willing to do what must be done.\n\nRelive where it all began.\n\nKey Features\n- The Complete Award-Winning Story. Experience all five episodes of Telltale\u2019s acclaimed narrative thriller that redefined choice-driven storytelling.\n- Your Choices Carry Forward into The Wolf Among Us 2. Players who sign in to their Telltale Account while playing Remastered can carry those defining choices into the next season of Bigby\u2019s story. Those who prefer to jump straight into The Wolf Among Us 2 can establish their past choices at the start of the game, with no previous play-through required.  However you lived it, The Wolf Among Us 2 will remember.\n- All-New Noir Mode. Experience Fabletown as a classic detective film and play the complete story in a stylish black-and-white noir presentation. With one tap, switch between Noir Mode and the fully remastered look at any time.\n- Enhanced Visuals and Cinematic Presentation. Improved lighting, updated animation, refined environments, and modernized presentation bring the neon-noir world of Fabletown to life like never before.\n- Investigate a Dark Fairy-Tale Mystery. Interrogate suspects, examine crime scenes, and uncover a brutal conspiracy where folklore collides with modern crime drama.\n- Choices That Shape Fabletown. Every decision impacts relationships, dialogue, and how the citizens of Fabletown come to fear, trust, or reject Bigby Wolf.\n- Bonus Content and Behind-the-Scenes Material. Go behind the scenes with developer commentary, concept art, interviews, restored content, and other archival materials exploring the making of The Wolf Among Us.\n- The Definitive Way to Experience Fabletown. Rebuilt for modern platforms, The Wolf Among Us Remastered delivers the complete story with enhanced presentation and new supplemental content for longtime fans and newcomers alike.",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"de"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Drug Reference",
+		"Intense Violence",
+		"Partial Nudity",
+		"Sexual Themes",
+		"Strong Language",
+		"Use of Tobacco"
+	],
 	"dlcs": [],
 	"size": "9.78 GiB"
 }

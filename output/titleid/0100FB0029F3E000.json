@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135962/675d067c3d3adb922c5622874590c3b773aa63f530eeb3a7bf4f7c78ed1bb996.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135962/c295d9d607318885e2851771a88c5f8d51d02b55cd5ca1007680d0f9d4d8cda6",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/675d067c3d3adb922c5622874590c3b773aa63f530eeb3a7bf4f7c78ed1bb996.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fb462c5c43b654ffc341d24eb8ef4350201bcea25a75a313c33da13656b42d8f.jpg",
 	"publisher": "CFK",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7874a4f97f148adab7bab6cc5b662b9978e1b7aa63128bad9f152bba9786fae9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3c0caaa25b0f75f17eab9c65145162487bfcfdfc2dd8e213dc310d9da11c6161.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8eff9b1b610efacaefe63ec855fcf690a84b2edfb8ddbdf33b0fde916ad3f58b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/883a79bb1d5e94928027d5a9425bdeeb4cb67fca83d6c229a470aca1d8cfc7d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7fee36db7cc69db54dfe465e5615ea560fe52a6e7e6e3f2cb4382f94d9da977c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d317bdc747328b6d809d9a63222eb5cf2079826d54cca8b78efc6cfa8c701f11.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135962/7874a4f97f148adab7bab6cc5b662b9978e1b7aa63128bad9f152bba9786fae9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135962/3c0caaa25b0f75f17eab9c65145162487bfcfdfc2dd8e213dc310d9da11c6161.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135962/8eff9b1b610efacaefe63ec855fcf690a84b2edfb8ddbdf33b0fde916ad3f58b.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135962/d317bdc747328b6d809d9a63222eb5cf2079826d54cca8b78efc6cfa8c701f11.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Shooter",
+		"Action",
+		"Arcade",
+		"Other"
+	],
+	"intro": "When the girl reached out her hand,\nthe soul of the other girl took it.",
+	"description": "Several years after the tragedy of the previous game\u2014\nAn apprentice Grim Reaper and a Vampire Hunter.\nTheir intersecting fates open the doors to a new battlefield.\nThe abyss of an \"Urban Fantasy\"\nencroaching upon everyday life... now manifests.\n\nShikhondo Act II begins on a brand-new stage!\n\n\n\u25b6 The \"Soul Collect\" System\nUnleash your power all at once to obliterate your enemies with the ultimate skill: \"Soul Collect.\"\nThe thrilling tension and the sheer exhilaration of unleashing overwhelming firepower will deeply immerse you in the world of Shikhondo.\n\n\u25b6 A Mesmerizing Dance of Bullets! Boss Battles\nAt the end of each stage, captivating bosses with diverse and unique designs await.\nWill you be able to survive these fierce battles to the bitter end...?\n\n\u25b6 Diverse Game Modes to Expand Your Experience\n\u30fbLocal Co-op Play: Supports 2-player simultaneous play. On the Nintendo Switch\u2122, you can easily share a controller to enjoy the game together anytime!\n\u30fbDual Mode: A single-player mode where you can swap between two characters on the fly.\n\u30fbBoss Rush Mode: Take on a relentless gauntlet of formidable foes with no time to catch your breath!\n\u30fbMusic Room: Take a break and relax while listening to the game's beautiful soundtrack.\n\nFurthermore, we've implemented a wide range of difficulties\u2014from \"Novice\" for series beginners who want to comfortably enjoy the story, to \"Extreme\" for veterans looking to push their limits.\nIt has been crafted as a title that anyone can truly enjoy.\n\nFully Voiced by a Stellar Cast!\n\u30fbGrim Reaper            CV: Ikumi Hasegawa\n\u30fbVampire Hunter        CV: Yoshino Aoyama\n\u30fbSister Maria             CV: Sayumi Suzushiro",
+	"languages": [
+		"ja",
+		"en",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.52 GiB"
 }

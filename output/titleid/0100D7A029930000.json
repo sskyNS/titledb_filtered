@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133635/d24d644e20b27c919305f3a37da0784967d6eab7ad7b6c57b0d075b27f015e98.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133635/365c2b3d57ee1f659e7020c4a6c36244e4f9e6c12190862f9ac6e6523d05a721",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d24d644e20b27c919305f3a37da0784967d6eab7ad7b6c57b0d075b27f015e98.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6b6c8f18878014c5e60f6419ab08df6998edd41c45ef7bfe8fdb33cca92f6540.jpg",
 	"publisher": "MORAHAN Studio Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d08687149ed36c8f15b52168c47a1e3e77008f51a0fcdfe9f111a9fafa9c368f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/24950ae16a54e0e0d9ff1be685d158458c2a4822e8f868a78914db8461ee02b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3653dcff4045c9f4079598d35da673c673df30d475aba7a9f0d25d1441a39e29.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/91ae3fc90b9306d56c4b7703ba3fa347904a48c7e7fa9cf537fbd577c830d033.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e0ed712d67724cda92b2354eca245044f787fd500299ac0fe306c37e9b1f871d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4bebab143a8621712d60792008bc2ada5e243975ddb61d2af01f2a087fd26f55.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133635/d08687149ed36c8f15b52168c47a1e3e77008f51a0fcdfe9f111a9fafa9c368f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133635/24950ae16a54e0e0d9ff1be685d158458c2a4822e8f868a78914db8461ee02b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133635/3653dcff4045c9f4079598d35da673c673df30d475aba7a9f0d25d1441a39e29.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133635/4bebab143a8621712d60792008bc2ada5e243975ddb61d2af01f2a087fd26f55.jpg"
 	],
 	"releaseDate": 20261024,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Puzzle",
+		"Fighting",
+		"Simulation"
+	],
+	"intro": "Your darkest memories are waiting to be uncovered.",
+	"description": "Step into the subconscious of a troubled man undergoing an experimental therapy through controlled lucid dreams.\n\nExplore distorted memories from different stages of his life, where familiar places become unsettling nightmares shaped by loneliness, rejection, fear, and trauma. Search for forgotten locations, discover meaningful objects, solve mysterious puzzles, and uncover fragments of a past that has been buried deep within his mind.Each level represents a different chapter of his life, taking you from childhood to adolescence as reality slowly gives way to disturbing visions and psychological horrors.\n\nExplore interconnected areas, unlock new paths, restore your spiritual strength, and prepare for terrifying encounters with the manifestations of his deepest fears. Every memory reveals another piece of his story, while every confrontation brings him closer to overcoming the trauma that has haunted him.\n\nKey Features:\n\t\u2022\tExplore Distorted Memories: Discover unsettling locations from the protagonist\u2019s past.\n\t\u2022\tSolve Mysterious Puzzles: Crack codes, manipulate mechanisms, and uncover hidden paths.\n\t\u2022\tExperience Psychological Horror: Face disturbing events, visual distortions, and manifestations of fear.\n\t\u2022\tConfront Your Trauma: Restore your spiritual strength and battle terrifying bosses representing the protagonist\u2019s deepest fears.\n\nCan you uncover the truth hidden within his memories, confront the fears that shaped his life, and restore a broken mind before the therapy comes to an end?",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.96 GiB"
 }

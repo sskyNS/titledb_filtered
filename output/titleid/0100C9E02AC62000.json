@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140900/4ee2bdae783eaba195f95880e28b87602d931d388a2566f1c094f46bb656d665.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140900/1d37827a6939736b18f0f13ec86c1fb2d6c37a64338164048683a667faa9cec4",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4ee2bdae783eaba195f95880e28b87602d931d388a2566f1c094f46bb656d665.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9245bb194a5f9b9f9be4b7ee5d8414766185da0ad6e6f8c1906f8a7e78cfa689.jpg",
 	"publisher": "Ocean Media",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6f990d6092a6d0fe8558f8b2ef9662e580b8d79b504fb605ec3db4c9609c130c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a1d485b7cd8106699635edb79ae13b01a21bd1d2308ebe04cd920b5b447cf488.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/455bec135d04044e41aa221f3bb939c1c0cfae9bcb57a1570d963cbba0e7ade0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1b4c39c5b986847d0a25965c6bb19b13b1088635be05780d257f8cc95ae26400.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0fb8e154f09ba2fb2cd5bf87ec9e3d43ab54b5cabdffb2c4968f11d8ef68dd16.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/59b3a73a967273d143946ce68943daa725d86960442d00367cd8e9215e1dcf84.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140900/6f990d6092a6d0fe8558f8b2ef9662e580b8d79b504fb605ec3db4c9609c130c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140900/a1d485b7cd8106699635edb79ae13b01a21bd1d2308ebe04cd920b5b447cf488.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140900/455bec135d04044e41aa221f3bb939c1c0cfae9bcb57a1570d963cbba0e7ade0.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140900/59b3a73a967273d143946ce68943daa725d86960442d00367cd8e9215e1dcf84.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Simulation"
+	],
+	"intro": "Cozy farming meets post-apoc adventure!",
+	"description": "Awaken as Robert, an adorable lost robot in a machine-ruled wasteland.\nGrow bizarre robo-crops like gears and lightbulbs, craft gadgets, upgrade yourself with teleportation powers, and explore ruined cities to uncover Earth's dark secrets.\n\nFARM THE UNTHINKABLE\nIn this robo-apocalypse, you don't grow food\u2014you grow technology to survive.\n\nPlant Mechanical Marvels: Sow seeds that sprout into gears, wooden planks, and glowing bulbs. Watch them bloom in satisfying animations!\n\nMutate for Power: Research crop mutations\u2014turn a basic battery plant into a high-capacity energy source.\n\nAutomate & Craft: Harvest resources, synthesize tools, and build machines to run your farm on autopilot.\n\nUPGRADE YOURSELF\nYour farm powers you. Evolve from a lost bot into a wasteland legend.\n\nPermanent Robo-Upgrades: Mine ores and fish for mutants, then install upgrades like Energy Storage, Remote Control, or Instant Teleportation.\n\nBuild Your Cozy Den: Transform a dingy cave into a personalized oasis. Fence plots, add benches, decorate with adventure loot, and construct processing machines.\n\nEXPLORE THE FORGOTTEN WORLD\nThe surface is dangerous, but the rewards are worth it.\n\nRuins & Realms: Delve into crumbling desert towns, storm-swept oases, and the towering Eternal City.\n\nRobot Encounters: Befriend quirky allies for quests and knowledge... or scrap hostile ones blocking your path.\n\nUnravel the Mystery: Why did humanity vanish? Piece together Robert's hidden past in a heartfelt story.",
+	"languages": [
+		"ja",
+		"en",
+		"fr",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Mild Fantasy Violence",
+		"Mild Language",
+		"Use of Alcohol"
+	],
 	"dlcs": [],
 	"size": "675 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115683/d676944fa794c1de2e203df75f76e1a21bdbd61893f44a22829a5cff93482e34.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115683/bb9954e5a8558736ba9c809781378689ccda5297fadde2cc0a96ad06ef105a6b",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d676944fa794c1de2e203df75f76e1a21bdbd61893f44a22829a5cff93482e34.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/72fc693807a617cb3c54d760a74ef5d26a2bb04e1a94bd5f07d3c876698528b6.jpg",
 	"publisher": "Ember Lab",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4fa3fcda1b8175475d518cb2fb220d889b853a234eb596dc069fe7c32e90cb2c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a6b5c65355fc261cf7401a440fbeec703b861dc9fe61b5935a08c30a33f2a064.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b6d6626d81ccc5d6a7764607fcd998bac81b9dd2a9d33e81d79cb13b471a0ef2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aeaa1e001aef536f4a7b38570315a29421c7e734c6f601e41356971ef1b06fd5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/adaef7c52f65c0ddffd93dcbd1a122dd32b7bb6519902b19bc11f3397c42b860.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/289fe968b8f7b6da97bf69e83709ff2773b84dbcc62f165fb127e96abdf091b4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115683/4fa3fcda1b8175475d518cb2fb220d889b853a234eb596dc069fe7c32e90cb2c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115683/a6b5c65355fc261cf7401a440fbeec703b861dc9fe61b5935a08c30a33f2a064.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115683/b6d6626d81ccc5d6a7764607fcd998bac81b9dd2a9d33e81d79cb13b471a0ef2.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115683/289fe968b8f7b6da97bf69e83709ff2773b84dbcc62f165fb127e96abdf091b4.jpg"
 	],
 	"releaseDate": 20260326,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Action"
+	],
+	"intro": "An action adventure featuring a unique companion mechanic, combat & exploration",
+	"description": "Kena: Bridge of Spirits is a story-driven action adventure set in a charming world rich with exploration and fast-paced combat. Players find and grow a team of tiny spirit companions called the Rot, enhancing their abilities and creating new ways to manipulate the environment.\n\nKena, a young Spirit Guide, travels to an abandoned village in search of the sacred mountain shrine.  She struggles to uncover the secrets of this forgotten community hidden in an overgrown forest where wandering spirits are trapped.\n\nFind the Rot\nTimid and illusive spirits scattered throughout the forest. They maintain balance by decomposing dead and rotting elements.\n\nKey Features\n\u2022 Build Your Team: Find and collect Rot to gain powerful abilities, make discoveries, and transform the environment.\n\u2022 Explore: A forgotten village and a strange curse. Draw on the power of the Spirit Realm to restore this once-majestic world.\n\u2022 Fast-Paced Combat: Spirits have become corrupt, trapped and unable to move on, challenging Kena at every turn.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "13.31 GiB"
 }

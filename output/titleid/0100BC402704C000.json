@@ -1,18 +1,30 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123913/893e5975e4e722e063a4c045b1483c889919debdac8fba923c12f5b36ec7353f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9304869efe154b8189f2adc643a047cf_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/893e5975e4e722e063a4c045b1483c889919debdac8fba923c12f5b36ec7353f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/42a87bdb2219515c0a683f6f42ed5482912e50f2a6c5d55a3cda45f0e049200d.jpg",
 	"publisher": "Shochiku",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/aa6c97db12ce78514ddd2f81a63f4a577e8d2ed622c03ffbc388415b327d93c5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123913/aa6c97db12ce78514ddd2f81a63f4a577e8d2ed622c03ffbc388415b327d93c5.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Sharpen your blades and step into an eternal labyrinth of falling cherry blossoms...\n3D roguelite action!",
+	"description": "Eternal Palace Sakura is a fast-paced, exhilarating roguelite 3D action game set in a fantastical Japanese-style dungeon that never stops changing shape.\n\nTake control of Retla, a dual-blade-wielding heroine, and face countless trials as you climb toward the top of a beautiful labyrinth where cherry blossoms drift through the air. Enjoy intuitive combo action and strategic build crafting, combining different skills and power-up items on every run.\n\n\u25c6 Blistering 3D Action and a Charming Heroine, Retla\n\nRetla is a \"cool and cute\" girl in a cat-eared hood with tan skin. Use her graceful dual-blade technique and split-second dodges to cut down hordes of enemies and mighty bosses. Unleash the Over Arts, a devastating, game-turning ultimate technique, to blaze your way up the dungeon in style.\n\n\u25c6 A Labyrinth That Changes Every Run \u00d7 Limitless Builds\n\nThe dungeon's layout, enemies, and items change every time you enter. Freely combine more than 50 kinds of power-up items and skills to forge the ultimate build that is yours alone.\n\n\u25c6 Mugen Depth, Where Risk and Reward Collide, and Plenty of Endgame Content\n\nThe Mugen Depth system makes difficulty and rewards skyrocket the deeper you go. Retreat to safety, or take the risk and aim even higher? That thrilling tug-of-war is the key to conquering the dungeon.",
+	"languages": [
+		"ja",
+		"en",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "1.68 GiB"
+	"size": "2.76 GiB"
 }

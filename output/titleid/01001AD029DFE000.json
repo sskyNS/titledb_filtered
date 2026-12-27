@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135483/bd3a3cf5de31e6801f3409cb94ad500fd14846779f2de9bfc3c7a951df1e4f3a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000135483/69194964ec2b8617841aa82dcdc702e8cd5e80a32483b18e4a63918c4994207e",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bd3a3cf5de31e6801f3409cb94ad500fd14846779f2de9bfc3c7a951df1e4f3a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0aee848ce896f6e19d49077596123f36190f5d98e8a990cf05450af3c03b89ed.jpg",
 	"publisher": "Jackbox Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6b2606882092116665591f378b2ab5bef58b3c5dcfbf1bfd1d70658b8bf0981f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f2f74a1028f221c0614f213e779326412a6c93c3597ea15ef0eb1f09d5785245.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/50e75869e0d6c3b7ad14dacad60c3b89d70553e4f6e19426d3f54a20df8cc03f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/88dd5209cfaffd491bfe8dc0dbc9dd74d6651d9be4ec41d959cd980dff8015d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6585eccc783cfe198f603bb96442e11e83624c3d8653523a4097956563c4638f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30929a2969caab75bbef0e29bc3e8bdc545bf265a7ebf3b0a2d5383c3e829283.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135483/6b2606882092116665591f378b2ab5bef58b3c5dcfbf1bfd1d70658b8bf0981f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135483/f2f74a1028f221c0614f213e779326412a6c93c3597ea15ef0eb1f09d5785245.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135483/50e75869e0d6c3b7ad14dacad60c3b89d70553e4f6e19426d3f54a20df8cc03f.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000135483/30929a2969caab75bbef0e29bc3e8bdc545bf265a7ebf3b0a2d5383c3e829283.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Party",
+		"Communication",
+		"Multiplayer",
+		"Strategy"
+	],
+	"intro": "In Fakin\u2019 It XL, one player, the Faker, never gets the prompt and has to bluff their way through. Choose in-room or remote play up front and get round types built for either.",
+	"description": "Fakin\u2019 It XL is bringing good, (mostly) clean, lying fun to your next game night!\n\nOne of the most beloved Jackbox party games is getting a fresh coat of paint. In Fakin\u2019 It XL, players receive a simple instruction on their phone or device. Something like, \u201craise your hand if you\u2019ve ever pretended to like a gift you hated.\u201d Easy enough, right? Except one player, the Faker, never got the prompt and has to blend in like they know exactly what\u2019s going on. Make a split decision to try to convince everyone you\u2019re in the loop. Once the real prompt is revealed, the Faker must have a good lie queued up to explain themself!\n\nIt\u2019s up to the group to sniff out the Faker by grilling each other about their answers, and it\u2019s the Faker\u2019s job to lie through their teeth and shift the blame onto someone else. Survive three rounds of interrogation without getting caught and you\u2019ll walk away with a mountain of points.\n\nWe\u2019ve taken the bones of the Fakin\u2019 It you know and love with round types and content, borrowed from the updated structure of Fakin\u2019 It All Night Long, and added brand-new content and questions types.\n\nAnd, you no longer need to save this one solely for in-person gatherings. We\u2019ve added a new mode to make it easier and more fun to play with your friends online. At the start of the game, you\u2019ll be able to select whether you\u2019re playing with folks in the room or remotely via a stream or video call. Then, you\u2019ll receive round types customized to that experience so it\u2019s easy to play together or from afar.\n\nOnly one person needs to own the game for everyone to play. Use your phone, tablet, or any web-enabled device as your controller to jump right in.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes",
+		"Violent References",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "209 MiB"
 }

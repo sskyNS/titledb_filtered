@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000125137/5a6bc602c49cfc368c0e56bf43d79bc4d191c4fd6e639a67d2fe804d2af99620.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/887b514e818f4f9dac36bb8c7d0696fa_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/5a6bc602c49cfc368c0e56bf43d79bc4d191c4fd6e639a67d2fe804d2af99620.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/21100b0fa7cbc0a0afdd3a6cb401cf874a4c19e774034411f6b92fa6f687c259.jpg",
 	"publisher": "Ratalaika Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/76d5bcc30734a87bd55c667fd23df5184327f2084ffa6f65d05965782be62681.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3fdd0a1320298722f8fe9b8a63b6182a1460053a576353ba67a434cf700ca297.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0d0b68ebd2cd75d2f90058104b2831cfaec26408e82d20ba9a281637cc4fda41.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6a557b6bc25b3df2c2d370c67929c888e625656093a758f260462cd0b98b3fd4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ca19f2edb8d4b164d2198885d762282063120a6c4f2c0dc4077d07530ba379f1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d52fcd02add08d0b50c14f9be0ae872833267056fcf569cb327e2722b1154bde.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125137/76d5bcc30734a87bd55c667fd23df5184327f2084ffa6f65d05965782be62681.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125137/3fdd0a1320298722f8fe9b8a63b6182a1460053a576353ba67a434cf700ca297.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125137/0d0b68ebd2cd75d2f90058104b2831cfaec26408e82d20ba9a281637cc4fda41.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000125137/d52fcd02add08d0b50c14f9be0ae872833267056fcf569cb327e2722b1154bde.jpg"
 	],
 	"releaseDate": 20261204,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure"
+	],
+	"intro": "Yuel is determined to do right by his younger brother.",
+	"description": "A sweetly domestic boys' love visual novel.\n\nYuel never did get on with his father, Khalil. He found the man overbearing and abrasive, and the fraught relationship between the pair all-but disintegrated once Yuel left for university.\n\nOne day, Khalil's lawyer and close confidant, Armand, reaches out to Yuel. His father quite unexpectedly, has passed away, and he has left his prodigal son a hefty inheritance.\n\nEven more shocking, however, is the revelation that Yuel is not an only child, as he always imagined. In the eight years that they fell out of contact, Khalil fathered another child in his sixties: a young boy called Reza.\n\nNobody wants to take the young boy in, and it seems likely he'll be sent to an orphanage until Yuel steps up.\n\nYuel is determined to look after Reza as best he can, and he isn't alone. Yuel's older cousin, Tavi, offers to help - and, in so doing, Yuel's life is changed for good.\n\n\nFeatures:\n* 110k words of text (approx 4-6 hours of reading)\n* A linear story with no choices/branches\n* a custom soundtrack\n* Custom artwork\n* A down to earth romance story",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Sexual Themes",
+		"Violent References"
+	],
 	"dlcs": [],
 	"size": "584 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118365/561b1f344225f5887813df689732358b2251a43fefadc12305487799146b2452.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118365/1ba95e9b7fc82514a00e0fac58ba7e5b896b540e5cec296aa3ee1dc9ec105352",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/561b1f344225f5887813df689732358b2251a43fefadc12305487799146b2452.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a527e946b114a7971936363489e97cd065805a3d5b40d97d0cbdaf595ca8f714.jpg",
 	"publisher": "Bloober Team",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4baf4741246c29aa3bead67534c0a54114653b4ca42fddfa4ce60a989179d30a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6952f78d549d8847e69c4c8b83b059ce5041bbe0fdc18aab5238cf7e16f89197.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c39cc595c3b54f2a4ddb561c1e5cc28693157cc591bba59651f592bff5b7b8e5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/76fb95d2a1a6b7182c83946a15ec4d546478b716364c24c17471a16041f88c02.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3b2760ba9cc129dd5b405a9499e1aaf8fb49b792d9f34c57b1767a0cc1a14faf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c011d7a7d14197d7c80f1c7a99f2a25d00f47365e5927eb72448191edece5d10.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118365/4baf4741246c29aa3bead67534c0a54114653b4ca42fddfa4ce60a989179d30a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118365/6952f78d549d8847e69c4c8b83b059ce5041bbe0fdc18aab5238cf7e16f89197.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118365/c39cc595c3b54f2a4ddb561c1e5cc28693157cc591bba59651f592bff5b7b8e5.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118365/c011d7a7d14197d7c80f1c7a99f2a25d00f47365e5927eb72448191edece5d10.jpg"
 	],
 	"releaseDate": 20260618,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Other",
+		"Puzzle"
+	],
+	"intro": "A first\u2011person cyberpunk horror detective story set in a decaying, neon\u2011scarred future.",
+	"description": "The year is 2084. The future has turned out much darker than anyone could imagine. First, there was the Nanophage. A digital plague that killed thousands upon thousands of those who chose to augment their minds and bodies. Then came the War, leaving both the West and the East decimated and shattered. With no one left to seize power, corporations took over and forged their own crooked empires.\nYou are an Observer \u2013 a tool of corporate oppression. Feared and despised, you hack into the darkest corners of your suspects\u2019 minds. You creep into their dreams, expose their fears, and extract whatever your investigation may require.\nIn this sci-fi tale crafted by Bloober Team \u2013 the modern\u2011day masters of horror, prepare to experience a dystopian future where not even your innermost thoughts are safe.\n\nGame Features:\n\u2022Become a Neural Detective \u2013 You play as Daniel Lazarski, an elite investigator of the future portrayed by late cyberpunk icon Rutger Hauer. As an Observer, you hack into the minds of suspects to extract clues and evidence. Anything they felt, thought, or remembered can and will be used to solve your case.\n\n\u2022Eat Their Dreams \u2013 Using a device known as the Dream Eater, hack into the minds of the dead and dying to relive their final moments to explore their fears and obsessions. Delve into these twisted neural mazes and search for clues that can help you find the elusive killer.\n\n\u2022Take in the Atmosphere of 2084 \u2013 Enter a world ravaged by war and cyber-plague, where life is cheap and hope is scarce. Where most people will do anything to escape their grim existence. Virtual realities, mind-altering drugs, neural implants - pick your poison and drift away into a blissful oblivion. But remember, no matter how deep you go, you can never hide from an Observer.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Partial Nudity",
+		"Sexual Content",
+		"Strong Language",
+		"Use of Drugs"
+	],
 	"dlcs": [],
 	"size": "12.70 GiB"
 }

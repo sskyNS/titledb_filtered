@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133640/50bd881c2e9106107feba45702fc746b1e16a36de0b2b9ae84f00446ff9454fa.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2b302e9e170449ceb6c8f23b45ec2bee_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/50bd881c2e9106107feba45702fc746b1e16a36de0b2b9ae84f00446ff9454fa.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7ac6bacd2ab19733decf542af3db2f186cc1508f2f05b257ecc3366cf0764361.jpg",
 	"publisher": "PICO PARK",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/bfa1191b74a9d3516af5e852bd1d45e46d6f950d1f545a5665bfb03738dddfb5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/959aa5d6b1dd3b3e0396dbe08451fdd06603a018eefc47d75871bcce20d04f5e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0dfa247adf257fc2f26bbf2cb184346de9a71f96a7c0c8167b11be2aa0ecb0d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/feb442bf16dfba0b9e370e9d3f2e32156e6655f908380bb0356d72db42311978.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7a88e9a2a5bc68ff734f7ed110201b0ae10d124ecfe32a2df85eee91f1d88fd5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ab44733c071d7f7cc86eab3e59284f619a35ee0f050d14f94b113c2b05ff1574.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133640/bfa1191b74a9d3516af5e852bd1d45e46d6f950d1f545a5665bfb03738dddfb5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133640/959aa5d6b1dd3b3e0396dbe08451fdd06603a018eefc47d75871bcce20d04f5e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133640/0dfa247adf257fc2f26bbf2cb184346de9a71f96a7c0c8167b11be2aa0ecb0d4.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133640/ab44733c071d7f7cc86eab3e59284f619a35ee0f050d14f94b113c2b05ff1574.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Platformer",
+		"Multiplayer",
+		"Communication",
+		"Party"
+	],
+	"intro": "Sonic and PICO PARK team up for a dream collaboration!",
+	"description": "SONIC PICO PARK is a 2D action puzzle game where cooperation is absolutely essential!\n\nThe rules are extremely simple: just get every player across the goal plate on the right side of the stage.\nBut it won't be that easy! Tricky challenges await, and you'll need to work in perfect sync with your teammates to clear each stage.\n\nThis exciting crossover lets every playable character use Sonic's iconic Spin Dash, while adding classic Sonic-style gameplay elements such as Rings, Loops, and Springs! Team up with your friends and take on these new challenges together!\n\nJust like the rest of the series, the game supports 2 to 8 players locally or online, and all content can be enjoyed with any party size.\nOnline play also supports cross-play, with up to 7 players able to join online.\n\nOn Nintendo Switch\u2122 2, you can also use GameShare to play selected stages!\n\nExperience this one-of-a-kind collaboration with your family, friends, partner, or even new teammates you meet online!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
+	"numberOfPlayers": 8,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "381 MiB"
 }

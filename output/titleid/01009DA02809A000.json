@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000124307/b1f0c72e69dfa2889e0311159004f173e389fcfdbaece27a3b1b84d7431e9bdf.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000124307/ee3be5e0d680a1aada01100352ccf4ddab8c2eab9da528520f1043998abcf004",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b1f0c72e69dfa2889e0311159004f173e389fcfdbaece27a3b1b84d7431e9bdf.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ef4ba9a3cc2e58e7de2d8bafd28422380daf32a37a6804993dbcbf99fab16923.jpg",
 	"publisher": "RED ART GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2aa9612ed8c9cdaf70526f3433c7dbd5efc961df951af3516a1c593977e13bfd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7b16114a77f5cadb7e37d13f8774dbd5d49ad5fb7b094918738822d8a4a3409d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd231d1662ad9b53fd3ce062a531eff1001d9284fdd64f72504e125f43529503.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7abfff91764f89f4a5f105c91287b6fe29188407085b88a84b1e12a66f22b221.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b154ecb8d8fe58e75d7e5a60e8bc50391ede958439129ec16b3ae7955d347ccf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a13ec3b0a4efb904a5d71f44ec30632c93d10cc844019515c2fe0ea5db350d97.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124307/2aa9612ed8c9cdaf70526f3433c7dbd5efc961df951af3516a1c593977e13bfd.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124307/7b16114a77f5cadb7e37d13f8774dbd5d49ad5fb7b094918738822d8a4a3409d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124307/bd231d1662ad9b53fd3ce062a531eff1001d9284fdd64f72504e125f43529503.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000124307/a13ec3b0a4efb904a5d71f44ec30632c93d10cc844019515c2fe0ea5db350d97.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "Explore the Waltham Industries factory, uncover dark secrets, and master a unique timeline-based RPG battle system before humanity flees Earth!",
+	"description": "The final days are here. The Moon has shattered like an egg, unleashing the Eldritch power within. Its fragments hurtle toward Earth, threatening to wipe out all life on the planet.\n\nYou are Lennecia Britannia, First Knight of the Angelic Empire. Whilst others are doing their utmost to finish the Ark that will carry survivors to safety among the stars, you are on a more personal mission to save the person dearest to you.\n\nExplore the production factory of Waltham Industries to unearth its secrets and that of its founder, Alfred Waltham. The notorious schemer has one final scheme to play, and you might just be the right pawn to ensure his victory... or doom the ones you love.\n\nThe story serves as the finale to the events of Shrouded in Sanity, Usurper, Into the Fray, and Moonless Knight as the Skautfold series reaches its conclusion. Knowledge of the previous games in the series is not required, but it will most certainly make it even more enjoyable!\n\n\nTimeline-based Combat\n\n\nKnight's End features a unique combat system, focusing on the usage of 'Guard' as both a defensive barrier, and a resource used for attacks. This is the evolution of the systems present in Usurper and Moonless Knight. Battles take place on a timeline, instead of flat combat turns; actions have different guard costs, cast times, and cooldowns, which all help determine the flow of the battle.\n\nActive defensive play will allow you to block, evade, ward, or parry incoming attacks. Using the right type of defensive action with the right timing will drastically reduce or even outright negate damage; all whilst building your combo chain.\n\nExploit the enemy's shifting weaknesses - as they use one of 3 defensive stances, use the right type of attack to drastically increase your damage and gain a combo chain. Each of your attacks will inflict some kind of status effect, allowing you to weaken your enemy, or to exploit applied statuses to create further effects. Spend your combo chain for devastating attacks; the bigger the combo chain, the greater the impact!\n\nGrow your arsenal of weapons, spells, and occult items, as well as your own power; as you face down the creatures, experiments and rejects roaming the facility in the depths of the factory...",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood and Gore",
+		"Language",
+		"Use of Drugs",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.69 GiB"
 }

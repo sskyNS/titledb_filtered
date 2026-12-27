@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131355/813f494e4c1b9e3a660bdc9f70793c4f1615726fb70323f2acc35dee852efa0f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cd60452680d048bdaeb2337727a53690_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/813f494e4c1b9e3a660bdc9f70793c4f1615726fb70323f2acc35dee852efa0f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d93a46a794a44b2df40a18f009f492784fa49a2999f2176ca22eab117eb1ab27.jpg",
 	"publisher": "Flyhigh Works",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7900cb0c338502dd16059cd91518e047e34ace2d20e994de5df83655bb394fc6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f965292df53bbd2e621424dc62e9c6acfaa356f4691e75ef1ee8c4120da3a8a9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/85bb61fe55b5dbbab908d580ee502fd000f45747073ebbb6e8a586c25e1a37b8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/63465a5e3213ea4fe78f5e77e2607a53cea050247b9ba42b46e5ac61a3d49604.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1088e13a3076397e24a8b6e5044d99da9e13340ab2bef69f9e67b20a96d1ed0f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/61e204970cfa32b8ee851ca375967208be845d1397af6a4513986fd4176e94de.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131355/7900cb0c338502dd16059cd91518e047e34ace2d20e994de5df83655bb394fc6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131355/f965292df53bbd2e621424dc62e9c6acfaa356f4691e75ef1ee8c4120da3a8a9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131355/85bb61fe55b5dbbab908d580ee502fd000f45747073ebbb6e8a586c25e1a37b8.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131355/61e204970cfa32b8ee851ca375967208be845d1397af6a4513986fd4176e94de.jpg"
 	],
 	"releaseDate": 20260827,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"RPG",
+		"Arcade",
+		"Strategy"
+	],
+	"intro": "Choose your hero and enter the dungeons!",
+	"description": "Quest of Dungeons is a turn-based dungeon crawler game: a roguelike featuring a good old 16-bit, retro artistic look.\n\nAn evil Dark Lord has stolen all the light, so your mission is to enter his lair and defeat him.\n\nBy playing as either a Warrior, a Wizard, an Assassin or a Shaman, you have to traverse dungeons, defeat enemies and loot everything you can in order to survive. You can learn new skills in Tomes you find along the way and buy/sell items at shops.\n\nThe entire game is procedural so you won't find items/enemies in the same place each time you play.\n\nFeatures:\nProcedural dungeons\nProcedural weapons\nBoss encounters\nQuests\n4 Difficulty levels\nPermadeath - Once you die, game over man, game over!\nShop - buy and sell items/weapons\nLeaderboards - compare your Adventure points with the community\n\nThe Nintendo Switch\u2122 2 version supports mouse controls. In addition, we've added a new Mansion Abyss mode! This is a new challenge mode for players who have survived the other adventure. Put your hard-earned skills and luck to the test and see if you can survive to the end.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"pt"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "114 MiB"
 }

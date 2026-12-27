@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000144163/d02a016199236f4cb78c5b7e7a51f72115645005222f492d20102b3373ae839c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000144163/47eb94c981e3f217a42beea34088f5265a7b4781eb6c03f5706a2c7075236a37",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d02a016199236f4cb78c5b7e7a51f72115645005222f492d20102b3373ae839c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d228a87306e38d12cf9065db5cf7013ec0bf9b93ef7987ec5b9b644b6313f2ce.jpg",
 	"publisher": "Aldora Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fdfb4767efa634fc45a6da342f9f555060dc19e3ad7223755268f6c63b73a415.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/11b50c7e831e8ac5a7bc22f80b8b034304220449cbb37528d6840d04dc2b184f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aab8602b89eea786f93bb3e2c70dc1ffe4fa79849a4b60c286c7a215960a90b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/70cc1a2cf4fa05799826b6c4cb8883326a93b93d53065188981087ccfa00e07e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f27facf1663617f257f6fe0021d8bd016d3e8d0ade295bc82614f3bcef8e6d81.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/332ffb90b781dec224d96bc9794013a36d096ccb4f722105f0c119202578119e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144163/fdfb4767efa634fc45a6da342f9f555060dc19e3ad7223755268f6c63b73a415.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144163/11b50c7e831e8ac5a7bc22f80b8b034304220449cbb37528d6840d04dc2b184f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144163/aab8602b89eea786f93bb3e2c70dc1ffe4fa79849a4b60c286c7a215960a90b6.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000144163/332ffb90b781dec224d96bc9794013a36d096ccb4f722105f0c119202578119e.jpg"
 	],
 	"releaseDate": 20261120,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Study",
+		"Music"
+	],
+	"intro": "Solve 365 cozy Christmas puzzles, light up the Great Tree again and follow Pip and Tumble on a magical winter journey.",
+	"description": "The Great Tree at the North Pole has lost its 365 stars! Pip, the smallest elf, and Tumble, the smallest reindeer, need a helping hand: every puzzle you finish brings one star back and lights up Christmas again.\n\n365 CHRISTMAS PUZZLES\n\u2022 365 pictures in a warm, animated-movie 3D style: Santa and Mrs. Claus, elves, reindeer and sleighs, snowmen, gingerbread houses, nutcrackers, Christmas markets, polar animals, northern lights and much more.\n\u2022 13 themed packs keep every puzzle different.\n\u2022 Choose the number of pieces for each puzzle, from 9 up to 64.\n\u2022 Take a peek at the preview picture whenever you need a hint.\n\nA MAGICAL JOURNEY\n\u2022 Follow Pip and Tumble along a snowy map, one puzzle at a time.\n\u2022 Every finished puzzle earns a golden Christmas star and coins.\n\u2022 Find all 365 stars to light up the Great Tree again and see the grand finale.\n\nA STORYBOOK TO READ\n\u2022 Open the Story book and read \"The Smallest Reindeer and the Lost Letters\", an illustrated tale with 105 pages that turn like a real book.\n\u2022 The story is told in every language of the game.\n\nGALLERY AND MUSIC\n\u2022 Coins unlock the 105 illustrations of the story in the gallery.\n\u2022 50 original Christmas songs, with a music player to listen to them all.\n\nHOW YOU PLAY\n\u2022 Touch screen in handheld mode, or buttons with Joy-Con\u2122 controllers and the Nintendo Switch\u2122 Pro Controller.\n\u2022 One player, at your own pace.\n\u2022 Available in English, French, German, Italian, Spanish, Dutch and Portuguese.\n\nA cozy Christmas adventure for the whole family.",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "423 MiB"
 }

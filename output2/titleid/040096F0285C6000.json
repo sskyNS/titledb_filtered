@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000126058/56585a1c165bea6afdbec262fcec5219cc11f66513d6b9cbab7aad53e3a4bf81.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8d68f6409a4a42f79646c84a56e84797_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/56585a1c165bea6afdbec262fcec5219cc11f66513d6b9cbab7aad53e3a4bf81.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b0cc1a658930b50c10f1018edb15c95b911691692b8b286a0d249866ca09ff93.jpg",
 	"publisher": "Headup Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/69a291cf935ffd5e7c972625c1fbaf1589ed2835fb2e70936e648e8653913b06.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/24f8e5750a6afa257a9f4c2ac6423fcdb794f5d9cb1a8c46c0a4912564f2b9d1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9826b153c7ac90c53e12e570576ec9b4b965e5cd1dc39461eac5651ec6b7842.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b51d87bb702a11c58aa6c37e18d1a24d15be7364d1ac9b13eca6e2492e6b2092.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/290aab48425307a6d1f6e131d66628b3f472431e59383b84d59df46f74fc7449.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8f1ca1e5f2767ca5ae5d9e4513af28bc3076852ad25f445e9acc9629936b9955.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126058/69a291cf935ffd5e7c972625c1fbaf1589ed2835fb2e70936e648e8653913b06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126058/24f8e5750a6afa257a9f4c2ac6423fcdb794f5d9cb1a8c46c0a4912564f2b9d1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126058/e9826b153c7ac90c53e12e570576ec9b4b965e5cd1dc39461eac5651ec6b7842.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000126058/8f1ca1e5f2767ca5ae5d9e4513af28bc3076852ad25f445e9acc9629936b9955.jpg"
 	],
 	"releaseDate": 20260813,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Sports"
+	],
+	"intro": "Flip, grab and grind like it's 1999!",
+	"description": "Skatesterre is a fast-paced arcade skateboarding game inspired by the golden era of classic skate titles.\n\nLink together huge combos, land stylish tricks, and shred through levels designed for speed, flow, and creativity.\n\nRide as Sterre Meijer a.k.a. Surfsterre, Dutch skateboarder and rising figure in the global skate scene, and carve your way through streets, parks, and urban playgrounds packed with rails, ramps, and hidden lines.\n\nComplete missions, chase high scores, and unlock new fashion pieces as you progress - building your own unique skate style along the way.\n\nClassic Arcade Skateboarding\nEasy to learn. Hard to master: Experience gameplay inspired by the legendary skateboarding games of the early 2000s. Tight controls, fluid movement, and a deep combo system make every run fast, satisfying, and rewarding.\n\nSkate Your Own Style: Kickflips, grabs, manuals, grinds, and more - Skatesterre features tons of sick tricks you can combine into massive score multipliers. Discover creative lines and push your runs further every time.\n\nAll killers, no fillers: Skate to a killer soundtrack packed with underground skate punk and skate rock tracks that channel the energy of the golden era of skateboarding games.\n\nUnlock Fashion & Style: Completing mission objectives unlocks a wide variety of fashion items for Sterre. Build your own skate look with different outfits and gear as you progress through the game.\n\nDiverse Levels: Explore a variety of levels filled with rails, ramps, gaps, and hidden routes. Each environment encourages experimentation and rewards players who master the flow of the map.\n\nChase the Perfect Run: Link tricks together and chase the ultimate high score. Every trick matters when you're building the perfect combo.\n\nFeatures:\n\u2022 Fast-paced arcade skateboarding gameplay\n\u2022 Tons of sick tricks to master and combine\n\u2022 Shred to a high-energy soundtrack packed with underground skate punk\n\u2022 Mission-based objectives across multiple levels\n\u2022 Unlockable fashion items and outfits\n\u2022 Large environments full of rails, ramps, and secrets\n\u2022 Play as Dutch skateboarder Sterre Meijer a.k.a. Surfsterre\n\u2022 Inspired by the golden era of skateboarding games",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "1.31 GiB"
 }

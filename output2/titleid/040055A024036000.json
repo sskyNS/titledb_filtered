@@ -1,21 +1,47 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099813/78dc37a16112b255411842c7030626e1a4058ce9717a87ae5a06ba15e4c7e7a2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/793b8a6a126e4b92be8e5433879c1e2a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/78dc37a16112b255411842c7030626e1a4058ce9717a87ae5a06ba15e4c7e7a2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/df8179e1a9d949ec325c930464920af85c79dcd6d53c3f6386eccd485b4c54a5.jpg",
 	"publisher": "IO Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/18e20e8da50b16273a211baf56f1e265452399c6c6d5b4635c50f1f1d23f6842.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a33b6b31f74ae9e7f69dc0b0d033753e08f349b2f6ebfed9558ae07412ad7396.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d0347e876f9527c85092a4e64a114ad8c4d695b1ef952980bdacb90ff7b2f5ff.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/02e08ed7bcbb3486ba4eb5c802d4c631470a039449a7618afb571e242eff464b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099813/18e20e8da50b16273a211baf56f1e265452399c6c6d5b4635c50f1f1d23f6842.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099813/a33b6b31f74ae9e7f69dc0b0d033753e08f349b2f6ebfed9558ae07412ad7396.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099813/d0347e876f9527c85092a4e64a114ad8c4d695b1ef952980bdacb90ff7b2f5ff.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099813/02e08ed7bcbb3486ba4eb5c802d4c631470a039449a7618afb571e242eff464b.jpg"
 	],
 	"releaseDate": 20270318,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Earn The Number",
+	"description": "Follow James Bond as a young, resourceful and sometimes reckless recruit in MI6's training program, and discover an origin story of the world\u2019s most famous spy.\n\nAfter a heroic act, young Naval air crewman James Bond is offered to join the newly revived Double 0 program. But when a mission to stop a rogue agent ends in tragedy, he must join forces with his reluctant mentor Greenway to expose a deep conspiracy and stop a looming coup at the heart of the State.\n\nBECOME 007\nDiscover a new standalone, re-imagined James Bond origin story, and the events that lead an audacious young hero to become the best MI6 agent.\n\nA THRILLING ESPIONAGE ADVENTURE\nEmbark on missions in breathtaking locations, drive iconic vehicles, and dive into a cinematic adventure in pursuit of a rogue agent who\u2019s always one step ahead.\n\nSPYING, YOUR WAY\nGo silent or go loud. Whether fighting with fists or firepower, using gadgets to infiltrate, or bluffing your way past guards, the approach is entirely up to you.\n\nWELCOME TO MI6\nTest your skills and replay your favorite missions with additional modifiers, for endless espionage fun!\n\nThe 007 First Light Deluxe Edition includes:\nBase game\n4 outfits:\n\u2022 Day of the Dead\n\u2022 Desert Explorer\n\u2022 Silent Anchor\n\u2022 Gentleman Operator\nWeapon skin:\n\u2022 Agent\u2019s Mark\nGleaming Pack, including 4 gadget skins:\n\u2022 Gleaming Lighter\n\u2022 Gleaming Earphones\n\u2022 Gleaming Phone\n\u2022 Gleaming Pen",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Suggestive Themes",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "99 MiB"
 }

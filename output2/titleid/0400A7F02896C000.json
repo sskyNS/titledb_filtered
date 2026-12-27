@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000127594/354f993cd80441238da5c43cefee5005017594a3ea39ae64c39bd2db53ff57c7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000127594/73acc5b647591d90a3db916695f5e14903ad4883600a2e4c94abc432f8d0fc29",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/354f993cd80441238da5c43cefee5005017594a3ea39ae64c39bd2db53ff57c7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/901e160850ef7a969c08e63272d946f79d6b8f0aa4369769bf21be641dbd55f2.jpg",
 	"publisher": "Devolver Digital",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7502424ee69cd09a395f7d42d2754e91e66ba2c72fcbb50fc79cafe7eccb282a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9a711a15e62307df4a8f0ad3930b36a555ba5c494394e5cbb9b65a58dfcb07f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/807320bf9a8b689c8562c6b84e48f6ce444e4fc09f03c276f8791f922ddd3288.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e2d264027eb90128930bc1419ca1f3b0b406114942c3b6af0dbc0848692a5487.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d055f566e131a5682892825ca1f6c30a3c6eba0a8e4aad743174fa0aa5904e5e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2a1c40cb45aed149ad951a9ef3176c80ba1ce57f6a2148842f1c25020dd2d7fe.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127594/7502424ee69cd09a395f7d42d2754e91e66ba2c72fcbb50fc79cafe7eccb282a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127594/e9a711a15e62307df4a8f0ad3930b36a555ba5c494394e5cbb9b65a58dfcb07f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127594/807320bf9a8b689c8562c6b84e48f6ce444e4fc09f03c276f8791f922ddd3288.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000127594/2a1c40cb45aed149ad951a9ef3176c80ba1ce57f6a2148842f1c25020dd2d7fe.jpg"
 	],
 	"releaseDate": 20261119,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Action",
+		"Shooter"
+	],
+	"intro": "Warhammer 40,000: Boltgun 2 is the brutal and fast-paced sequel to boomer shooter Warhammer 40,000: Boltgun.",
+	"description": "Following directly on from the end of Warhammer 40,000: Boltgun, your duty takes you to new locations in a branching, single-player campaign that effortlessly blends the grim, and dark Warhammer 40,000 universe with a fast-paced first-person shooter.\n\nA New Champion\n\nLock in as one of two playable characters, each offering their own unique abilities, weapons, and play style.\n\nDominate combat as the unrelenting force that is Malum Caedo, a formidable Sternguard Veteran with a reputation for purging heretics. Or quickly take control of the battlefield as the swift and nimble Sister of Battle Celestian, Nyra Veyrath, torching enemies and leaving only ashes in her wake.\n\nDiscover New Worlds\n\nTake the fight to never-before-seen worlds and vanquish the foes that lurk there. From the colossal heights of a hive city to the impenetrable mangrove swamps of a jungle, and even to the heart of the Ark of Omen\u2026 You\u2019ll need to overcome the challenges of each location to complete your mission.\n\nBloody Action-Packed Combat\n\nBuilt on the explosive combat of Warhammer 40,000: Boltgun, charge headfirst into glorious battle armed with an arsenal of deadly weapons. Shred enemies with your lethal chainsword, blast them into an explosion of pixels and blood with your Shotgun or set them aflame with a torrent of liquid fire from your Flamer!\n\nNever-Before-Seen Foes\n\nAs your arsenal improves, so do the enemies! Eviscerate enemies from the four Chaos god factions (Nurgle, Tzeentch, Khorne, and Slaanesh) in glorious, visceral fashion. The ferocious Bloodletters and their daemonic Juggernauts are a near unstoppable force as they charge into battle hungry for blood! While Daemonettes gracefully leap around the battlefield between the Noise Marines and their devastating sonic weaponry.\n\nFeatures:\n\nTwo Playable Characters \u2013 Play as the formidable Malum Caedo or battle-hardened Nyra Veyrath, each with their own playstyle.\nExplosive FPS Gameplay \u2013 Obliterate foes in high-octane combat.\nBranching Campaign \u2013 Choose your own path through the campaign with each branch featuring unique levels.\nNEW Enemies \u2013 Face never-before-seen foes from different factions.\nNEW Weapons \u2013 Eviscerate hordes of relentless heretical scum with devastating weapons.\nNEW Locations \u2013 Discover a range of worlds and biomes.\nNavigation Tools (Optional) \u2013 Effortlessly maneuver across the battlefield with the navigation guide and automap so you\u2019re always at the center of the combat.\nMick Gordon Guest Track - Annihilate the final boss to the sound of Mick\u2019s sick riffs.\nAND MORE!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence"
+	],
 	"dlcs": [],
 	"size": "14.00 GiB"
 }

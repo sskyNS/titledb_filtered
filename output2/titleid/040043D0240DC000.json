@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119217/b8d0ecd1cf7bea2f4702ff75c8ba678141b6e563de5fff0ce67b71457d9e5224.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119217/e5e428d9a5f68f04f29fdce424ee4b76c903814e1a6c825f8e21b3634bcafbe9",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b8d0ecd1cf7bea2f4702ff75c8ba678141b6e563de5fff0ce67b71457d9e5224.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/cf7ee4e48977d6be3ae5deb4f0f34adc54404ba505229d94b955cae35ee4a0a3.jpg",
 	"publisher": "CDE Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cd19edd3dbe6bd26d0e75feab2d13e40508ff584f7cebf6bf6f2dfa488ed5069.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e76833685a0a4480e29165af45ff64feebb61d9ce59cfa8444402cb82764296d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8db49009556570c4f8ebea0fec89b7cac3c117317c7885fd6f3931d9ccbc6fe0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ae5e498763bf15bb263bced762783a4b0358f0ce318b4040f7f9b9522d06f9a7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/59223b15e8dd8f868cb57fe48e4f2981cd84aa1a4e1a064590c8913ecc9c9b04.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f5e65794183c38da37b96f543bfd40d67bd6b9f9810b32ab22fedbd271217253.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119217/cd19edd3dbe6bd26d0e75feab2d13e40508ff584f7cebf6bf6f2dfa488ed5069.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119217/e76833685a0a4480e29165af45ff64feebb61d9ce59cfa8444402cb82764296d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119217/8db49009556570c4f8ebea0fec89b7cac3c117317c7885fd6f3931d9ccbc6fe0.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119217/f5e65794183c38da37b96f543bfd40d67bd6b9f9810b32ab22fedbd271217253.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "The critically-acclaimed, story-driven Marvel adventure,\nnow optimized for Nintendo Switch\u2122 2",
+	"description": "Fire up a wild ride across the cosmos with a fresh take on Marvel\u2019s Guardians of the Galaxy. In this action-adventure game, you are Star-Lord leading the unpredictable Guardians from one explosion of chaos to the next. You got this. Probably.\n\nThe Encore Edition is exclusive to Switch 2 and includes a new set of outfits for Star-Lord, Drax, Gamora, Rocket and Groot. Dressed in 1980s glam rock threads, the Guardians are ready to bring down the house. Literally.\n\nOPTIMIZED FOR SWITCH 2\nWhether you\u2019re playing at home or taking the galaxy with you on the go, expect smooth performance, refined controls, and seamless handheld play.\u00a0\n\nTAKE THE LEAD\nBecome Star-Lord and call the shots for the Guardians in and out of battle.\n\nALL-NEW STORY\nFace a cosmic threat you unleashed in this fresh take on Guardians of the Galaxy, the winner of Best Narrative at The Game Awards 2021.\n\nBECOME FAMILY\nTurn your band of outlaws into legendary heroes on a wild ride across space.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Mild Blood",
+		"Mild Suggestive Themes",
+		"Use of Alcohol",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "46.27 GiB"
 }

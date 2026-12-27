@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000134348/b531bd6e8cca0ae4d02b6312325a110593e8cae24ab5f7406b5c8a1091c38464.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/da6b8ffc37924f02a2746a05398a313d_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a2d5c0f667cee8e77f216dc846bbf8fa7639e3e74ec3f52b3c142c034ead3156.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a749a9b95f56a3f2bfe3b10f8f09518d0dc5a19ca9f8b4b1fd02f7c1ecadf0d1.jpg",
 	"publisher": "Max Interactive Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ccc5440aa62db4717e9f736354f2fd668ac46f63c491f4e62d34d7f8825213ef.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/22ad50350e10caa632c6a9d79fae9de71774345c02868f5e3e95261fd91592ab.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/be2267afee855a2d4965a4fca24764f61eee4009ae25d963fc340fc4c53c6caf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/86b96a58267bd9f913aacc3b0e8d5309fbe4fc52eafea090166019385c998ba8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ef3da33ee06b1118434498a28c31e3a2ad3aad9d83445da742224cc0926b7d74.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3380d79f8c626fe0c92941e02cecd520881dd4548f82ce1a42ef9bbcf784159a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134348/ccc5440aa62db4717e9f736354f2fd668ac46f63c491f4e62d34d7f8825213ef.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134348/22ad50350e10caa632c6a9d79fae9de71774345c02868f5e3e95261fd91592ab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134348/be2267afee855a2d4965a4fca24764f61eee4009ae25d963fc340fc4c53c6caf.jpg",
@@ -10,14 +16,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134348/ef3da33ee06b1118434498a28c31e3a2ad3aad9d83445da742224cc0926b7d74.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000134348/3380d79f8c626fe0c92941e02cecd520881dd4548f82ce1a42ef9bbcf784159a.jpg"
 	],
-	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"releaseDate": 20261002,
+	"category": [
+		"Puzzle",
+		"Board Game",
+		"Education",
+		"Training"
+	],
+	"intro": "Build words, score points, and master the hive.",
+	"description": "WordBuzz 5 is a word puzzle game where each puzzle gives you eight letters: seven outer letters and one required center letter. Use them to create as many words as possible. Every word must include the center letter.\n\nLetters may be used more than once, and each word must contain at least four letters. Longer words earn more points, while special words that use all eight letters, known as pangrams, award bonus points.\n\nPut your mind to the test with every puzzle, discover new words, expand your vocabulary, and enjoy a rewarding word puzzle experience.\n\nIncrease your score to climb the global rankings, uncover every hidden word, and become the ultimate word master.\n\nWordBuzz 5 uses a British English dictionary.\n\nFeatures\n\u2022 Play through 5,000 all-new word puzzle levels\n\u2022 Discover special words called pangrams by using all eight letters\n\u2022 Learn new English words and expand your vocabulary as you play\n\u2022 Compete with players around the world on the online leaderboard\n\u2022 Resume your last game and continue where you left off\n\u2022 Skip to the next level after 24 hours\n\u2022 Play in Handheld Mode, Tabletop Mode, or TV Mode",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 0,
+	"ratingContent": [
+		"General"
+	],
 	"dlcs": [],
 	"size": "312 MiB"
 }

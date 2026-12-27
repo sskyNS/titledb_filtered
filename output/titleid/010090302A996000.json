@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000139648/62d4e409ec622a40d26cde0e4d0cd1fe5478358d94896aa86a5fe8bf3770b415.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3ce5ed6a3c724df48db79dbd1c87cf15_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/62d4e409ec622a40d26cde0e4d0cd1fe5478358d94896aa86a5fe8bf3770b415.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9ba20235cafc9e860a56f22c73c37d4762e67289c860545666cd0bd88b62ef53.jpg",
 	"publisher": "Brainium Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b22e2c6d58b96a721cbc49b504c6bc4bb3e3728f26515350ba50a400500b7835.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/43e96ba9f15b880a7a750be0eb5e52b29998317263ddbd680acaf3f710e65a2f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/713ff75a2db946d5d41c1ed1b31d6fcdd9275e1d31adc9a68e739bc2c2f0aae6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/70f967d2c53ae30b823dc73a8293a8340ca31ec5bcc64471b0995c9f49cb575d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b7acde821a325cb8722cf7d8b5a65f47de38edaafca1ceb8126f63d78ccd0b0a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1adb879effddfec987d6fd0de2ca08c6eb948dfe20341f561344b36d95ca71ba.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139648/b22e2c6d58b96a721cbc49b504c6bc4bb3e3728f26515350ba50a400500b7835.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139648/43e96ba9f15b880a7a750be0eb5e52b29998317263ddbd680acaf3f710e65a2f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139648/713ff75a2db946d5d41c1ed1b31d6fcdd9275e1d31adc9a68e739bc2c2f0aae6.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000139648/1adb879effddfec987d6fd0de2ca08c6eb948dfe20341f561344b36d95ca71ba.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Complete Levels\nSurvive Traps\nStategic moves",
+	"description": "Panda: Shards of Aurora is a challenging platformer set in a frozen world trapped in an endless winter.\n\nTake control of a young panda and embark on a journey across 30 handcrafted levels, guided by the mysterious Ancient Bear, an ancient guardian who will help you uncover the secrets of the frozen valley.\n\nNavigate icy platforms, slippery surfaces, deadly spikes, fragile terrain, and dangerous environmental hazards as you search for the legendary Shards of Aurora.\n\nBut the frozen lands are not empty. Hostile penguins and aggressive seals stand in your way, testing your reflexes and precision as you progress through increasingly challenging stages.\n\nExplore every corner of the frozen world, discover hidden gems, overcome challenging obstacles, and restore the Shards of Aurora to bring the light back to the valley.\n\nCan you brave the endless winter and restore the Shards of Aurora?",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "126 MiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000143805/9c6ca1695628330fd5e814171d6ade0af0b7825ce12e1d39e459b44465697e57.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/87eea09157a44f17aca85cf04349bb81_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9c6ca1695628330fd5e814171d6ade0af0b7825ce12e1d39e459b44465697e57.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/1d17cea22e581ae29f52ede3cda3c9457fad66e483998ddd9ee9be516f83cd5c.jpg",
 	"publisher": "Error300 Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/2225fa5c9bdfe1989fdae425aca43b53117ba84e37fcf5263152de891c39b168.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abcc316a11547fc1be7bc37fc0c6d8a1f808506bb482d6409b6c9ffb09f69be0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3f4d5d6a410b540ddedf1fe583c9d9132f416884ba741dfcda92e9c68bcaa98a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/49b2f3486229fb390396472368e33bc458f2d4108b80c339323515698b9b8b9d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/85a79762fe562468c4b910038a5224f2a1c44ccb2bf7cd9de8f068bb21e05ace.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143805/2225fa5c9bdfe1989fdae425aca43b53117ba84e37fcf5263152de891c39b168.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143805/abcc316a11547fc1be7bc37fc0c6d8a1f808506bb482d6409b6c9ffb09f69be0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143805/3f4d5d6a410b540ddedf1fe583c9d9132f416884ba741dfcda92e9c68bcaa98a.jpg",
@@ -10,13 +15,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000143805/85a79762fe562468c4b910038a5224f2a1c44ccb2bf7cd9de8f068bb21e05ace.jpg"
 	],
 	"releaseDate": 20261117,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Other"
+	],
+	"intro": "Ahoy, puzzle lovers! Set sail for the ultimate island-hopping treasure hunt!",
+	"description": "Get ready to test your wits in Treasure Cove, a clever and addictive logic puzzle game inspired by the classic Star Battle puzzle! Navigate 180 levels and uncover hidden pirate loot scattered across uncharted archipelagos.\n\nYour mission is simple, but the challenge is steep: place chests into the grid without letting any treasures touch each other horizontally, vertically, or diagonally. Using pure logic and deduction, you must figure out the exact placement for every treasure to sail away richer and victorious!\n\nKey Features\n- 180 Clever Levels: Journey across the levels with increasing difficulty, starting from gentle beginner bays to mind-bending expert coves that will test even the sharpest masterminds.\n- Pirate-Themed Logic Twist: A fresh, adventurous spin on the beloved Star Battle grid mechanics, wrapped in a charming pirate aesthetic.\n- Relaxing Atmosphere: Enjoy an immersive Caribbean-inspired soundtrack, and colorful, hand-drawn art.\n- Play at Your Own Pace: No annoying timers or pressure\u2014just pure, satisfying puzzle-solving bliss whether you're playing in handheld mode or docked on the big screen.\n- Handy Hints: Stuck on a tricky island? Use the hint system to steer you back on the right course without spoiling all the fun!\n\nGrab your compass, sharpen your mind, and prove you're the greatest treasure hunter of the seven seas!\n\nAre you ready to clear the grid and claim your gold?",
+	"languages": [
+		"ja",
+		"en",
+		"fr",
+		"ru",
+		"pl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "101 MiB"
 }

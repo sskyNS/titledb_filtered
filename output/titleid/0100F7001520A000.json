@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000041517/9a419484480bf6efe4c739f2a240d108c5b0d2446bf178b22a82aea4185522f3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/03abaec4d2c74eaabd52d9b639319560_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9a419484480bf6efe4c739f2a240d108c5b0d2446bf178b22a82aea4185522f3.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/09ed32d3d2fbf086e792d979c693bb27614c29878705cfd1d2d1a06e552a2182.jpg",
 	"publisher": "Deck 13",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/0c5e2086f4b9edfec6963fd3c48c1b5c30b6957e929762c4d4cf98791602be30.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/77fc499a1578d1790b3a5bc9c3efb4a5b72dddfa630704bcb2f8e5330fadb4a6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f2ca54c5fab9c297bc6d58b76ee124049e22c45ca41ae9f6315a810c657bbc0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/06889a59fca16be3166e1190b0910e805ab99510ff4a9105a2db6e7e4a9480cc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b8d3919dc51414833470c3dd6a5cb4bf7989c0d9788c2b6d0e79fd6007d27f15.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d344d432828afeb64d5b55b27850d6056e334f4df399397261c57fb471cda680.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000041517/0c5e2086f4b9edfec6963fd3c48c1b5c30b6957e929762c4d4cf98791602be30.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000041517/77fc499a1578d1790b3a5bc9c3efb4a5b72dddfa630704bcb2f8e5330fadb4a6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000041517/0f2ca54c5fab9c297bc6d58b76ee124049e22c45ca41ae9f6315a810c657bbc0.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000041517/d344d432828afeb64d5b55b27850d6056e334f4df399397261c57fb471cda680.jpg"
 	],
 	"releaseDate": 20261215,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Action",
+		"Adventure"
+	],
+	"intro": "Use the power of the elements and face your destiny. Elements Destiny is a 2D Fantasy RPG with pixelated retro visuals.",
+	"description": "Years have passed. The threat from once seems so far away and unreal these days. And yet, the appearance of a stranger changes everything. Airic O' Fory brings grim news, a warning that another Dark Foray is about to happen. A danger which could consume Solitas forever. A danger also Erika cannot escape as only the descendants of the Clans of Elements have the power and at least the chance to withstand the threat. Not alone of course, only with united forces.\n\nThe alternative doesn't look very promising: The downfall of Solitas, maybe the fall of the world as we know it. Embark on a journey into the unknown. Face unimaginable fears and grim forces and use the power of the elements to destroy the Dark Foray forever.\n\nStep into Erika\u2019s shoes and join her on her seemingly hopeless mission: to find all those who have been chosen to face the dark threat. Assemble a powerful (and at times also cheerful) team that not only supports each other in battle, but also helps one another overcome challenges within the game world.\n\nFace unspeakable creatures that are out to hunt you down. In tactical turn-based battles, it\u2019s up to you to find the right strategy for victory and make the most of your party\u2019s abilities. But it\u2019s not just hostile creatures and enemies that will await you \u2013 sometimes it might be just as important to face your own fears.\n\nAlong the way, Erika, Lia, Maline and Karen encounter a vast array of characters. Some will have quests available for them, others will be intent on achieving their own selfish goals - and some will offer a weird and strange view on the events happening in Solitas. Only one thing is certain: each of them could steer the story in a completely new direction. Which one, remains to be seen.",
+	"languages": [
+		"en",
+		"de"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "15.49 GiB"
 }

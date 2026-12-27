@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122483/8d77fdfa85f79172910dfc4fbe8de197d227ca3fe784b02a59737f09e7c94f6c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/7a856dfbd9334717a1fddff087643bd7_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/8d77fdfa85f79172910dfc4fbe8de197d227ca3fe784b02a59737f09e7c94f6c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ba0cde3fe45caabd7d728494a8cba79323ad6a8e1f18e97d3fd85f647055b9a7.jpg",
 	"publisher": "Big Ant Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/83db5f74224d94607a8482143a61f4db552f98825e8f35de2e979805ad8b57b9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d972c0cef9098d2a46d48be61cfc4f65f0a31f7b5bd81613a9bc98d885055d02.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5dc8c60af2a3291d0718aacfb24a44c80d9461dc00f02ac5ae433f5cb0ffbd16.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/548979a96f8c3631a460355fc1774ab3aee89e079a04f93528c24f6123be301b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/40994732136361a68a08fa3bab08986f9e8558b23d0d0a22954c2ae877b5a56e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122483/83db5f74224d94607a8482143a61f4db552f98825e8f35de2e979805ad8b57b9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122483/d972c0cef9098d2a46d48be61cfc4f65f0a31f7b5bd81613a9bc98d885055d02.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122483/5dc8c60af2a3291d0718aacfb24a44c80d9461dc00f02ac5ae433f5cb0ffbd16.jpg",
@@ -10,13 +15,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122483/40994732136361a68a08fa3bab08986f9e8558b23d0d0a22954c2ae877b5a56e.jpg"
 	],
 	"releaseDate": 20260612,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Simulation",
+		"Arcade",
+		"Multiplayer"
+	],
+	"intro": "GET READY FOR GREATNESS\nStep onto the pitch in the most authentic Rugby League experience ever!",
+	"description": "GET READY FOR GREATNESS\n\nStep onto the pitch in the most authentic Rugby League experience ever!\n\nWhether you're chasing club glory, building a custom Team, or rising through the ranks with a self-made superstar, Rugby League 26 puts YOU at the heart of the action.\n\nCareer Mode \u2013 Lead your team from local battlers to league legends.\n\nBe a Pro \u2013 Create, train, and evolve your own player across seasons.\n\nImmersive Gameplay \u2013 Real physics, true-to-life animations, and deep strategy.\n\nLicensed Clubs and Players \u2013 Featuring teams from the Rugby League world!\n\nCLIMB THE LADDER IN CAREER MODE\n\nBegin your journey as a rising talent and work your way to the top. Develop your skills, secure high-stakes contracts, and make defining choices that shape your legacy\u2014on and off the field.\n\nWill you lead your team to glory and become a legend?\n\nCREATE YOUR RUGBY LEAGUE LEGEND\n\nBring your vision to life with a deep and intuitive Player Creator. Customize every detail of your athlete\u2019s appearance and fine-tune their attributes to match your playstyle.\n\nYour legend starts here.",
+	"languages": [
+		"en",
+		"fr"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "28.05 GiB"
 }

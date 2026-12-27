@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098638/7f39d4ccf36a2ab595b700db4b5d306084c6cdc59ba930ebfcc1dbba0830f196.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/51be1ab15f2f46fca74b701c7bf4b82a_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7f39d4ccf36a2ab595b700db4b5d306084c6cdc59ba930ebfcc1dbba0830f196.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f8e6ecd237605ae5a839257a87190858bfebfa8f3b735eb73692a1e665699c80.jpg",
 	"publisher": "BANDAI NAMCO Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4b6fef5a0f6285136f0f31e773770a4eb27d9633522f29ef2e6949d3cbfbc4a6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e348d52331eb7ae29866480112f0f004b21e2adab64fd831108fc67435f532f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/58559f9ee8a60691d308867b6050face5205be59235141c26d82420da9327a17.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/553e33f238388a98116965cc7abb10ae3d7927a6cf1b49c4889b99ded521bd12.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5da78f277882348b3f7dcda97f09a681c36d46f0b6350e4a2a5d28d546b5e626.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4000d7c69af07f94372dec70898182ffb63ffe11bc435bfb094a525db932f26f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098638/4b6fef5a0f6285136f0f31e773770a4eb27d9633522f29ef2e6949d3cbfbc4a6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098638/8e348d52331eb7ae29866480112f0f004b21e2adab64fd831108fc67435f532f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098638/58559f9ee8a60691d308867b6050face5205be59235141c26d82420da9327a17.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098638/4000d7c69af07f94372dec70898182ffb63ffe11bc435bfb094a525db932f26f.jpg"
 	],
 	"releaseDate": 20251010,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Platformer"
+	],
+	"intro": "Face your childhood fears together",
+	"description": "Two young friends, lost in a frightening world not made for children. If they cannot find a way out of this Nowhere place, they\u2019ll be condemned to a fate worse than death.\n\nFACE YOUR CHILDHOOD FEARS TOGETHER\n\nYou play as Low and Alone, best friends ever since they found each other in this lonely nightmare. They each possess their own iconic item: a bow for Low and a wrench for Alone. Working together, they\u2019ve become adept at sneaking through hidden passages, hoisting each other over massive obstacles, and watching each other\u2019s backs.\n\nWhether you\u2019re playing with a friend or an A.I. companion, you\u2019ll depend on each other's iconic items to create opportunities and to progress. The environment is full of clues and possibilities for imaginative children to exploit. Low\u2019s arrows can reach high targets, cut through ropes, or down flying enemies, and Alone\u2019s wrench is just the thing for crushing stunned enemies, smashing through barriers, or manipulating the workings of massive machines.\n\nEMBARK ON AN IMMERSIVE AND DISTURBING ADVENTURE\n\nNo matter where you go, the Nowhere is home to horrific monsters. These Residents won't hesitate to go out of their way to capture any intrusive little Visitors that draw their attention. You might find yourself playing a terrifying game of hide and seek with Monster Baby in the sandy ruins of the Necropolis, struggling to avoid swarms of voracious Candy Weevils in an unsettling Candy Factory, or dodging heavy feet while running along the rain-soaked promenade of a filthy funfair.\n\nYou'll need to be ready to run, hide, or even defend yourself at a moment's notice to stay in one piece.\n\nSINK INTO THE SPIRAL\n\nDon\u2019t be too distracted by the desolate beauty of the Nowhere. There are dark mysteries waiting for you as Low and Alone follow their mirror path across the Spiral. As each new location will become more dangerous and disturbing than the last, traumatic flashes from the past will begin to emerge. Will Low and Alone finally escape from this unending nightmare? Only you can help them, little ones...",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood and Gore",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "10.71 GiB"
 }

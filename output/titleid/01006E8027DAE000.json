@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000123194/c8acd015ef3dbe6c1cdf335cfc874522d0ac7da7d472888346a430b0d1daa977.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1982ce31b32949789120b40e72b82883_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c8acd015ef3dbe6c1cdf335cfc874522d0ac7da7d472888346a430b0d1daa977.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e116b23b518e904564095bb7b55639e199edee5b06a88ff0067bde5c3c8990e7.jpg",
 	"publisher": "JUPITER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e64fe052c322cc3baf041c2c76ead12f9829bc04d7d161298a21564acc08cbfa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4668a5a463e97a4ff37dae6262c06e806772ba98d9f0d6a88d4fd78817f0b40.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5d439a1344e38724d7ec1814c17b07b38989736e398b9258b90607cbeb96001c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4a69ef92a9eee659cc3662689fa09c50426049b2b7343c6b9e1e7d819d82bcc4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/99cdd668729a663b7d6566102313b65faae6620ded20b69e758508b307b98906.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/012b877c265f6d52fd44f3a36950dfbf49fdb682cba025ccc9850c54e83940a3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123194/e64fe052c322cc3baf041c2c76ead12f9829bc04d7d161298a21564acc08cbfa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123194/a4668a5a463e97a4ff37dae6262c06e806772ba98d9f0d6a88d4fd78817f0b40.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123194/5d439a1344e38724d7ec1814c17b07b38989736e398b9258b90607cbeb96001c.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000123194/012b877c265f6d52fd44f3a36950dfbf49fdb682cba025ccc9850c54e83940a3.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Puzzle",
+		"Strategy",
+		"Multiplayer",
+		"Education"
+	],
+	"intro": "The Ultimate Collection of the Picross\u2122 S Series on Nintendo Switch\u2122!",
+	"description": "1,020 handpicked puzzles from nine Picross S titles!\n\nTo make the game enjoyable even for players new to the series, puzzles are organized into three difficulty levels: Easy, Normal, and Hard, allowing everyone to play at their own pace.\n\nThe game features the four familiar Picross S series modes: Picross, Mega Picross, Color Picross, and Clip Picross, as well as Extra, featuring large-scale Picross puzzles.\n\nThere are 450 Picross puzzles, 450 Mega Picross puzzles, 90 Color Picross puzzles, 15 Clip Picross puzzles, and 15 Extra puzzles.\n\nAs a special reward for series veterans, link play data from Picross S through Picross S9 to unlock 40 exclusive high-difficulty bonus puzzles created especially for this title.\n*Bonus puzzles cannot be played without linked play data.\n\nWith Music Player, you can listen to your favorite tracks anytime.\n\nWith Music Player, you can listen to your favorite tracks anytime.\n\nSupports touchscreen controls.\nUp to four players can play together using button controls.\nEnjoy intuitive and comfortable controls, and choose the play style that suits you best.\n\nPicross is a picture crossword puzzle game where you follow hint numbers to complete a picture.\n With simple, easy-to-follow rules, it's a game anyone can play!",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "575 MiB"
+	"size": "629 MiB"
 }

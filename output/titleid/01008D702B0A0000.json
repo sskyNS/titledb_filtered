@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142633/4074907746c94abd2dd3aedb06db8986aa7a939382d213ce9a50cf89265182e1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142633/7b91ba03d362008e8e01cd8c018cdab3738bb42d1169f9c3a3019c95873ed009",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4074907746c94abd2dd3aedb06db8986aa7a939382d213ce9a50cf89265182e1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bca9d3f4f449b47ba78a91296cf222e655d1515755a2bd04232825738ff3c1ce.jpg",
 	"publisher": "Kanuni Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/51c56d702a80d608cf75ba00d3f074e282ddf0c52e69ce2e0444053765d228f7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6875bc91d1c7b7eba298b335cf39ad97c8768e107f6cb0e6fece54f463c65c49.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/93472a07896d5b7fcecefc4ae8fdd5c515e71db2eb950ff303fa5b5e9a50d2ce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/afa3dc3960cb8b2d0201e6af623b9b67e6684bede695215b8e4ce17a5d49d0fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad391994b7a4c003aed3b1e03bde56bf60d6863d7940d2bded069bf96258a33a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a1bd516179494031568171af869875a38fc1360f60a0d04c2abc25b5ffd8ce17.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142633/51c56d702a80d608cf75ba00d3f074e282ddf0c52e69ce2e0444053765d228f7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142633/6875bc91d1c7b7eba298b335cf39ad97c8768e107f6cb0e6fece54f463c65c49.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142633/93472a07896d5b7fcecefc4ae8fdd5c515e71db2eb950ff303fa5b5e9a50d2ce.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142633/a1bd516179494031568171af869875a38fc1360f60a0d04c2abc25b5ffd8ce17.jpg"
 	],
 	"releaseDate": 20261217,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Drive a 4x4 to the top of eight hand-built mountains.",
+	"description": "Eight mountains. One truck. No shortcuts.\n\nPeak the Hills is a calm, careful off-road driving game about reaching the summit. There are no rivals and no timer pressure: the challenge is the mountain itself. Read the terrain, choose your line and place every wheel with care.\n\nWhen the track runs out, solve the obstacle with the gear in your truck:\n\u2022 Lay wooden planks across gaps and crawl over them, wheel by wheel\n\u2022 Winch your way up steep ramps and out of mud, using trees, rocks, ground anchors and a pulley\n\u2022 Lift a wheel over a rock sill with the jack\n\u2022 Dig through mud and snow with the shovel and grip with traction boards\n\nEight hand-built mountains, each with its own surfaces and obstacles: Pine Ridge, Rain Valley, Red Canyon, Abandoned Mine, White Pass, Misty Forest, Storm Shoulder and the Final Summit.\n\n\u2022 Checkpoint camps and automatic saves: a mistake never ends your climb\n\u2022 Results for every summit: total time, driving time and recoveries\n\u2022 HD rumble for terrain, impacts and the winch with Joy-Con\u2122 and the Nintendo Switch\u2122 Pro Controller\n\u2022 Adjustable steering, camera and UI scale settings\n\u2022 Single player, offline",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "2.39 GiB"
 }

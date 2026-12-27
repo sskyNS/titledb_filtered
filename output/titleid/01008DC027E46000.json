@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000127056/eb36a353f0ad3ff60adba8824aa37db634c67520512c49857e5ed500a2d26e40.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000127056/a6d9c1db95b8f6b141ba2dab4002cf7e24777532f0169d1fc2651906d31d4d72",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/eb36a353f0ad3ff60adba8824aa37db634c67520512c49857e5ed500a2d26e40.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d780a22f3e98d58e2f4017150de0f97d7674fcf02e17f0c1b92bd504671d538f.jpg",
 	"publisher": "Tessera Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d8b94b4a117d5f137a7e54fddc0d63b5b75bc3e9ee1a580865d38abb167fb17e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/89b70c0b9c24eac218a9106bbc15341796c419b9f3e05f570278564ed0f07a54.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cd26a5919fe409988dfabc3b32eb476f0883fda39f6b2c9216dff88f0b870567.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/74ee0ba40d31dcddd60affd0c78b7731d84e4cb83b662b652aff4089a13cac03.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/077be43fbcd96e5aee683f929ea819c2baad652848f79c412c8e51f1fb003dfd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b2f9b5ad8626830f56bd2835c1c0695b1dc13d9230b469ad6fd7f9759c6c0a64.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127056/d8b94b4a117d5f137a7e54fddc0d63b5b75bc3e9ee1a580865d38abb167fb17e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127056/927b86eb94368e220cbffd59819fea03d61ae9405d9a41a087538633abb3beb8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127056/cd26a5919fe409988dfabc3b32eb476f0883fda39f6b2c9216dff88f0b870567.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127056/ef17a272a01f79f8a7c3c0e009946492e64612e0cb6901a44416801b12236d0c.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Board Game",
+		"Other"
+	],
+	"intro": "Be the star of the most exciting game show on TV! Pick your dice, place your bets, build your combos, and try not to think too hard about what happens when you lose.",
+	"description": "WELCOME TO THE ZIBBO SHOW!\nThe lights are on. The audience is going crazy. And tonight, YOU are the star of the show!\n\nProgress through 12 rounds of increasingly dangerous opponents, build a new strategy every run, and face Zibbo himself in the in the grand finale! If you make it that far.\n\nDICE-BASED DUELS\nYou and your opponent each have a 3\u00d73 board and nine dice. Take turns placing one die at a time. Matching values in a column multiplies your score, and placing the right dice opposite an enemy column destroys their dice. Every placement is a decision full of luck, strategy, and the occasional regret. The crowd loves it either way!\n\nBefore each match, place a bet. Win and you double it. Lose and it's gone, though honestly, losing the money is the part you'll think about the least.\n\nBUILD YOUR RUN\nBetween matches, visit the shop to collect cards, upgrade your dice, and stock up on chips. Cards trigger automatically and stack in ways you don't always see coming. When the right pieces come together , the score explodes in ways that feel very, very good.\n\nTHE SHOW MUST GO ON\nEvery run unlocks new cards to discover and new combinations to try. With 48 cards to collect across runs, there's always something you haven't seen yet.\n\nAnd if things don't go your way tonight? That's what the Spin of Luck is for. Spend a Spin of Luck ticket and you get another shot at the same opponent, with time to revisit the shop and adjust your build.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Mild Blood",
+		"Mild Violence",
+		"Gambling Themes"
+	],
 	"dlcs": [],
-	"size": "880 MiB"
+	"size": "1.39 GiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000129882/4cefea1be5a59231c2fdba080bd646aba289e0045ada4c62deab27100613e8fc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b1d5deff33d6498ea119d8e8e0d559f2_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4cefea1be5a59231c2fdba080bd646aba289e0045ada4c62deab27100613e8fc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/7e68fdda1ba1b2cf721c165cc69d21a1406876e629ad2722d7c77a7a35eb032e.jpg",
 	"publisher": "Pdpartid@games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e887e4594cfdccf196f27868d9d2e6356925b9dc28351fae4cbbfdeca49f13a3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4d544c398a3c978c2aebfaefe6ac992dd5e2a39069fbf1e6422ee1d0a074c970.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e2f266a885b31cd8d35267bf9319a546ce66dd36084eb8f27142c556ec0d5ca1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/69798743837dbaaf6e7fa0c6ac1849f9d6cd3fe6461944f583ce03a619cb1468.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e3ef31b143d2c67da12d6999af321e393d61044c836a91b1ab5fc365086a4aea.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129882/e887e4594cfdccf196f27868d9d2e6356925b9dc28351fae4cbbfdeca49f13a3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129882/4d544c398a3c978c2aebfaefe6ac992dd5e2a39069fbf1e6422ee1d0a074c970.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129882/e2f266a885b31cd8d35267bf9319a546ce66dd36084eb8f27142c556ec0d5ca1.jpg",
@@ -10,13 +15,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000129882/e3ef31b143d2c67da12d6999af321e393d61044c836a91b1ab5fc365086a4aea.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Platformer"
+	],
+	"intro": "Space roguelite with changing builds, brutal combat and permanent death.",
+	"description": "Cat-Astrophy is a fast-paced, challenging space action roguelite: its Star Cursor system and evolving modules force you to adapt your build and playstyle in every run, generating chaotic combat and precise jumps. The game delivers constant tension and rewards both improvisation and technical mastery.\n\nIn each run, you\u2019ll travel across procedurally generated planets, combining abilities, choosing paths, and mastering parkour and real-time combat mechanics. Runs are unique: find modules that alter your capabilities, discover hidden synergies, and decide whether to take risks or secure permanent upgrades with star fragments. Death is permanent: dying means learning, reconfiguring, and retrying with new strategies.\n\n\u25cf Cosmic Procedural Exploration: Traverse different planets each run, with rooms, routes, and secrets that constantly change, forcing you to adapt your decisions on the fly.\n\u25cf Agile, Strategic Combat: Use the Star Cursor to direct precise attacks while moving Polo; action is fluid, sharp, and packed with risk-reward moments.\n\u25cf Unique Builds Every Run: Discover modules and reconfigure abilities to create combinations that completely transform your playstyle.\n\u25cf Permanent Progression: Collect star fragments to unlock lasting upgrades that open new routes and tactical options between runs.\n\u25cf Impactful Paths and Decisions: Choose which planets to explore and which rewards to pursue; your choices shape the pace and difficulty of the adventure.\n\u25cf Parkour and Precision: Deadly jumps and challenging platforming sections that blend movement and combat in every encounter.\n\u25cf Cosmic Pixel Art Aesthetic: Vibrant worlds, alien creatures, and environments with personality reinforce the game\u2019s tense and frantic tone.\n\u25cf Mystery-Driven Story: Discover why Polo was abducted and what forces caused the cat-astrophe; the narrative complements the action without overshadowing gameplay.\n\nCat-Astrophy is for players seeking intensity, replayability, and meaningful decisions. Every death teaches you something new: learn, adjust your build, and overcome what once defeated you.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Language"
+	],
 	"dlcs": [],
-	"size": "574 MiB"
+	"size": "786 MiB"
 }

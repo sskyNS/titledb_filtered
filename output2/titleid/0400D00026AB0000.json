@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000115443/d63056f30080307a574bc766c0933d8a4cdaf41b0a74a2105997761d03918921.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9917b92d4aca40ae878dfc2646f8b141_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d63056f30080307a574bc766c0933d8a4cdaf41b0a74a2105997761d03918921.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/dcc3204c25916f518a9175cbe5e9dec3e136e6406e29fcc9388cab62073ba660.jpg",
 	"publisher": "DreadXP",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3c0dbe42a55b62d3aa1e22a51ed17c6dade442f72e273cd541a2195cf893e7b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3ce9c5eda11c2c9a086e1477c6aed437732ba6ee1f44f5e0bd35c5d3841cd967.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01f804f6b7ff2e959dfbae3af488f55b8ab53d1c438fb8403bc7a6c28f6106aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f4567b5e8bb5eb4c1da66aa1058d71b71f13f022d87d2c4979fc34f1ceb44a9e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/34850f21aa25713ff44135100123ecdeea08a5448702fcf3650d23a554fc01d4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/085d1aa1b935dbf1b4fd5dcb8520483c2530eb256869d5f287cc963ce16bc32a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115443/3c0dbe42a55b62d3aa1e22a51ed17c6dade442f72e273cd541a2195cf893e7b4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115443/3ce9c5eda11c2c9a086e1477c6aed437732ba6ee1f44f5e0bd35c5d3841cd967.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115443/01f804f6b7ff2e959dfbae3af488f55b8ab53d1c438fb8403bc7a6c28f6106aa.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000115443/085d1aa1b935dbf1b4fd5dcb8520483c2530eb256869d5f287cc963ce16bc32a.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"First-Person Shooter",
+		"Adventure"
+	],
+	"intro": "Something scary is happening with your favorite Saturday morning puppet show.",
+	"description": "Something is amiss with everyone's favorite Saturday morning puppet show! For years, the colorful cast of The Friendly Neighborhood delighted audiences across the globe with their cooky capers and educational adventures. However, as time went on and interest waned, the production studio found themselves out of money and closed their doors for good. Toy sales would dwindle, and birthday balloons and cakes would find new mascots. In time, the once household names would fade into increasingly niche fandoms. Until one night years later, the studio unexpectedly clicks back to life and starts broadcasting The Friendly Neighborhood. TV sets across the globe flicker for a moment before the familiar puppets return for a surprise encore! But this isn't your typical family-friendly holiday special... are those puppets eating each other!?\n\nThinking the antenna on top of the main building has started broadcasting old episodes, the city sends Handyman Gordon to straighten things out. It doesn't take Gordon long to find that the typically friendly neighborhood has become a lot less welcoming. Stepping into his work boots, you'll have to fend off ferocious friends, solve a plethora of playtime puzzles turned perilous, and hopefully uncover the dastardly truth at the heart of this terrifying tale.\n\nIf you're tired of games that rely on gore more than solid scares, then come on over to the streets of MFN! Featuring a mix of action and adventure, MFN is the perfect game for horror fans looking for something a bit different. Sure, there might not be any dismemberment or decapitations. But that just means the puppets don't stay down for good...",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Tobacco Reference"
+	],
 	"dlcs": [],
 	"size": "7.35 GiB"
 }

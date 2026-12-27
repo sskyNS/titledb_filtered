@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116331/d9c99d8b8af4e5bb846d9d8b01a4d0fb7b531eec2c467ca31a23e33738e69920.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000116331/cbdc8852c7c9b55a55eca3b575296236ebc8c5e6d5ee386ebb016259c30baef5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d9c99d8b8af4e5bb846d9d8b01a4d0fb7b531eec2c467ca31a23e33738e69920.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/ee76265869f95a1f387329a562a4bdf2dd51b0a52db775eb78448008977a8d07.jpg",
 	"publisher": "Resolution Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f5e6a31dabb8136851fe1d65c702cf5135e36d0aa5bc3e48ee299bf499fded11.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ce314b4c549186dfbf6994839e07ab493aad1819c7fd4655e8ebae293cfb3eae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30482cd3d1d71f1ebe35a2ac3cd70cd6512a31e6f5cb08e4480ebd100d9bd279.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/923b3a431a4054b9def5de99c2c975543e39cd36faac78c91ca0879c0bb1a7b5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d91c292386986c8ad877031d2945862e120dc59dbe7a974dca60ba5bdebf66bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd1ef3f8c7b0b51471f0e71aa3d427ab3d61cfef35dab49a93da5987ea3054aa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116331/f5e6a31dabb8136851fe1d65c702cf5135e36d0aa5bc3e48ee299bf499fded11.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116331/ce314b4c549186dfbf6994839e07ab493aad1819c7fd4655e8ebae293cfb3eae.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116331/30482cd3d1d71f1ebe35a2ac3cd70cd6512a31e6f5cb08e4480ebd100d9bd279.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000116331/fd1ef3f8c7b0b51471f0e71aa3d427ab3d61cfef35dab49a93da5987ea3054aa.jpg"
 	],
 	"releaseDate": 20260616,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Board Game",
+		"RPG",
+		"Strategy",
+		"Adventure"
+	],
+	"intro": "Fantasy tabletop adventure set in the D&D universe with quick turn-based combat",
+	"description": "EPIC QUESTS. INSTANT ADVENTURES.\n\nExperience the magic of Dungeons & Dragons like never before in this tactical, cooperative digital board game set in Forgotten Realms. Command your heroes, unravel sinister plots and forge mighty alliances in turn-based combat and choice-based storytelling.\n\nIconic D&D Elements with Streamlined Strategy\nFrom recognizable settings and classic D&D classes - like paladin, sorcerer, ranger, fighter, bard, and rogue - to fiery explosions and divine healing, Battlemarked delivers quick, pick-up-and-play action for players of every level.\n\nTactical, Turn-Based Combat\nUse unique card abilities and adapt your approach in turn-based battles that reward strategic planning\u2014combine abilities, control the battlefield, and adjust your tactics with every draw to overcome ever-changing challenges.\n\nCollaborate to Victory\nUp to 4 players can tackle adventures together \u2014 coordinating moves, setting traps, and combining abilities for maximum impact. Teamwork isn\u2019t optional \u2014 it\u2019s your most powerful weapon. Prefer to go alone? You can also command your party in single player mode.\n\nReplayable Adventures, Multiple Campaigns\nExplore Neverwinter Wood, Cragmaw Castle, Spine of the World and more in two campaigns at launch, with additional DLC adventures on the horizon. Every run changes, keeping each session fresh.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Users Interact"
+	],
 	"dlcs": [],
 	"size": "7.81 GiB"
 }

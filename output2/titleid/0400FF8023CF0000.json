@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098996/e6ff57fe7e956d769313aba43446373ee0d9d5e3482b9833ebb6cc6d521b24c1.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d0059d348cdf4c7980c35967442c63a1_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e6ff57fe7e956d769313aba43446373ee0d9d5e3482b9833ebb6cc6d521b24c1.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/da9f434443ea2301fe8c358a655d805bad765e2c48cbcb2bf180aa01c5ac0664.jpg",
 	"publisher": "Suncrest Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c3aee4b49e6b91537bb6c80d4e57b6d69adf3001de947a90346611d92401cf09.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9e3ae90035c2b4360104d9578afb7d51ae65524e5e42d91905449811fdfa4b06.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b8ed4bf83ef3d2b28a9b49e8c2caf3fbfdfbf49952d21837d178ff0a2f56777e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/437fe411b89f27b1c7430302c29c740e94c4fcb20c926537b175023636cd0626.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f5c5c9ad4826e4abfd457e80734db71ec4dd3dc12f5b6575e606c3995bc4496b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/00998076a81dfe714336b936f1e50fd14325f67a49fb020194b716fbfb0ba311.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098996/c3aee4b49e6b91537bb6c80d4e57b6d69adf3001de947a90346611d92401cf09.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098996/9e3ae90035c2b4360104d9578afb7d51ae65524e5e42d91905449811fdfa4b06.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098996/b8ed4bf83ef3d2b28a9b49e8c2caf3fbfdfbf49952d21837d178ff0a2f56777e.jpg",
@@ -11,13 +17,31 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098996/00998076a81dfe714336b936f1e50fd14325f67a49fb020194b716fbfb0ba311.jpg"
 	],
 	"releaseDate": 20260122,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy"
+	],
+	"intro": "Yes! They are billions! and they are more than ever! The world is full of infected creatures\u2026 they roam, smell, and listen. Every one of them has their own AI. Can you survive?",
+	"description": "They Are Billions is a Steampunk strategy game set on a post-apocalyptic planet. Build and defend colonies to survive against the billions of infected that seek to annihilate the few remaining living humans. Can humanity survive after the zombie apocalypse?\n\nHighlights:\n- Real-time with pause and thousands of units on screen\n- Campaign with 48 missions, more than 60 hours of gameplay\n    * Destroy the swarms of infected with the Imperial Army\n    * Make your colonies evolve with more than 90 available technologies\n    * Explore the ancient human fortresses with your Hero\n- Survival strategy game with randomly generated maps\n- Weekly Challenge with Leaderboard\n- Mouse and Keyboard Support\n\nBe prepared to resist the attack of huge swarms of up to 20,000 infected; don\u2019t let them take over your colony!\n\nThe fight continues. Join us!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Use of Tobacco",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.45 GiB"
 }

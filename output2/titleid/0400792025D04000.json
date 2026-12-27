@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110036/9bba6a42bd2ec37c569473b5b1e24f46930fd9ab458d243ef98f070b7d6fae70.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b01f4435799941948fc516f265a35582_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9bba6a42bd2ec37c569473b5b1e24f46930fd9ab458d243ef98f070b7d6fae70.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/da9898716bb086b44951910fe50fce9ef0ec766c2a301b4d0a661e28be70cfb3.jpg",
 	"publisher": "Clear River Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f37cbbaff1b45f1b92e535df63a4ea57237703fffff263ef71f73ab98dec5da5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8ec32bf4486cd34822d1eee247435a319c1f752fe37ab5389ebdefb1d091e3bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/896cbe8a8e3aba79a0a34b12ae57b8beb2cb235796350503e697ba7471431078.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e5d111339ad7a88ee5092e1fbd7c5a9ae7cca86b533091b5bdca8b143900df5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3a3f75a8f9356a90400eb2e2fc5aa26bf7f004bf6bee06a7cd06acb00a6d9124.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4b7606aa6b6df9a9523ec3d3a465c34028fd3e3551cd9144868ba16d35065352.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110036/f37cbbaff1b45f1b92e535df63a4ea57237703fffff263ef71f73ab98dec5da5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110036/8ec32bf4486cd34822d1eee247435a319c1f752fe37ab5389ebdefb1d091e3bc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110036/896cbe8a8e3aba79a0a34b12ae57b8beb2cb235796350503e697ba7471431078.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110036/4b7606aa6b6df9a9523ec3d3a465c34028fd3e3551cd9144868ba16d35065352.jpg"
 	],
 	"releaseDate": 20260521,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "A legendary robot shooter classic returns, reborn for modern platforms!",
+	"description": "A legendary robot shooter classic returns, reborn for modern platforms! Whether you are discovering it for the first time or returning as a long\u2011time fan, this high\u2011speed transformation shooter is ready to deliver an electrifying rush like never before.\n\nFORMATION Z RETURNS!\nOriginally released as one of Jaleco\u2019s most iconic arcade shooters, Formation Z makes a triumphant comeback as a fully remade experience. Updated visuals, refined sound design, and modern enhancements bring new life to this beloved classic while preserving the intuitive, instantly recognizable system of switching between Robot and Flight forms. This new version expands on the original with brand new weapons, new actions, and deeper customization. The curtains rise once more on a thrilling, reborn battle.\n\nTRANSFORMING GAMEPLAY: RULE THE LAND OR THE AIR\nPilot the Ixpel, a cutting\u2011edge combat machine capable of transforming in real time. Switch to Robot Form to dominate ground engagements with melee strikes and precise shooting, or shift into Flight Form to tear through enemies at overwhelming speed. Your energy determines how long you can stay airborne, so choose wisely. Across five expansive missions, traverse open routes, discover your own paths, and master both forms to survive every encounter.\n\nCUSTOMIZE YOUR IXPEL IN THE FACTORY\nEarn FZ Points from missions and use them to unlock new Ixpel units, cosmetics, and powerful upgrades. Equip modules across four slots to enhance attack, mobility, efficiency, and more. Craft a balanced machine with no weaknesses, or push a single trait to its extreme. With part swaps, color variations, and stickers, the joy of constructing your ultimate combat machine awaits.\n\nCHALLENGE YOUR LIMITS IN SCORE ATTACK\nAfter clearing a mission, Score Attack Mode becomes available for that stage. Replay individual missions using your customized Ixpel to set new personal bests, master enemy patterns, and aim for higher and higher scores. Each area records your top performances. Can you break your own records?\n\nEXTENSIVE ARCHIVES: TRACK YOUR LEGACY\nYour journey is meticulously recorded through the game\u2019s archival systems.\n\nWar Record: Tracks total enemy defeats, sortie counts for each Ixpel, and more.\nEnemy Data: An in\u2011depth encyclopedia documenting every foe you have taken down.\nGallery: Unlock stunning artwork by completing specific in\u2011game conditions.\n\nThe more you battle, the more your legacy expands, pushing you to return, refine your skills, and complete your records.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "6.28 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118764/427d5b419a2c6df06d58990c91b2fd609c3ecc6e8bd66410df2b28cd68a9f9d5.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000118764/3ad927fd40c913a0c4bc0e76511d0b176b5fc2c8a81077859e4a10c7cb9a0fc7",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/427d5b419a2c6df06d58990c91b2fd609c3ecc6e8bd66410df2b28cd68a9f9d5.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d0e24a38c4466d655be1435c00345d033462f73327aa64470f785fc959df7810.jpg",
 	"publisher": "Stormcloud Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cafc10dd79aec2d68491baded73566f4e4d27c18aa0936a4454ecfa0621e071c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/15aaae91ec528c2be6b81d039d01b0926f7e727c25ddabadba9f4c454ca8966b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/af5f3fdcc11d0a35d31616ef09d47361405e184d812580a2f01f24e083e996d0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/10e7b69456d70d8549e937714fa479e413f67c2b7721886aae0dddb1ae29bd3a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/024639e4fe895bca331139deb34eb15141d52301d5fe7868ac72d9017a2c2214.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/244ec3a8413aee85dbe462630b212920dd2a3efa9321c6d26c2ff1b9735574a6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118764/cafc10dd79aec2d68491baded73566f4e4d27c18aa0936a4454ecfa0621e071c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118764/15aaae91ec528c2be6b81d039d01b0926f7e727c25ddabadba9f4c454ca8966b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118764/af5f3fdcc11d0a35d31616ef09d47361405e184d812580a2f01f24e083e996d0.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000118764/244ec3a8413aee85dbe462630b212920dd2a3efa9321c6d26c2ff1b9735574a6.jpg"
 	],
 	"releaseDate": 20260616,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Platformer",
+		"Action"
+	],
+	"intro": "The comic-book adventures of a little robot!",
+	"description": "Junkster is a thrilling 3D action platforming adventure with a unique building mechanic.\n\nWhen an intergalactic cargo ship crash-lands on a dangerous junkyard planet, it is up to a scrappy, little construction bot named UM-13, or Um for short, to save the day!\n\nArmed only with his trusty robo-wrench, Um must transform the galaxy\u2019s useless garbage into slightly more functional garbage as he searches for the parts to repair his ship and recovers his lost cargo of precious human artifacts.\n\nWith a visual style that captures the retro vibe of 80's era American comicbooks, each action-packed issue sees Um go toe-to-robot-toe with hungry trash mutants and renegade bots.\n\nAnd as a special bonus, each exciting issue comes complete with a Junkster toy to add to your collection.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood"
+	],
 	"dlcs": [],
 	"size": "8.64 GiB"
 }

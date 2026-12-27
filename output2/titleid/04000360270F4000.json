@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000117771/666935d02d7516eea38e47b6a189198ddbe07ffa6b30d8a9f080f71222ef28bc.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000117771/986b4d66dab417630f175efbd7449d29398a8f8fd0daf6260a05564676c04dd1",
-	"publisher": "Silver Lining",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/666935d02d7516eea38e47b6a189198ddbe07ffa6b30d8a9f080f71222ef28bc.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a11d60cc4de0562c91cf9bce0e77f4d16b4386fb08c8d4f681cc658b2748bfeb.jpg",
+	"publisher": "Silver Lining Interactive",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4c162dbfb650c7ff6cdd13144ffd3ca9c529d08e6aa3f201235455e36c8df853.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c68aa337437941b687e5dc4fb0cf10749c4360a6e97e1d811312689af64ef97c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bb718ba5b639670514916676ac2fc7f3b4b6b967492d8d433f19767a35b3623c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/92d4615001078b24fd1ffa5a73e68700cb9fd3e551366fb1dac25c8f5531dab5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d87f75e6ec985fe0d0e071626be575026e65243c23a4f1a042df3b102c5a118.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b5d11b87c838a0eea184d6400ab63e8d409a81fd7102de5d98f4d60b55866c6b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117771/4c162dbfb650c7ff6cdd13144ffd3ca9c529d08e6aa3f201235455e36c8df853.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117771/c68aa337437941b687e5dc4fb0cf10749c4360a6e97e1d811312689af64ef97c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117771/bb718ba5b639670514916676ac2fc7f3b4b6b967492d8d433f19767a35b3623c.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000117771/b5d11b87c838a0eea184d6400ab63e8d409a81fd7102de5d98f4d60b55866c6b.jpg"
 	],
 	"releaseDate": 20260624,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Adventure",
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "Commune with the realm of the dead & struggle with your descent into madness.",
+	"description": "A story-rich gothic RPG. Master the rituals of an ancient spellbook. Raise an undead army to march against your enemies. Commune with the realm of the dead & struggle with your descent into madness. Progress through secrecy, diplomacy, blackmail, coercion & seduction until ready to reveal yourself.\n\nThe Necromancer's Tale is a narrative-driven top-down RPG set in an alternative-history 18th-century kingdom near Venice. Play as a minor noble drawn into necromancy in pursuit of knowledge, power, and revenge. Great power awaits... along with the weird, the morbid, and a gradual descent into madness.\n\n\u2022 Ritual-focused gameplay - decipher dark spellbooks & perform necromantic rites\n\u2022 Story driven experience - ~400,000 words of hand-written narrative\n\u2022 Unique interactions - 180+ NPCs with unique personalities and hand-drawn portraits\n\u2022 Choices matter - they affect how the world reacts\n\u2022 Tactical turn-based combat\n\u2022 Exploration-heavy world blending courtly intrigue, superstition, early science, and dark magic\n\u2022 25\u201350 hour playthrough, depending on exploration, side content, and combat settings\n\u2022 Multiple endings reflecting long-term consequences of your choices.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Sexual Content",
+		"Use of Alcohol",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "1.94 GiB"
 }

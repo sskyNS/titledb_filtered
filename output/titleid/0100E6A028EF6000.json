@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130015/1cc76f74928cdae90f1347d56e6a21b53eb9c15b5161c2f0f25178bc5c741a01.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000130015/3d5c0a631f96f03c33f2559b8bf841c1cac9464257b67b7f73b41ebfe1f46ac0",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/1cc76f74928cdae90f1347d56e6a21b53eb9c15b5161c2f0f25178bc5c741a01.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5b554ec16cb511df1fae0f3f6b8f16dc389f223c5e7a361ae2d418c76a7e873d.jpg",
 	"publisher": "404 Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/4fd2770e86f6ef2282d041e46ef74054c14720fc5c176c358b8aa1ba1e321e82.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2f390bce7528daa1b9c9213fd7e57ff18338c948905f3ab63de6cd901ba33b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8e75cfe45f1244c8ec502889125164af3c118fcdf58cd36a50d872a9709e290b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/47b4fd65adc17d2f12420d10456940a6f6da24eeffb9de14ce711ed9dec4d468.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a3454c9e4b22a5e5194f04f3076d1670bd44f9bca2ca9aa68fbf6884065a1af1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d9abc1a6fb0eecb3f8ace24cd151efaf5844a6ece55ceb9b2168b4e9dc8effba.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130015/4fd2770e86f6ef2282d041e46ef74054c14720fc5c176c358b8aa1ba1e321e82.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130015/c2f390bce7528daa1b9c9213fd7e57ff18338c948905f3ab63de6cd901ba33b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130015/8e75cfe45f1244c8ec502889125164af3c118fcdf58cd36a50d872a9709e290b.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000130015/d9abc1a6fb0eecb3f8ace24cd151efaf5844a6ece55ceb9b2168b4e9dc8effba.jpg"
 	],
 	"releaseDate": 20261023,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Simulation",
+		"Sports"
+	],
+	"intro": "Build, manage, expand, and take your gym to the top.",
+	"description": "Turn a small gym into the next fitness sensation and build a business that makes an impact across the city. Start with a simple space, make smart investments, and transform your first location into a thriving destination where people come to train, improve, and reach their goals. Every decision shapes your success as you turn ambition into a growing fitness empire.\n\nExplore the city, discover new opportunities, and open additional gyms in different locations. Design each space your way, upgrade your facilities, manage your staff, and create a recognizable brand that keeps attracting new clients. Balance your finances, reputation, and daily operations as your business grows from a modest gym into a name the entire city knows.\n\nKey Features:\n\t\u2022\tBuild Your Fitness Empire: Start with one gym and expand your business across the city.\n\t\u2022\tDesign Unique Gyms: Customize layouts, equipment, atmosphere, and the overall look of every location.\n\t\u2022\tUpgrade and Expand: Invest in better equipment, new facilities, and additional areas to unlock new possibilities.\n\t\u2022\tManage Your Business: Hire staff, control expenses, and make strategic decisions to keep your gyms running efficiently.\n\t\u2022\tCreate Your Brand: Develop a distinctive fitness identity and build a reputation that attracts more clients.\n\nStart small, make smart choices, and turn your vision into a fitness empire. Grow your reputation, expand your locations, and create gyms that become impossible for the city to ignore.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Tobacco Reference"
+	],
 	"dlcs": [],
 	"size": "1.69 GiB"
 }

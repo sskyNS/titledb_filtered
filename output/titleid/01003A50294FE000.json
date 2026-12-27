@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000132190/94872cf6862f1cb2a2100f446eba2d64a81b6c38bb40c4e79a7b2c43af82236a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/03b74e6d49a74a3cb84e3075960e5caa_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/94872cf6862f1cb2a2100f446eba2d64a81b6c38bb40c4e79a7b2c43af82236a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/83eb8739c6b7cb1a2f060f7fcb5c30ad8119cd050959941725f648cd60a6afb1.jpg",
 	"publisher": "TuanisApps",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/56a62b2f525b035d2e8521b22cb487de43b37d415c2b75767991edf64d404f61.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3cd06c59344fd835e991c767dc4dabc4b996ca545131aed74da75e448378b9e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8909ddf04505a7ae680a881795be8c383e18b22d5798e3f99a998fe9c703929c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8926c5feae162389319ab75770daca5db9c314752e0b3b236972e1c97e7530a2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b0ffc86d4fceca3bf391ad3f32d436eae6c99e21a058d7edd50e72e4e00d9b09.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f3cf2936b9e8af78533a13da5766c38d9ec4aa1913b538381b038d2ff78d645e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132190/56a62b2f525b035d2e8521b22cb487de43b37d415c2b75767991edf64d404f61.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132190/3cd06c59344fd835e991c767dc4dabc4b996ca545131aed74da75e448378b9e9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132190/8909ddf04505a7ae680a881795be8c383e18b22d5798e3f99a998fe9c703929c.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000132190/f3cf2936b9e8af78533a13da5766c38d9ec4aa1913b538381b038d2ff78d645e.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Shooter"
+	],
+	"intro": "The ultimate fast-paced twin-stick shooter roguelite where you command tanks on spherical mini-planets battling hordes of aliens, zombies, and monsters.",
+	"description": "In Panzer Planet, you're not just fighting for survival\u2014you're reclaiming worlds!\u00a0Blast through waves of relentless enemies, gather coins, and build the ultimate tank with game-breaking upgrades!\n\nTake on the role of a fearless bounty hunter, hired by desperate planets across the cosmos to eradicate their monstrous invaders. Your tool of choice?\n\nA devastatingly overpowered battle tank equipped with flamethrowers, guided missiles, energy shields, and more.\n\nStrategically pick your upgrades between waves, stack your build, and unlock game-breaking synergies that will turn your tank into a planet-destroying force. Flamethrowers for clearing crowds? Shield upgrades to withstand the onslaught? Homing missiles to snipe enemies across the planet? The choice is yours.\n\nBurn them with a flamethrower!,\u00a0exterminate them with guided missiles and cannon projectiles!,\u00a0protect from enemy bullets with your energy shield\n\nComplete runs and unlock new vehicles with special and unique abilities\u00a0\n\nKey Features of Panzer Planet:\n\n- Twin-Stick Shooter Excellence: Precise controls, tight shooting mechanics, and chaotic action from start to finish.\n\n- Spherical Mini-Planet Arenas: Battle on fully-rounded planets where strategy and positioning matter just as much as your firepower.\n\n- Bullet Hell Action: Dodge, weave, and retaliate as waves of enemies close in with relentless ferocity.\n\n- Massive Arsenal: Dozens of unique weapons and power-ups to unlock and combine for devastating effects. From flamethrowers to guided missiles, it's your playground of destruction.\n- Shop Between Waves: Collect coins, visit the shop, and upgrade your tank between rounds for even more carnage.\n- Multiple Difficulty Modes: Whether you\u2019re a casual player or a hardcore bullet-hell veteran, there\u2019s a challenge waiting for you.\n- Fast-Paced Runs: Quick, action-packed runs under 30 minutes keep the gameplay loop fresh and addictive.\n-Unlockable Vehicles: Each with unique abilities that add depth, strategy, and replayability to every battle.\n- Procedurally Generated Chaos: Every run is different thanks to randomized waves, upgrades, and loot drops.\n\nPerfect For Fans Of:\n\n-Twin Stick Shooters\n-Bullet Hell Games\n-Arcade Arena Combat\n-Procedurally Generated Roguelites\n-Vehicular Combat",
+	"languages": [
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "725 MiB"
 }

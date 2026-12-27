@@ -1,21 +1,29 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000141615/79d798ed87654dd08ee8bee44d949126b0fe66618e559dba2037e9b6cae9942e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a7fbde041efc4f1aae997754a04ceba4_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/79d798ed87654dd08ee8bee44d949126b0fe66618e559dba2037e9b6cae9942e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/66b72239111e4e79d2afe060b8a37e66a3ac193cc16136f3b209a7810716e923.jpg",
 	"publisher": "Eathrabaria",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8f091a5e1f961fb8154cfb02c7b3a5798a9fdff926efffc355691a76f11653e0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b811d9879bc7b50a821d03ba538836a2528b470e2c15b31345f0473422c8a278.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5e2332275ac35d0f5395fa95c7ac4abac50e74f2e165d4a5dade8107e88eca70.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5c42f5bf6de1f52f333440e3bf8e1078aabe1352cc06c372ca88addfeb6fbd7a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141615/8f091a5e1f961fb8154cfb02c7b3a5798a9fdff926efffc355691a76f11653e0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141615/b811d9879bc7b50a821d03ba538836a2528b470e2c15b31345f0473422c8a278.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141615/5e2332275ac35d0f5395fa95c7ac4abac50e74f2e165d4a5dade8107e88eca70.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000141615/5c42f5bf6de1f52f333440e3bf8e1078aabe1352cc06c372ca88addfeb6fbd7a.jpg"
 	],
 	"releaseDate": 20261210,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle"
+	],
+	"intro": "Travel through history and uncover the secrets of mysterious relics in a time-spanning puzzle adventure.",
+	"description": "Travel through history in a mysterious puzzle adventure where ancient objects, forgotten stories, and hidden clues connect across different eras.\nExamine unusual antiques and relics, uncover the secrets behind them, and solve a variety of challenges inspired by the past. Each object may hold an important clue, and every discovery brings you closer to understanding how the pieces of history fit together.\nMove between different periods, study your surroundings, and use logic and observation to progress. What appears to be an ordinary artifact may reveal a much larger mystery once you look closely enough.\nWith an atmosphere built around discovery, history, and time, the journey invites you to uncover forgotten connections and piece together the story hidden behind the relics.\nFeatures:\n- Puzzle adventure centered around antiques and historical relics.\n- Explore mysteries connected to different eras.\n- Examine objects carefully to uncover hidden clues.\n- Solve logic-based challenges and environmental puzzles.\n- Discover the stories behind unusual artifacts.\n- Travel through a time-spanning adventure filled with secrets.\n- Atmospheric presentation focused on history and discovery.\n- Piece together clues to reveal the mystery connecting the past.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "203 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121543/515d2a741d9a83a8ae263f520618ace446eecaf2789f3279081e4785424cbd11.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121543/89d61cf0dfbda39dd52f8bb8390bcab794d363ece50f14583c0810002010471c",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/515d2a741d9a83a8ae263f520618ace446eecaf2789f3279081e4785424cbd11.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d0c066e9c7469bc4aae706da871b3dde8b10eed7614eaad2fd61202f6ab7a847.jpg",
 	"publisher": "Bandai Namco Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/8ccd058af749fc21149e6934167d7c0af4c43a0bfd4a9e26c18cf0d2580cb376.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8dab98cff2466ad8c8efb6c453ef5efb1c4812f5e96dfd179de6a66835ba08b0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5dbab813257ed2a345ebff04c405e7e8c2deed860b1f685a747ef1aa30ee81a8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/56b2a28c95057af8606a82fb4c4d77bc8fc9a5935bb980d3490fac0b00d5651a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5aedfb36311eca6659bded976b1eb885f57a74304038e78deeb8e5e30abc3b66.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1fc786763e4e47ae68fbcea00616fbb50aaed4f517e69f972f0aa5acbbf68e84.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121543/8ccd058af749fc21149e6934167d7c0af4c43a0bfd4a9e26c18cf0d2580cb376.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121543/8dab98cff2466ad8c8efb6c453ef5efb1c4812f5e96dfd179de6a66835ba08b0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121543/5dbab813257ed2a345ebff04c405e7e8c2deed860b1f685a747ef1aa30ee81a8.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121543/1fc786763e4e47ae68fbcea00616fbb50aaed4f517e69f972f0aa5acbbf68e84.jpg"
 	],
 	"releaseDate": 20261008,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action"
+	],
+	"intro": "Let the Good Times Roll",
+	"description": "Once upon a time a katamari rolled through both past and present.\n\nIn this story across time, the adage endures: Let The Good Times Roll!\n\nNow onward through new worlds to roll up thy heart's desires and to restore the stars!\n\n\u2022 A Shiny New Katamari Damacy Adventure Awaits\nExperience new stages and a fabulous new soundtrack! Behold a fresh rolling experience, with never-before-seen support tools like the magnet to draw in nearby objects! How...attractive!\n\n\u2022 Roll Through the Ages\nThe King was so well-behaved until he mistakenly crushed the Earth, the Moon, and numerous planets while fiddling with a peculiar scroll. Now roll your katamari through the Jurassic Era, Ice Age, historic Japan, and more eras to rebuild the sky's dazzling field of stars.\n\n\u2022 Keep the Family Close With Cousin Customization\nPlay as The Prince, or choose among his 68 cousins and kin to play as. Customize their colors and faces to create as many original Cousin designs as there are stars in the sky.\n\n\u2022 Compete in Celestial 4-Player KatamariBall\nConquer the game of KatamariBall, the galactic sport of choice across the Cosmos! Compete online against cousins around the world, or hone your skills with scintillating offline play against CPU opponents.\n\n*The King of All Sounds Edition is also available. Be careful of duplicate purchases.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Mild Fantasy Violence",
+		"Use of Tobacco"
+	],
 	"dlcs": [],
 	"size": "4.20 GiB"
 }

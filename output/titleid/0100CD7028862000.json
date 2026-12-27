@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126993/88f36e2c6a8ba06c2d1e45e1fd749c35b9254a57b83668b39a82c6d7e3619cd0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126993/6ef7a41443b7c7c99b50bd3d3d556cfd24e1ed11e3a1a55246df9b480e890cee",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/88f36e2c6a8ba06c2d1e45e1fd749c35b9254a57b83668b39a82c6d7e3619cd0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5f076aeab8757f4f8e91795f1d5affca440ee0a701ba56d1760865e2b4a0b75f.jpg",
 	"publisher": "New Blood",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/d0d5ceaa1e217ff4560603524871ce281e10ac4ce3bb3c6728e9ad874fcf3324.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2ff0f1eb39a7e86d59b3d153b65c967ecff450e642953fe033f5225c278b9d11.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0f08869a855605cfcac7849e969ef8fbba87be126db59842395d4080c4515d65.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d4643dece26ec8a4237ed478cc21c4539e93a1f6ee350a24fa2b26e933e67e21.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3b7b0714eac896d990e8078916d698b323936ecea93967e23da83e0b6daf6d71.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/221574e20ef2c121f3db90ee27920a12f60ff7ca826336fbae00847a82a70cce.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126993/14f7d888e657ff8b6b1cef93952e7f8c421e632052d78ea72cf5e37af52fb671.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126993/d4643dece26ec8a4237ed478cc21c4539e93a1f6ee350a24fa2b26e933e67e21.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126993/90a6793e9048bb0ab760c3061ebc9b1fd3865d7019eeb13e954ab3c79456667e.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126993/e00c3a5903230ab15cb7557dceba9d6c345cd07abb3927c6c6e87d99f0228775.jpg"
 	],
 	"releaseDate": 20261016,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Shooter",
+		"Action"
+	],
+	"intro": "...What if they aren't just nightmares?",
+	"description": "Tenebris Somnia is a 2D retro survival horror adventure game with live action cutscenes created by an award winning film crew from Argentina. Unveil the depths of a disturbing story by solving puzzles and fighting horrible creatures.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Strong Language",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "15.40 GiB"
+	"size": "12.53 GiB"
 }

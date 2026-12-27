@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000133805/54b3ac311392ea81547d78e1e6e40529563209daa08bba5fea58eea08620e9f0.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/483008dc2a74438a9117b0aae42875ad_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/54b3ac311392ea81547d78e1e6e40529563209daa08bba5fea58eea08620e9f0.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/fbbd61c102f1eea86dbb8689738354e105210d9f4d31189b66010664af3caf18.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a12eba0782ebeee72aec3f2efde7a8476e20bc8c96a3de54774a26112ea56f9f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/144b24abcae8437256efa06b4b16dbbfd703d83f050ece212bbc78fec54d9ff4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3fc9349d658c75ddff588b0c4407a186d08fcaeb043bf4fb3ef6ad553cda5aee.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/20c16571af1b76e0d754d270a9526335d299366a7d354b9bb0dbfa088272808e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/382f57ed45d47606d777129fbbe0175128f066563ca74abbf0c7dde7c2204a53.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/03e5735f703fcf175169a52cd9c061e4e2d9ba5858d04fdfcf6ac769c87faab4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133805/a12eba0782ebeee72aec3f2efde7a8476e20bc8c96a3de54774a26112ea56f9f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133805/144b24abcae8437256efa06b4b16dbbfd703d83f050ece212bbc78fec54d9ff4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133805/3fc9349d658c75ddff588b0c4407a186d08fcaeb043bf4fb3ef6ad553cda5aee.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000133805/03e5735f703fcf175169a52cd9c061e4e2d9ba5858d04fdfcf6ac769c87faab4.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Shooter"
+	],
+	"intro": "Now, head out on your mission! THUNDERCADE!",
+	"description": "\"THUNDERCADE\" is a shooting game released by SETA in 1987.\nAs a member of the special forces, use a high-speed motorcycle equipped with machine guns to reach the enemy stronghold.\nDestroying structures such as buildings will reveal power-up items in the form of sidecars equipped with gun barrels. Sidecars come in various types some fire bullets further, while others can only shoot sideways so choose the right one for each situation!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "141 MiB"
 }

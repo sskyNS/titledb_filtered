@@ -1,18 +1,39 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098297/895812038becf0a97cd29d9a295228acf2edc5d6683f3851ab630280494d8d76.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d97be67ed05646c0a4475e61abb3436f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/895812038becf0a97cd29d9a295228acf2edc5d6683f3851ab630280494d8d76.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f8e6ecd237605ae5a839257a87190858bfebfa8f3b735eb73692a1e665699c80.jpg",
 	"publisher": "BANDAI NAMCO Entertainment",
 	"screenshots": [
 		"https://img-eshop.cdn.nintendo.net/i/eadf6f3e9dbceb1df4893bd62411c776c397a8fe6e4d12ea06229ab1913bf307.jpg"
 	],
 	"releaseDate": 20251010,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Platformer"
+	],
+	"intro": null,
+	"description": "Step into the Spiral with the Free Trial & Friend\u2019s Pass of Little Nightmares III.\n\nThis special offer lets you experience the beginning of the adventure at no cost - solo or with a friend in online co-op on the same platform. It also allows you to play the full adventure for free in online co-op if your partner owns a copy of the game on the same platform as yours.\n\n- One or two players can experience the beginning of Little Nightmares III for free, even without owning the game. Each player simply needs to download the Free Trial & Friend\u2019s Pass. If they choose to play together, both must be on the same platform and invite each other online. Should one player purchase the full game, progress made during the Free Trial will carry over, allowing both to continue seamlessly. With one unlocked copy, the entire campaign can be completed in online co-op on the same platform.\n\n- The Free Trial & Friend\u2019s Pass also lets you play the full game together online on the same platform: one player owns the full version, while the other just needs to download the Free Trial & Friend\u2019s Pass to join.\n\n\nTake on the roles of Low and Alone, two best friends trapped in the eerie lands of the Spiral. Work side by side to solve puzzles, survive terrifying encounters, and uncover the secrets hidden in the shadows.\n\nTry it today, invite a friend, and discover how far you can go together.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood and Gore",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "10.92 GiB"
 }

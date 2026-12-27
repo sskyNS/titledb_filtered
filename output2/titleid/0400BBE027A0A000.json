@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121855/dcb1c86ae8bd4d41c98e15ee06e676f0e095913d0c03fff1c3f3d3242ba91bae.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000121855/ed63aff318edc8becef9496c3100c5b1934297e09cd0540c4bbe39972c27a895",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/dcb1c86ae8bd4d41c98e15ee06e676f0e095913d0c03fff1c3f3d3242ba91bae.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/bb1ab08c3077107a0f55da698854023b2a00547d19a5df0476d3077d35b50aa4.jpg",
 	"publisher": "Playstack",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/a5dbcc4f310eeeef9fa9ffd418c5d53de92be35673dfb7f3cc9df053fe60d591.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/660ffebc864343c4162779c471c4b4164e44dafef987a142ccbdd85a806421fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/367bd4707d46153c3c97c51988e595b243af52ba4c5bd000e472b169d35fbe50.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5148db2fda3bed00104493c27735f8bc9b98ee4466bd0da575e320749ced7a3e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4ee05606c2c7708d9ff132871e80835316c173aa5d282bd710bf3728d407a5d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6cc294a15ef21f48c6b09896fbd296880a95fc90d56b698ad6d2694d69d95d81.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121855/a5dbcc4f310eeeef9fa9ffd418c5d53de92be35673dfb7f3cc9df053fe60d591.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121855/660ffebc864343c4162779c471c4b4164e44dafef987a142ccbdd85a806421fa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121855/367bd4707d46153c3c97c51988e595b243af52ba4c5bd000e472b169d35fbe50.jpg",
@@ -11,13 +17,30 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000121855/6cc294a15ef21f48c6b09896fbd296880a95fc90d56b698ad6d2694d69d95d81.jpg"
 	],
 	"releaseDate": 20260528,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Puzzle",
+		"Simulation",
+		"Lifestyle"
+	],
+	"intro": "A deeply satisfying puzzle game about moving",
+	"description": "One Move Away is a 3D, first-person game that blends packing based puzzles with a beautiful art style. Strategically pack away possessions at various stages of three characters' lives.\n\nAs we go through life, the number of possessions we accumulate grows, making packing a difficult task. This vast collection of belongings becomes challenging when it's time to pack.\n\nPack Your Way!\n\nWhether you're a meticulous or chaotic packer, One Move Away challenges you to pack your way. Optimize your strategy or embrace the mess, just make sure the boot closes!\n\nHandle with care or else\u2026\n\nBe prepared for every action to have a reaction. Expect realistic physics, just like in real life. Items placed carelessly can have a domino effect, pile them too high, and they\u2019ll all fall down!\n\nExperience the ultimate satisfaction of perfectly packing numerous items, expertly placing each one into its rightful space. Revel in the sense of accomplishment that comes from seeing the packing process from start to finish.\n\nPacking Perfection\n\nChallenge yourself, with multiple objectives to hit that will require you to think strategically .Each level gives you a new packing challenge with different sizes, shapes, and space limits to work around. Can you beat the clock and achieve packing perfection?\n\nOne Move away has been optimised for Nintendo Switch 2\u2122.\n\nEnjoy enhanced precision with optional Joy-Con\u2122 2 mouse controls.",
+	"languages": [
+		"ja",
+		"es",
+		"pt",
+		"en",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "3.15 GiB"
+	"size": "2.93 GiB"
 }

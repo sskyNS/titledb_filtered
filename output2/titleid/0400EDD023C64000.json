@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098890/6d207fa1a9078a6e218bb607db606b22e92e8279e00c2f6a0052c573fe43a70c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/a5b95be836c24fbd9f9717f2b7bf4e98_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/6d207fa1a9078a6e218bb607db606b22e92e8279e00c2f6a0052c573fe43a70c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b5a0b29c67633c609445e0fde41dd6a528e53a40504a3f4e183caa2db8870c39.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/31c858d731cf1974d4314b0c912fb0cdbb37eb3d853a09e93f5fdbbc8c30800c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d53807cd839ed070ec4f8dc56d1bac2d37c32a8e5f5190d56685b5ad7aab37cf.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8c63617793f9e075e0f6bc8cb534581709faeba133b5f79ebfa480564a27e905.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b789f0c967a7b28189aba1f58f226080638200260af992e8601f2d9ac69bc78b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/69979f68759abf349346d245640f43d1f38270f2caeaf106398db3a100e98efd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a4ba46071a7a7073f0814234f4e5f2b239631c5dd7a565b583aae4bf6bcc1dd5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098890/31c858d731cf1974d4314b0c912fb0cdbb37eb3d853a09e93f5fdbbc8c30800c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098890/d53807cd839ed070ec4f8dc56d1bac2d37c32a8e5f5190d56685b5ad7aab37cf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098890/8c63617793f9e075e0f6bc8cb534581709faeba133b5f79ebfa480564a27e905.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098890/a4ba46071a7a7073f0814234f4e5f2b239631c5dd7a565b583aae4bf6bcc1dd5.jpg"
 	],
 	"releaseDate": 20250904,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Arcade"
+	],
+	"intro": "Seven new contenders compete in an unprecedented super competition!",
+	"description": "\"MACH BREAKERS\" is a sports game released by NAMCO LIMITED (current Bandai Namco Entertainment Inc.) in 1995.\nThe superhuman sports series continues with this sequel to \u201cNuman Athletics\u201d!\nNow featuring 7 athletes and 12 kinds of events, the action is even more intense.\nBreak the sound barrier and shatter expectations!\n\n\u3000\"Arcade Archives 2\" series includes \"ORIGINAL MODE,\" \"HIGH SCORE MODE,\" \"CARAVAN MODE,\" and \"TIME ATTACK MODE.\"\nIt also features multiple save slots, a rewind function that lets you restart your gameplay, and a quick start function for those who want to get started right away.\nFurthermore, VRR support has been added, enabling more accurate reproduction of the original arcade game's experience.\nEnjoy the classic arcade games that defined an era with the more fun and user-friendly \"Arcade Archives 2.\"\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Alcohol Reference",
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "407 MiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126474/805e75688398dd7c4d4383fd60eed0642b948685d0a74617b04d6e777f7b6eca.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000126474/abefafe1169e708fbd6fbabc5664f7bcdbe17466b88199724679ac32defdc616",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/805e75688398dd7c4d4383fd60eed0642b948685d0a74617b04d6e777f7b6eca.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/f6240504fa7efe34dc42342e86fd9e1944aff6f0f226400038bca4e74773bee2.jpg",
 	"publisher": "Balio Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/87dadf4fdbab53fa9275afe175e91b55a43f663fa5cd39c66679447a235ca024.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bfa3ed343250d34553c02a6c6bab67ddf00cff9d894bab55b39bee25fb9ca568.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5cc899f1217336940d258b90a4e4fa4010765d1d5f7795874799de03208ee79a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8808e8ddd6b64ed6bdbc25ccc46a6a12d7d6011fc87586384239108f3a228c62.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1e8dbd4cd630f54c7c40fa0eaabf9e6ef1bf9eb865ceca4d894fc9a35a514f4e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126474/87dadf4fdbab53fa9275afe175e91b55a43f663fa5cd39c66679447a235ca024.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126474/bfa3ed343250d34553c02a6c6bab67ddf00cff9d894bab55b39bee25fb9ca568.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126474/5cc899f1217336940d258b90a4e4fa4010765d1d5f7795874799de03208ee79a.jpg",
@@ -10,13 +15,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000126474/1e8dbd4cd630f54c7c40fa0eaabf9e6ef1bf9eb865ceca4d894fc9a35a514f4e.jpg"
 	],
 	"releaseDate": 20261130,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Action",
+		"Party",
+		"Multiplayer"
+	],
+	"intro": "Take flight in an all-new adventure in the Winx Club universe!",
+	"description": "TRANSFORM AND TAKE FLIGHT\nPlay as Bloom, transform at will and spread your wings! Fly freely across the open world and rediscover the iconic locations of the original Winx Club series, from the ground and the skies, in search of secrets and surprises.\n\nA BRAND-NEW STORY\nThe mysterious Festival of the 100 Moons will not go as planned... Explore, master your magical powers and fight epic battles to overcome the dangers threatening the Magic Dimension.\n\nCHALLENGES AND PLAYABLE CHARACTERS\nExtend the adventure beyond the main quest:\n- 32 challenges across 4 game modes\n- Activities to share with family and friends\n- 24 playable characters in Challenge Mode, so you can play as your favorite heroines from the Winx Club universe\n\nGet your wings ready - a brand-new magical adventure is about to begin.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "1.47 GiB"
+	"size": "2.41 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106455/41e6a691e57692f037f50a43875fa664438156347844cfe5de3829fc879efc61.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d6d0461738ae4aa69e2ce784b0b1f430_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/41e6a691e57692f037f50a43875fa664438156347844cfe5de3829fc879efc61.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/2cfbd3316b6ebbba864557d54f95c8223ed4ac3eeb35e53681387c36533b3d80.jpg",
 	"publisher": "SUNSOFT",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/146d02a2a35f7bac3e99b63c3acbb8925467d37458fa0215893b8378eea9492e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/60a9b64527660ce70e6d12e8c72e35a8e033a793a30be795eb0b828661d4d969.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5358b46f1d00ba873c52f5cebf2d6995c27ce5f82e25961d60bc41cb2e210405.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/79b31f570406acf09b900e3bb6bf7229ca04c549d39a8f4d49fdd7d067d5c3be.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/03cf94ee652f163a7c43b16371c0611f438262107fd31f78b6f30fe844234ba1.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a6ab152a892c8ecc28db87a101c547d6c60c6e32983e8c4699402a42310b88b9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106455/146d02a2a35f7bac3e99b63c3acbb8925467d37458fa0215893b8378eea9492e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106455/60a9b64527660ce70e6d12e8c72e35a8e033a793a30be795eb0b828661d4d969.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106455/5358b46f1d00ba873c52f5cebf2d6995c27ce5f82e25961d60bc41cb2e210405.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106455/a6ab152a892c8ecc28db87a101c547d6c60c6e32983e8c4699402a42310b88b9.jpg"
 	],
 	"releaseDate": 20251127,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Puzzle",
+		"Simulation"
+	],
+	"intro": "The restaurant is packed and business is booming!\nJoin forces with the quirky and wonderful animals of Ripple Island to cook and serve tons of tasty food!",
+	"description": "\"RippleIsland Kyle and Cal\u2019s Restaurant\" is a cooperative cooking action game for up to 16 players.\nTeam up with the unique animals of Ripple Island to serve up delicious dishes!\n\nTo cook any dish, you first need to gather ingredients.\nGrow vegetables, catch fish, collect eggs from your pets... Gather ingredients in all sorts of ways and show off your cooking skills!\n\nStory\nUpon an unknown sea floats an unknown island: Ripple Island.\nSurrounded by rich nature, the island was blessed with an abundance of fresh, delicious ingredients and was home to many skilled chefs.\n\nThen one day, a question popped into the head of the island's king, Dotella:\n\"What is the most delicious dish on this island?\"\n\nTo find the answer, King Dotella issued a proclamation to all the chefs on the island:\n\n\"A cooking tournament will be held to decide the greatest chef on the island! Whoever creates the best dish will be rewarded with a grand treasure!\"\n\nThis proclamation reached the ears of Kyle, a chef living on the outskirts of the island.\nKyle, who had always dreamed of making it big, immediately got ready and set off for the castle where the tournament would be held.\n\nChallenge Mode\nIn Challenge Mode, you can play with up to 4 players in local co-op.\nWork together with your family and friends to beat each stage!\n\nEveryone's Restaurant\nEnjoy massive co-op fun with up to 16 players online!\nTeamwork and dividing tasks are the keys to conquering up to 6 stages within the time limit!\nYou can also have up to 8 local players join an online session together!\nJump into online multiplayer and have a blast with your family and friends!\n\nVarious Ways to Play\nSolo Play\nFrom gathering ingredients to cooking, serving, and cleaning, you'll do it all by yourself.\nAim for victory by making the best decisions while running the entire operation solo!\n\n16-Player Co-op\nYou won't clear these stages without delegating roles!\nThe key to success is to watch your teammates' actions and figure out the best way you can contribute.\n\nAnd now... Let's get cooking!",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "1.93 GiB"
+	"size": "3.91 GiB"
 }

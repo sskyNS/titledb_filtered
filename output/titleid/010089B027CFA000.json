@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000122924/e3612156bcb98c73850886958ffbf2ab332f8eae90c30f50677e0a654ed194c7.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000122924/66b0dea2a41f8f3519c587029b28592e250d3f4d59b9567bdfb16179e76c36bd",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e3612156bcb98c73850886958ffbf2ab332f8eae90c30f50677e0a654ed194c7.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3121e2a09056ad08a82f85ef82174f6ca04fc1dd395c6a380af7d9f9aeb72d1c.jpg",
 	"publisher": "Digital Bandidos",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/609e9b5fc652c19ec27ac677ff3962b4472289d1c11b87f87e4f2a29ce39e489.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e14fc3948642439860c4f3ec57b06048b1f3719593e73158a1059cf762da91bc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c31d2d9ac94e31e5d1ffced3902c4148723cbf50203b360b4ac534f84fa3ba98.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9c11fc99e5527d4dc28c98357fa35a30e523f27fcf6e3884c2bab45d6bfe6928.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/138a7eddecb5b545da2314512cb58a2e96c7336d2f1a17a4357d77d63827fa87.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/496ff615e8b5d0f87d0d2e6bde8eb219232dd614621c85a6573ddd86dcbc77ef.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122924/609e9b5fc652c19ec27ac677ff3962b4472289d1c11b87f87e4f2a29ce39e489.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122924/e14fc3948642439860c4f3ec57b06048b1f3719593e73158a1059cf762da91bc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122924/c31d2d9ac94e31e5d1ffced3902c4148723cbf50203b360b4ac534f84fa3ba98.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000122924/496ff615e8b5d0f87d0d2e6bde8eb219232dd614621c85a6573ddd86dcbc77ef.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG",
+		"Other"
+	],
+	"intro": "Uncover the truth in a gothic time-loop mystery.",
+	"description": "Resthaven will be destroyed in six days. In this narrative roguelite, investigate your niece Amalia\u2019s disappearance, govern a cursed island colony and prepare for the coming cataclysm.\n\nWhen the cataclysm strikes, the island\u2019s fading guardian sends you back to the day of your arrival. The same six days begin again\u2014but you retain your memories and hard-earned advantages. Use what you learned in previous cycles to pursue new leads, make different choices and move closer to breaking the curse.\n\nINVESTIGATE AND GOVERN\n\nInterrogate more than 25 fully voiced townsfolk, each with their own motives, secrets and shifting allegiances. Trade and haggle with visiting merchants, upgrade local businesses and decide how Resthaven\u2019s scarce resources should be used. Every choice can reveal new leads, improve the colony or create fresh risks.\n\nVENTURE BEYOND THE WALLS\n\nFollow Amalia\u2019s trail through branching, card-driven expeditions into the island\u2019s wilds. Build a deck of resource and companion cards, choose who and what to bring, and face unpredictable encounters and eldritch horrors. Your preparation shapes how every expedition unfolds.\n\nMASTER THE LOOP\n\nEach time the cataclysm strikes, another six-day cycle begins. Invest in permanent skill upgrades and accept temporary blessings from the island\u2019s goddess, gaining powerful benefits balanced by dangerous consequences.\n\nThree main narrative paths and randomized expeditions reveal different pieces of the mystery with each playthrough. Master Resthaven\u2019s systems, win the trust of its people and uncover the truth before the curse consumes them all.\n\nA hand-drawn, graphic-novel art style brings Resthaven\u2019s world of gothic intrigue, mythology and cosmic dread to life.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Drug Reference",
+		"Violence"
+	],
 	"dlcs": [],
-	"size": "1.58 GiB"
+	"size": "2.89 GiB"
 }

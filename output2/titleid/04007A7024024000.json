@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000099778/ac85bd1e0dfb582adbaf796a26e9ee80d6294e248133d49d4feb017dba5379f2.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/9b2248976a6e4933ab701bab6cb72398_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/ac85bd1e0dfb582adbaf796a26e9ee80d6294e248133d49d4feb017dba5379f2.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6fa6027957e87b2704a4173b63009e950f8a7ce4ba506cb88912b3e465d150db.jpg",
 	"publisher": "Owlcat Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/026ec74c238316ee774d19dd6a6fdfd84c8af4d209ca299a4c71459196ed98a4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bd5d4ab619ac4d09dd069cbc213a511ef7f10d412fd2dbfa92bd0d6f8d9574a4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/21d16de1b41290df54a80958d63064583fbcb855e8b817e8b01c3f410d110edd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f0af57a1cf30ba6af897eec2d3420cd0712b9bf521849e0e45744e5329e659b8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/131a7d80dd36e0444d11ebee049df9427a7a5ab8ae1a18c2d99ec0f74e128098.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/783160b85190235dcd2acc2b58e1862c823cada6ee0cdef0d682906f81d56bcf.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099778/026ec74c238316ee774d19dd6a6fdfd84c8af4d209ca299a4c71459196ed98a4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099778/bd5d4ab619ac4d09dd069cbc213a511ef7f10d412fd2dbfa92bd0d6f8d9574a4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099778/21d16de1b41290df54a80958d63064583fbcb855e8b817e8b01c3f410d110edd.jpg",
@@ -11,13 +17,32 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000099778/783160b85190235dcd2acc2b58e1862c823cada6ee0cdef0d682906f81d56bcf.jpg"
 	],
 	"releaseDate": 20251211,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG",
+		"Adventure",
+		"Strategy",
+		"Action"
+	],
+	"intro": "Made in a close partnership with Games Workshop, Warhammer 40,000: Rogue Trader is a story-rich classical RPG from Owlcat Games.",
+	"description": "Explore the Koronus Expanse.\nBegin your adventure aboard your personal, giant voidship, traveling between the multitude of systems within the Koronus Expanse, a barely charted and incredibly perilous region of space. Despite being considered a backwater of the Imperium, this region encompasses an enormous stretch of the void, filled with dangerous creatures and prodigious opportunities for profit and exploration.\n\nYour decisions matter, Lord-Captain.\nDuring quests show your subjects mercy or disdain, stay faithful to the God-Emperor, or consort with enemies of Mankind - your every decision and every act, even in character creation, is changing the in-game open world and those who inhabit it.\n\nGather your crew.\nRogue Traders never travel alone. Gather your retinue of righteous heroes, twisted psykers, and perfidious xenos. All of them are ready to follow you into the darkness between the stars. They will offer you counsel, aid you in battle, and allow you to amass ever more power. In return, you can guide them through their own personal journeys, changing their destinies forever.\n\nPlan your actions carefully.\nSlaughter the enemies of Mankind in a fully-fledged isometric turn-based tactical combat. Take advantage of cover, the environment, and careful positioning to overpower your enemies. When that is not enough - use your companion`s powerful abilities to turn the tide of battle and achieve victory even in the direst of situations. Our video game adaption of the classic Rogue Trader ruleset allows an enormous number of possibilities for you to explore.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Language",
+		"Suggestive Themes",
+		"Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "32.20 GiB"
 }

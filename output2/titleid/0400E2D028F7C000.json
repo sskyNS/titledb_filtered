@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130219/db35a336dc1d52a585e18f5ce0d3bb85d38fb4bfd2fdcf71e367af5b51815b1b.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130219/c7ae5697adbd52e1ff916de894e0651e54104a7604468893ca4cda558bc25591",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/db35a336dc1d52a585e18f5ce0d3bb85d38fb4bfd2fdcf71e367af5b51815b1b.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9bbba81b09a78ddac123ba460a59fb6e3508767b654032bb0dc0bb3365238d06.jpg",
 	"publisher": "PQube",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/c88cccb4585f4948a1071398157d5f2c66ea2796d043fca3c9e03db2cf84845d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ad83f21c2600a4310ad805ac9cb5d9eed63f7d91f0cd3c00aa177e81dc2aa66e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d098818de4e0ab1c6977c3224e062b8740078df8a891fe0fba0bfde2987d2794.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9ee6d2f6c6b020585427a3de98a21eab8f776b1a2f1844f1f7af186233104b9c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/aee90ecbe290a58bfb3ce88e5d838aac87b884fce6d55fab703eab96f993cce9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/763add2ebec8d64a12474b045a278a82fbbc313ed24f48f12bdc8bb72f4ca470.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130219/c88cccb4585f4948a1071398157d5f2c66ea2796d043fca3c9e03db2cf84845d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130219/ad83f21c2600a4310ad805ac9cb5d9eed63f7d91f0cd3c00aa177e81dc2aa66e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130219/d098818de4e0ab1c6977c3224e062b8740078df8a891fe0fba0bfde2987d2794.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130219/763add2ebec8d64a12474b045a278a82fbbc313ed24f48f12bdc8bb72f4ca470.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Puzzle"
+	],
+	"intro": "Search for your lost sister in the decaying remains of a secluded town.",
+	"description": "The award-winning survival horror classic is back!\n\nFollowing the harrowing events at Wildberger Hospital, Caroline Walker hopes for a normal life with her sister, Anna. Yet in the months that follow, Anna is haunted by visions of violence and death, compelling her to create disturbing drawings that rapidly manifest into horrifying reality.\n\nDesperate to free her of this affliction, Caroline travels to the remote town of Villa Hess and a mysterious clinic nestled deep within the mountains of southern Chile. But behind the warm smiles of the facility\u2019s serene staff lies a sickening truth, and the sisters soon find themselves at the center of an entirely new nightmare\u2026",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Intense Violence",
+		"Partial Nudity",
+		"Strong Language"
+	],
 	"dlcs": [],
 	"size": "24.56 GiB"
 }

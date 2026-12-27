@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000114727/bd4cc428978092ce3fe302dd64e58e3af2d268187a4f8a4fdbb004ac4b805962.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/df7be5ea4f824c1696515fa2f7aafd46_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/bd4cc428978092ce3fe302dd64e58e3af2d268187a4f8a4fdbb004ac4b805962.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d0668c1a3376514bc657e03d46c874794f759ee0afa63d69b876270111348c7a.jpg",
 	"publisher": "THQ Nordic",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/6d10e24e78e482195def15f10106b161029ef794acb3705ffb20e6f20813cdbb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2bd64810765cd9b91cbb43f87e85e7ce821debfbcc9c725299a15c4851168b8d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/061cf4115e3b50084cb21a59db3570386be5ce25a5c1900d96152fe65f96142b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9593374cd661d9632dcc336617b0c99d881763a48e7b7e328bfa48a8670516c4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eb7bb24bbea228885122487281bfdf9705173339c582cbc6ccf0e99d3552b6ab.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114727/6d10e24e78e482195def15f10106b161029ef794acb3705ffb20e6f20813cdbb.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114727/2bd64810765cd9b91cbb43f87e85e7ce821debfbcc9c725299a15c4851168b8d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114727/061cf4115e3b50084cb21a59db3570386be5ce25a5c1900d96152fe65f96142b.jpg",
@@ -10,13 +15,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000114727/eb7bb24bbea228885122487281bfdf9705173339c582cbc6ccf0e99d3552b6ab.jpg"
 	],
 	"releaseDate": 20260915,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Explore 1960\u2019s Mother Earth and unload your trusty saucer all over her fictional cities",
+	"description": "Crypto is back with a license to probe. The alien invader returns, groovier than ever and now with genitals! Experience the swinging \u201860s in all its chemical-induced glory and take revenge on the KGB for blowing up your mothership. As you uncover the schemes of your enemies, you\u2019ll have to form alliances with members of the very species you came to enslave.\n\n+ Show those hippies who's boss using classic weapons and new technology like the Meteor Shower\n+ Explore 1960\u2019s Mother Earth and unload your trusty saucer all over her fictional cities\n+ Defend a much larger, much more open world from those who seek to undermine your mission\n+ Hoover up humans from different countries and grind them up into DNA cocktails to upgrade your skills",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Animated Blood",
+		"Crude Humor",
+		"Language",
+		"Partial Nudity",
+		"Sexual Themes",
+		"Use of Drugs",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "20.36 GiB"
 }

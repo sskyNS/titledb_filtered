@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131856/4ab1b5f167beab6dd67ff534a929e00923daa4d1d1cc600ac1a7f223ae8de471.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000131856/9c0436d83a03628c2e1cb0492d70c1524444621b94d5c67e120f6f74e63315d5",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4ab1b5f167beab6dd67ff534a929e00923daa4d1d1cc600ac1a7f223ae8de471.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/64b6adf5ab16cd111e0f1abeadd1ee82cc992d63752c46edb7246042008f3b32.jpg",
 	"publisher": "ROCKFISH Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/516a70c30092c6d26b3418217b5aaaf7e545241a68419c1457f3a61558820a77.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/72770cc37de89ceed4f5369e87bbb572c012e3950324b01553c8a3a7f77e9412.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1d514207791924eda606683486dc910e69e908086a25e994d6e675e392425ba0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f827d2e4dda4a2f52c570272585edf2abceb6a17cadb0749eca4327202312cc3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fddd9011e18dcad850efb40f369ce22477aa08f4c5b935b357c29f593d09e143.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/54a0bac2fa12f5c0b8ceacb381adfad6f3291d7363d1846e2573ef42900dfa6e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131856/516a70c30092c6d26b3418217b5aaaf7e545241a68419c1457f3a61558820a77.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131856/72770cc37de89ceed4f5369e87bbb572c012e3950324b01553c8a3a7f77e9412.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131856/1d514207791924eda606683486dc910e69e908086a25e994d6e675e392425ba0.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000131856/54a0bac2fa12f5c0b8ceacb381adfad6f3291d7363d1846e2573ef42900dfa6e.jpg"
 	],
 	"releaseDate": 20260812,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG",
+		"Shooter"
+	],
+	"intro": "Experience all of EVERSPACE 2 in one package with the EVERSPACE 2: Galactic Edition.",
+	"description": "This bundle collects all purchasable EVERSPACE 2 game content into one easy purchase.\n\nThis bundle contains:\n\nEVERSPACE 2\nExperience a 30 hour adventure in this fast-paced single-player spaceship shooter with exploration in space and on planets, tons of loot, RPG elements, mining, and crafting. Explore an exciting sci-fi story set in a vivid, handcrafted open world full of secrets, puzzles, and perils.\n\nEVERSPACE 2: Titans\nThe Dreadnought and Leviathan have arrived in Cluster 34. Collect new weapon and gear sets by tackling massive repeatable challenges. Discover two exciting storylines alongside a cast of new and returning characters!\n\nEVERSPACE 2: Wrath of the Ancients\nThe Ancients have awakened! Their wrath has laid waste to human settlements in Cluster 34, and the path of destruction leads to the Okkar Homeworlds. Take flight in this massive expansion containing a post-game storyline, exciting side quests, four new star systems, new weapons and gear, and the Wraith starfighter.\n\nEVERSPACE 2: Supporter Pack\nThe EVERSPACE 2 Supporter Pack opens up new cosmetic options for series megafans to customize ships. Contains more than 50 customizable additions including adjustable ship skins, decals, engine and thruster effects, and cybernetic glow lighting options.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Language",
+		"Mild Blood",
+		"Mild Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "34.43 GiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000119549/55e5df25911ba7578b0b620f9a42cd81e14c8ee937ce0b9aa4c98f12a02f7e1c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000119549/755c58b4e73f414a41e8ee07a0d81f93965de6d7ff67a3cb02b2f91c2914e0fd",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/55e5df25911ba7578b0b620f9a42cd81e14c8ee937ce0b9aa4c98f12a02f7e1c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/c75b4764b6797f98d8640e9fdc19fe05fe24188fc988d992d2ab794fe98c125b.jpg",
 	"publisher": "Mindscape",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/41625cb33538506c4b5ef31c709a6ae10be305c848ea2f628cdb6b4acbace878.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/33cb00a3e41176781f4896262ff8959fcddb29e5fcb137f474ebe21660b2b139.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5c8cdffa1b085882290de79a2fb0b235989a270fa6731461af8d4b470cb61776.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1cea8ebce21ac5f4a41917fa046702c1bf9ed1e3bafd0d8669a077f86fbcccec.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2de699875d7054d20e3450916cfcb72fde48e1cb03486411584089991dd8163f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/da9c797d740544f5dc3e3b0ef1db1ce09f3a3cb1198ec2f69b94878ba61dd3ed.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000119549/41625cb33538506c4b5ef31c709a6ae10be305c848ea2f628cdb6b4acbace878.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000119549/33cb00a3e41176781f4896262ff8959fcddb29e5fcb137f474ebe21660b2b139.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000119549/5c8cdffa1b085882290de79a2fb0b235989a270fa6731461af8d4b470cb61776.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000119549/da9c797d740544f5dc3e3b0ef1db1ce09f3a3cb1198ec2f69b94878ba61dd3ed.jpg"
 	],
 	"releaseDate": 20261117,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Simulation",
+		"Racing",
+		"Puzzle"
+	],
+	"intro": "Join Unicorn Academy as a first-year student in this beautiful adventure set on Unicorn Island.",
+	"description": "You are invited to join Unicorn Academy! Create a magical connection with your own unicorn and bond with Sophia, Ava, Layla and the other heroes from the series.\n\nStep into the magical world of Unicorn Academy and begin your very own adventure! Create your own first-year student at the academy and call upon the help of Unicorn Academy\u2019s favorite characters. Groom, race and bond with your unicorn. Embark on missions to stop Ravenzella\u2019s evil plot.\n\nIsland of Magic Features:\n\nForge Friendship Bonds\nThe closer you become with your unicorn, the more you discover their powers, skills and per-sonality.\n\nDiscover Unicorn Island\nDiscover hidden paths of the island and the academy. Wield the elemental magic of unicorns to beat challenges and mini games.\n\nBecome part of the Team\nSwitch between your character and your favorite heroes! You play as your own created char-acter, a first year at Unicorn Academy. Whilst exploring, you are joined by Sophia, Ava, Layla, Isabel, Valentina and Rory and wield the magic of their unicorns!\n\nDress Up Riders and Unicorns\nChange your hair, change your clothes, change your unicorn! Freshen up your look with cool outfits and hairstyles.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "3.55 GiB"
 }

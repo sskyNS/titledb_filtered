@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000133131/4f0cee0fc66fac22b4362148dba74f6779e4445343cc5cad4f21060a3e560517.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/095b4f5513ed4cb39e0f106f53f039e5_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4f0cee0fc66fac22b4362148dba74f6779e4445343cc5cad4f21060a3e560517.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e7976770b9129c51be25d452711524c34364999d1b0b87de3c38106de27231bc.jpg",
 	"publisher": "SAT-BOX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/b98d59c5cdbec7ec1643880ffa46b19d100eb3003b8374ffe8a2cc83c142a954.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/02c8ccdc1646bdae1e448e867144c98579854d7351fc9bc2b0a62f6bbfea89ea.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c573db91afba0ee10bbd37e0d6ba299b02fb71478ea2d7616a0e42ebfea4813d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/458b8f3d90d0de87455d8a005ee745d4dad0f20141fe62fb65382329e88ba689.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/39f056e2a93b70e94ed6f812518ec495abcc4114c3d0b048493503ea9d7cf85e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/43ab5556f9368617d6e5c9ae283c1bca1da849df3af89e521a065afb541f0c6a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133131/b98d59c5cdbec7ec1643880ffa46b19d100eb3003b8374ffe8a2cc83c142a954.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133131/02c8ccdc1646bdae1e448e867144c98579854d7351fc9bc2b0a62f6bbfea89ea.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133131/c573db91afba0ee10bbd37e0d6ba299b02fb71478ea2d7616a0e42ebfea4813d.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000133131/43ab5556f9368617d6e5c9ae283c1bca1da849df3af89e521a065afb541f0c6a.jpg"
 	],
 	"releaseDate": 20261022,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Simulation",
+		"Puzzle",
+		"Communication"
+	],
+	"intro": "Front desk, food and drinks, cleaning\u2014you've got to manage it all!\nTake on task after task all by yourself!",
+	"description": "Run a karaoke location solo in this frantic action game!\nDash around the venue handling tasks while customers keep pouring in!\nFeel the thrill of handling one task after another!\n\nFood orders, cleaning, and even unexpected trouble make this a busy job!\nTake care of each task as it comes up before time runs out!\nComplete them all, and you just might become a true solo shift master!\n\n[The Work Never Ends!]\nWork the front desk, serve food and drinks, clean the karaoke rooms and bathrooms, restock the drink bar, and more!\nWork efficiently to stay on top of it all!\n\n[Be Prepared for Trouble!]\nExchange microphones, repair karaoke machines, and answer the phone when it rings!\nBe ready to handle all kinds of unexpected tasks outside your normal workload!\n\n[Decision-Making is Key!]\nPrioritize your tasks!\nAssess the situation and move efficiently!\n\n[A Different Location Every Stage]\nEach stage features a karaoke venue with a different layout!\nLearn the locations of the front desk, karaoke rooms, and cooking area, and plan your moves accordingly!\n\n[Score Attack]\nYour performance affects your rating!\nWork quickly and accurately to achieve a high score!\n\n[2-Player Mode]\nPlay co-op as a worker and support robot team!\nSplit up tasks and work together to take on the karaoke rush!",
+	"languages": [
+		"ja",
+		"en"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "378 MiB"
+	"size": "435 MiB"
 }

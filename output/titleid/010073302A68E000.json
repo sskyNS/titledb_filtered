@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138523/857d51f944d2d1d4d7950a0e695b536a74c78bc78e68b25a8b37bb53fc304abf.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/053bbe29acdb4e03a032b7ea0757abc7_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/857d51f944d2d1d4d7950a0e695b536a74c78bc78e68b25a8b37bb53fc304abf.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/3368876ae0e347ebe6d5466065e7836cb83fe9a70804926b91af9acf08f9331c.jpg",
 	"publisher": "David Amado Fern\u00e1ndez",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/eae33679d5bd956542ae006e61ac94a90eff1cd61036ebd7ab185c52ef16005f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c6192b45da79785541537df7a5b266253617469f03a298f91bc451f59198a693.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/849106a1a28f2036f7adb628c71db2cac06977b033d4b0d9bd6f282eed4c7997.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ca42e77522c602aada70b4d4ea136b215a5b83cbaf119c6be08a728f8dc5a96c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c757238aa2698f5523e39cb47c0ef44acc9a9031c8a0543097d9b1a1393b3f14.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a2b065db318990ea9bdf6cbb8803e90a64d5f07d96e54a3e19816f8a7c622c21.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138523/eae33679d5bd956542ae006e61ac94a90eff1cd61036ebd7ab185c52ef16005f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138523/c6192b45da79785541537df7a5b266253617469f03a298f91bc451f59198a693.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138523/849106a1a28f2036f7adb628c71db2cac06977b033d4b0d9bd6f282eed4c7997.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138523/a2b065db318990ea9bdf6cbb8803e90a64d5f07d96e54a3e19816f8a7c622c21.jpg"
 	],
 	"releaseDate": 20261029,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Puzzle",
+		"Shooter"
+	],
+	"intro": "Infiltrate enemy bases, fight your way through and cut open new paths with your katana.",
+	"description": "HUNDRED FIRES: OPEN VECTOR \u2014 Episode 1 is a third-person action and stealth adventure set in an alternate Cold War.\n\nYou play as Merche, a guerrilla and expert thief sent on a mission that quickly turns into something much bigger. Armed with a katana, a pistol and automatic weapons, you'll have to infiltrate secret facilities, deal with enemy soldiers and uncover the secrets behind the mysterious Ancient Weapons.\n\nThe katana is at the heart of the game. Use it in combat, but also use it to cut through parts of the environment. Destroy obstacles, cut cables and structures, and find alternative ways through the facilities. Sometimes the best route is the one you make yourself.\n\nStealth gives you the chance to stay out of sight, study enemy patrols and find a way through without raising the alarm. But things don't always go according to plan. When you're discovered, you'll have to fight, escape or improvise.\n\nAlong the way, the game mixes stealth, close-quarters combat, firearms, environmental puzzles, exploration and more unexpected situations, including vehicle sections and encounters with powerful machines.\n\nAt the centre of the story are the Ancient Weapons \u2014 mysterious technologies from an unknown civilization. What they are, where they came from and why different forces are searching for them is only the beginning.\n\nInfiltrate when you can. Fight when you have to. Cut your own way forward.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"it",
+		"nl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.56 GiB"
 }

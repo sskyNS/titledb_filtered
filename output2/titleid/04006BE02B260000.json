@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000143129/7062a4e666bfddb989a4a1f9a84cb582aace2a2851e304b50161a608feff27a8.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000143129/79f2d03010f954aaae8a79db9d2c5411f3e8940c0857f1eb584c05480c41d6f4",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/7062a4e666bfddb989a4a1f9a84cb582aace2a2851e304b50161a608feff27a8.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/642f9e90d3fe701dda6b651d009d67347207a204291b4f6cd9c00f01295eb77e.jpg",
 	"publisher": "Aeternum Game Studios",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/1f0c2c25b0595db0607fbef706f677bd508dfaf43c0e878a06fd04bfba61fc0f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/499b77a5121af9619cee522af24f56a8efb949f3088fc571fcd184d791d49ad4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b52e492d3991d969fecd95485b2d6e8b883a5289908d3d8f094131e55575e09a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4cb8c9a55643117f466fd03cb7651f50b9e2c5ed6c15e9d476503d5556921b40.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5d52d3b3487bd6183af702c35cc93d233bd80e80d48817b8907542ef07d9e515.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/31615dc5893aa17e9dc58c82423bf7aee32b5458d9dbcac69f4804356c0c22e8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000143129/1f0c2c25b0595db0607fbef706f677bd508dfaf43c0e878a06fd04bfba61fc0f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000143129/499b77a5121af9619cee522af24f56a8efb949f3088fc571fcd184d791d49ad4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000143129/b52e492d3991d969fecd95485b2d6e8b883a5289908d3d8f094131e55575e09a.jpg",
@@ -11,13 +17,33 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000143129/31615dc5893aa17e9dc58c82423bf7aee32b5458d9dbcac69f4804356c0c22e8.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Platformer"
+	],
+	"intro": "Become the Queen of Light, explore a vast, hand-drawn interconnected world, awaken new powers and face epic bosses to stop the Supreme God Chaos.",
+	"description": "Aeterna Lucis is our purest metroidvania yet, and the sequel Aeterna Noctis fans have been waiting for. Step into the role of the Queen of Light, explore a vast interconnected world, awaken new powers and push further and further in a hand-drawn adventure crafted with the stained-glass art of the Aeterna Universe.\n\nNew to the saga? Start here. Aeterna Lucis is the sequel to Aeterna Noctis and continues its story, but it can be your first game in the Aeterna Universe. And if you fall in love with it, play Aeterna Noctis afterwards to uncover many more details of the story.\n\nFor the first time, two ways to experience Aeterna:\n\n\u2022 Aeterna Mode \u00b7 Pure Metroidvania: a balanced experience between exploration and combat, perfect for adventure lovers. Recommended for most players and for discovering Aeterna Lucis for the first time.\n\u2022 Lucis Mode \u00b7 NoctisVania: far more intense platforming challenges and relentless bosses. Designed for hardcore players, or for a second adventure after Aeterna Mode.\n\nA WORLD TO EXPLORE\nGolden cities suspended among the clouds, jungles that awaken at night, forgotten temples, caves of sand and rock, and depths bathed in light. A huge interconnected map, full of secrets, alternative routes and side quests, that invites you to get lost and come back stronger.\n\n\u2022 A vast, connected world: every region has its own identity, its own inhabitants and its own dangers.\n\u2022 Secrets everywhere: hidden paths, optional challenges and rewards for those who explore every corner.\n\u2022 Allies and quests: gather support to stop the collapse of Aeterna.\n\nPOWERS THAT TAKE YOU FURTHER\nThe Queen of Light moves with an agility never seen before in the saga. Awaken brand-new abilities, combine them at your own pace and discover how far you can go.\n\n\u2022 Precise movement: dash, jumps and traversal with far more polished controls.\n\u2022 New abilities: offensive and passive powers that expand the way you explore and fight.\n\nAGILE COMBAT, EPIC BOSSES\nAn agile combat system, weapons exclusive to the Queen of Light and final bosses that are a visual, sonic and gameplay spectacle.\n\nTHE ART OF AETERNA\nStained-glass art and hand-drawn detail in every setting, every enemy and every character. The entire Aeterna Universe pulses with a single style, accompanied by a soundtrack that ranges from the most epic to the most serene.\n\nLIGHT AGAINST CHAOS\nAfter the ending of Aeterna Noctis, the balance between Light and Darkness has been broken. The Queen of Light awakens alone in a world on the brink of the abyss and must challenge the Supreme God Chaos to uncover the truth about the curse of the two monarchs.\n\nDialogues, item descriptions and environmental storytelling enrich the story without ever slowing your progress. Every corner holds a new detail about the Aeterna Universe.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Use of Alcohol",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "2.89 GiB"
 }

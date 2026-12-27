@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140388/d00f167478cb951fd41f29691ce38d099b160816e48c14b1ff61029915432eff.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/97b3c531a84b4964879f04b134cf0f13_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d00f167478cb951fd41f29691ce38d099b160816e48c14b1ff61029915432eff.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/eec150bc1fe2dae8cff724be262b2db85c39997578e4e08a1c44e36899be6508.jpg",
 	"publisher": "EpiXR Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3d64049f40d2351d2bc3923d102997cbf4412c4cdc2a9d6dbd27afb230b07c9b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/63c2f1b05fad1223ac155dc083db087a1df58021693a8920d9620a120bb180f8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/79eb4d881e3e8123feba683272559f69ff80f911b0e7847a25a9ac7df5ab0cd2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dd88df42d1e20c533737a18f4e3f1df8246e577950bf9f3558e023c3a64dcfc0.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eac4e7aad41ab6b2b0c7b9152446718643722d95ec128106020fdde60ff3cbae.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c8a124cfc75f534d15874a0355a5a8e9ed28063838f1f2f162554d7d463cec41.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140388/3d64049f40d2351d2bc3923d102997cbf4412c4cdc2a9d6dbd27afb230b07c9b.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140388/63c2f1b05fad1223ac155dc083db087a1df58021693a8920d9620a120bb180f8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140388/79eb4d881e3e8123feba683272559f69ff80f911b0e7847a25a9ac7df5ab0cd2.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140388/c8a124cfc75f534d15874a0355a5a8e9ed28063838f1f2f162554d7d463cec41.jpg"
 	],
 	"releaseDate": 20261126,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Adventure",
+		"Education",
+		"Puzzle",
+		"Simulation"
+	],
+	"intro": "Fly as a lost soul through an Asian spirit world and collect 220 soul fragments, each unlocking the story.",
+	"description": "Rebirth Blossom: The Lotus of Life opens in the quiet space between life and death. You are a lost soul, called back from the edge of oblivion and sent on a single task: to save a princess from a dark power creeping across an ancient, Asian-inspired land. But nothing in the spirit world is quite as simple as it seems.\n\nYou drift forward on gentle wings, free to steer wherever you like. Floating among the scenery - petals over sleeping gardens, fog in the bamboo, light spilling from stone lanterns - are glowing soul fragments. Fly into one and a memory awakens: a voice, a moment, a piece of the story. Each stage holds 20 fragments to find, and across 11 stages that's 220 passages that slowly piece the whole tale together. Gather every fragment in an area and the way forward opens.\n\nThis first chapter is calm, beautiful, and quietly mysterious - a story of duty and rescue, with the first faint hints that something darker waits beneath. There is no pressure and no way to fail: drift into a hazard and you simply return to your last moment of progress, so the focus stays where it belongs - on flying, listening, and uncovering the truth.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "5.36 GiB"
 }

@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000134441/d6afd7a8e7eedd6a9275a88795b99ffd28069b435497a970317d5ac2e5325983.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000134441/caf047cce0bc385220f96ff670bf95506ba2c5d0d0f5aa99ea9d36cf1c06838f",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d6afd7a8e7eedd6a9275a88795b99ffd28069b435497a970317d5ac2e5325983.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/6e77bc2948469e902990fd21d71964e8e64236eb3e79ce544498dc27c0335642.jpg",
 	"publisher": "Playstack",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/3f1188a4ce2052eb2b7ad374c086421fc516916b1025e8905bff16cf6a64592d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/34e8c95b459f756138d19f3045d2285274974adc799e2859aeb49bf586cd5796.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fa1ead6a28ae2a262a17d3483771f86a1b141609aee28912446112649f3313ea.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c93823cff9815640752961523b2aa6aa291f434fc626e987d09b59af6258fd5a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ae2b04054ed16b7bd833b1edbafdbc55335dbca2063f8b1ac5341a78afec1e5d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134441/3f1188a4ce2052eb2b7ad374c086421fc516916b1025e8905bff16cf6a64592d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134441/34e8c95b459f756138d19f3045d2285274974adc799e2859aeb49bf586cd5796.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134441/fa1ead6a28ae2a262a17d3483771f86a1b141609aee28912446112649f3313ea.jpg",
@@ -10,13 +15,20 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000134441/ae2b04054ed16b7bd833b1edbafdbc55335dbca2063f8b1ac5341a78afec1e5d.jpg"
 	],
 	"releaseDate": 20260929,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy",
+		"Arcade"
+	],
+	"intro": "Lead the Invasion. Master the Dice. Break the Game.",
+	"description": "Humanity had a good run, Now it\u2019s time to take back what\u2019s yours. Dive into a dice-based roguelike deckbuilder where your tactical decisions, not luck, determine the fate of the planet.\n\nBuild your own Invasion\n\nBuild a growing alien force on a turn-based grid where every placement matters. Each turn you can acquire different units, artifacts, budges and chrono. Place your invaders strategically in the grid to enhance your scoring potential.\n\nManipulate the Dice\n\nDice aren\u2019t a game of chance here, they\u2019re your most powerful tool. With \u2018Chrono\u2019 you can strategically reroll your dice and restock the shop to draft your most vital units.\u00a0 You can transform a bad roll into an unstoppable chain reaction. Use \u2018budge\u2019 to\u00a0 manipulate your dice throw to build the exact combo you want. Even, align your dice in pairs, triples or quadruple to ignite devastating combos.\n\nBe the Commander\n\nEach commander brings a distinct strategic approach, specialized synergies and XP scaling possibilities unlocking new ways to dominate. Each equipped with unique perks and artifacts so each run gives you new ways to send your attack score into the stratosphere.\n\nEarth won\u2019t be destroyed without a fight. Beware, the legendary Pilots from StarVaders will show up to protect the planet, each armed with unique abilities designed to disrupt your invasion.\n\nBreak the game\n\nExperiment with absurd synergies and push the game\u2019s systems to their absolute limit. Discover a broken combo that launches your score into orbit and out smarts the pilots.\n\nDicevaders has been optimised for Nintendo Switch\u2122 2.\n\nEnjoy enhanced precision with optional Joy-Con\u2122 2 mouse controls.",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
 	"size": "1.30 GiB"
 }

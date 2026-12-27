@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119400/a28a81253e919298beab2295e39a56b7a5140ef15abdb56135655e5c221b2a3a.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000119400/63b7bf23f4770c88042bd79120f18ce6f139f49ab3ab9a0ee105f5e9e4467d62",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a28a81253e919298beab2295e39a56b7a5140ef15abdb56135655e5c221b2a3a.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/63b7bf23f4770c88042bd79120f18ce6f139f49ab3ab9a0ee105f5e9e4467d62.jpg",
 	"publisher": "Mojang",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/36619fd96e2d169e6bce5eda626ef7ede441b47b35206dc02259768fde70d79a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f7c9d9171f74257d685fda5215df5ca68849f60b74b2dd50891d1056e3f0319.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/99f1d7d939feb8f71150f3725581119c0dc99109d3332293f1cb8bf0270892ad.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/30e41f02ddb63aebe6bd5c7627175e51668fde6d0a3b54e96d55a745f5636342.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9f85f3909b09507f48649ed70b87a9732c8759843c78a1dfa535ac4667521cf5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5f489e1a2f0c51ac6f3e5c2519dffd3dbc2981046c199acfa344584027c97dc7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119400/36619fd96e2d169e6bce5eda626ef7ede441b47b35206dc02259768fde70d79a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119400/9f7c9d9171f74257d685fda5215df5ca68849f60b74b2dd50891d1056e3f0319.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119400/99f1d7d939feb8f71150f3725581119c0dc99109d3332293f1cb8bf0270892ad.jpg",
@@ -11,13 +17,36 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000119400/5f489e1a2f0c51ac6f3e5c2519dffd3dbc2981046c199acfa344584027c97dc7.jpg"
 	],
 	"releaseDate": 20261027,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"Strategy",
+		"Simulation"
+	],
+	"intro": "Create, explore and survive alone or with friends.",
+	"description": "CREATE. EXPLORE. SURVIVE.\u00a0 Build anything you can imagine, uncover mysteries, and face thrilling foes in an infinite world that\u2019s unique in every playthrough. There\u2019s no wrong way to play!\n\nVIBRANT VISUALS*\nVibrant Visuals is Minecraft\u2019s biggest official visual enhancement \u2013 delivering a dazzling cosmetic upgrade with a new modern graphics pipeline and an array of visual improvements. Sunrises are more vivid, water reflects, forests become shaded, and more!\n\nINCLUDES THE SUPER MARIO\u2122 MASH-UP PACK\nExplore a custom Mario-themed world in the Super Mario\u2122 Mash-Up Pack, with Vibrant Visuals enabled! The pack also features 15 tracks and 40 player skins inspired by the iconic Super Mario\u2122 series.\n\nCreate\nBuild anything you can imagine in the ultimate sandbox game.\u00a0\u00a0\n\nExplore\nUncover the mysteries of an infinite world that\u2019s unique in every playthrough.\n\nSurvive\nTake on challenging foes, thrilling landscapes and perilous dimensions.\u00a0\n\nPLAY TOGETHER**\u00a0\nHave a blast with friends, whether you\u2019re sitting on the same couch in split screen or miles apart in cross-platform play. Connect with millions of players on community servers or join your own private server with up to 10 friends with Realms Plus.\n\nEXPERIENCE MORE\nCreator-made add-ons, thrilling worlds, and stylish cosmetics are available on the Minecraft Marketplace. Marketplace Pass (or Realms Plus) includes 150+ worlds, skin & textures packs, and more \u2013 refreshed monthly.\n\nNintendo Switch\u2122 2 Features:\n\nVIBRANT VISUALS* - Dig into your Minecraft adventure on the Nintendo Switch\u2122 2 system with Vibrant Visuals support and embark on a journey across a world with enhanced lighting and shadow effects. Enjoy Vibrant Visuals enabled content across Minecraft Marketplace.\n\nCARRY OVER DATA FROM THE NINTENDO SWITCH\u2122 VERSION - Nintendo Switch\u2122 worlds can be carried over, so you can pick up right where you left off.\n\nINCLUDES THE SUPER MARIO\u2122 MASH-UP PACK - Explore a custom Mario-themed world in the Super Mario\u2122 Mash-Up Pack, with Vibrant Visuals enabled!\n\n*Vibrant Visuals not available in some gameplay, including split-screen and when using certain Marketplace Worlds and content.\u00a0\n\n**Cross-platform play requires Microsoft Account. Online multiplayer functionality requires a Nintendo Switch Online membership (sold separately).",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Users Interact",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
 	"size": "1.48 GiB"
 }

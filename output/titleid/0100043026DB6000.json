@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000116479/c2920cb36f6477d5014399a7288f6719ade157cbdb6d8b265f0eae447876dd9c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000116479/a6c755557d39b6fd35f62cf1611ca5c2b59cfe5ebe58724b6a9a277b220affab",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/89c3cb56ba204e260fdd79ff527a0e01a51fbe8703fd0325e14a4370bdc70fdb.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/b6ab89e8a4361afe843d0d54769628615d6d2dc800904506adacb4d3ca8d82c6.jpg",
 	"publisher": "eastasiasoft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/f29e2a663c479f3300fa5c9d64b7323fb0ddfad381648baa7f094d2643f6dfce.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/62af55da0999506cdaf0ab7b08501a2cc3aa57037ff94c30c856de1f458b52fa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/02fa181616dc494bfc391da13c3aeeb07c4b894979da0a269acec55beb515355.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1f29094009d33fad31a86de7e686e2b6be0e9b27f135f38d83b7762542e6dcd5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a8d3b5f9c8e853533312d86790dc3d12e3f8cddec4ae51bcdc933e55d7609bf2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/514b403a4ec1cefb5a862953844ef294329dd80fbc43d44d58292e0a786adb00.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116479/f29e2a663c479f3300fa5c9d64b7323fb0ddfad381648baa7f094d2643f6dfce.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116479/62af55da0999506cdaf0ab7b08501a2cc3aa57037ff94c30c856de1f458b52fa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116479/02fa181616dc494bfc391da13c3aeeb07c4b894979da0a269acec55beb515355.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000116479/514b403a4ec1cefb5a862953844ef294329dd80fbc43d44d58292e0a786adb00.jpg"
 	],
 	"releaseDate": 20261014,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Shooter",
+		"Action",
+		"Arcade"
+	],
+	"intro": "Collect the crystals and reclaim your future as you survive bullet hell mayhem in a post-apocalyptic world!",
+	"description": "Shockwave Triggers is a vertical scrolling shoot\u2019em up where you\u2019ll choose between 2 pilots \u2013 the fast and versatile Amira, whose crystal-sensitive sister has been kidnapped, and the slower but more powerful Turbo B, a mechanic determined to take down the supreme leader of the WW army!\n\nEnjoy anime-style cutscenes and a pumping soundtrack as you blast through 6 unique stages of bullet hell mayhem. Collect crystals from destroyed enemies, initiate shockwaves to cancel incoming projectiles into gems, deploy super attacks and upgrade your ship with character-specific armaments!\n\nUse the shop system to earn new features or buy extra credits, choose from multiple difficulties to suit your playstyle, fill your gallery with unlockable art and use the jukebox feature to enjoy the game\u2019s original soundtrack. Team up for local co-op play, dare to challenge Boss Rush mode and test your skills against online leaderboards!\n\n\u2022 Blast off for vertical scrolling shoot\u2019em up action across a post-apocalyptic wasteland!\n\u2022 Gather crystals to trigger powerful shockwaves and cancel enemy projectiles.\n\u2022 Choose from 2 pilots, each with unique strengths and weaknesses!\n\u2022 Enjoy bullet hell gameplay and anime-style cutscenes set to a pumping original soundtrack.\n\u2022 Use the in-game shop system to unlock new features or gain extra credits.\n\u2022 Adjust difficulty, challenge Boss Rush mode, team up for local co-op and more!",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 2,
+	"rating": 7,
+	"ratingContent": [
+		"Mild Violence"
+	],
 	"dlcs": [],
-	"size": "156 MiB"
+	"size": "208 MiB"
 }

@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000122800/e0648dcd1bce24bfe802b32a79024ea0e0cd776abfe3e436d119e80b20382906.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5483af621f8c4a4883c1e41100c75851_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e0648dcd1bce24bfe802b32a79024ea0e0cd776abfe3e436d119e80b20382906.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/87f2f321c1e71fc6f7a9515439f3657eb71bf67389e793fd4b1835faf199c6c3.jpg",
 	"publisher": "HAMSTER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cbb9b656ef0307f8056fddeb0475012b4459fb68016e93ab3376d3131d7168b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4c8caf1f5254e7b9db0b9d11ee8e2202a32ab1a1ef90c9b9723f57fb418d6267.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c54efeb4379ff1589e82570fef72ab69c5faafbcbe9e6d1648aca960bd08c6d3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/eaa83cc89aa779fb3a0588b10e334b85daf5460c551731fd395302d43ac50073.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/26c77346ed9f94b2cda485b92d36089ec1ca0ea6d9dd2e04eb8bca99dbd88046.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/63d4ed2c37caecff83a075d96bfa30a57528032541e71a0fc49adb77cc963ed4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122800/cbb9b656ef0307f8056fddeb0475012b4459fb68016e93ab3376d3131d7168b4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122800/4c8caf1f5254e7b9db0b9d11ee8e2202a32ab1a1ef90c9b9723f57fb418d6267.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122800/c54efeb4379ff1589e82570fef72ab69c5faafbcbe9e6d1648aca960bd08c6d3.jpg",
@@ -11,13 +17,23 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000122800/63d4ed2c37caecff83a075d96bfa30a57528032541e71a0fc49adb77cc963ed4.jpg"
 	],
 	"releaseDate": 20260723,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Arcade",
+		"Racing"
+	],
+	"intro": "Never Seen Before?! An Active Racing Game!",
+	"description": "\"ARMADILLO RACING\" is a racing game released by NAMCO LIMITED (current Bandai Namco Entertainment Inc.) in 1997.\nControl an armadillo that rolls as it picks up speed, and head for the finish line through obstacle courses filled with unique events, or sprint courses designed for pure racing enjoyment. Finish in 1st place and you can enjoy a fun bonus game, too!\n\nThe \u201cArcade Archives\u201d series is developed with the concept of faithfully reproducing classic arcade games. It also includes convenient features such as difficulty and screen settings, rewind, rapid-fire, and multiple save slots. In addition, players can compete for the best scores with players around the world through online rankings.\n\u201cArcade Archives 2\u201d adds a new \u201cTIME ATTACK MODE\u201d to the lineup of \u201cORIGINAL MODE,\u201d \u201cHI SCORE MODE,\u201d and \u201cCARAVAN MODE\u201d included in the Arcade Archives series. In \u201cTIME ATTACK MODE,\u201d players compete to clear the game as quickly as possible, regardless of the score achieved. VRR (Variable Refresh Rate) support has also been added, allowing gameplay to be reproduced even closer to the original arcade experience.\nPlease enjoy these iconic arcade games that defined an era with the \u201cArcade Archives\u201d series!\n\n*The options menu and manual are available in Japanese, English, French, German, Italian, and Spanish.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "320 MiB"
 }

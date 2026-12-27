@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140209/cdb0dd82ef69f6faaf9a71576eb5cf8b0fef54b556516aa03dd0498ca413ab5d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140209/af58eb7cf458eac65490940dfd6401aad5ed4f18bafb59169cb981daa9fad7fd",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/cdb0dd82ef69f6faaf9a71576eb5cf8b0fef54b556516aa03dd0498ca413ab5d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4bee983aba36a632846b89ce30329fbea602d551f2b1cc850741ab8b4edbdc43.jpg",
 	"publisher": "Achimphang Studio",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/fc454a4af8121e0e43dd5bda740a5fba263a86a5dc314bf039ba50d57e1f8ba5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d87028796aa30abdf27a34465849505245b1e6ad8907ac69a121be5d019eb2f5.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/95eb9dc7849c81a654239a4c3624c9640245b86648885e142b63b7dea7a5837c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0d7becd8e14672cf73d4c606c038f8e55c6765bca68a2aa2d063b75afe3d6f2e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d11d877ca4075aa7894fd56569cf17c712a12b17e2f69bb67ba98c4394391bd8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/a5b00b6c52ddb02ea01f506c1fbba4407d2b9728a8a7511c004cf3a3e1722952.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140209/fc454a4af8121e0e43dd5bda740a5fba263a86a5dc314bf039ba50d57e1f8ba5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140209/d87028796aa30abdf27a34465849505245b1e6ad8907ac69a121be5d019eb2f5.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140209/95eb9dc7849c81a654239a4c3624c9640245b86648885e142b63b7dea7a5837c.jpg",
@@ -11,13 +17,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140209/a5b00b6c52ddb02ea01f506c1fbba4407d2b9728a8a7511c004cf3a3e1722952.jpg"
 	],
 	"releaseDate": 20261218,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Other",
+		"Arcade",
+		"Puzzle"
+	],
+	"intro": null,
+	"description": "This is a super difficult game where you try physics-based puzzles using chopsticks.\n\u30fbPick up and move food from plate to plate with chopsticks to solve puzzles.\n\u30fbThe movement of chopsticks are accurately based on physics.\n\u30fb3-second rule: Even the food you dropped is still OK for 3 seconds.\n\u30fbThere is no known correlation between performing well in the game and improving actual chopstick skills.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "960 MiB"
 }

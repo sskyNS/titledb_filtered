@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000123388/d8629e8781cb5eaeda73076efefedb5689195a14740304153b0d3de448a4c476.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/614421e4ec954be5b3b95e0cf5be16e0_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d8629e8781cb5eaeda73076efefedb5689195a14740304153b0d3de448a4c476.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/d633e430d86483822a695c9ff081614c430cdfc6816ad786d7a694b74d2ed4a2.jpg",
 	"publisher": "SHIFT UP",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7f1af9dd4a5ff71899d6b2871817dffe3a19b00f439efe8fa3c27b9a5efba4f7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/261b41ef1dbab9eb54572624ed0a94ca10bc741cad53bb36a60e8e4be45a0801.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c2ee306d4377943715b965446dff8cf7d2a4a50a1ee459b05f46c9333d230a5c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e4a33a905e35de973281def197ea6ede0b896e9777bea13ea35cc1c387deefbc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6c06d3bea641f90cf5647eff30f7c5074f014df1db4a016bae5ff14541a9d32f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/51ace69a800ba9c6e23ccdabdea7ed096fabe550a2c90bd8b025c5f5fa682de1.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123388/7f1af9dd4a5ff71899d6b2871817dffe3a19b00f439efe8fa3c27b9a5efba4f7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123388/261b41ef1dbab9eb54572624ed0a94ca10bc741cad53bb36a60e8e4be45a0801.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123388/c2ee306d4377943715b965446dff8cf7d2a4a50a1ee459b05f46c9333d230a5c.jpg",
@@ -11,13 +17,37 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000123388/51ace69a800ba9c6e23ccdabdea7ed096fabe550a2c90bd8b025c5f5fa682de1.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"RPG",
+		"Adventure"
+	],
+	"intro": "Reclaim Earth for Humankind in this stylish fast-paced Action Adventure.",
+	"description": "The future of humanity hangs by a thread.\n\nEarth has been devastated by mysterious, powerful creatures known as the Naytiba. With the planet lost, the last survivors of humanity fled to a Colony in outer space.\n\nEVE, member of the 7th Airborne Squad, descends from the Colony with a single mission: reclaim Earth and save humankind.\n\nBut as she battles the Naytiba across the ruined remains of civilization, uncovering fragments of the past, EVE begins to realize that her mission is far more complicated than it first appeared. The deeper she ventures into the fallen world, the more she discovers that almost nothing is as it seems.\n\nEXPERIENCE RAZOR-SHARP ACTION\nEngage in fast, stylish combat as you carve your way through the ruins of Earth. Master fluid attack combos, unlock powerful new abilities and weapon upgrades, and face intense boss encounters that will test both your reflexes and strategy.\n\nEXPLORE A HAUNTINGLY BEAUTIFUL WORLD\nDiscover a stunning post-apocalyptic Earth brought to life through breathtaking science-fiction environments. From desolate city ruins to mysterious landscapes, every location blends beauty and horror in unforgettable ways.\n\nUNCOVER A POWERFUL HUMAN STORY\nFollow EVE on a gripping journey filled with mystery, difficult choices, and emotional revelations. Piece together the truth behind humanity\u2019s fall and confront the hidden forces shaping the fate of the world.\n\nThis edition also includes content from the 'Stellar Blade\u2122 x NieR:Automata\u2122' and 'Stellar Blade\u2122 x GODDESS OF VICTORY: NIKKE' DLCs.*\n\n*Some included content becomes available after progressing through the main story.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Language",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "25.28 GiB"
 }

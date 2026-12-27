@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137935/d0a8e1faeb998342d9793e81c27558eb8257d98889a52fc027cceee8664bc33e.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137935/356e8ca7f80867cfd73eff567fc79ea0c41f490d39d8c9ef9ef0f9c8e9da6234",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d0a8e1faeb998342d9793e81c27558eb8257d98889a52fc027cceee8664bc33e.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/80f9310afb53028d5851cd4ea61d4337a36c415f0a94cf45e265eb28517b4b92.jpg",
 	"publisher": "Pancake Games",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/7bd4e3ea7c3b3a6c62865d281c7e276df6ce4e68c1e63bccf517a4ea7fe1a151.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/abd546c52879ad0cab38f71ab03f576785cc4b2c855428890178fab92a3d2f0e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5b3ecaf18e59c2d77ff6ab1c72b3297b510c0691bd4c7ea681ac46a4e4641a2d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d5cb60d0354d2c68059c6ce17e2d852bea2720d03c77da3c12bbc59a542b8ed7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/968b52331d5c4e8d499d3e787c3a621e560aed56f40e0f0d879b4ecd95b22efe.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/040ac25a5e1e0bef5eeabdd33738f83c3530f5ed3cdd6576389a49761755ef33.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137935/7bd4e3ea7c3b3a6c62865d281c7e276df6ce4e68c1e63bccf517a4ea7fe1a151.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137935/abd546c52879ad0cab38f71ab03f576785cc4b2c855428890178fab92a3d2f0e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137935/5b3ecaf18e59c2d77ff6ab1c72b3297b510c0691bd4c7ea681ac46a4e4641a2d.jpg",
@@ -11,13 +17,26 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137935/040ac25a5e1e0bef5eeabdd33738f83c3530f5ed3cdd6576389a49761755ef33.jpg"
 	],
 	"releaseDate": 20261017,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Adventure",
+		"Simulation",
+		"Sports"
+	],
+	"intro": "A fishing adventure where every cast takes you further.",
+	"description": "One small boat. One simple rod. A whole valley waiting beyond the next haven.\n\nFishing Valley Remastered is a quest-driven fishing journey where every trip takes you a little farther. Travel from haven to haven, meet new characters, take on quests, and unlock new waters filled with new species and challenges to discover.\n\nEvery catch can move your journey forward. Sell your haul to upgrade your fishing gear and boat, opening the way to more distant waters and tougher catches \u2014 or keep your favorite fish and give them a home in your own aquarium.\n\nSome species are easy to find. Others may take the right location, the right equipment, and a little more skill. Chase rare catches, complete your collection, follow the story, or simply take the boat out and enjoy the peaceful rhythm of fishing at your own pace.\n\n\u2022 Travel from haven to haven and take on quests along the way\n\u2022 Discover and collect a variety of fish species\n\u2022 Upgrade your fishing gear and boat to reach new waters\n\u2022 Keep your favorite catches and grow your own aquarium\n\u2022 Follow the story or simply enjoy fishing at your own pace\n\nFishing Valley Remastered brings the original adventure back with refreshed presentation, refined gameplay, and a renewed focus on exploration, progression, and the satisfaction of one more cast.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"pl",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "1.57 GiB"
+	"size": "1.86 GiB"
 }

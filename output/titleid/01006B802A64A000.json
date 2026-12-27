@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138434/e3de5e03661301b18f706bb590a5b8149cdf5a4f2779b5f8f714c77782e88c55.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000138434/82d751a1a4bd111aa9192ddaadc9e3de7d1c126d228e4c421a3579a48f683327",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e3de5e03661301b18f706bb590a5b8149cdf5a4f2779b5f8f714c77782e88c55.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5ed5ac2d5f6428f637a234eb4792d0bf016778639650f73aa1fdd79a83e8244e.jpg",
 	"publisher": "Three River Games (3RG)",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/23512dc21ac6327d9cea9b8ee81a07adb306e4c61b501e0cb135c5cc79c38ff8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9239b83eac689a8a2ee7f1331a3cb5350d1dc2985cd329e4e50fa7eecd5d2129.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0c2303c3b8696ec25f5a059e944fc44011ba176dd670c462ec5778272779622b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/047e1a9d39cdaf3a9d11370d2831200a408644d31faa42d5300872864cd84c5a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1c161885dd3f45e7c0745ae7519d330ca11c2b712f695c27da10ce77ad733d06.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/80aa04fa0a0f35cc1cb8b92abe2e6c4a7c16f6c7d8d7a7e60b7f301847f6784f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138434/23512dc21ac6327d9cea9b8ee81a07adb306e4c61b501e0cb135c5cc79c38ff8.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138434/9239b83eac689a8a2ee7f1331a3cb5350d1dc2985cd329e4e50fa7eecd5d2129.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138434/0c2303c3b8696ec25f5a059e944fc44011ba176dd670c462ec5778272779622b.jpg",
@@ -11,13 +17,25 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000138434/80aa04fa0a0f35cc1cb8b92abe2e6c4a7c16f6c7d8d7a7e60b7f301847f6784f.jpg"
 	],
 	"releaseDate": 20261203,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation"
+	],
+	"intro": "Your cat has torn the supermarket apart.\nPick up, stock shelves, buy skills, collect stickers.\nNo time pressure at all, until the store opens again.",
+	"description": "You brought your cat to work. Not a great idea: half the store is scattered across the floor, every shelf is empty, and the shop is supposed to open tomorrow morning. Time to roll up your sleeves.\n\nPICK UP AND STOCK\nYou walk through the supermarket, pick products up off the floor, and bring them to the right shelf: fruit and vegetables, drinks, frozen goods, pet supplies, books, and much more. Every correctly stocked product earns money, and every completely filled shelf slot grants XP.\n\nSKILLS\nAt the tablet, you can buy skills that make the job easier: more carrying capacity, a Shelf Finder that shows you matching shelves, Restock, which brings matching products to you, or the Dunk Shot, which makes thrown products land in the correct shelf by themselves.\n\nSTICKERS\nWith every level-up, you choose one of two stickers for your album. They grant money, shorter cooldowns, or a longer duration for your skills. There are ten to collect.\n\nTHE CAT\nIt roams through the store, lets you pet it, and occasionally shares cat facts, almost none of which are true. Meanwhile, Rudi Regal, the store manager, sends you emails explaining what he thinks of cats.\n\nNO TIME PRESSURE\nThere is no clock and no failure. Putting a product in the wrong shelf costs nothing, it just doesn\u2019t count. Your progress is saved, and you continue whenever you want. And once the last product is in its place, you open the store and receive your receipt showing everything you accomplished.",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"ru",
+		"pl",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
-	"size": "601 MiB"
+	"size": "679 MiB"
 }

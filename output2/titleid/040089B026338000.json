@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112751/b11ce8c992ebceca47f7358993a9089211eeff6fab1e35de950cf02508f11da3.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000112751/02afff4da73057ef545816736890404304431dd93abc2997965fcd4fe36ae9b4",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9e68b7f2f7fed7d3677bd71dd6c688bac98de9c70b493f9f0f0d81ac1fd3dd40.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/8184f060b10818ac9852aa5eb319ca062251ef1e5c65d97171214fcfb5d7076b.jpg",
 	"publisher": "Gameloft",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/951c594f2574cbcfe1b825f8d4bca496e0b090d26b982a5339d6e4ecc0bc722a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/46dea93056ba8985a890a3298cdc6b3b052072f36eb6ae61950d76aaa975594c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0dae4366132de81b20dafac7faf120d6be3e6b0c6f98dc7d892166c652172857.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/6c31d19e65ce3b451e89c0895f9847b206955dc693cc8cde5a85cc50b8a49710.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/01a8c14868ed2373900f9f29a1a90a1c939566068dfa36d98e9563e56c66d9e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ec5316d73195dec49c6b1de8fc415d2636e3a7e978e2389b7058b7466effe735.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112751/951c594f2574cbcfe1b825f8d4bca496e0b090d26b982a5339d6e4ecc0bc722a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112751/46dea93056ba8985a890a3298cdc6b3b052072f36eb6ae61950d76aaa975594c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112751/0dae4366132de81b20dafac7faf120d6be3e6b0c6f98dc7d892166c652172857.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000112751/ec5316d73195dec49c6b1de8fc415d2636e3a7e978e2389b7058b7466effe735.jpg"
 	],
 	"releaseDate": 20261015,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Adventure",
+		"Puzzle",
+		"Education"
+	],
+	"intro": "Explore Bluey's world like never before, play games & snap fun memories!",
+	"description": "EXPLORE BLUEY'S WORLD LIKE NEVER BEFORE!\nPlay, explore, and capture moments with Bluey and Bingo in this photo-powered adventure across familiar spots from the show. Snap memories solo or side-by-side with a second player, discover Australian wildlife, and turn in-game moments into real fun for Real Life.\n\nSAY CHEESE!\nBluey and Bingo have found Dad's old camera (back from when he was cool). Travel around Bluey's hometown of Brisbane as you snap photos of the games you play, chase bin chickens and uncover hidden surprises. Each snapshot is saved to your own scrapbook, where you can keep your best moments.\n\nFUN FOR EVERYONE\nA second player can join in to explore and strike a pose, while the main player leads the adventure behind the camera. Hang out with Muffin, Chloe, Winton and more of Bluey's friends wherever you go, play with loads of toys and jump into games from the show, like Shadowlands and Magic Cauldron.\n\nDISCOVER AND VISIT BLUEY'S FAVORITE PLACES\nPlayers can explore many of Bluey\u2019s most beloved play spots from the show. Chase water dragons on the riverbank from the episode \u201cIce Cream,\u201d capture the city skyline from the lookout in \u201cThe Sign,\u201d and revisit even more iconic moments brought to life in the game. Race Barky Boats down a stream, play I-Spy while travelling between locations, and uncover familiar scenes from the world of Bluey.\n\nPLAY FOR REAL LIFE!\nPacked with tips that turn game time into play for Real Life time! Find new ways to play with everyday things in the world around you, turning cushion forts and cardboard boxes into the next big adventure. Explore, play and discover in the game, then take it off the screen and keep the fun going.\n\nSNAP, CAPTURE AND COLLECT\nBuild your scrapbook one snap at a time. Every photo unlocks stickers inspired by the friends, wildlife, and games you come across. Arrange these stickers, paint them however you like, and dress up Bluey and Bingo with costumes you unlock along the way.\n\nBluey's Happy Snaps has no in-game purchases and no online play.\n\nFully localized voiceover in the following languages:  Spanish (Castilian), Spanish (LATAM), French, Italian, German, Japanese, Portuguese (Brazilian), and Mandarin.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": [
+		"No Descriptors"
+	],
 	"dlcs": [],
-	"size": "2.89 GiB"
+	"size": "3.01 GiB"
 }

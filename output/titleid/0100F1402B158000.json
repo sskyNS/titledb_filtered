@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000142979/e1e6699d44656add7f78f35e58d2c6417157c91955a207730692be16a95d263f.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c652bda92b364605878ca63f26780169_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e1e6699d44656add7f78f35e58d2c6417157c91955a207730692be16a95d263f.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/88236f52d48aeeaf02b47c6790983c0e4a89b0fca3218563bfb7d3d9f08f87d5.jpg",
 	"publisher": "Piotr Rochala",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/387ef9194f3b94fc0c95de61abafd77748c56cf45353b9c76b3c2229b703105f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fd2253683c2e6a28f2aebdd3235a4aff84cf8d6360067f07bee48fc7d4e83c91.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/dda46471fc8740bbf4763c515b3a19f8cd41c8f8bd5874a6243d7a528472b66a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5e12fc3096b5248e016f58ad94aee51b065eef1641aa2c2c6d2c241ecb025a98.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/781d7784f1bfed6b651647634596805888772dc5cd606eb11dd4ea6518b9caca.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/4c9e01158e699af0c8e2895158d63bbec608f74d99a25bc1b76f4afda302aa1e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142979/387ef9194f3b94fc0c95de61abafd77748c56cf45353b9c76b3c2229b703105f.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142979/fd2253683c2e6a28f2aebdd3235a4aff84cf8d6360067f07bee48fc7d4e83c91.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142979/dda46471fc8740bbf4763c515b3a19f8cd41c8f8bd5874a6243d7a528472b66a.jpg",
@@ -11,13 +17,19 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000142979/4c9e01158e699af0c8e2895158d63bbec608f74d99a25bc1b76f4afda302aa1e.jpg"
 	],
 	"releaseDate": 20270107,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Action",
+		"Arcade"
+	],
+	"intro": "Cross lines. Cut the string. Win the Golden Kite Cup.",
+	"description": "Kite Fight is a kite fighting game on a world tour of kite festivals. Cross your line over a rival's, saw until one string snaps, and fight your way from a backstreet rooftop to the Golden Kite Cup.\n\nPull to climb, let out line to dive, and let the wind do the rest. A taut line cuts; a slack one slides away. Read the tension, pick your moment, and send their kite drifting off over the rooftops.\n\nFeatures:\n\nRoad to the Championship: a career across festivals from Gdansk to Jaipur, Kabul, Hamamatsu and Rio\nRivals who each fight their own way\nBattle: quick fights, or hand a Joy-Con\u2122 to a friend for couch versus\nArcade: pop balloons against the clock\nSky Rhythm: fly to the beat of an original soundtrack\nKite Designer: build your own fighter and take it into battle",
+	"languages": [
+		"en"
+	],
+	"numberOfPlayers": 2,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "148 MiB"
 }

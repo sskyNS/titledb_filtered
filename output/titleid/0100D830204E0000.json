@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000085882/9b4072e52f3fb56cb5b3f42fae6c03f0309f32a1ca445759cf93a55eac931c35.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000085882/350a6e2c2320695032962cba419b1be9b05f9172559e0a4261eabae4ff72a1eb",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9b4072e52f3fb56cb5b3f42fae6c03f0309f32a1ca445759cf93a55eac931c35.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/9d40637357c7b0470805a8d45a7c6d0b9ae2d634d19b5a959a1bb2e08a4409d6.jpg",
 	"publisher": "Excellent Rectangle",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/545c789903054da868aa79d616ce4343691cb5ab00ff9241630dc317a6a98974.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/9801ec85d1120b86edabf37fadd9df02c1fa8b9b59f2b768497dcaacb87beacc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5ca78a2236fde4ad586feb6c7bb80ddbadd6d9925a9c05c0999d92de60ff077c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7af9ae09bcb57abf54c78689d9ab0bbdf764692e653bef6f75a5d744c297e7f3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cdb598655afba11ee40201f0e2ce495d2e1ae1452b35eff2a6df559670bae7fb.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e997a6c75f1590c8b93f1473019c838b5bd05c784e6a2da6d6bdf816e176f25e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000085882/545c789903054da868aa79d616ce4343691cb5ab00ff9241630dc317a6a98974.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000085882/9801ec85d1120b86edabf37fadd9df02c1fa8b9b59f2b768497dcaacb87beacc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000085882/5ca78a2236fde4ad586feb6c7bb80ddbadd6d9925a9c05c0999d92de60ff077c.jpg",
@@ -11,13 +17,24 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000085882/e997a6c75f1590c8b93f1473019c838b5bd05c784e6a2da6d6bdf816e176f25e.jpg"
 	],
 	"releaseDate": 20261023,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Sports",
+		"Arcade",
+		"Action",
+		"Party"
+	],
+	"intro": "Embark on an epic hockey roguelite adventure and build your ultimate team.",
+	"description": "Explore a gorgeous roguelite hockey world where every choice matters on your journey to restore hockey to its former glory. Hire unique players, manage your benchwarmers, discover synergies between them, choose new abilities, bribe the referees, visit the Blademaster for upgrades and a lot more.\n\nCRAFT YOUR TEAM\nTake control of Angus McShaggy and lead your squad across a world filled with rival teams, strange characters and increasingly ridiculous challenges.\n\nHit the Training Center to boost your attributes, visit the No. 1 Fan to unlock a new player talent, or stop by the Infirmary to sacrifice a player... for the good of the team.\nBut this isn't a regular hockey season. Lose and your run is over. Start again, take a different route, build a different team using your new unlocks and discover new combinations along the way.\n\nFACE TEAMS THAT DON'T PLAY BY THE RULES\nYour opponents aren't interested in playing ordinary hockey. Take on cheating referees, farting princesses and the most sinister opponents of all: the Golfers.\n\nFace teams with their own players, abilities, strategies and occasionally absurd interpretations of the rules. Learn how they play, adapt your strategy and figure out how to counter their strengths before they end your run.\n\nMASTER EVERY SQUAD\nEach Squad introduces its own twist on the game and can completely change how you approach a run.\n\nBuild your roster by hiring Free Agents with the GM Squad, embrace the physical side of hockey with the Violence Squad, go back to old-school hockey physics with the Retro Squad, or forget the wrist shot entirely and blast away with the Slapshot Squad.\n\nDEEP AND REWARDING GAMEPLAY\nTape to Tape combines fast-paced arcade hockey with responsive controls, big hits, one-timers, saucer passes, desperate saves and plenty of opportunities to send your opponents flying.\nEasy to pick up but with plenty to master, the game rewards good positioning, passing, timing and learning how to take advantage of your team's strengths.\n\nKEY FEATURES\n\u2022 A hockey roguelite campaign where every run brings a new path, opponents, events and opportunities to build your team\n\u2022 All the replayability and progression of a roguelite, built around fast-paced arcade hockey\n\u2022 Face a colorful cast of unique rival teams, each with their own players, abilities and ridiculous ways of playing hockey\n\u2022 Experience the entire campaign solo or in local couch co-op\n\u2022 Fast, responsive arcade hockey featuring big hits, one-timers, saucer passes, dekes, rebounds and desperate saves\n\u2022 Keep coming back with persistent unlocks, including new players, abilities, Relics and Squads\n\u2022 Challenge your friends with up to 4 local players in Play Now, Tournament, Shootout and other game modes",
+	"languages": [
+		"en",
+		"fr"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Crude Humor",
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "1.24 GiB"
+	"size": "2.00 GiB"
 }

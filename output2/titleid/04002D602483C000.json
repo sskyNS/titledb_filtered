@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000106684/9436c59d41a292f2c7218c8d2ad33aeb1882c4352ac9f71d354f250098c0e0d4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/033ce8b7c3ee4b278cbf1ae61729c61f_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/9436c59d41a292f2c7218c8d2ad33aeb1882c4352ac9f71d354f250098c0e0d4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/4ab03c896c6daf85a05ec859baa7eda348151516fc68cde75dc1f93c056d5634.jpg",
 	"publisher": "D3PUBLISHER",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/792503012f298e5fb20a7a6104e92df02a580e4d07a6053f48a71ac2f782430c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/badf7d855fd9916805cfcc82b046a73c71c8a236f99b2ede227801cc7a31942d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/77502759fe35b949cb024990370c4a4201a8f12193247185abde7e016783aa52.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/92c18a2e5fc13b1bfd1e1de7aa89c67c77294b24686a537dffdfa4c9f91e063a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5098732eac09728f475a29c36432a9c35e1d13837e2b47e09edb58b22098dc8c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/27dfca25096cdaf586dd64ea047bb8d2f37b7507693443204b9867fd679e38af.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106684/792503012f298e5fb20a7a6104e92df02a580e4d07a6053f48a71ac2f782430c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106684/badf7d855fd9916805cfcc82b046a73c71c8a236f99b2ede227801cc7a31942d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106684/77502759fe35b949cb024990370c4a4201a8f12193247185abde7e016783aa52.jpg",
@@ -11,13 +17,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000106684/27dfca25096cdaf586dd64ea047bb8d2f37b7507693443204b9867fd679e38af.jpg"
 	],
 	"releaseDate": 20260129,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Party",
+		"Multiplayer"
+	],
+	"intro": "The super popular \"Run for Money\" game is coming to Nintendo Switch\u2122 2 !\nExperience your very own \"Run for Money\"!!",
+	"description": "The hit Japanese game show \u201cRun for Money\u201d is coming to Nintendo Switch\u2122 2!\nThe game retains the show\u2019s signature runner mechanics, and for the first time in the series, this edition  introduces the all-new \u201cHunter Mode\u201d!\nNot only can you play as a runner escaping from hunters, you can also become a hunter and capture the runners!\nThis edition features five original stages: \u201cWonderland,\u201d \u201cAirport,\u201d \u201cHarbor,\u201d \u201cFantasy,\u201d and \u201cDiver City.\u201dJust like in the TV show, runners will face a variety of missions during each stage!\nClear all the mission and aim to make a successful escape!!\nThis latest edition also brings enhanced multiplayer features!\nAll 5 original stages are available for local and online multiplayer matches!\nIn online battles, the new \"Hunter VS Runaway Mode\" lets up to 12 players (4 Hunters, 8 Runaways) face off!\nLet's all have a blast playing Run for Money!\n\nThis title is playable only on Nintendo Switch\u2122 2.\nPlease note: This is a different product from \"Run for Money: Hunter vs. Runner!\nWhich side will you win!?\" previously released for Nintendo Switch\u2122.\n\nSave data and additional content from previous versions are not compatible with this version.\nBe sure to avoid accidental or duplicate purchases.",
+	"languages": [
+		"ja",
+		"en"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": [
+		"Mild Fantasy Violence"
+	],
 	"dlcs": [],
-	"size": "1.54 GiB"
+	"size": "3.91 GiB"
 }

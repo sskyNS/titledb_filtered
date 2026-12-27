@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000105942/0c72a534282bbae5922a7abb9b0a9817b6b25ed9c5d9f5a3f7a9d688a657aa3c.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2d921cc51b92402f801262e26c4e02cd_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0c72a534282bbae5922a7abb9b0a9817b6b25ed9c5d9f5a3f7a9d688a657aa3c.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/eafd3b270b37674820b195b265d5d3f8b6609041131aa86e10af5691a02f8ae4.jpg",
 	"publisher": "KOEI TECMO AMERICA",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ae7ecb96ad56aa9249fb61ae110821ee68b383dae5e45fc158ca340930220f80.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/b33503934dc4140d09ef7fddbf82b721ddbe70ca0c58dbc6d1d367382e743b62.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/51b47447fa45822f2c13e21dfd6de8b0de9d02d473ea821aee443fc39bee0dbd.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2f2c4b6c155bfd5c82c761bf978f318bb4a8fae94921017f5fc5f8762ecb089c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/77ab93415a80a1a3e40d838db92309bce4c7206121557ce4256f42521998b04a.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105942/ae7ecb96ad56aa9249fb61ae110821ee68b383dae5e45fc158ca340930220f80.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105942/b33503934dc4140d09ef7fddbf82b721ddbe70ca0c58dbc6d1d367382e743b62.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105942/51b47447fa45822f2c13e21dfd6de8b0de9d02d473ea821aee443fc39bee0dbd.jpg",
@@ -10,13 +15,27 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000105942/77ab93415a80a1a3e40d838db92309bce4c7206121557ce4256f42521998b04a.jpg"
 	],
 	"releaseDate": 20260312,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure"
+	],
+	"intro": "Together, always.",
+	"description": "About FATAL FRAME II: Crimson Butterfly REMAKE\nThe full remake of the second installment in the FATAL FRAME series titled FATAL FRAME II: Crimson Butterfly.\u3000This Japanese-style horror adventure game follows twin sisters who become lost in an abandoned village haunted by vengeful spirits. Using the Camera Obscura\u2014a device that can capture and seal away the impossible\u2014they fight ghosts as the story unfolds.\nThis title has undergone a complete overhaul, with improvements to everything from visuals and audio to the core gameplay systems and controls. The signature Camera Obscura mechanic, used to capture and fend off spirits, remains a key feature, now offering richer and more engaging gameplay in both exploration and combat. In addition, the new \"Holding Hands with Mayu\" mechanic adds a heartfelt touch, letting you experience the deep bond between the sisters like never before.\n\nFATAL FRAME II: Crimson Butterfly Beautifully Remade\nThe graphics, sound, and controls have all been rebuilt from the ground up. Character textures, including skin and clothing, have been refined to the highest detail, and Minakami Village has been meticulously recreated with a focus on light and shadow, bringing its dark and ominous atmosphere to life with stunning realism.\nWith 3D sound, you can feel the presence of spirits more vividly and closely. Immerse yourself in the chilling experience of exploring a haunted village.\nSide stories and new areas have been added, offering players a deeper and more immersive experience in the world of FATAL FRAME II: Crimson Butterfly.\n\nEnhanced Camera Obscura Battles\nThe iconic gameplay of repelling spirits using the Camera Obscura remains intact, while introducing new features such as Focus, Zoom, and Filter Switching.\nFilters offer unique functionalities for both combat and exploration, allowing players to adapt to attacking spirits and uncover the mysteries of the cursed village.\n\nA Digital Deluxe edition of FATAL FRAME II: Crimson Butterfly REMAKE is also available. Please be careful to avoid duplicate purchases.\n\nFor more information, visit the official website.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"ko"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "27.35 GiB"
 }

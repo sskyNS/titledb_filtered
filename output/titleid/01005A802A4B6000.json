@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000137830/c8cdc5c7a4ba22ce626f8d20dcc80c9a07601d8b5f7e26139d7e00d49a86e980.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/db634ebc2c1743648ba4311edb2539da_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/c8cdc5c7a4ba22ce626f8d20dcc80c9a07601d8b5f7e26139d7e00d49a86e980.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/75ff2f70df66615e2bb1a00f1c3a05b5d4ca48da69e32a4c86e4a018cb0f2b88.jpg",
 	"publisher": "SAT-BOX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/ba8a2d52e3e20afcad5c7a0138e6e7ed656959d4b2118e2184a4edb2a2ac64b4.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/fe430038c13f8a2da611c7fd2c8f56bc2fbea0c10ab720af7b1f45ff3cf23d1e.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/8a860c97afab07522311b889ac5f247d23e1aa29c4b6ccc0899c27a258dc453a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/5ac7642bc8c3302f0616f2cee0e9e4f1bd5e0a634ab0ebf375d32073b29d9d07.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/cf539f2ed4531a940d91e1ebb424bc142dc638b7558d518164a152f835147dfc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137830/ba8a2d52e3e20afcad5c7a0138e6e7ed656959d4b2118e2184a4edb2a2ac64b4.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137830/fe430038c13f8a2da611c7fd2c8f56bc2fbea0c10ab720af7b1f45ff3cf23d1e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137830/8a860c97afab07522311b889ac5f247d23e1aa29c4b6ccc0899c27a258dc453a.jpg",
@@ -10,13 +15,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000137830/cf539f2ed4531a940d91e1ebb424bc142dc638b7558d518164a152f835147dfc.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Party",
+		"Puzzle",
+		"Communication"
+	],
+	"intro": "Get ready for a delicious karaage-making challenge!\nMake tons of karaage and watch your food cart prosper!",
+	"description": "Let's make karaage on Nintendo Switch\u2122!\nMarinate the meat in sauce, coat it in batter, and fry it until crispy!\nPack up the finished karaage and add toppings to match each order!\nShare Joy-Con\u2122, and up to 4 players can play together!\nReach for the ultimate high score!\n\n\u300aRules\u300b\nMake karaage to order!\nKeep cooking until time runs out!\n\n\u300aHow to Play\u300b\n1. Marinate the meat in sauce\n\n2. Coat it in batter, then fry until crispy!\n\n3. Pack the right number of karaage and choose the correct topping!\n\n4. Serve the order to the customer! The more closely you match the order, the more points you get!\n\n[Score Attack]\nFill orders one after another and aim for a high score!\nMake as much karaage as you can and climb the leaderboards!\n\n[Battle]\nCompete in karaage-making battles with up to 4 players!\nAim for the highest score and put your skills to the test!",
+	"languages": [
+		"ja",
+		"en"
+	],
+	"numberOfPlayers": 4,
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "116 MiB"
 }

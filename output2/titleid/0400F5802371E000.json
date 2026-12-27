@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097552/f99dbc32812e3e5bfde26349fcb85cff78c0be993133009b98a19476b8742f86.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000097552/f3d61166a53c383afaaf592c364796b7ef842298f0343c1620ecf0905bf337bf",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f99dbc32812e3e5bfde26349fcb85cff78c0be993133009b98a19476b8742f86.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/a7a8f15c044eaa59c8f9e2db77b2f13f24876c9626936193cccb610fce992329.jpg",
 	"publisher": "Bandai Namco Entertainment",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/42a4ff5a63b85f0d46c3def7966780022898f5749b79507a7618f16c840a4a62.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/178d1d1843017066fd1f7bc433c7009e02380993d3798ba59996b5e341cdb690.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7ead56c3fb94dc4c412b57dc2a407ca2b410af60e3ec035bf5dc1d7255d6aba9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/163f600299da9a2b4c27a2886e9f112dc2ca971dd3d1b94842c6f98f2c44de3f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0ae382993d3e6b9dad75b20813854fa8dc09d596b04bc1e4f1645ad4175b382a.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7f9f00260a42cb30f4441bf1a8fd2f7eb8b23534c79885338d444d1b53616b59.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097552/42a4ff5a63b85f0d46c3def7966780022898f5749b79507a7618f16c840a4a62.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097552/178d1d1843017066fd1f7bc433c7009e02380993d3798ba59996b5e341cdb690.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097552/7ead56c3fb94dc4c412b57dc2a407ca2b410af60e3ec035bf5dc1d7255d6aba9.jpg",
@@ -11,13 +17,35 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000097552/7f9f00260a42cb30f4441bf1a8fd2f7eb8b23534c79885338d444d1b53616b59.jpg"
 	],
 	"releaseDate": 20260828,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "Rise, Tarnished",
+	"description": "With over 30 million copies sold worldwide, ELDEN RING is an award-winning, action RPG set in an authentic dark fantasy world. Explore treacherous dungeons and face epic boss battles.\n\nThe ELDEN RING Tarnished Edition includes the original 2022 Game of the Year ELDEN RING, the expansion SHADOW OF THE ERDTREE, and new armor and customization features for Torrent\u2019s appearance.\n\nTHE CRITICALLY ACCLAIMED FANTASY ACTION RPG.\nRise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands Between.\n\n\u2022 A Breathtaking World Full of Excitement and Mystery\nA vast world where open fields with a variety of situations and huge dungeons with complex and three-dimensional designs are seamlessly connected. As you explore, the joy of discovering unknown and overwhelming threats await you, leading to a high sense of accomplishment.\n\n\u2022 Create and Build Your Own Character\nIn addition to customizing your character's appearance, you can freely combine the weapons, armor, and magic that you equip. You can develop your character according to your play style, such as increasing your muscle strength to become a strong warrior, or mastering magic.\n\n\u2022 An Epic Drama Born from a Myth Created by George R.R. Martin\nA multilayered story told in fragments. An epic drama in which the various thoughts of the characters intersect in the Lands Between.\n\n\u2022 Play Alongside a Massive Worldwide Community\nIn addition to multiplayer, where you can directly connect with other players and travel together, the game supports a unique asynchronous online element that allows you to feel the presence of others.",
+	"languages": [
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"th",
+		"pl"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 17,
+	"ratingContent": [
+		"Blood and Gore",
+		"Language",
+		"Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "40.99 GiB"
 }

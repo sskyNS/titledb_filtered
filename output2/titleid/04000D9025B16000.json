@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110905/943ac82193671174ecae54dabc8c85897b561153d830d86ac288476d3a9d02e4.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000110905/20a536f4ecb1c181833d8b5c2883658699248da7754bb0565610697f81389f20",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/943ac82193671174ecae54dabc8c85897b561153d830d86ac288476d3a9d02e4.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/78381a5273a9e9e87110f42db748d906fd4761a497b13cfd8e3d774fc06e067e.jpg",
 	"publisher": "Mojang",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/abd4a34aeb0c99f08c9659a565dd557b0910defd2662bfb6620b85b739cf6a85.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1024a2a09b6480480dec17a86e93831d33b6d0979f9a810f74a1cc5758e982b6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e8c2a105778868f6dba1a471525caf95ebedee7ca713b3eb181e44b155117ad7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3706a21528993ea68782fb1a87a1dd47083707cc30c96558d337cde58a475e48.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/c5c33cb276e468188a060a7363f1121f0c2626021a5a3de13582a2802f49dee8.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d5708b150ad987bd6ee4288d2ddefe65d959d161dd4c0dbe92cc0bb7ad591d54.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110905/abd4a34aeb0c99f08c9659a565dd557b0910defd2662bfb6620b85b739cf6a85.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110905/1024a2a09b6480480dec17a86e93831d33b6d0979f9a810f74a1cc5758e982b6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110905/e8c2a105778868f6dba1a471525caf95ebedee7ca713b3eb181e44b155117ad7.jpg",
@@ -11,13 +17,34 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000110905/d5708b150ad987bd6ee4288d2ddefe65d959d161dd4c0dbe92cc0bb7ad591d54.jpg"
 	],
 	"releaseDate": 20260929,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Action",
+		"Adventure",
+		"RPG"
+	],
+	"intro": "A new threat descends upon the Overworld...",
+	"description": "Minecraft Dungeons II is here with more action, more loot, and more adventure. Step through the rift and fight where no hero has been before: the Sift, an uncharted dimension teeming with threats, mysteries, and breathtaking beauty. Gear up and customize your playstyle to face your toughest enemies yet in explosive battles. Brave the unknown as a lone hero, team up with friends in couch, online and mixed co-op, or find allies through matchmaking. The illagers\u2019 plot is already underway, and their cruelty is only matched by their power. Stop them \u2013 or lose the Overworld to their corruption.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"pt",
+		"de",
+		"it",
+		"nl",
+		"ru",
+		"ko",
+		"zh-Hans",
+		"zh-Hant",
+		"pl"
+	],
+	"numberOfPlayers": 4,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"In-Game Purchases"
+	],
 	"dlcs": [],
-	"size": "6.06 GiB"
+	"size": "6.84 GiB"
 }

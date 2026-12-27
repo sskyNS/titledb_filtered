@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140732/4f6895dd9e88aed553c4403210f928fcf6ad2bd8451fe296d1b6b3db75784209.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140732/7c5494c4cfec9a95f6021dd885a61200d5a45dc49813511c0a029637d15002df",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4f6895dd9e88aed553c4403210f928fcf6ad2bd8451fe296d1b6b3db75784209.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/5323bf320a96d94c0f2d96c7784b50deb7a2011f0d28e7c69a1769a69363f98f.jpg",
 	"publisher": "REDDEER.GAMES",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/cc80ce022a46128c272b49864e9a64da0eab2ef2c6238f285fb4d0f2ddcc6d0c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/3833a430c6afa1352227f51ea78c2c0ace54d31457772f7f6528bbf3ea8cda76.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f42bacc3728f6f8b1864a87ab635707e79c2400a63d2fbf3fa8a323cec2f04f9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/1b83f3fb7bfaebc81aab4e5191b5200f552f22c57e8782248f5a6882a50c8886.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/612c931a5417f85fee290551eed7cb85f65e439c076dad33fbef5fccb740ad95.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/ca62bdc933b6f1f740bb606ab367211731c68a32d4a51cc94b4fc168bbbbe8b9.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140732/cc80ce022a46128c272b49864e9a64da0eab2ef2c6238f285fb4d0f2ddcc6d0c.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140732/3833a430c6afa1352227f51ea78c2c0ace54d31457772f7f6528bbf3ea8cda76.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140732/f42bacc3728f6f8b1864a87ab635707e79c2400a63d2fbf3fa8a323cec2f04f9.jpg",
@@ -11,13 +17,21 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140732/ca62bdc933b6f1f740bb606ab367211731c68a32d4a51cc94b4fc168bbbbe8b9.jpg"
 	],
 	"releaseDate": 20261112,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Simulation",
+		"Practical",
+		"Strategy",
+		"Lifestyle"
+	],
+	"intro": "A cozy store organizing simulator for anyone seeking calm. Over 10,000 items await their place - collect plushies for tidy shelves as each store sparkles again.",
+	"description": "Bring a messy Corner Shop and a big SuperMart back to order, one item at a time. Find where everything belongs, earn a plush for every full shelf and grow your skill tree. Easy to start, hard to put down.\n\nProducts are scattered across the floor, piled up in the aisles and hiding in quiet corners. It\u2019s up to you to find them a home: fruit and veggies settle into baskets, frozen pizza goes back into the freezer, and every item finds its spot.\n\nBegin in the Corner Shop, where 2,260 items fill 8 departments and 8 cute plushies wait to be found. The SuperMart ups it to 8,023 products across 15 sections and 15 more plush friends. That\u2019s 10,283 things to put right, and the quiet joy of seeing every shelf fall into place.\n\nWith charming characters, playful products and a warm, peaceful atmosphere, even the biggest mess feels like an invitation to unwind.\n\nSKILL UPGRADES:\nGive your inner neat freak a few superpowers. Pull in matching products with Magnetic Hands, highlight items by category and scan shelves to see what belongs where. Gain experience and unlock upgrades to carry more, reach further and move faster.\n\n\n\nKEY FEATURES:\n- 10,283 items in 2 stores: The Corner Shop (2,260 items, 8 departments) and The SuperMart (8,023 items, 15 departments).\n- Every product has its place: snacks, fruit, frozen food, instants noodles, juices, bakery, beauty and much more.\n- Collect 23 cute plushies as you go and enjoy the satisfaction of a spotless store.\n- 21 skills and upgrades to carry more, move faster, highlight items by category and scan shelves.\n- Charming characters, cute products and the calm joy of a perfectly stocked shelf.\n- Relaxing, satisfying tidying in a cozy world.",
+	"languages": [
+		"ja",
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 6,
+	"ratingContent": null,
 	"dlcs": [],
 	"size": "2.94 GiB"
 }

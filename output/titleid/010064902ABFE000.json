@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000140730/507e776d7c7837019ef24470d6bd82eb303082ee5bd082d27eb3463d553caaaf.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b22506cd34794db48298b2de489ed931_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/507e776d7c7837019ef24470d6bd82eb303082ee5bd082d27eb3463d553caaaf.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/0566e284fc86eb0a3c9ab9866730ad7a58b33d719d51f8ef162a96ef8d70f9b8.jpg",
 	"publisher": "AM Factory",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/e7fbb76ae1ea5a9f4890d7b4d2dc7e862ab71f476b5b1959317c21ae936a4044.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/e9f24656a4e27d19ca5944d34f2dbc5cc7ce32b14b1a32bfb3b10274857e6ea6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2b230612ddbfb48f1871ecdc27e9926c702cb5582450300f7a39b45a6d28546c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7cc50914a114ab8c8e393ea4b1e9d19218dd5017460b299c3d75ed8b6f2042e9.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/326050818518c81abc2a265f164ddef2fb73b124d67e15089d0833adb7bb30c3.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140730/e7fbb76ae1ea5a9f4890d7b4d2dc7e862ab71f476b5b1959317c21ae936a4044.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140730/e9f24656a4e27d19ca5944d34f2dbc5cc7ce32b14b1a32bfb3b10274857e6ea6.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140730/2b230612ddbfb48f1871ecdc27e9926c702cb5582450300f7a39b45a6d28546c.jpg",
@@ -10,13 +15,22 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140730/326050818518c81abc2a265f164ddef2fb73b124d67e15089d0833adb7bb30c3.jpg"
 	],
 	"releaseDate": 20261105,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Arcade",
+		"Action",
+		"Shooter"
+	],
+	"intro": null,
+	"description": "Grab your flamethrower and wipe out waves of enemies!\nCHOJIN is a top-down, stage-based action game.\nDefeat every enemy to clear each stage and take on all 50 stages!\n\n\u25a0Keep moving and turn up the heat\nWatch your distance, find the right position, and unleash your flamethrower. Dodge approaching enemies as you weave through each stage!\n\n\u25a0Face increasingly fierce opposition\nTougher foes, fast-moving attackers, and enemies firing rapid volleys stand in your way. Learn their patterns and adapt your tactics to survive!\n\n\u25a0Battle a boss every 10 stages\nFace off against a series of distinctive bosses. Fight through all 50 stages and discover what awaits at the end!",
+	"languages": [
+		"en"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Sexual Themes"
+	],
 	"dlcs": [],
 	"size": "40 MiB"
 }

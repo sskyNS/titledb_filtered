@@ -1,8 +1,13 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000098462/b192bd37698dbead21d4b0ff84a8d5f985a804f93ad767a29f9127bbf7aa904d.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b0b1b47a884843ca890ffecf26be0717_1024",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b192bd37698dbead21d4b0ff84a8d5f985a804f93ad767a29f9127bbf7aa904d.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/e9bf976b9414a15fbdd8315b419172717cc1390bf0a0f67003591a22f0370168.jpg",
 	"publisher": "Electronic Arts",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/96d9eaba20e89177ddfc3e300e0cfcd1ed3f62d6cfd956185a05ac5b267883dc.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/203d6306bdc09e0c07add11c9ab901dd9c2adf11437300f44dfcd1b49ffae2aa.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/783244450a266a3ca103d5f07839feaa5f413049a12d59e104ca8ae198e84c97.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/88843601080f2d6bbf0a4fcebb6cef28d867c15b82b5a02a91b1c6318b8021e3.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7bf53aa92249f42664b94faa5eed29ff39516fd81f84817c34fb1da44549c4e0.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098462/96d9eaba20e89177ddfc3e300e0cfcd1ed3f62d6cfd956185a05ac5b267883dc.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098462/203d6306bdc09e0c07add11c9ab901dd9c2adf11437300f44dfcd1b49ffae2aa.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098462/783244450a266a3ca103d5f07839feaa5f413049a12d59e104ca8ae198e84c97.jpg",
@@ -10,13 +15,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000098462/7bf53aa92249f42664b94faa5eed29ff39516fd81f84817c34fb1da44549c4e0.jpg"
 	],
 	"releaseDate": 20251023,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
-	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"category": [
+		"Strategy"
+	],
+	"intro": "Go back to your roots!",
+	"description": "The classic Plants vs. Zombies returns in glorious HD! DANG! After years in Crazy Dave\u2019s attic, the original battle between Plants and Zombies is back - bigger, brighter, and crazier than ever before! Experience the game that started it all, now remastered with upscaled HD graphics and packed with new secrets to uncover.\n\nRevisit the epic backyard standoffs you remember, but this time with new levels, fresh twists, and 15 years of never-before-seen franchise history at your fingertips. Relive the glory days of pea shooters, sunflowers, and brain-hungry chaos! Rejoin the ultimate garden defense and experience the backyard brawl that started a phenomenon - now back for a new era!\n\nKEY FEATURES:\n\n- Experience the original Plants vs. Zombies game fully remastered in stunning HD graphics\n- Fend off waves of Zombies in the original lane-based defense mode, now with added bonus levels and new content!\n- Team up with a friend in local co-op mode to defend the backyard together, now with 100% more BUTTER!\n- Battle head-to-head in local PvP mode by taking control of the Zombies\n- Unlock visual options through the Tree of Wisdom, updated with convenient on/off toggles\n- Relive classic minigames like Wall-Nut Bowling - now with HD polish and even more chaotic fun!\n- Test your skills in Cloudy Day Mode, a brand new game feature where sunlight is limited and planting becomes a tactical challenge!\n- Survive in our brand new hardcore mode, Rest In Peace, a permadeath option for Adventure where one mistake could send you right back to the beginning\n- Explore a new Art and Concept Library featuring never-before-seen pre-production sketches and game history",
+	"languages": [
+		"ja",
+		"en",
+		"pt",
+		"es",
+		"fr",
+		"de",
+		"zh-Hans",
+		"zh-Hant"
+	],
+	"numberOfPlayers": 2,
+	"rating": 10,
+	"ratingContent": [
+		"Fantasy Violence",
+		"Mild Blood",
+		"Simulated Gambling"
+	],
 	"dlcs": [],
 	"size": "3.16 GiB"
 }

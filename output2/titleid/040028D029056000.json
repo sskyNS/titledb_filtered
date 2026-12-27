@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130407/404e7d5692d89b6a7678b042f0b46836a833f88631d36feb77af7e61fa3fae73.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch2/70010000130407/67ac49e0c7aca8a2ca4742751a5a1d190ef372692577ac87b0534d11d11b2cf1",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/404e7d5692d89b6a7678b042f0b46836a833f88631d36feb77af7e61fa3fae73.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/21e53ea1f1e5cb8d65fb4dfcf6a829791aec6a12ec0d2f229b9c588c737dcf21.jpg",
 	"publisher": "SQUARE ENIX",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/404a2b89d6528451858d9f6f75343fea1f22838970ef25c9eb6b0fbb703c207d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f061e6912590388fa5c67e0e88c4e6ffea28c22c90084c3490f659ab7a8932c2.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/7434ddbb86fb1148be385c4ad429d9e5a66a8a7895fbc07ccda44e0048a8060c.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/2d17a0c189f3c4d8cd14d4bb9323bc08f9064e8a19dde6be1c3922aa714fbe8d.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/53cfa19d9432075daf09b8342673ea42592492097e8be4089ae02e949225354f.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0919fa51e61b8305e1d92114045ee78d29e8971cb3471a4bb4dae20194255697.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130407/404a2b89d6528451858d9f6f75343fea1f22838970ef25c9eb6b0fbb703c207d.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130407/f061e6912590388fa5c67e0e88c4e6ffea28c22c90084c3490f659ab7a8932c2.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130407/7434ddbb86fb1148be385c4ad429d9e5a66a8a7895fbc07ccda44e0048a8060c.jpg",
@@ -11,13 +17,28 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch2/70010000130407/0919fa51e61b8305e1d92114045ee78d29e8971cb3471a4bb4dae20194255697.jpg"
 	],
 	"releaseDate": 20270408,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"RPG"
+	],
+	"intro": "A vast planet awaits. Everything leads here.",
+	"description": "As the world teeters on the brink of annihilation, the final battle against Sephiroth begins.\nA meteor mars the sky, monstrous planetary guardians wreak havoc across the globe, and the fires of war rage. Now, Cloud and his companions must stand against this chaos to not only decide the planet's fate, but bring a legendary conflict to its conclusion.\n\nIn the final chapter of the FINAL FANTASY VII remake project, the scale has never been larger and the stakes have never been higher. Take to the skies and explore a boundless world, fight alongside a fully assembled party, master strategic and dynamic combat, and prepare yourself for the climactic finale.\n\nA vast planet awaits. Everything leads here.\n\n\u25a0Explore the World on a Planetary Scale\nSoar the skies with your airship\u2014the Highwind\u2014and explore a vast, interconnected world. Choose where to drop and skydive down to areas of interest across a wide variety of biomes, cities, and remote frontiers.\n\n\u25a0An Iconic Ensemble, Fully United\nFight alongside a roster of unique companions, including newly playable party members Cid Highwind and Vincent Valentine. Each character brings distinct combat roles and abilities to the fray, greatly expanding your strategic options.\n\n\u25a0Refined Action and Strategy\nExperience the series\u2019 iconic hybrid of real\u2011time action and command\u2011based combat in its most polished form yet. Seamlessly switch between party members, issue commands in Tactical Mode, and unleash powerful abilities and synergies to overcome colossal threats.\n\n\u25a0Deep Customization and Builds\nPrepare your team for the battles ahead with extensive customization options. Adjust your characters' weapons, armor, skills, materia, and FITS\u2014a new system which adds class-based abilities and special outfits. Refine your builds to suit your playstyle and adapt to each unique encounter.\n\nThose with save data* from the following titles will be eligible to receive this special offer.\nFINAL FANTASY VII REMAKE INTERGRADE (Main Story)\n\u2022 Summoning Materia: Chocobo & Moogle\n\u2022 FINAL FANTASY VII REMAKE Weapon Skin Set\n\nFINAL FANTASY VII REBIRTH\n\u2022 Summoning Materia: Phoenix\n\u2022 FINAL FANTASY VII REBIRTH Weapon Skin Set\n\n*These bonuses will be unlocked upon completing the main game, even without save data.\n*Save data must be saved on the Nintendo Switch\u2122 2 console.\nImages are in development and may vary from the final product.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"pt",
+		"fr",
+		"de",
+		"it"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Language",
+		"Mild Suggestive Themes",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "Unknown"
 }
