@@ -1,8 +1,14 @@
 {
-	"bannerUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000127465/b6bce80fc98113adca00d9d552b67ce1c567c23b98d8268f756703673c1cc9ee.jpg",
-	"iconUrl": "https://assets.nintendo.com/image/upload/q_auto/f_auto/store/software/switch/70010000127465/a6a480334489cf0ede6969fb13d0e02f911968fd8181d75dcb77805000fd9c62",
+	"bannerUrl": "https://img-eshop.cdn.nintendo.net/i/b6bce80fc98113adca00d9d552b67ce1c567c23b98d8268f756703673c1cc9ee.jpg",
+	"iconUrl": "https://img-eshop.cdn.nintendo.net/i/76974dfa39ef18b602aa42f84562b2ccb1bc4a8c927f15505cfd7fb485e4bc5b.jpg",
 	"publisher": "Unfinished Pixel",
 	"screenshots": [
+		"https://img-eshop.cdn.nintendo.net/i/af4384ab3ee8c6656581aed13126697d00e8da61873ae9f1454c18cc0cdf38a7.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/0e11dc5593a653d56c2615e300fc553f95c5f4df01472e56fef527342552e312.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/d543d30a7e0a6adbbca13f8edf2c997785a013dcdcc214d4665a5b2271e55b01.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/21bb9416c7f904fa04512460b2070798d97ae0cccbefee47a89ec63514fd287b.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/f19be1d386524b3e8b3df8a9139c6ed39dc847061dd77d21c6e0f92818e4cce6.jpg",
+		"https://img-eshop.cdn.nintendo.net/i/bfa51aaba6e78fbcffc971b9e1d5e01815727858e26188b30c1d79c3803e2e18.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127465/af4384ab3ee8c6656581aed13126697d00e8da61873ae9f1454c18cc0cdf38a7.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127465/0e11dc5593a653d56c2615e300fc553f95c5f4df01472e56fef527342552e312.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127465/d543d30a7e0a6adbbca13f8edf2c997785a013dcdcc214d4665a5b2271e55b01.jpg",
@@ -11,13 +17,29 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000127465/bfa51aaba6e78fbcffc971b9e1d5e01815727858e26188b30c1d79c3803e2e18.jpg"
 	],
 	"releaseDate": 20261228,
-	"category": [],
-	"intro": "",
-	"description": "",
-	"languages": [],
+	"category": [
+		"Strategy"
+	],
+	"intro": "Every Move Matters. Every Death Teaches.",
+	"description": "Blightstone is a challenging, dark fantasy turn-based roguelike that brings unique twists to combat through freedom of character placement, interactive environments, and endless emergent gameplay. Dying, learning, and unlocking new possibilities will be key to defeating your enemies. Your mission is to protect and deliver the Earthglass Crystal to the infernal rift. Only then can you destroy the Demon Overlord and shatter the Blightstone itself.\n\nUse interactable environmental hazards and objects, as well as weather elements, to carefully read situations and strategize every action. The smart use of the environment or weather effects can turn the tides of battle at the last minute!\n\nStrategic depth is also furthered through the systems-focused approach to adventuring in Blightstone. Careful management of health, equipment loadouts, the roster of characters, and their synergies will be critical to survive each run.\n\nEach run is procedurally generated, making every map different from the last. Through the various runs and scenarios encountered, players will meet a broad cast of characters and gain new strength and powers each time.",
+	"languages": [
+		"ja",
+		"en",
+		"es",
+		"fr",
+		"de",
+		"it",
+		"pt",
+		"ru",
+		"ko",
+		"zh-Hans"
+	],
 	"numberOfPlayers": 1,
-	"rating": "Unknown",
-	"ratingContent": [],
+	"rating": 13,
+	"ratingContent": [
+		"Blood",
+		"Violence"
+	],
 	"dlcs": [],
 	"size": "332 MiB"
 }
