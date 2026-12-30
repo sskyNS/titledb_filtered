@@ -16,7 +16,7 @@
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140194/f7b0f8656e95583599ac35b8e3c4643c1bc7eae91094b993e26ab7a7956bc12e.jpg",
 		"https://assets.nintendo.com/image/upload/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000140194/8dba665a068e89130c2d9e61331cea5bc5e1ac94f22364631147e0118b0f965f.jpg"
 	],
-	"releaseDate": 20261228,
+	"releaseDate": 20261229,
 	"category": [
 		"Adventure"
 	],
@@ -27,9 +27,12 @@
 		"es"
 	],
 	"numberOfPlayers": 1,
-	"rating": 16,
+	"rating": 17,
 	"ratingContent": [
-		"Strong Language"
+		"Drug Reference",
+		"Mild Violence",
+		"Strong Language",
+		"Suggestive Themes"
 	],
 	"dlcs": [],
 	"size": "811 MiB"
